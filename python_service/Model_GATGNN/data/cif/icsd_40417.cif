@@ -1,0 +1,73 @@
+data_40417-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                40417
+_audit_creation_date               1999/06/02
+_audit_update_record               2006/10/01
+_chemical_name_systematic          'Trilithium Hexavanadate'
+_chemical_formula_structural       'Li3 (V6 O16)'
+_chemical_formula_sum              'Li3 O16 V6'
+_publ_section_title                'The crystal structure of hewettite'
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Canadian Mineralogist' 1989 27 * 181 188 CAMIA6
+2 'Acta Crystallographica (1,1948-23,1967)' 1957 10 * 261 267 ACCRA9
+_publ_author_name                  'Evans, H.T.jr.'
+_cell_length_a                     12.03(2)
+_cell_length_b                     3.60(1)
+_cell_length_c                     6.68(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   107.8
+_cell_angle_gamma                  90.
+_cell_volume                       275.45
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.069
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Li1+	1
+O2-	-2
+V4.833+	4.833
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Li1 Li1+ 2 e 0.685(3) 0.25 0.508(5) 1. 0 0.0225(90) 
+V1 V4.833+ 2 e 0.5365(2) 0.25 0.8424(4) 1. 0 0.0055(6) 
+V2 V4.833+ 2 e 0.0777(2) 0.25 0.2040(4) 1. 0 0.0050(6) 
+V3 V4.833+ 2 e 0.8036(2) 0.25 0.0695(4) 1. 0 0.0064(6) 
+O1 O2- 2 e 0.4572(10) 0.25 0.0667(20) 1. 0 0.0144(24) 
+O2 O2- 2 e 0.9284(10) 0.25 0.8789(21) 1. 0 0.0169(26) 
+O3 O2- 2 e 0.6718(9) 0.25 0.7971(18) 1. 0 0.010(2) 
+O4 O2- 2 e 0.1857(9) 0.25 0.4170(18) 1. 0 0.010(2) 
+O5 O2- 2 e 0.4401(9) 0.25 0.6140(17) 1. 0 0.010(2) 
+O6 O2- 2 e 0.9551(9) 0.25 0.2209(18) 1. 0 0.010(2) 
+O7 O2- 2 e 0.7238(11) 0.25 0.2230(21) 1. 0 0.0169(26) 
+O8 O2- 2 e 0.1742(9) 0.25 0.9864(18) 1. 0 0.010(2) 
+#Position of 1 Element of Li Is Undetermined.
+#End of data_40417-ICSD
+
+

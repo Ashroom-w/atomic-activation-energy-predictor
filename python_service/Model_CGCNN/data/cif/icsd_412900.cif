@@ -1,0 +1,90 @@
+data_412900-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                412900
+_audit_creation_date               2005/04/01
+_audit_update_record               2013/08/01
+_chemical_name_systematic          'Dilanthanum Tetrathiocuprate'
+_chemical_formula_structural       'Cu La2 S4'
+_chemical_formula_sum              'Cu1 La2 S4'
+_publ_section_title
+;
+La2 Cu S4: A lanthanum copper sulfide with discrete anion triples 
+(S3Cu...S-S---CuS3)(12-) based on La4 (Cu2 S6 (S2))
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Angewandte Chemie. International Edition' 2003 42 * 4911 4913 ACIEF5
+_publ_author_name                  'Strobel, S.;Schleid, T.'
+_cell_length_a                     7.7565(6)
+_cell_length_b                     7.5332(6)
+_cell_length_c                     10.8113(9)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   103.950(8)
+_cell_angle_gamma                  90.00
+_cell_volume                       613.09
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0227
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+La3+	3
+S2-	-2
+S1-	-1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cu1 Cu1+ 4 e 0.31924(6) 0.38809(6) 0.00659(4) 1 0 0.02811(10) 
+La1 La3+ 4 e 0.059802(18) 0.797131(19) 0.355945(14) 1 0 0.01043(4) 
+La2 La3+ 4 e 0.528491(19) 0.376408(18) 0.325579(13) 1 0 0.00940(4) 
+S1 S2- 4 e 0.55480(8) 0.21568(8) 0.08622(6) 1 0 0.00911(10) 
+S2 S2- 4 e 0.24818(8) 0.10716(8) 0.29119(6) 1 0 0.00985(11) 
+S3 S2- 4 e 0.20348(8) 0.57507(9) 0.12928(6) 1 0 0.01181(11) 
+S4 S1- 4 e 0.10729(9) 0.44253(10) 0.47018(7) 1 0 0.01854(13) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu1+ 0.0325(2) 0.0381(2) 0.01276(16) 0.02357(18) 0.00367(15) 
+0.00136(15)
+La1 La3+ 0.00870(7) 0.00877(7) 0.01346(7) -0.00063(4) 0.00201(5) 0.00039(5)
+La2 La3+ 0.01306(7) 0.00804(7) 0.00796(7) -0.00034(4) 0.00421(5) 
+-0.00036(4)
+S1 S2- 0.0094(2) 0.0098(2) 0.0083(2) -0.00005(18) 0.00270(19) -0.00024(19)
+S2 S2- 0.0094(2) 0.0098(2) 0.0103(2) 0.00067(18) 0.00246(19) 0.00086(19)
+S3 S2- 0.0124(3) 0.0126(3) 0.0108(2) -0.0026(2) 0.0035(2) -0.0011(2)
+S4 S1- 0.0168(3) 0.0167(3) 0.0260(3) 0.0056(2) 0.0127(3) 0.0092(3)
+#End of data_412900-ICSD
+
+

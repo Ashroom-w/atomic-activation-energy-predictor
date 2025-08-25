@@ -1,0 +1,100 @@
+data_99719-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                99719
+_audit_creation_date               2005/04/01
+_audit_update_record               2008/02/01
+_chemical_name_systematic
+;
+Tripotassium Hydroxopentadecaoxotrisilicotetratitanate 5.13-hydrate
+;
+_chemical_formula_structural       'K3 (Si3 Ti4 O15 (O H)) (H2 O)5.13'
+_chemical_formula_sum              'H11.26 K3 O21.13 Si3 Ti4'
+_publ_section_title
+;
+Crystal chemistry and energetics of pharmacosiderite-related 
+microporous phases in the (K2 O) - (Cs2 O) - (Si O2) - (Ti O2) - (H2 
+O) system
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Microporous and Mesoporous Materials' 2004 72 5 209 218 MIMMFJ
+_publ_author_name
+;
+Xu Hongwu;Navrotsky, A.;Nyman, M.;Nenoff, T.M.
+;
+_cell_length_a                     7.7631(4)
+_cell_length_b                     7.7631(4)
+_cell_length_c                     7.7631(4)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       467.85
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -4 3 m'
+_symmetry_Int_Tables_number        215
+_refine_ls_R_factor_all            0.0347
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-z, -y, x'
+  2	'-y, -x, z'
+  3	'-x, -z, y'
+  4	'-z, -x, y'
+  5	'-y, -z, x'
+  6	'-x, -y, z'
+  7	'-z, y, -x'
+  8	'-y, x, -z'
+  9	'-x, z, -y'
+ 10	'-z, x, -y'
+ 11	'-y, z, -x'
+ 12	'-x, y, -z'
+ 13	'z, -y, -x'
+ 14	'y, -x, -z'
+ 15	'x, -z, -y'
+ 16	'z, -x, -y'
+ 17	'y, -z, -x'
+ 18	'x, -y, -z'
+ 19	'z, y, x'
+ 20	'y, x, z'
+ 21	'x, z, y'
+ 22	'z, x, y'
+ 23	'y, z, x'
+ 24	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+O2-	-2
+Si4+	4
+Ti4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+K1 K1+ 3 c 0 0.5 0.5 1. 0 0.173(3) 
+Si1 Si4+ 3 d 0.5 0 0 1. 0 0.0143(9) 
+Ti1 Ti4+ 4 e 0.1434(1) 0.1434(1) 0.1434(1) 1. 0 0.0072(5) 
+O1 O2- 12 i 0.1210(3) 0.1210(3) 0.3794(4) 1. 0 0.0148(8) 
+O2 O2- 4 e 0.8864(5) 0.8864(5) 0.8864(5) 1. 0 0.0148(8) 
+O3 O2- 4 e 0.6777(8) 0.6777(8) 0.6777(8) 1. 0 0.240(6) 
+#Position of 1 Element of O Is Undetermined.
+#Position of 11 Elements of H Are Undetermined.
+#End of data_99719-ICSD
+
+

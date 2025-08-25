@@ -1,0 +1,75 @@
+data_86844-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                86844
+_audit_creation_date               2000/07/15
+_chemical_name_systematic          'Dibarium Cuprodigermanate'
+_chemical_formula_structural       'Ba2 (Cu Ge2 O7)'
+_chemical_formula_sum              'Ba2 Cu1 Ge2 O7'
+_publ_section_title
+;
+The Cu(II) O4 tetrahedron in the akermanite structure
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Science Forum' 1998 278 * 750 755 MSFOEP
+_publ_author_name
+;
+Tovar, M.;Dinnebier, R.E.;Eysel, W.
+;
+_cell_length_a                     8.466
+_cell_length_b                     8.466
+_cell_length_c                     5.445
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       390.26
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -4 21 m'
+_symmetry_Int_Tables_number        113
+_refine_ls_R_factor_all            0.043
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y+1/2, -x+1/2, z'
+  2	'y, -x, -z'
+  3	'y+1/2, x+1/2, z'
+  4	'-y, x, -z'
+  5	'x+1/2, -y+1/2, -z'
+  6	'-x, -y, z'
+  7	'-x+1/2, y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cu2+	2
+Ge4+	4
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ba1 Ba2+ 4 e 0.334 0.166 -.008 1. 0 
+Cu1 Cu2+ 2 b 0 0 0.5 1. 0 
+Ge1 Ge4+ 4 e 0.139 0.361 0.523 1. 0 
+O1 O2- 2 c 0 0.5 0.646(3) 1. 0 
+O2 O2- 4 e 0.137(1) 0.363(1) 0.196(2) 1. 0 
+O3 O2- 8 f 0.085(1) 0.183(1) 0.669(2) 1. 0 
+
+#End of data_86844-ICSD
+
+

@@ -1,0 +1,92 @@
+data_251081-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                251081
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Disodium Cobalt Diphosphate'
+_chemical_formula_structural       'Na2 Co P2 O7'
+_chemical_formula_sum              'Co1 Na2 O7 P2'
+_publ_section_title
+;
+Magnetic structure and properties of the Na2CoP2O7 pyrophosphate 
+cathode for sodium-ion batteries: A supersuperexchange-driven non-
+collinear antiferromagnet
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2013 52 1 395 401 INOCAJ
+_publ_author_name
+;
+Barpanda, Prabeer;Avdeev, Maxim;Ling, Chris D.;Lu, Jiechen;Yamada, 
+Atsuo
+;
+_cell_length_a                     15.3758(2)
+_cell_length_b                     10.23927(8)
+_cell_length_c                     7.68699(11)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1210.22
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P n a 21'
+_symmetry_Int_Tables_number        33
+_refine_ls_R_factor_all            0.0429
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Co2+	2
+Na1+	1
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Co1 Co2+ 4 a 0.132(2) 0.507(4) -0.524(5) 1. 0 
+Co2 Co2+ 4 a 0.1262(13) 0.014(3) -0.565(4) 1. 0 
+P1 P5+ 4 a 0.1902(5) 0.0709(6) -0.9080(10) 1. 0 
+P2 P5+ 4 a 0.0611(5) 0.0526(7) -0.1962(9) 1. 0 
+P3 P5+ 4 a 0.0542(5) 0.4646(7) -0.1488(10) 1. 0 
+P4 P5+ 4 a 0.1956(5) 0.4798(6) -0.9037(10) 1. 0 
+Na1 Na1+ 4 a 0.301(2) 0.2714(18) -0.703(3) 1. 0 
+Na2 Na1+ 4 a -0.0616(18) 0.2335(17) -0.402(4) 1. 0 
+Na3 Na1+ 4 a 0.2305(16) 0.2821(16) -0.237(3) 1. 0 
+Na4 Na1+ 4 a 0.0108(12) 0.2408(20) -0.876(3) 1. 0 
+O1 O2- 4 a 0.1393(6) 0.1037(9) -0.0809(12) 1. 0 
+O2 O2- 4 a 0.1350(8) 0.1228(11) -0.7576(14) 1. 0 
+O3 O2- 4 a 0.2826(5) 0.1121(12) 0.100(2) 1. 0 
+O4 O2- 4 a 0.1837(9) -0.0768(7) -0.8905(18) 1. 0 
+O5 O2- 4 a 0.0731(9) -0.0928(7) -0.186(2) 1. 0 
+O6 O2- 4 a 0.0757(9) 0.1224(13) -0.3714(12) 1. 0 
+O7 O2- 4 a -0.0129(6) 0.1096(13) -0.0873(18) 1. 0 
+O8 O2- 4 a 0.1068(5) 0.4267(12) -0.9833(1) 1. 0 
+O9 O2- 4 a -0.0333(6) 0.3937(13) -0.1359(19) 1. 0 
+O10 O2- 4 a 0.0433(9) 0.6090(8) -0.157(2) 1. 0 
+O11 O2- 4 a 0.0929(8) 0.4078(16) -0.3122(14) 1. 0 
+O12 O2- 4 a 0.1892(10) 0.4233(12) -0.7218(12) 1. 0 
+O13 O2- 4 a 0.2717(7) 0.4163(12) -0.9966(18) 1. 0 
+O14 O2- 4 a 0.1941(9) 0.6279(7) -0.908(2) 1. 0 
+
+#End of data_251081-ICSD
+
+

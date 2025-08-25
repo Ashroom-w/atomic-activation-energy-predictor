@@ -1,0 +1,76 @@
+data_86842-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                86842
+_audit_creation_date               2000/07/15
+_chemical_name_systematic          'Distrontium Cuprodisilicate'
+_chemical_formula_structural       'Sr2 (Cu Si2 O7)'
+_chemical_formula_sum              'Cu1 O7 Si2 Sr2'
+_publ_section_title
+;
+The Cu(II) O4 tetrahedron in the akermanite structure
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Science Forum' 1998 278 * 750 755 MSFOEP
+_publ_author_name
+;
+Tovar, M.;Dinnebier, R.E.;Eysel, W.
+;
+_cell_length_a                     8.095
+_cell_length_b                     8.095
+_cell_length_c                     5.081
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       332.95
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -4 21 m'
+_symmetry_Int_Tables_number        113
+_refine_ls_R_factor_all            0.034
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y+1/2, -x+1/2, z'
+  2	'y, -x, -z'
+  3	'y+1/2, x+1/2, z'
+  4	'-y, x, -z'
+  5	'x+1/2, -y+1/2, -z'
+  6	'-x, -y, z'
+  7	'-x+1/2, y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+Si4+	4
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Sr1 Sr2+ 4 e 0.334 0.166 -.007 1. 0 1.17(2) 
+Cu1 Cu2+ 2 b 0 0 0.5 1. 0 1.29(3) 
+Si1 Si4+ 4 e 0.136 0.364 0.538(1) 1. 0 0.90(5) 
+O1 O2- 2 c 0 0.5 0.647(3) 1. 0 0.92(18) 
+O2 O2- 4 e 0.136(1) 0.364(1) 0.232(2) 1. 0 0.81(11) 
+O3 O2- 8 f 0.081(1) 0.197(1) 0.676(2) 1. 0 1.22(9) 
+
+#End of data_86842-ICSD
+
+

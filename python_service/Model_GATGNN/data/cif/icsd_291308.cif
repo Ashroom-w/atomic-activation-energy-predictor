@@ -1,0 +1,118 @@
+data_291308-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                291308
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Heptacopper Hexakis(tellurate(IV)) Difluoride
+;
+_chemical_formula_structural       'Cu7 (Te O3)6 F2'
+_chemical_formula_sum              'Cu7 F2 O18 Te6'
+_publ_section_title
+;
+Crystal structure and magnetic properties of the S = 1/2 quantum spin 
+system Cu7 (Te O3)6 F2 with mixed dimensionality
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2014 53 14 7661 7667 INOCAJ
+_publ_author_name
+;
+Hu, Shichao;Mace, Amber;Johnsson, Mats;Gnezdilov, Vladimir;Lemmens, 
+Peter;Tapp, Joshua;Moeller, Angela
+;
+_cell_length_a                     4.9844(2)
+_cell_length_b                     9.4724(4)
+_cell_length_c                     9.9580(4)
+_cell_angle_alpha                  82.318(4)
+_cell_angle_beta                   76.275(4)
+_cell_angle_gamma                  78.847(4)
+_cell_volume                       446.2
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0167
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+F1-	-1
+O2-	-2
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Te1 Te4+ 2 i 0.34395(4) 0.21774(2) 0.08879(2) 1 0 0.00817(7) 
+Te2 Te4+ 2 i 0.60473(5) 0.42934(2) 0.31993(2) 1 0 0.00858(7) 
+Te3 Te4+ 2 i 0.82622(5) 0.98637(3) 0.35855(2) 1 0 0.01030(7) 
+Cu1 Cu2+ 1 a 0.0000 0.0000 0.0000 1 0 0.01011(13) 
+Cu2 Cu2+ 2 i 0.44175(9) 0.81429(5) 0.21390(5) 1 0 0.01050(10) 
+Cu3 Cu2+ 2 i 0.17632(9) 0.56574(5) 0.07293(5) 1 0 0.01040(10) 
+Cu4 Cu2+ 2 i 0.11178(9) 0.34699(5) 0.56723(5) 1 0 0.01194(11) 
+O1 O2- 2 i 0.3527(5) 0.7350(3) 0.0593(3) 1 0 0.0108(5) 
+O2 O2- 2 i -0.0701(6) 0.0793(3) 0.1796(3) 1 0 0.0145(6) 
+O3 O2- 2 i 0.7161(5) 0.8823(3) 0.0542(3) 1 0 0.0118(5) 
+O4 O2- 2 i 0.0606(5) 0.8066(3) 0.3226(3) 1 0 0.0139(5) 
+O5 O2- 2 i 0.4495(5) 0.4373(3) 0.1642(3) 1 0 0.0128(5) 
+O6 O2- 2 i 0.2716(5) 0.5034(3) 0.4440(3) 1 0 0.0116(5) 
+O7 O2- 2 i 0.0606(5) 0.3774(3) 0.0644(3) 1 0 0.0108(5) 
+O8 O2- 2 i 0.7493(6) 0.6024(3) 0.2719(3) 1 0 0.0124(5) 
+O9 O2- 2 i 0.4995(5) 0.9282(3) 0.3465(3) 1 0 0.0158(6) 
+F1 F1- 2 i 0.2443(7) 0.2251(3) 0.4153(3) 1 0 0.0386(8) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Te1 Te4+ 0.00820(11) 0.00836(12) 0.00809(12) -0.00183(8) -0.00206(9) 
+-0.00013(8)
+Te2 Te4+ 0.00865(12) 0.00908(12) 0.00866(12) -0.00213(9) -0.00268(9) 
+-0.00072(9)
+Te3 Te4+ 0.01199(12) 0.01147(12) 0.00795(12) -0.00472(9) -0.00019(9) 
+-0.00221(9)
+Cu1 Cu2+ 0.0103(3) 0.0125(3) 0.0087(3) -0.0066(2) -0.0002(2) -0.0019(2)
+Cu2 Cu2+ 0.0093(2) 0.0129(2) 0.0098(2) -0.00490(17) 0.00014(17) 
+-0.00276(17)
+Cu3 Cu2+ 0.0110(2) 0.0090(2) 0.0136(2) -0.00403(17) -0.00624(18) 
+0.00024(17)
+Cu4 Cu2+ 0.0139(2) 0.0111(2) 0.0107(2) -0.00543(17) -0.00044(18) 
+0.00019(17)
+O1 O2- 0.0106(12) 0.0124(12) 0.0108(13) -0.0072(10) 0.0000(10) -0.0028(10)
+O2 O2- 0.0186(13) 0.0155(14) 0.0104(13) -0.0095(11) -0.0005(11) 0.0000(11)
+O3 O2- 0.0133(12) 0.0144(13) 0.0088(13) -0.0075(10) 0.0008(10) -0.0035(10)
+O4 O2- 0.0102(12) 0.0119(13) 0.0177(14) -0.0052(10) 0.0025(11) 0.0005(11)
+O5 O2- 0.0129(12) 0.0153(13) 0.0113(13) -0.0004(10) -0.0059(11) -0.0019(10)
+O6 O2- 0.0090(11) 0.0115(13) 0.0120(13) -0.0017(10) 0.0013(10) 0.0000(10)
+O7 O2- 0.0104(11) 0.0099(12) 0.0137(13) -0.0009(10) -0.0063(10) -0.0016(10)
+O8 O2- 0.0169(13) 0.0128(13) 0.0102(13) -0.0075(11) -0.0051(11) 0.0003(10)
+O9 O2- 0.0106(12) 0.0213(14) 0.0171(14) -0.0058(11) -0.0011(11) -0.0067(11)
+F1 F1- 0.071(2) 0.0248(15) 0.0181(14) -0.0156(15) 0.0048(14) -0.0114(12)
+#End of data_291308-ICSD
+
+

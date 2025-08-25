@@ -1,0 +1,103 @@
+data_67113-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                67113
+_audit_creation_date               1990/12/27
+_chemical_name_systematic          'Dibarium Copper Bis(borate)'
+_chemical_formula_structural       'Ba2 Cu (B O3)2'
+_chemical_formula_sum              'B2 Ba2 Cu1 O6'
+_publ_section_title                'Structure of Ba2Cu(BO3)2'
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section C: Crystal Structure Communications'
+ 1990 46 * 370 372 ACSCEE
+_publ_author_name                  'Smith, R.W.;Keszler, D.A.'
+_cell_length_a                     8.023(1)
+_cell_length_b                     11.290(1)
+_cell_length_c                     13.889(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1258.06
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.02
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Ba2+	2
+Cu2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ba1 Ba2+ 4 a 0 0 0 1. 0 
+Ba2 Ba2+ 4 c 0.37931(4) 0.25 0.95179(2) 1. 0 
+Ba3 Ba2+ 8 d 0.16013(2) 0.01993(2) 0.71717(1) 1. 0 
+Cu1 Cu2+ 4 c 0.30766(8) 0.25 0.57279(5) 1. 0 
+Cu2 Cu2+ 4 c 0.03874(8) 0.25 0.30007(4) 1. 0 
+B1 B3+ 4 c 0.0634(7) 0.25 0.1290(4) 1. 0 
+B2 B3+ 4 c 0.4896(6) 0.25 0.7078(4) 1. 0 
+B3 B3+ 8 d 0.1337(5) 0.4281(3) 0.4365(3) 1. 0 
+O1 O2- 4 c 0.0762(5) 0.25 0.7093(3) 1. 0 
+O2 O2- 4 c 0.0676(5) 0.25 0.0336(3) 1. 0 
+O3 O2- 8 d 0.4386(3) 0.1461(2) 0.6615(2) 1. 0 
+O4 O2- 8 d 0.2993(3) 0.4740(2) 0.8936(2) 1. 0 
+O5 O2- 8 d 0.0603(4) 0.1472(2) 0.1864(2) 1. 0 
+O6 O2- 8 d 0.4981(3) 0.1304(2) 0.1055(2) 1. 0 
+O7 O2- 8 d 0.1932(3) 0.1125(2) 0.5235(2) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.0084(1) 0.0127(1) 0.0117(1) 0.0016(1) 0.0008(1) 0.0033(1)
+Ba2 Ba2+ 0.0102(1) 0.0090(1) 0.0094(1) 0 0.0009(1) 0
+Ba3 Ba2+ 0.0092(1) 0.0087(1) 0.0084(1) -.0008(1) 0.0002(1) -.0003(1)
+Cu1 Cu2+ 0.0133(3) 0.0077(2) 0.0120(3) 0 -.0056(2) 0
+Cu2 Cu2+ 0.0134(3) 0.0082(2) 0.0089(2) 0 -.0008(2) 0
+B1 B3+ 0.010(2) 0.012(2) 0.012(2) 0 0.001(2) 0
+B2 B3+ 0.009(2) 0.007(2) 0.007(2) 0 -.001(2) 0
+B3 B3+ 0.009(1) 0.009(1) 0.009(1) 0.002(1) 0.001(1) 0.001(1)
+O1 O2- 0.016(2) 0.013(2) 0.010(1) 0 0.006(1) 0
+O2 O2- 0.021(2) 0.016(2) 0.010(2) 0 0.003(1) 0
+O3 O2- 0.012(1) 0.008(1) 0.012(1) 0.001(1) -.003(1) -.001(1)
+O4 O2- 0.016(1) 0.012(1) 0.014(1) -.001(1) -.004(1) -.003(1)
+O5 O2- 0.027(1) 0.010(1) 0.014(1) -.002(1) 0.001(1) 0.000(1)
+O6 O2- 0.014(1) 0.010(1) 0.012(1) 0.000(1) 0.002(1) -.001(1)
+O7 O2- 0.012(1) 0.013(1) 0.011(1) -.001(1) -.004(1) -.002(1)
+#End of data_67113-ICSD
+
+

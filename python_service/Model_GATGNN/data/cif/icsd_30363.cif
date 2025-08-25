@@ -1,0 +1,77 @@
+data_30363-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                30363
+_audit_creation_date               1986/10/17
+_audit_update_record               2009/02/01
+_chemical_name_systematic          'Copper(I) Iodide'
+_chemical_formula_structural       'Cu I'
+_chemical_formula_sum              'Cu1 I1'
+_publ_section_title
+;
+An electron diffraction study of thin films of cuprous iodide
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary Kristallografiya 1961 6 * 402 405 KRISAJ
+2 'Soviet Physics, Crystallography (= Kristallografiya)'
+ 1961 6 * 318 321 SPHCA6
+_publ_author_name                  'Kurdyumova, R.N.;Baranova, R.V.'
+_cell_length_a                     4.25(1)
+_cell_length_b                     4.25(1)
+_cell_length_c                     20.860(60)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       326.3
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'P 3 m 1'
+_symmetry_Int_Tables_number        156
+_refine_ls_R_factor_all            0.186
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, y, z'
+  2	'x, x-y, z'
+  3	'-y, -x, z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+I1-	-1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu1+ 1 b 0.3333 0.6667 0.04167 1. 0 
+Cu2 Cu1+ 1 a 0 0 0.125 1. 0 
+Cu3 Cu1+ 1 b 0.3333 0.6667 0.375 1. 0 
+Cu4 Cu1+ 1 a 0 0 0.4583 1. 0 
+Cu5 Cu1+ 1 c 0.6667 0.3333 0.7083 1. 0 
+Cu6 Cu1+ 1 a 0 0 0.7917 1. 0 
+I1 I1- 1 a 0 0 0 1. 0 
+I2 I1- 1 b 0.3333 0.6667 0.1667 1. 0 
+I3 I1- 1 a 0 0 0.3333 1. 0 
+I4 I1- 1 b 0.3333 0.6667 0.5 1. 0 
+I5 I1- 1 a 0 0 0.6667 1. 0 
+I6 I1- 1 c 0.6667 0.3333 0.8333 1. 0 
+
+#End of data_30363-ICSD
+
+

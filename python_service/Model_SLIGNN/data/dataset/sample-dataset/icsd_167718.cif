@@ -1,0 +1,82 @@
+data_167718-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                167718
+_audit_creation_date               2011/02/01
+_chemical_name_systematic          'Dysprosium Chromate(V)'
+_chemical_formula_structural       'Dy (Cr O4)'
+_chemical_formula_sum              'Cr1 Dy1 O4'
+_publ_section_title
+;
+Low-temperature neutron diffraction study of the crystal and magnetic 
+phase transitions in Dy Cr O4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Magnetism and Magnetic Materials' 2010 322 * 1912 1916 JMMMDC
+_publ_author_name
+;
+Long, Y.-W.;Huang, Q.;Yang, L.-X.;Yu, Y.;Lv, Y.-X.;Lynn, J.W.;Chen 
+Ying;Jin, C.-Q.
+;
+_cell_length_a                     7.1599(4)
+_cell_length_b                     7.1147(4)
+_cell_length_c                     6.2660(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       319.19
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'I m m a'
+_symmetry_Int_Tables_number        74
+_refine_ls_R_factor_all            0.0362
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z'
+  2	'-x, -y+1/2, z'
+  3	'-x, y, z'
+  4	'-x, -y, -z'
+  5	'x, -y+1/2, z'
+  6	'x, y+1/2, -z'
+  7	'x, -y, -z'
+  8	'x, y, z'
+  9	'-x+1/2, y, -z+1/2'
+ 10	'-x+1/2, -y, z+1/2'
+ 11	'-x+1/2, y+1/2, z+1/2'
+ 12	'-x+1/2, -y+1/2, -z+1/2'
+ 13	'x+1/2, -y, z+1/2'
+ 14	'x+1/2, y, -z+1/2'
+ 15	'x+1/2, -y+1/2, -z+1/2'
+ 16	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cr5+	5
+Dy3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Dy1 Dy3+ 4 e 0 0.25 0.875 1. 0 
+Cr1 Cr5+ 4 e 0 0.25 0.377(3) 1. 0 
+O1 O2- 8 h 0 0.4339(6) 0.2001(8) 1. 0 
+O2 O2- 8 i 0.8169(6) 0.25 0.5477(8) 1. 0 
+
+#End of data_167718-ICSD
+
+

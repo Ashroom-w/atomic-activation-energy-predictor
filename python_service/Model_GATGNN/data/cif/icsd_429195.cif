@@ -1,0 +1,87 @@
+data_429195-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                429195
+_audit_creation_date               2016/08/01
+_chemical_name_systematic          'Dieuropium Dioxide Iodide'
+_chemical_formula_structural       'Eu2 O2 I'
+_chemical_formula_sum              'Eu2 I1 O2'
+_publ_section_title
+;
+Eu2 O2 I: A new mixed-valent europium oxide halide
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie, Supplement Issue'
+ 2016 36 * 72 72 ZKSUP2
+_publ_author_name                  'Rudolph, D.;Schleid, T.'
+_cell_length_a                     12.5681(9)
+_cell_length_b                     4.0924(3)
+_cell_length_c                     9.7596(7)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   117.638(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       444.69
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.026
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Eu2+	2
+Eu3+	3
+I1-	-1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Eu1 Eu3+ 4 i 0.34825(4) 0.0000 0.45875(5) 1 0 0.01490(19) 
+Eu2 Eu2+ 4 i 0.02967(4) 0.0000 0.79372(5) 1 0 0.01668(19) 
+O1 O2- 4 i 0.1558(5) 0.0000 0.4444(7) 1 0 0.0187(13) 
+O2 O2- 4 i 0.4614(5) 0.0000 0.3329(7) 1 0 0.0198(13) 
+I1 I1- 4 i 0.67330(6) 0.0000 0.13123(7) 1 0 0.0212(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Eu1 Eu3+ 0.0112(3) 0.0147(3) 0.0210(3) 0.000 0.0093(2) 0.000
+Eu2 Eu2+ 0.0144(3) 0.0173(3) 0.0172(3) 0.000 0.0064(2) 0.000
+O1 O2- 0.014(3) 0.016(3) 0.026(3) 0.000 0.009(2) 0.000
+O2 O2- 0.016(3) 0.021(3) 0.019(3) 0.000 0.005(2) 0.000
+I1 I1- 0.0170(3) 0.0234(4) 0.0225(3) 0.000 0.0084(2) 0.000
+#End of data_429195-ICSD
+
+

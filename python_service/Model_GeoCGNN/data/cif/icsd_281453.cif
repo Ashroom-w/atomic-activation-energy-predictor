@@ -1,0 +1,133 @@
+data_281453-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                281453
+_audit_creation_date               2004/04/01
+_audit_update_record               2008/08/01
+_chemical_name_systematic
+;
+Tetrapotassium Disilver Nonathiotristannate(IV) - Potassium Hydroxide 
+(1/2)
+;
+_chemical_formula_structural       '(K4 Ag2 (Sn3 S9)) (K O H)2'
+_chemical_formula_sum              'H2 Ag2 K6 O2 S9 Sn3'
+_publ_section_title
+;
+A solvothermal synthesis and the structure of K4 Ag2 Sn3 S9 * 2(K O 
+H)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2003 42 14 4248 4249 INOCAJ
+_publ_author_name
+;
+An Yonglin;Ji Min;Baiyin Menghe;Liu, X.;Jia Cuiying;Wang, D.
+;
+_cell_length_a                     7.8071(2)
+_cell_length_b                     27.3508(11)
+_cell_length_c                     10.5008(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   103.874(11)
+_cell_angle_gamma                  90.
+_cell_volume                       2176.82
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.0359
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ag1+	1
+H1+	1
+K1+	1
+O2-	-2
+S2-	-2
+Sn4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sn1 Sn4+ 4 f 0.32916(5) 0.371099(14) -.00835(4) 1. 0 0.01591(10) 
+Sn2 Sn4+ 4 f 0.00048(5) 0.363767(13) -.36340(4) 1. 0 0.01444(9) 
+Sn3 Sn4+ 4 f 0.25983(5) 0.486953(14) -.23696(4) 1. 0 0.01749(10) 
+Ag1 Ag1+ 4 f -.35968(8) 0.38280(2) -.67995(6) 1. 0 0.03346(13) 
+Ag2 Ag1+ 4 f -.51484(7) 0.374805(19) -.33062(6) 1. 0 0.03018(13) 
+S1 S2- 4 f 0.0508(2) 0.33555(5) -.13670(15) 1. 0 0.0198(3) 
+S2 S2- 4 f -.0165(2) 0.45151(5) -.36630(16) 1. 0 0.0227(3) 
+S3 S2- 4 f 0.4954(2) 0.46849(6) -.32901(16) 1. 0 0.0232(3) 
+S4 S2- 4 f 0.3404(2) 0.34817(6) 0.20997(15) 1. 0 0.0234(3) 
+S5 S2- 4 f 0.2076(2) 0.33169(6) -.46889(16) 1. 0 0.0211(3) 
+S6 S2- 4 f -.29088(19) 0.33801(5) -.46230(14) 1. 0 0.0187(3) 
+S7 S2- 4 f 0.5625(2) 0.34281(6) -.09089(16) 1. 0 0.0222(3) 
+S8 S2- 4 f 0.2818(2) 0.45817(5) -.01365(15) 1. 0 0.0249(3) 
+S9 S2- 4 f 0.1642(2) 0.56765(5) -.22234(16) 1. 0 0.0240(3) 
+K1 K1+ 2 e -.6770(3) 0.25 -.2267(2) 1. 0 0.0262(4) 
+K2 K1+ 2 e -.0972(3) 0.25 -.6216(2) 1. 0 0.0304(4) 
+K3 K1+ 2 e -.1771(3) 0.25 -.0138(2) 1. 0 0.0325(5) 
+K4 K1+ 2 e -.5756(3) 0.25 -.5863(3) 1. 0 0.0353(5) 
+K5 K1+ 4 f -.2420(2) 0.55781(6) -.38416(16) 1. 0 0.0326(3) 
+K6 K1+ 4 f 0.1823(2) 0.56480(5) 0.08624(15) 1. 0 0.0295(3) 
+O1 O2- 2 e -.3524(11) 0.25 -.2778(8) 1. 1 0.0335(16) 
+O2 O2- 2 e -.409(1) 0.25 -.8053(8) 1. 1 0.0364(17) 
+O3 O2- 4 f -.0673(8) 0.3144(2) -.8151(6) 1. 1 0.0399(13) 
+#Position of 8 Elements of H Are Undetermined.
+#Position of 8 Elements of K Are Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sn1 Sn4+ 0.01760(19) 0.01585(18) 0.01358(18) 0.00135(14) 0.00238(15) 
+0.00102(13)
+Sn2 Sn4+ 0.01322(18) 0.01517(17) 0.01470(18) -0.00092(13) 0.00289(14) 
+-0.00144(13)
+Sn3 Sn4+ 0.01971(19) 0.01402(18) 0.0195(2) -0.00047(14) 0.00615(15) 
+-0.00006(14)
+Ag1 Ag1+ 0.0372(3) 0.0284(3) 0.0374(3) -0.0011(2) 0.0142(2) 0.0027(2)
+Ag2 Ag1+ 0.0279(3) 0.0295(3) 0.0315(3) -0.0011(2) 0.0038(2) -0.0029(2)
+S1 S2- 0.0189(7) 0.0231(7) 0.0157(7) -0.0042(5) 0.0011(5) 0.0023(5)
+S2 S2- 0.0215(7) 0.0159(6) 0.0277(8) 0.0007(5) -0.0001(6) 0.0001(6)
+S3 S2- 0.0222(7) 0.0225(7) 0.0272(8) -0.0017(6) 0.0108(6) -0.0009(6)
+S4 S2- 0.0251(7) 0.0289(8) 0.0144(7) -0.0019(6) 0.0013(6) 0.0046(6)
+S5 S2- 0.0174(7) 0.0242(7) 0.0229(7) 0.0001(5) 0.0072(6) -0.0062(6)
+S6 S2- 0.0145(6) 0.0231(7) 0.0169(7) -0.0044(5) 0.0006(5) -0.0001(5)
+S7 S2- 0.0208(7) 0.0226(7) 0.0239(7) 0.0040(6) 0.0066(6) -0.0011(6)
+S8 S2- 0.0403(9) 0.0165(7) 0.0183(7) 0.0033(6) 0.0078(7) -0.0010(5)
+S9 S2- 0.0295(8) 0.0146(6) 0.0290(8) 0.0014(6) 0.0090(7) -0.0001(6)
+K1 K1+ 0.0255(10) 0.0226(9) 0.0288(10) 0 0.0034(8) 0
+K2 K1+ 0.0268(10) 0.0355(11) 0.0276(11) 0 0.0040(8) 0
+K3 K1+ 0.0357(12) 0.0304(10) 0.0279(11) 0 0.0008(9) 0
+K4 K1+ 0.0319(11) 0.0314(11) 0.0463(14) 0 0.017(1) 0
+K5 K1+ 0.0328(8) 0.0309(7) 0.0321(8) 0.0004(6) 0.0040(6) 0.0000(6)
+K6 K1+ 0.0315(8) 0.0293(7) 0.0273(7) 0.0002(6) 0.0060(6) -0.0047(6)
+O1 O2- 0.044(4) 0.025(3) 0.037(4) 0 0.021(4) 0
+O2 O2- 0.031(4) 0.034(4) 0.038(4) 0 -0.002(3) 0
+O3 O2- 0.049(3) 0.033(3) 0.040(3) -0.012(2) 0.015(3) -0.004(2)
+#End of data_281453-ICSD
+
+

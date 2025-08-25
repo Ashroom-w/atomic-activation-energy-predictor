@@ -1,0 +1,83 @@
+data_171041-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                171041
+_audit_creation_date               2006/04/01
+_chemical_name_systematic          'Sodium Borosilicate'
+_chemical_formula_structural       'Na B Si O4'
+_chemical_formula_sum              'B1 Na1 O4 Si1'
+_publ_section_title
+;
+Rietveld refinement of synthetic monoclinic Na B Si O4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Canadian Mineralogist' 2005 43 * 759 767 CAMIA6
+_publ_author_name                  'Graetsch, H.A.;Schreyer, W.'
+_cell_length_a                     7.9845(6)
+_cell_length_b                     7.6969(6)
+_cell_length_c                     13.9432(10)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90.081(7)
+_cell_angle_gamma                  90
+_cell_volume                       856.89
+_cell_formula_units_Z              12
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0491
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Na1+	1
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Si1 Si4+ 4 e 0.9212(12) 0.7885(14) 0.2376(7) 1. 0 
+Si2 Si4+ 4 e 0.1074(13) 0.2923(12) 0.0796(8) 1. 0 
+Si3 Si4+ 4 e 0.4320(13) 0.7927(12) 0.0921(7) 1. 0 
+Na1 Na1+ 4 e 0.245(2) 0.010(3) 0.250(2) 1. 0 
+Na2 Na1+ 4 e 0.734(3) 0.470(3) 0.0802(19) 1. 0 
+Na3 Na1+ 4 e 0.775(3) 0.032(3) 0.0662(15) 1. 0 
+B1 B3+ 4 e -0.0774(13) 0.1677(14) 0.2383(7) 1. 0 
+B2 B3+ 4 e 0.1017(13) 0.6707(13) 0.0807(8) 1. 0 
+B3 B3+ 4 e 0.5655(15) 0.8287(13) -0.0899(8) 1. 0 
+O1 O2- 4 e 0.0652(18) 0.766(2) 0.3187(9) 1. 0 
+O2 O2- 4 e 0.0573(18) 0.265(2) 0.1911(9) 1. 0 
+O3 O2- 4 e 0.2378(14) 0.773(2) 0.1241(10) 1. 0 
+O4 O2- 4 e 0.7400(15) 0.747(2) 0.2844(11) 1. 0 
+O5 O2- 4 e -0.0513(17) 0.249(2) 0.0108(10) 1. 0 
+O6 O2- 4 e 0.452(2) 0.744(2) -0.0206(7) 1. 0 
+O7 O2- 4 e 0.9579(18) 0.664(2) 0.1466(11) 1. 0 
+O8 O2- 4 e 0.2633(15) 0.169(2) 0.0509(12) 1. 0 
+O9 O2- 4 e 0.550(2) 0.669(2) 0.1572(8) 1. 0 
+O10 O2- 4 e 0.9240(2) 0.9885(14) 0.2015(10) 1. 0 
+O11 O2- 4 e 0.163(2) 0.4930(12) 0.0639(14) 1. 0 
+O12 O2- 4 e 0.4899(19) 0.9922(12) 0.1093(16) 1. 0 
+
+#End of data_171041-ICSD
+
+

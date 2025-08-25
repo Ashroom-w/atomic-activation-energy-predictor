@@ -1,0 +1,91 @@
+data_250592-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                250592
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Lead Tungstate'
+_chemical_formula_structural       'Pb W O4'
+_chemical_formula_sum              'O4 Pb1 W1'
+_chemical_name_mineral             Raspite
+_publ_section_title
+;
+Te-rich raspite, Pb (W0.56 Te0.44) O4, from Tombstone, Arizona, U. S. 
+A.: The first natural example of Te6+ substitution for W6+
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'American Mineralogist' 2014 99 7 1507 1510 AMMIAY
+_publ_author_name
+;
+Andrade, Marcelo B.;Yang, Hexiong;Downs, Robert T.;Jenkins, Robert 
+A.;Fay, Isabel
+;
+_cell_length_a                     13.5773(8)
+_cell_length_b                     4.9806(3)
+_cell_length_c                     5.5670(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   107.658(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       358.72
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/a 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.025
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x+1/2, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Pb2+	2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 4 e 0.14961(2) 0.19458(6) 0.16665(5) 1 0 0.01241(9) 
+W1 W6+ 4 e 0.07711(2) 0.74936(5) 0.61164(5) 1 0 0.00792(8) 
+O1 O2- 4 e 0.0172(4) 0.0442(11) 0.7282(10) 1 0 0.0117(10) 
+O2 O2- 4 e 0.0627(4) 0.4416(11) 0.3930(10) 1 0 0.0112(10) 
+O3 O2- 4 e 0.1468(4) 0.6191(12) 0.9101(10) 1 0 0.0155(11) 
+O4 O2- 4 e 0.1865(4) 0.8922(11) 0.5388(10) 1 0 0.0135(11) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.01146(14) 0.01554(15) 0.01123(14) 0.00086(10) 0.00496(10) 
+-0.00060(9)
+W1 W6+ 0.00726(14) 0.00834(14) 0.00809(14) 0.00009(9) 0.00222(10) 
+0.00048(9)
+O1 O2- 0.011(2) 0.014(3) 0.009(3) 0.003(2) 0.002(2) -0.0001(19)
+O2 O2- 0.008(2) 0.012(2) 0.017(3) -0.0027(19) 0.009(2) -0.003(2)
+O3 O2- 0.014(3) 0.017(3) 0.015(3) 0.000(2) 0.003(2) 0.002(2)
+O4 O2- 0.010(3) 0.016(3) 0.016(3) -0.002(2) 0.005(2) 0.004(2)
+#End of data_250592-ICSD
+
+

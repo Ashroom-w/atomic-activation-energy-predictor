@@ -1,0 +1,70 @@
+data_291400-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                291400
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Cerium Arsenate(III)'
+_chemical_formula_structural       'Ce (As O3)'
+_chemical_formula_sum              'As1 Ce1 O3'
+_publ_section_title
+;
+Dimorphic cerium(III) oxoarsenate(III) Ce [As O3]
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Solid State Sciences' 2014 37 * 164 169 SSSCFJ
+_publ_author_name
+;
+Ledderboge, Florian;Metzger, Sebastian J.;Heymann, Gunter;Huppertz, 
+Hubert;Schleid, Thomas
+;
+_cell_length_a                     4.3932(4)
+_cell_length_b                     5.2921(5)
+_cell_length_c                     6.1734(6)
+_cell_angle_alpha                  90
+_cell_angle_beta                   105.369(3)
+_cell_angle_gamma                  90
+_cell_volume                       138.39
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.021
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As3+	3
+Ce3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ce1 Ce3+ 2 e 0.33667(8) 0.25 0.70369(6) 1. 0 0.0121(2) 
+As1 As3+ 2 e 0.07900(14) 0.25 0.14520(11) 1. 0 0.0120(2) 
+O1 O2- 2 e 0.6715(11) 0.25 0.1189(8) 1. 0 0.0197(12) 
+O2 O2- 4 f 0.1913(7) 0.0023(7) 0.3404(5) 1. 0 0.0134(8) 
+
+#End of data_291400-ICSD
+
+

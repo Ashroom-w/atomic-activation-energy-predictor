@@ -1,0 +1,78 @@
+data_54155-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                54155
+_audit_creation_date               1999/11/30
+_chemical_name_systematic
+;
+Dicalcium Selenate(IV) Diselenate(IV)
+;
+_chemical_formula_structural       'Ca2 (Se O3) (Se2 O5)'
+_chemical_formula_sum              'Ca2 O8 Se3'
+_publ_section_title
+;
+A contribution to the stereochemistry of earth alkaline selenites: 
+Synthesis and crystal structure of Ca2 (Se O3) (Se2 O5), Ba (Se O3) 
+and Ba (Se2 O5)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Monatshefte fuer Chemie' 1998 129 * 445 454 MOCMB7
+_publ_author_name                  'Giester, G.;Lengauer, C.L.'
+_cell_length_a                     5.517(1)
+_cell_length_b                     8.210(2)
+_cell_length_c                     8.716(2)
+_cell_angle_alpha                  92.47(2)
+_cell_angle_beta                   95.92(2)
+_cell_angle_gamma                  97.15(2)
+_cell_volume                       389
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.017
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ca2+	2
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ca1 Ca2+ 2 i 0.29175(6) 0.16220(5) 0.96155(4) 1. 0 0.01013(8) 
+Ca2 Ca2+ 2 i 0.24211(6) 0.95587(5) 0.34827(4) 1. 0 0.01060(8) 
+Se1 Se4+ 2 i 0.17758(3) 0.80866(2) 0.76168(2) 1. 0 0.00937(6) 
+Se2 Se4+ 2 i 0.22937(3) 0.55578(2) 0.18454(2) 1. 0 0.01392(6) 
+Se3 Se4+ 2 i 0.27558(3) 0.32582(3) 0.57942(2) 1. 0 0.01117(6) 
+O1 O2- 2 i 0.0909(2) 0.8705(2) 0.58523(16) 1. 0 0.0145(3) 
+O2 O2- 2 i 0.4516(2) 0.92545(18) 0.82102(16) 1. 0 0.0118(3) 
+O3 O2- 2 i -.0082(2) 0.91657(19) 0.86009(16) 1. 0 0.0126(3) 
+O4 O2- 2 i 0.2526(3) 0.4280(2) 0.0396(2) 1. 0 0.0236(3) 
+O5 O2- 2 i 0.3174(2) 0.74511(19) 0.13201(17) 1. 0 0.0149(3) 
+O6 O2- 2 i 0.5062(3) 0.5211(2) 0.31114(19) 1. 0 0.0206(3) 
+O7 O2- 2 i 0.1319(2) 0.23660(19) 0.71953(16) 1. 0 0.0128(3) 
+O8 O2- 2 i 0.4504(2) 0.1876(2) 0.52199(17) 1. 0 0.0142(3) 
+
+#End of data_54155-ICSD
+
+

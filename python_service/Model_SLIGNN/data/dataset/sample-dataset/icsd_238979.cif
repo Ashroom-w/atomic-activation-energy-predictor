@@ -1,0 +1,77 @@
+data_238979-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238979
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Dibismuth Tetraferrite'
+_chemical_formula_structural       'Bi2 Fe4 O9'
+_chemical_formula_sum              'Bi2 Fe4 O9'
+_publ_section_title
+;
+A local distortion of polyhedra in the novel chromium doped mullite - 
+type bismuth ferrite Bi2 (Crx Fe1-x)4 O9
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Letters' 2015 161 * 488 490 MLETDJ
+_publ_author_name
+;
+Silva, K.L. da;Machado, C.F.C.;Fabian, M.;Harnicarova, M.;Valicek, 
+J.;Hahn, H.;Sepelak, V.
+;
+_cell_length_a                     7.97429(27)
+_cell_length_b                     8.44698(30)
+_cell_length_c                     6.00674(19)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       404.6
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P b a m'
+_symmetry_Int_Tables_number        55
+_refine_ls_R_factor_all            0.091
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z'
+  3	'x, y, -z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'x+1/2, -y+1/2, -z'
+  7	'-x, -y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Fe3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Bi1 Bi3+ 4 g 0.1760(2) 0.1760(2) 0 1. 0 
+Fe1 Fe3+ 4 f 0.5 0 0.2628(9) 1. 0 
+Fe2 Fe3+ 4 h 0.3571(5) 0.3407(7) 0.5 1. 0 
+O1 O2- 2 b 0 0 0.5 1. 0 
+O2 O2- 8 i 0.3735(12) 0.2186(13) 0.2442(22) 1. 0 
+O3 O2- 4 h 0.1374(16) 0.4029(147) 0.5 1. 0 
+O4 O2- 4 g 0.1679(23) 0.4476(14) 0 1. 0 
+
+#End of data_238979-ICSD
+
+

@@ -1,0 +1,115 @@
+data_261126-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                261126
+_audit_creation_date               2011/02/01
+_chemical_name_systematic
+;
+Dineodymium(III) Tetramolybdate(VI)
+;
+_chemical_formula_structural       'Nd2 (Mo4 O15)'
+_chemical_formula_sum              'Mo4 Nd2 O15'
+_publ_section_title                'beta - Nd2 Mo4 O15'
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section E. Structure Reports Online'
+ 2010 66 12 i85 i85 ACSEBH
+_publ_author_name
+;
+Zhao Dan;Li Feifei;Yao Yuming;Huan Changan;Zhao EnXiao
+;
+_cell_length_a                     7.4000(6)
+_cell_length_b                     7.4992(6)
+_cell_length_c                     11.7291(9)
+_cell_angle_alpha                  88.916(2)
+_cell_angle_beta                   83.9570(10)
+_cell_angle_gamma                  84.196(2)
+_cell_volume                       643.94
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0458
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mo6+	6
+Nd3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Nd1 Nd3+ 2 i 0.24478(7) 0.41215(6) 0.22477(4) 1 0 0.0090(2) 
+Nd2 Nd3+ 2 i 0.67891(6) 0.09060(6) 0.22360(4) 1 0 0.0081(2) 
+Mo1 Mo6+ 2 i 0.43929(11) 0.25334(11) 0.52879(7) 1 0 0.0093(3) 
+Mo2 Mo6+ 2 i 0.72798(11) 0.57014(10) 0.12800(7) 1 0 0.0081(3) 
+Mo3 Mo6+ 2 i 0.22775(11) 0.92862(10) 0.12894(7) 1 0 0.0084(3) 
+Mo4 Mo6+ 2 i 0.09418(11) 0.67225(10) 0.52795(7) 1 0 0.0090(3) 
+O1 O2- 2 i 0.0842(9) 0.4745(9) 0.4032(6) 1 0 0.0122(14) 
+O2 O2- 2 i 0.6680(10) 0.2917(10) 0.5608(6) 1 0 0.0180(15) 
+O3 O2- 2 i 0.5756(9) 0.4080(9) 0.1806(6) 1 0 0.0124(14) 
+O4 O2- 2 i 0.3544(9) 0.0941(9) 0.1872(6) 1 0 0.0116(14) 
+O5 O2- 2 i 0.2954(10) 0.4305(9) 0.5914(6) 1 0 0.0161(15) 
+O6 O2- 2 i 0.8677(10) 0.2270(10) 0.3442(7) 1 0 0.0183(15) 
+O7 O2- 2 i 0.7035(11) 0.0974(11) 0.0170(7) 1 0 0.0209(17) 
+O8 O2- 2 i -0.0335(11) 0.8313(10) 0.4610(7) 1 0 0.0217(16) 
+O9 O2- 2 i 0.4229(10) 0.2652(9) 0.3798(6) 1 0 0.0153(15) 
+O10 O2- 2 i 0.9983(10) 0.0078(11) 0.1526(7) 1 0 0.0231(17) 
+O11 O2- 2 i 0.2747(11) 0.4070(11) 0.0191(7) 1 0 0.0227(17) 
+O12 O2- 2 i 0.2620(11) 0.7197(10) 0.1964(6) 1 0 0.0200(16) 
+O13 O2- 2 i 0.6638(11) 0.7841(10) 0.1853(7) 1 0 0.0207(16) 
+O14 O2- 2 i 0.9451(11) 0.4864(12) 0.1581(7) 1 0 0.0253(18) 
+O15 O2- 2 i 0.3788(10) 0.0521(9) 0.5944(6) 1 0 0.0150(14) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Nd1 Nd3+ 0.0097(3) 0.0080(3) 0.0089(3) 0.0000(2) 0.0000(2) 0.0003(2)
+Nd2 Nd3+ 0.0096(3) 0.0058(3) 0.0091(3) -0.0022(2) -0.0012(2) -0.0003(2)
+Mo1 Mo6+ 0.0098(4) 0.0084(4) 0.0101(4) -0.0026(3) -0.0019(3) 0.0022(3)
+Mo2 Mo6+ 0.0086(4) 0.0075(4) 0.0084(4) -0.0030(3) 0.0001(3) 0.0001(3)
+Mo3 Mo6+ 0.0089(4) 0.0080(4) 0.0088(4) -0.0025(3) -0.0011(3) -0.0016(3)
+Mo4 Mo6+ 0.0083(4) 0.0079(4) 0.0113(4) -0.0026(3) -0.0011(3) -0.0023(3)
+O1 O2- 0.013(3) 0.013(3) 0.011(3) -0.004(3) -0.001(3) 0.000(3)
+O2 O2- 0.017(4) 0.023(4) 0.015(4) -0.006(3) 0.000(3) 0.002(3)
+O3 O2- 0.006(3) 0.011(3) 0.020(4) -0.001(2) 0.003(3) -0.006(3)
+O4 O2- 0.010(3) 0.008(3) 0.017(3) -0.006(3) -0.002(3) -0.002(3)
+O5 O2- 0.013(3) 0.013(3) 0.011(3) -0.004(3) -0.001(3) 0.000(3)
+O6 O2- 0.016(4) 0.016(4) 0.024(4) -0.004(3) -0.001(3) -0.004(3)
+O7 O2- 0.026(4) 0.024(4) 0.012(4) -0.001(3) 0.000(3) -0.006(3)
+O8 O2- 0.023(4) 0.016(4) 0.027(4) 0.003(3) -0.008(3) 0.000(3)
+O9 O2- 0.015(3) 0.009(3) 0.019(4) 0.005(3) 0.001(3) -0.001(3)
+O10 O2- 0.012(4) 0.030(5) 0.026(4) 0.002(3) 0.001(3) -0.002(3)
+O11 O2- 0.026(4) 0.027(4) 0.016(4) -0.005(3) -0.001(3) -0.003(3)
+O12 O2- 0.032(4) 0.015(4) 0.016(4) -0.005(3) -0.013(3) 0.004(3)
+O13 O2- 0.031(4) 0.011(4) 0.021(4) -0.006(3) -0.006(3) -0.001(3)
+O14 O2- 0.015(4) 0.039(5) 0.021(4) -0.007(3) 0.003(3) 0.007(4)
+O15 O2- 0.017(3) 0.008(3) 0.019(4) -0.002(3) 0.000(3) 0.008(3)
+#End of data_261126-ICSD
+
+

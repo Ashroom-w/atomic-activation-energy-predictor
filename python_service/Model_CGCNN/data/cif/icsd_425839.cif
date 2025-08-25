@@ -1,0 +1,110 @@
+data_425839-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                425839
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Dicesium Uranyl(VI) Dinitrate Bis(thiocyanate)
+;
+_chemical_formula_structural       'Cs2 (U O2 (N O3)2 (N C S)2)'
+_chemical_formula_sum              'C2 Cs2 N4 O8 S2 U1'
+_publ_section_title
+;
+Synthesis and structure of R2 (U O2 (N O3)2 (N C S)2) (R = Rb or Cs)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Crystallography Reports' 2015 60 1 46 51 CYSTE3
+_publ_author_name
+;
+Serezhkin, V.N.;Peresypkina, E.V.;Grigor'eva, V.A.;Virovets, 
+A.V.;Serezhkina, L.B.
+;
+_cell_length_a                     13.7309(3)
+_cell_length_b                     10.5749(2)
+_cell_length_c                     10.1891(2)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       1479.48
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0411
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C4+	4
+Cs1+	1
+N3-	-3
+N5+	5
+O2-	-2
+S2-	-2
+U6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cs1 Cs1+ 4 c 0.46545(8) 0.2500 0.48230(11) 1 0 0.0463(3) 
+Cs2 Cs1+ 4 c 0.31331(8) 0.2500 -0.03360(11) 1 0 0.0459(3) 
+U1 U6+ 4 c 0.12092(3) 0.2500 0.39041(5) 1 0 0.0297(2) 
+O1 O2- 4 c -0.0039(8) 0.2500 0.3515(11) 1 0 0.045(3) 
+O2 O2- 4 c 0.2469(8) 0.2500 0.4256(12) 1 0 0.042(2) 
+O3 O2- 8 d 0.1284(6) 0.0162(8) 0.3479(10) 1 0 0.0462(19) 
+O4 O2- 8 d 0.1526(7) 0.1308(8) 0.1788(7) 1 0 0.0437(17) 
+O5 O2- 8 d 0.1573(8) -0.0754(9) 0.1622(12) 1 0 0.067(3) 
+N1 N5+ 8 d 0.1463(7) 0.0196(9) 0.2255(11) 1 0 0.042(2) 
+N2 N3- 8 d 0.0877(11) 0.1193(16) 0.5798(12) 1 0 0.072(4) 
+C1 C4+ 8 d 0.0986(9) 0.0818(12) 0.6860(11) 1 0 0.043(2) 
+S1 S2- 8 d 0.1150(2) 0.0345(3) 0.8348(3) 1 0 0.0478(7) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cs1 Cs1+ 0.0443(6) 0.0461(6) 0.0486(6) 0.000 0.0036(4) 0.000
+Cs2 Cs1+ 0.0434(5) 0.0434(5) 0.0510(6) 0.000 -0.0009(4) 0.000
+U1 U6+ 0.0260(3) 0.0404(3) 0.0227(3) 0.000 -0.00185(16) 0.000
+O1 O2- 0.032(5) 0.067(7) 0.036(5) 0.000 -0.004(5) 0.000
+O2 O2- 0.037(6) 0.042(5) 0.048(6) 0.000 -0.004(5) 0.000
+O3 O2- 0.048(5) 0.039(4) 0.052(5) 0.000(3) 0.000(4) 0.010(4)
+O4 O2- 0.057(5) 0.042(4) 0.032(4) 0.003(4) -0.003(3) 0.000(3)
+O5 O2- 0.070(6) 0.044(5) 0.087(7) 0.009(5) -0.018(6) -0.027(5)
+N1 N5+ 0.036(4) 0.035(4) 0.056(6) -0.002(4) -0.012(4) -0.007(4)
+N2 N3- 0.073(8) 0.102(11) 0.040(5) -0.024(8) 0.001(6) 0.022(7)
+C1 C4+ 0.043(5) 0.049(6) 0.036(5) -0.012(5) 0.008(4) 0.002(5)
+S1 S2- 0.0544(18) 0.0486(16) 0.0405(15) -0.0045(12) -0.0018(12) 0.0151(13)
+#End of data_425839-ICSD
+
+

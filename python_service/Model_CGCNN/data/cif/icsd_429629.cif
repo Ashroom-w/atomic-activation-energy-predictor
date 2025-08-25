@@ -1,0 +1,118 @@
+data_429629-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                429629
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Rubidium Pentasilver Octathiodiphosphate
+;
+_chemical_formula_structural       'Rb Ag5 P2 S8'
+_chemical_formula_sum              'Ag5 P2 Rb1 S8'
+_publ_section_title
+;
+Synthesis and characterization of the rubidium thiophosphate 
+Rb6(PS5)(P2S10) and the rubidium silver thiophosphates Rb2AgPS4, 
+RbAg5(PS4)2 and Rb3Ag9(PS4)4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2016 642 5 361 367 ZAACAB
+_publ_author_name
+;
+Alahmari, Fatimah;Davaasuren, Bambar;Khanderi, 
+Jayaprakash;Rothenberger, Alexander
+;
+_cell_length_a                     12.6068(11)
+_cell_length_b                     12.6123(14)
+_cell_length_c                     17.7591(16)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       2823.71
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P b c a'
+_symmetry_Int_Tables_number        61
+_refine_ls_R_factor_all            0.0923
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z+1/2'
+  3	'-x+1/2, y+1/2, z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'x+1/2, -y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ag1+	1
+P5+	5
+Rb1+	1
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 8 c 0.03730(11) 0.26448(10) 0.25098(8) 1 0 0.0280(3) 
+Ag1 Ag1+ 8 c 0.00498(9) 0.01942(9) 0.12953(6) 1 0 0.0288(3) 
+Ag2 Ag1+ 8 c 0.25829(9) 0.26367(10) 0.38165(7) 1 0 0.0308(3) 
+Ag3 Ag1+ 8 c 0.25893(11) 0.24724(12) 0.11839(8) 1 0 0.0391(4) 
+Ag4 Ag1+ 8 c 0.30431(11) 0.06191(11) 0.46906(8) 1 0 0.0459(4) 
+Ag5 Ag1+ 8 c 0.48235(10) 0.02184(9) 0.11449(7) 1 0 0.0329(3) 
+P1 P5+ 8 c 0.0195(3) 0.2449(2) 0.00285(17) 1 0 0.0216(6) 
+P2 P5+ 8 c 0.2531(2) 0.0220(3) 0.25104(18) 1 0 0.0207(7) 
+S1 S2- 8 c 0.1092(2) 0.1537(2) 0.43806(19) 1 0 0.0255(6) 
+S2 S2- 8 c 0.1212(3) 0.1393(3) 0.0523(2) 1 0 0.0268(6) 
+S3 S2- 8 c 0.1820(2) 0.4531(3) 0.34799(18) 1 0 0.0251(6) 
+S4 S2- 8 c 0.1916(2) 0.4513(2) 0.15474(18) 1 0 0.0242(6) 
+S5 S2- 8 c 0.2953(3) 0.1780(2) 0.25080(17) 1 0 0.0224(6) 
+S6 S2- 8 c 0.4050(3) 0.4969(3) 0.25737(18) 1 0 0.0233(6) 
+S7 S2- 8 c 0.4183(3) 0.3419(2) 0.06440(18) 1 0 0.0248(6) 
+S8 S2- 8 c 0.4340(3) 0.3350(3) 0.4253(2) 1 0 0.0321(8) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Rb1 Rb1+ 0.0228(6) 0.0240(6) 0.0370(8) -0.0007(4) -0.0015(4) 0.0002(5)
+Ag1 Ag1+ 0.0277(5) 0.0309(6) 0.0279(6) -0.0020(4) 0.0020(3) 0.0011(4)
+Ag2 Ag1+ 0.0261(6) 0.0322(6) 0.0342(6) -0.0034(4) 0.0002(4) -0.0007(4)
+Ag3 Ag1+ 0.0345(7) 0.0468(7) 0.0360(7) -0.0132(5) -0.0069(4) 0.0115(5)
+Ag4 Ag1+ 0.0511(8) 0.0485(8) 0.0381(7) -0.0081(6) -0.0070(5) -0.0050(5)
+Ag5 Ag1+ 0.0305(6) 0.0311(6) 0.0371(6) -0.0059(4) 0.0069(4) 0.0016(4)
+P1 P5+ 0.0215(15) 0.0231(14) 0.0201(16) -0.0005(10) -0.0005(10) 0.0008(11)
+P2 P5+ 0.0167(14) 0.0233(16) 0.0222(17) 0.0003(10) 0.0008(10) -0.0020(11)
+S1 S2- 0.0245(14) 0.0237(13) 0.0282(16) -0.0008(11) 0.0051(11) -0.0092(11)
+S2 S2- 0.0258(15) 0.0263(14) 0.0283(16) -0.0024(12) -0.0039(11) 0.0057(12)
+S3 S2- 0.0265(14) 0.0225(13) 0.0262(15) -0.0010(11) 0.0028(11) 0.0035(11)
+S4 S2- 0.0242(14) 0.0234(13) 0.0251(15) 0.0021(11) -0.0037(11) -0.0043(11)
+S5 S2- 0.0247(15) 0.0174(12) 0.0251(15) -0.0020(10) 0.0005(10) -0.0009(10)
+S6 S2- 0.0201(13) 0.0258(14) 0.0240(15) 0.0035(11) 0.0004(10) -0.0001(11)
+S7 S2- 0.0267(14) 0.0217(13) 0.0259(15) -0.0023(10) 0.0048(11) -0.0029(11)
+S8 S2- 0.0322(17) 0.0285(16) 0.0357(18) -0.0084(12) -0.0116(13) 0.0126(13)
+#End of data_429629-ICSD
+
+

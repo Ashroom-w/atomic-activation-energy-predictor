@@ -1,0 +1,111 @@
+data_193587-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                193587
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Europium Zinc Pentaborate'
+_chemical_formula_structural       'Eu Zn (B O2)5'
+_chemical_formula_sum              'B5 Eu1 O10 Zn1'
+_publ_section_title
+;
+Pb Cd2 B6 O12 and Eu Zn B5 O10: syntheses, crystal structures and 
+characterizations of two new mixed metal borates
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary CrystEngComm 2014 16 33 7689 7695 CRECF4
+_publ_author_name
+;
+Hao, Yu-Cheng;Xu, Xiang;Kong, Fang;Song, Jun-Ling;Mao, Jiang-Gao
+;
+_cell_length_a                     8.6173(5)
+_cell_length_b                     7.5994(4)
+_cell_length_c                     9.4036(5)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   93.358(5)
+_cell_angle_gamma                  90.00
+_cell_volume                       614.74
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0221
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Eu3+	3
+O2-	-2
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Eu1 Eu3+ 4 e 1.18384(3) 0.18243(4) -0.76261(3) 1 0 0.00628(12) 
+Zn1 Zn2+ 4 e 1.10767(6) 0.08972(8) -0.37485(6) 1 0 0.00786(16) 
+B1 B3+ 4 e 1.4823(6) 0.3232(8) -0.6075(6) 1 0 0.0042(11) 
+B2 B3+ 4 e 1.6557(6) 0.0995(8) -0.4971(6) 1 0 0.0086(12) 
+B3 B3+ 4 e 1.5847(6) 0.0758(8) -0.7605(6) 1 0 0.0067(12) 
+B4 B3+ 4 e 1.5682(6) -0.1867(8) -0.9127(6) 1 0 0.0056(12) 
+B5 B3+ 4 e 1.7795(6) 0.0313(8) -0.9444(6) 1 0 0.0057(12) 
+O1 O2- 4 e 1.3253(4) 0.3939(5) -0.5832(3) 1 0 0.0062(7) 
+O2 O2- 4 e 1.5841(3) 0.4721(5) -0.6484(4) 1 0 0.0068(7) 
+O3 O2- 4 e 1.5426(4) 0.2273(5) -0.4818(4) 1 0 0.0066(7) 
+O4 O2- 4 e 1.7379(3) 0.0498(5) -0.3792(4) 1 0 0.0063(7) 
+O5 O2- 4 e 1.6828(4) 0.0339(5) -0.6289(4) 1 0 0.0077(8) 
+O6 O2- 4 e 1.4650(4) 0.2089(5) -0.7310(4) 1 0 0.0048(7) 
+O7 O2- 4 e 1.5110(4) -0.0884(5) -0.8057(4) 1 0 0.0068(8) 
+O8 O2- 4 e 1.4972(4) -0.3489(5) -0.9294(4) 1 0 0.0062(7) 
+O9 O2- 4 e 1.6852(4) -0.1262(5) -0.9909(4) 1 0 0.0072(8) 
+O10 O2- 4 e 1.6830(4) 0.1497(5) -0.8652(4) 1 0 0.0059(7) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Eu1 Eu3+ 0.00764(17) 0.00404(17) 0.00707(17) 0.00027(9) -0.00036(10) 
+0.00088(10)
+Zn1 Zn2+ 0.0098(3) 0.0045(3) 0.0091(3) 0.0004(2) -0.0009(2) 0.0001(2)
+B1 B3+ 0.003(2) 0.004(2) 0.006(2) 0.0004(17) -0.0014(17) -0.0015(18)
+B2 B3+ 0.008(2) 0.007(2) 0.010(2) -0.0036(19) 0.0009(17) -0.0013(19)
+B3 B3+ 0.010(3) 0.005(3) 0.005(3) 0.002(2) -0.002(2) -0.001(2)
+B4 B3+ 0.0067(18) 0.005(2) 0.0047(19) 0.0024(15) -0.0007(15) 0.0015(16)
+B5 B3+ 0.009(3) 0.005(3) 0.004(3) -0.001(2) 0.003(2) 0.000(2)
+O1 O2- 0.0038(14) 0.0076(17) 0.0073(16) 0.0021(13) 0.0025(12) -0.0017(14)
+O2 O2- 0.0052(16) 0.008(2) 0.0068(18) -0.0020(14) -0.0005(13) -0.0004(15)
+O3 O2- 0.0095(17) 0.003(2) 0.0078(19) 0.0010(14) 0.0028(13) 0.0008(15)
+O4 O2- 0.0048(16) 0.006(2) 0.0077(18) 0.0012(14) 0.0002(13) 0.0005(15)
+O5 O2- 0.0082(17) 0.007(2) 0.0076(18) -0.0004(14) -0.0001(13) -0.0002(15)
+O6 O2- 0.0046(16) 0.006(2) 0.0035(18) 0.0038(13) -0.0018(13) -0.0020(14)
+O7 O2- 0.0062(16) 0.007(2) 0.0075(19) 0.0012(14) 0.0020(13) 0.0016(15)
+O8 O2- 0.0063(15) 0.0029(17) 0.0095(16) -0.0004(12) -0.0002(12) -0.0010(13)
+O9 O2- 0.0069(17) 0.006(2) 0.0089(19) -0.0015(14) 0.0008(13) -0.0032(15)
+O10 O2- 0.0068(17) 0.0036(19) 0.0073(18) 0.0028(14) 0.0010(13) -0.0002(15)
+#End of data_193587-ICSD
+
+

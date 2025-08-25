@@ -1,0 +1,92 @@
+data_261998-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                261998
+_audit_creation_date               2012/02/01
+_chemical_name_systematic
+;
+Bis(ammonium) (uranyl(VI)) Diaqua Tetrabromide
+;
+_chemical_formula_structural       'K2 (U O2) Br4 (H2 O)2'
+_chemical_formula_sum              'H4 Br4 K2 O4 U1'
+_publ_section_title
+;
+Structural studies coupling X-ray diffraction and high-energy X-ray 
+scattering in the U O2 (2+) - H Br aq system
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2011 50 21 10748 10754 INOCAJ
+_publ_author_name
+;
+Wilson, R.E.;Skanthakumar, S.;Cahill, C.L.;Soderholm, L.
+;
+_cell_length_a                     6.7525(14)
+_cell_length_b                     6.8247(14)
+_cell_length_c                     7.573(3)
+_cell_angle_alpha                  93.976(4)
+_cell_angle_beta                   99.495(4)
+_cell_angle_gamma                  117.483(2)
+_cell_volume                       301.12
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0282
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Br1-	-1
+H1+	1
+K1+	1
+O2-	-2
+U6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+U1 U6+ 1 a 0.0000 0.0000 0.0000 1 0 0.00763(7) 
+Br1 Br1- 2 i 0.17568(7) 0.39902(7) -0.14659(6) 1 0 0.01215(9) 
+Br2 Br1- 2 i 0.22060(7) 0.24392(7) 0.35314(6) 1 0 0.01215(9) 
+O1 O2- 2 i 0.2485(5) -0.0216(6) -0.0150(5) 1 0 0.0133(6) 
+O2 O2- 2 i 0.7212(6) 0.2034(6) 0.4348(5) 1 0 0.0162(6) 
+K1 K1+ 2 i 0.42962(17) 0.77260(16) 0.25175(13) 1 0 0.01396(17) 
+#Position of  Element of H Is Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+U1 U6+ 0.00966(10) 0.00768(10) 0.00530(10) 0.00384(7) 0.00159(6) 0.00203(7)
+Br1 Br1- 0.01721(19) 0.00906(18) 0.00862(19) 0.00457(15) 0.00317(14) 
+0.00406(14)
+Br2 Br1- 0.01508(19) 0.01234(19) 0.00643(18) 0.00524(15) 0.00025(14) 
+0.00080(14)
+O1 O2- 0.0127(13) 0.0155(15) 0.0129(15) 0.0074(12) 0.0039(11) 0.0035(12)
+O2 O2- 0.0193(15) 0.0172(16) 0.0140(16) 0.0089(13) 0.0068(12) 0.0065(12)
+K1 K1+ 0.0174(4) 0.0133(4) 0.0104(4) 0.0066(3) 0.0031(3) 0.0025(3)
+#End of data_261998-ICSD
+
+

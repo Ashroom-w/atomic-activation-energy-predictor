@@ -1,0 +1,74 @@
+data_195357-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                195357
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Thallium Tetraoxoaluminosilicate'
+_chemical_formula_structural       'Tl (Al Si O4)'
+_chemical_formula_sum              'Al1 O4 Si1 Tl1'
+_publ_section_title
+;
+Thermo-elastic behavior and P/T phase stability of Tl Al Si O4 (ABW)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Microporous and Mesoporous Materials' 2014 197 * 262 267 MIMMFJ
+_publ_author_name
+;
+Gatta, G.Diego;Lotti, Paolo;Merlini, Marco;Caputo, Domenico;Aprea, 
+Paolo;Lausi, Andrea;Colella, Carmine
+;
+_cell_length_a                     8.2719(2)
+_cell_length_b                     9.4373(2)
+_cell_length_c                     5.4180(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       422.95
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n a 21'
+_symmetry_Int_Tables_number        33
+_refine_ls_R_factor_all            0.0404
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+O2-	-2
+Si4+	4
+Tl1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Tl1 Tl1+ 4 a -0.002(1) 0.6902(2) 0.256(4) 1. 0 0.0393(5) 
+Si1 Si4+ 4 a 0.290(2) 0.427(3) 0.249(3) 1. 0 0.012(3) 
+Al1 Al3+ 4 a 0.187(2) 0.085(2) 0.230(2) 1. 0 0.013(3) 
+O1 O2- 4 a -0.015(1) 0.052(2) 0.273(3) 1. 0 0.034(3) 
+O2 O2- 4 a 0.254(4) 0.258(3) 0.246(9) 1. 0 0.034(3) 
+O3 O2- 4 a 0.268(1) 0.007(7) 0.494(6) 1. 0 0.034(3) 
+O4 O2- 4 a 0.292(2) 0.005(7) -0.010(6) 1. 0 0.034(3) 
+
+#End of data_195357-ICSD
+
+

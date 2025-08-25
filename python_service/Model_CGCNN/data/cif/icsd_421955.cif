@@ -1,0 +1,113 @@
+data_421955-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                421955
+_audit_creation_date               2011/08/01
+_chemical_name_systematic          'Diniobium Dioxotris(sulfate(VI))'
+_chemical_formula_structural       'Nb2 O2 (S O4)3'
+_chemical_formula_sum              'Nb2 O14 S3'
+_publ_section_title
+;
+Sulfates of the refractory metals: crystal structure and thermal 
+behavior of Nb2 O2 (S O4)3, Mo O2 (S O4), W O (S O4)2, and two 
+modifications of Re2 O5 (S O4)2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2011 50 3 858 872 INOCAJ
+_publ_author_name                  'Betke, U.;Wickleder, M.S.'
+_cell_length_a                     9.9589(7)
+_cell_length_b                     11.7983(7)
+_cell_length_c                     8.6065(5)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       1011.25
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n a 21'
+_symmetry_Int_Tables_number        33
+_refine_ls_R_factor_all            0.0206
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Nb5+	5
+O2-	-2
+S6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Nb1 Nb5+ 4 a 1.06344(3) 0.87504(3) 0.56994(4) 1 0 0.00729(10) 
+Nb2 Nb5+ 4 a 0.61955(3) 1.12023(3) 0.60774(4) 1 0 0.00828(10) 
+S1 S6+ 4 a 0.33309(10) 1.00370(11) 0.71807(15) 1 0 0.0104(2) 
+S2 S6+ 4 a 0.74081(11) 0.85719(9) 0.67995(14) 1 0 0.0101(2) 
+S3 S6+ 4 a 1.05416(11) 0.86132(10) 0.99842(13) 1 0 0.0068(2) 
+O1 O2- 4 a 0.8706(3) 0.8197(2) 0.6086(5) 1 0 0.0132(6) 
+O2 O2- 4 a 0.7412(4) 0.8592(4) 0.8433(6) 1 0 0.0246(10) 
+O3 O2- 4 a 1.1859(3) 0.8260(3) 1.0591(4) 1 0 0.0089(6) 
+O4 O2- 4 a 1.0076(3) 0.9608(2) 1.0875(4) 1 0 0.0102(6) 
+O5 O2- 4 a 0.6350(3) 0.7818(3) 0.6147(6) 1 0 0.0181(8) 
+O6 O2- 4 a 0.2467(3) 0.9366(3) 0.6052(4) 1 0 0.0124(6) 
+O7 O2- 4 a 1.0601(4) 0.8882(4) 0.8361(5) 1 0 0.0160(9) 
+O8 O2- 4 a 0.4482(3) 1.0365(3) 0.6084(4) 1 0 0.0146(7) 
+O9 O2- 4 a 1.0666(5) 0.8647(4) 0.3742(5) 1 0 0.0192(10) 
+O10 O2- 4 a 0.9600(3) 0.7669(3) 1.0279(4) 1 0 0.0149(8) 
+O11 O2- 4 a 0.3853(4) 0.9256(3) 0.8354(4) 1 0 0.0146(8) 
+O12 O2- 4 a 0.2642(4) 1.1004(3) 0.7736(5) 1 0 0.0191(8) 
+O13 O2- 4 a 0.6224(4) 1.1509(4) 0.7990(6) 1 0 0.0210(9) 
+O14 O2- 4 a 0.7142(3) 0.9689(3) 0.6085(5) 1 0 0.0157(7) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Nb1 Nb5+ 0.00578(18) 0.00538(18) 0.0107(2) 0.00036(14) 0.00037(13) 
+-0.0002(2)
+Nb2 Nb5+ 0.00535(18) 0.00503(17) 0.0145(2) 0.00050(13) 0.00094(14) 
+0.0016(2)
+S1 S6+ 0.0083(5) 0.0090(5) 0.0138(5) -0.0014(4) 0.0000(4) 0.0017(5)
+S2 S6+ 0.0080(5) 0.0072(5) 0.0151(6) 0.0000(4) 0.0004(4) 0.0000(5)
+S3 S6+ 0.0065(5) 0.0047(5) 0.0092(6) -0.0007(4) -0.0001(4) -0.0006(4)
+O1 O2- 0.0076(13) 0.0088(14) 0.0230(18) -0.0012(11) 0.0034(14) 0.0014(17)
+O2 O2- 0.022(3) 0.036(3) 0.0169(18) 0.0041(17) -0.0005(17) 0.009(2)
+O3 O2- 0.0062(13) 0.0067(14) 0.0139(16) 0.0008(11) 0.0002(12) -0.0020(14)
+O4 O2- 0.0084(12) 0.0076(13) 0.0145(19) 0.0040(11) -0.0007(15) -0.0042(14)
+O5 O2- 0.0095(14) 0.0070(15) 0.038(2) -0.0030(12) -0.0016(16) -0.0040(19)
+O6 O2- 0.0072(12) 0.0111(15) 0.0189(18) -0.0024(11) 0.0003(14) 0.0018(15)
+O7 O2- 0.017(2) 0.019(2) 0.012(2) 0.0016(15) -0.0033(14) -0.0004(15)
+O8 O2- 0.0089(14) 0.0167(17) 0.018(2) -0.0052(11) 0.0008(16) 0.0021(14)
+O9 O2- 0.019(2) 0.023(2) 0.016(2) 0.0017(17) 0.0004(16) -0.0039(18)
+O10 O2- 0.0090(14) 0.0098(16) 0.026(2) -0.0020(12) -0.0011(13) 0.0041(15)
+O11 O2- 0.0160(18) 0.013(2) 0.015(2) 0.0010(15) 0.0023(13) 0.0012(15)
+O12 O2- 0.0219(19) 0.0144(18) 0.0209(19) 0.0051(14) -0.0022(16) -0.0011(17)
+O13 O2- 0.0183(19) 0.026(2) 0.019(2) -0.0012(16) 0.0013(17) -0.0010(19)
+O14 O2- 0.0111(14) 0.0078(15) 0.028(2) -0.0007(10) -0.0006(16) 0.0030(15)
+#End of data_421955-ICSD
+
+

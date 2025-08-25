@@ -1,0 +1,129 @@
+data_201262-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                201262
+_audit_creation_date               1982/12/31
+_audit_update_record               2004/10/01
+_chemical_name_systematic
+;
+Octapotassium Decaselenotetraindate Hexadecahydrate
+;
+_chemical_formula_structural       'K8 (In4 Se10) (H2 O)16'
+_chemical_formula_sum              'H32 In4 K8 O16 Se10'
+_publ_section_title
+;
+Novel adamantane-like Thio- and Selenoanions from aqueous solution- 
+Ga4 S10(8-), In4 S10(8-), In4 Se10(8-)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganica Chimica Acta' 1982 65 * L101 L102 ICHAA3
+_publ_author_name                  'Krebs, B.;Voelker, D.;Stiller, K.'
+_cell_length_a                     14.187(4)
+_cell_length_b                     17.612(4)
+_cell_length_c                     16.848(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       4209.67
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.055
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+In3+	3
+K1+	1
+O2-	-2
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+In1 In3+ 8 d 0.09762(5) 0.13599(3) 0.30478(4) 1. 0 0 
+In2 In3+ 4 c 0.27274(7) 0.25 0.45506(6) 1. 0 0 
+In3 In3+ 4 c -.01271(7) 0.25 0.49377(5) 1. 0 0 
+Se1 Se2- 4 c 0.14757(10) 0.25 0.56384(8) 1. 0 0 
+Se2 Se2- 8 d 0.26321(7) 0.13172(5) 0.36652(6) 1. 0 0 
+Se3 Se2- 4 c 0.07312(11) 0.25 0.21167(8) 1. 0 0 
+Se4 Se2- 8 d -.03461(7) 0.12873(5) 0.40986(6) 1. 0 0 
+Se5 Se2- 4 c -.13809(12) 0.25 0.60128(9) 1. 0 0 
+Se6 Se2- 4 c 0.4289(1) 0.25 0.53030(8) 1. 0 0 
+Se7 Se2- 8 d 0.08956(8) 0.01268(5) 0.22716(6) 1. 0 0 
+K1 K1+ 4 c 0.16032(29) 0.25 0.02596(24) 1. 0 0 
+K2 K1+ 4 c 0.34439(16) 0.25 0.22401(20) 1. 0 0 
+K3 K1+ 8 d 0.36466(18) -.02245(14) 0.45522(17) 1. 0 0 
+K4 K1+ 8 d 0.12855(19) 0.05035(15) 0.53436(18) 1. 0 0 
+K5 K1+ 8 d 0.29607(26) -.13646(19) 0.23014(20) 1. 0 0 
+O1 O2- 8 d -.49290(49) 0.08664(43) 0.44461(40) 1. 0 0 
+O2 O2- 8 d -.18889(70) 0.05825(51) 0.59275(63) 1. 0 0 
+O3 O2- 8 d -.27395(59) 0.11410(54) 0.41428(54) 1. 0 0 
+O4 O2- 8 d 0.19060(52) -.07851(43) 0.08131(42) 1. 0 0 
+O5 O2- 8 d 0.02401(62) 0.11134(59) 0.66051(68) 1. 0 0 
+O6 O2- 4 c 0.32741(80) 0.25 0.71012(56) 1. 0 0 
+O7 O2- 8 d 0.35044(71) 0.00334(56) 0.22780(68) 1. 0 0 
+O8 O2- 8 d 0.55780(79) 0.37008(66) 0.64280(57) 1. 0 0 
+O9 O2- 4 c 0.5785(32) 0.25 0.7315(26) 1. 0 6.4(15) 
+#Position of 128 Elements of H Are Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_B_11
+_atom_site_aniso_B_22
+_atom_site_aniso_B_33
+_atom_site_aniso_B_12
+_atom_site_aniso_B_13
+_atom_site_aniso_B_23
+In1 In3+ 1.66(3) 1.23(2) 1.42(3) -.05(2) 0.22(2) -.10(2)
+In2 In3+ 1.43(4) 1.48(4) 1.58(4) 0 -.28(3) 0
+In3 In3+ 1.60(4) 1.49(4) 1.28(4) 0 0.13(3) 0
+Se1 Se2- 1.82(6) 2.17(6) 1.52(6) 0 -.22(5) 0
+Se2 Se2- 2.12(4) 1.60(4) 2.04(4) 0.46(3) -.41(3) -.20(3)
+Se3 Se2- 2.62(7) 1.49(5) 1.40(5) 0 -.32(5) 0
+Se4 Se2- 1.78(4) 1.64(4) 1.86(4) -.44(3) 0.47(3) -.25(3)
+Se5 Se2- 3.70(8) 2.28(6) 1.90(6) 0 1.34(6) 0
+Se6 Se2- 1.61(6) 2.53(6) 1.71(6) 0 -.28(5) 0
+Se7 Se2- 2.75(5) 1.43(4) 1.55(4) -.25(3) 0.69(3) -.26(3)
+K1 K1+ 2.82(18) 5.87(23) 3.70(19) 0 -.56(15) 0
+K2 K1+ 2.45(15) 3.18(15) 2.59(15) 0 1.06(12) 0
+K3 K1+ 2.49(11) 2.93(11) 4.72(14) 0.39(9) -1.49(10) 0.76(10)
+K4 K1+ 2.94(12) 2.52(10) 6.14(16) -.40(9) -1.37(11) 1.33(11)
+K5 K1+ 6.05(20) 5.16(16) 5.34(17) -1.82(15) 0.19(15) -1.51(14)
+O1 O2- 2.09(32) 3.92(37) 2.19(30) 1.35(29) 0.54(26) 0.45(28)
+O2 O2- 6.63(62) 4.55(48) 8.68(66) -3.73(45) -5.53(54) 4.29(47)
+O3 O2- 2.71(40) 6.13(53) 5.11(48) -.29(39) -1.01(37) -1.26(41)
+O4 O2- 3.12(39) 3.38(36) 2.74(35) -.03(31) -.95(29) -1.55(29)
+O5 O2- 2.62(44) 7.47(63) 11.26(81) -1.78(43) -1.30(48) 7.59(61)
+O6 O2- 2.94(55) 6.72(72) 1.21(43) 0 0.21(39) 0
+O7 O2- 4.36(54) 4.33(47) 15.3(10) 1.79(44) 5.27(63) 0.08(603)
+O8 O2- 6.61(66) 9.70(78) 4.74(53) -4.05(61) 0.72(48) -1.51(52)
+#End of data_201262-ICSD
+
+

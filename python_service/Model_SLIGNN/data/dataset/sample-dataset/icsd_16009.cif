@@ -1,0 +1,66 @@
+data_16009-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                16009
+_audit_creation_date               1980/01/01
+_audit_update_record               1987/10/12
+_chemical_name_systematic          'Copper Tungstate'
+_chemical_formula_structural       'Cu W O4'
+_chemical_formula_sum              'Cu1 O4 W1'
+_publ_section_title
+;
+Cu W O4, a distorted wolframite-type structure
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1970 26 * 1020 1025 ACBCAR
+_publ_author_name                  'Kihlborg, L.;Gebert, E.'
+_cell_length_a                     4.7026(6)
+_cell_length_b                     5.8389(7)
+_cell_length_c                     4.8784(6)
+_cell_angle_alpha                  91.677(9)
+_cell_angle_beta                   92.469(7)
+_cell_angle_gamma                  82.805(10)
+_cell_volume                       132.73
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.2
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu2+ 2 i 0.49533(16) 0.65976(13) 0.24481(15) 1. 0 
+W1 W6+ 2 i 0.02106(4) 0.17348(3) 0.25429(4) 1. 0 
+O1 O2- 2 i 0.2491(10) 0.3535(8) 0.4245(10) 1. 0 
+O2 O2- 2 i 0.2145(10) 0.8812(7) 0.4309(9) 1. 0 
+O3 O2- 2 i 0.7353(10) 0.3803(8) 0.0981(9) 1. 0 
+O4 O2- 2 i 0.7826(9) 0.9097(8) 0.0533(9) 1. 0 
+
+#End of data_16009-ICSD
+
+

@@ -1,0 +1,98 @@
+data_412946-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                412946
+_audit_creation_date               2003/10/01
+_chemical_name_systematic
+;
+Copper(II) Disamarium Tetraselenate(IV)
+;
+_chemical_formula_structural       'Cu Sm2 (Se O3)4'
+_chemical_formula_sum              'Cu1 O12 Se4 Sm2'
+_publ_section_title
+;
+Co Sm (Se O3)2 Cl, Cu Gd (Se O3)2 Cl, Mn Sm (Se O3)2 Cl, Cu Gd2 (Se 
+O3)4 und Cu Sm2 (Se O3)4: Uebergangsmetallhaltige Selenite von 
+Samarium und Gadolinium
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2003 629 * 556 562 ZAACAB
+_publ_author_name                  'Wickleder, M.S.;Ben Hamida, M.'
+_cell_length_a                     10.504(3)
+_cell_length_b                     6.966(2)
+_cell_length_c                     8.225(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   110.48(2)
+_cell_angle_gamma                  90.
+_cell_volume                       563.79
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0262
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+Se4+	4
+Sm3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sm1 Sm3+ 4 e 0.58408(8) 0.16413(12) 0.73520(9) 1. 0 0.0157(2) 
+Cu1 Cu2+ 2 a 0 0 0 1. 0 0.0223(5) 
+Se1 Se4+ 4 e 0.86556(13) 0.1603(2) 0.62090(14) 1. 0 0.0201(3) 
+O1 O2- 4 e 0.7010(8) 0.2223(11) 0.5258(9) 1. 0 0.018(2) 
+O2 O2- 4 e 0.8500(9) 0.1124(11) 0.8184(10) 1. 0 0.024(2) 
+O3 O2- 4 e 0.9495(11) 0.1285(15) 1.1717(11) 1. 0 0.044(3) 
+Se2 Se4+ 4 e 0.68865(13) 0.6772(2) 0.63511(15) 1. 0 0.0158(3) 
+O4 O2- 4 e 0.3876(8) 0.0110(12) 0.7783(11) 1. 0 0.021(2) 
+O5 O2- 4 e 0.6561(10) 0.6153(11) 0.4290(11) 1. 0 0.027(2) 
+O6 O2- 4 e 0.5621(8) 0.8477(12) 0.5910(9) 1. 0 0.020(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sm1 Sm3+ 0.0204(4) 0.0129(3) 0.0153(3) -0.0013(4) 0.0083(3) -0.0002(4)
+Cu1 Cu2+ 0.0234(11) 0.0288(11) 0.0158(10) 0.0073(9) 0.0081(9) 0.0000(9)
+Se1 Se4+ 0.0200(7) 0.0260(6) 0.0163(6) 0.0034(6) 0.0089(5) 0.0029(6)
+O1 O2- 0.028(5) 0.018(4) 0.012(3) 0.000(3) 0.009(4) 0.001(3)
+O2 O2- 0.025(5) 0.025(5) 0.022(4) 0.010(3) 0.006(4) 0.004(3)
+O3 O2- 0.055(7) 0.054(7) 0.020(4) 0.033(5) 0.010(5) 0.006(5)
+Se2 Se4+ 0.0197(6) 0.0130(6) 0.0160(5) -0.0001(5) 0.0079(5) -0.0004(5)
+O4 O2- 0.026(5) 0.019(4) 0.022(4) -0.003(3) 0.016(4) -0.004(4)
+O5 O2- 0.044(6) 0.016(4) 0.029(4) -0.004(3) 0.024(4) -0.010(3)
+O6 O2- 0.030(4) 0.014(3) 0.017(3) 0.005(4) 0.007(3) -0.007(4)
+#End of data_412946-ICSD
+
+

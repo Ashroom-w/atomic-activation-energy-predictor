@@ -1,0 +1,101 @@
+data_429607-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                429607
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Didysprosium Difluoride Oxide Selenide
+;
+_chemical_formula_structural       'Dy2 F2 O Se'
+_chemical_formula_sum              'Dy2 F2 O1 Se1'
+_publ_section_title
+;
+Two hexagonal series of lanthanoid(III) oxide fluoride selenides: M6 
+O2 F8 Se3 (M = La - Nd) and M2 O F2 Se (M = Nd, Sm, Gd - Ho)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2015 641 11 1926 1933 ZAACAB
+_publ_author_name
+;
+Zimmermann, Dirk D.;Grossholz, Hagen;Wolf, Sarah;Janka, 
+Oliver;Mueller, Alexander C.;Schleid, Thomas
+;
+_cell_length_a                     13.3593(9)
+_cell_length_b                     13.3593(9)
+_cell_length_c                     3.7406(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  120.00
+_cell_volume                       578.14
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'P 63/m'
+_symmetry_Int_Tables_number        176
+_refine_ls_R_factor_all            0.0357
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, -x, -z+1/2'
+  2	'-y, x-y, -z+1/2'
+  3	'x, y, -z+1/2'
+  4	'x-y, x, -z'
+  5	'y, -x+y, -z'
+  6	'-x, -y, -z'
+  7	'x-y, x, z+1/2'
+  8	'y, -x+y, z+1/2'
+  9	'-x, -y, z+1/2'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Dy3+	3
+F1-	-1
+O2-	-2
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Dy1 Dy3+ 6 h 0.12058(6) 0.51306(6) 0.2500 1 0 0.0085(2) 
+Dy2 Dy3+ 6 h 0.23182(6) 0.28717(6) 0.2500 1 0 0.0118(2) 
+O1 O2- 6 h 0.4295(8) 0.4148(8) 0.2500 1 0 0.0071(19) 
+F1 F1- 6 h 0.1981(8) 0.0966(8) 0.2500 1 0 0.0171(19) 
+F2 F1- 6 h 0.0653(7) 0.3159(7) 0.2500 1 0 0.0127(18) 
+Se1 Se2- 6 h 0.48820(11) 0.20537(11) 0.2500 1 0 0.0071(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Dy1 Dy3+ 0.0075(3) 0.0105(3) 0.0073(3) 0.0044(3) 0.000 0.000
+Dy2 Dy3+ 0.0176(4) 0.0099(4) 0.0081(3) 0.0071(3) 0.000 0.000
+O1 O2- 0.009(5) 0.005(4) 0.005(4) 0.002(4) 0.000 0.000
+F1 F1- 0.024(5) 0.015(4) 0.014(4) 0.012(4) 0.000 0.000
+F2 F1- 0.010(4) 0.009(4) 0.012(4) -0.001(3) 0.000 0.000
+Se1 Se2- 0.0084(6) 0.0076(6) 0.0061(6) 0.0048(5) 0.000 0.000
+#End of data_429607-ICSD
+
+

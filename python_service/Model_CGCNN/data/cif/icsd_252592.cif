@@ -1,0 +1,88 @@
+data_252592-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                252592
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Dibarium Bromo-hydroxo-divanadato(V)-cuprate(II)
+;
+_chemical_formula_structural       'Ba2 Br Cu (O H) (V2 O7)'
+_chemical_formula_sum              'H1 Ba2 Br1 Cu1 O8 V2'
+_publ_section_title
+;
+Synthesis, crystal structures, magnetic properties, and lattice 
+dynamics of Ba2XCu(OH)[V2O7] with X=Cl, Br
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2016 236 * 69 77 JSSCBI
+_publ_author_name
+;
+Sun, Kewen;Litvinchuk, Alexander P.;Tapp, Joshua;Moeller, Angela
+;
+_cell_length_a                     15.193(1)
+_cell_length_b                     6.1110(1)
+_cell_length_c                     9.6658(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       897.42
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.109
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Br1-	-1
+Cu2+	2
+H1+	1
+O2-	-2
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 4 c 0.03478(7) 0.75 0.3645(1) 1. 0 0.0130(2) 
+Ba2 Ba2+ 4 c 0.24968(7) 0.75 0.0426(1) 1. 0 0.0119(2) 
+Br1 Br1- 4 c 0.2505(1) 0.25 0.8849(2) 1. 0 0.0146(3) 
+V1 V5+ 4 c 0.1353(2) 0.25 0.2189(3) 1. 0 0.0064(4) 
+V2 V5+ 4 c 0.3691(2) 0.25 0.2130(3) 1. 0 0.0064(4) 
+Cu1 Cu2+ 4 a 0 0 0 1. 0 0.0107(4) 
+O1 O2- 4 c 0.0917(8) 0.25 0.377(1) 1. 0 0.011(2) 
+O2 O2- 8 d 0.1050(6) 0.017(1) 0.134(1) 1. 0 0.011(1) 
+O3 O2- 8 d 0.3972(6) 0.474(2) 0.123(1) 1. 0 0.016(2) 
+O4 O2- 4 c 0.2512(9) 0.25 0.246(2) 1. 0 0.016(2) 
+O5 O2- 4 c 0.0837(9) 0.75 -0.130(2) 1. 0 0.017(3) 
+O6 O2- 4 c 0.036(1) 0.25 -0.119(2) 1. 0 0.017 
+#Position of  Element of H Is Undetermined.
+#End of data_252592-ICSD
+
+

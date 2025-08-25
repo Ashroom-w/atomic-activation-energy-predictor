@@ -1,0 +1,96 @@
+data_23772-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                23772
+_audit_creation_date               1980/01/01
+_audit_update_record               2011/02/01
+_chemical_name_systematic          'Potassium Hydrogenbis(iodate(V))'
+_chemical_formula_structural       'K (H (I O3)2)'
+_chemical_formula_sum              'H1 I2 K1 O6'
+_publ_section_title
+;
+The crystal structure of K I O3 H I O3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Canadian Journal of Chemistry' 1971 49 * 468 476 CJCHAG
+2 'Golden Book of Phase Transitions, Wroclaw' 2002 1 * 1 123 GBOPT5
+_publ_author_name                  'Chan, L.Y.Y.;Einstein, F.W.B.'
+_cell_length_a                     7.028(1)
+_cell_length_b                     8.203(1)
+_cell_length_c                     21.841(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   98.03(1)
+_cell_angle_gamma                  90.
+_cell_volume                       1246.8
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.05
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+I5+	5
+K1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+K1 K1+ 4 e 0.2498(7) 0.8765(7) 0.5034(2) 1. 0 1.6 
+K2 K1+ 4 e 0.1444(7) 0.6136(7) 0.6715(2) 1. 0 1.79 
+I1 I5+ 4 e 0.1688(2) 0.1045(2) 0.6573(1) 1. 0 0 
+I2 I5+ 4 e 0.2314(2) 0.3873(2) 0.4998(1) 1. 0 0 
+I3 I5+ 4 e 0.6678(2) 0.3679(2) 0.6563(1) 1. 0 0 
+I4 I5+ 4 e 0.6524(2) 0.8605(2) 0.6359(1) 1. 0 0 
+O1 O2- 4 e 0.0531(21) 0.2675(18) 0.6925(7) 1. 0 1.41 
+O2 O2- 4 e 0.0150(22) 0.9416(20) 0.6691(7) 1. 0 1.92 
+O3 O2- 4 e 0.0986(22) 0.1429(20) 0.5758(7) 1. 0 2.04 
+O4 O2- 4 e 0.0014(21) 0.3560(19) 0.4534(7) 1. 0 1.62 
+O5 O2- 4 e 0.3192(22) 0.5407(20) 0.4524(7) 1. 0 1.82 
+O6 O2- 4 e 0.3501(22) 0.2093(19) 0.4744(7) 1. 0 1.65 
+O7 O2- 4 e 0.4159(23) 0.3994(22) 0.6383(8) 1. 0 2.25 
+O8 O2- 4 e 0.6475(22) 0.2708(20) 0.7347(7) 1. 0 1.88 
+O9 O2- 4 e 0.7410(23) 0.5658(20) 0.6851(8) 1. 0 2.14 
+O10 O2- 4 e 0.4045(21) 0.8058(19) 0.6276(7) 1. 0 1.37 
+O11 O2- 4 e 0.6645(20) 0.9027(19) 0.7243(7) 1. 0 1.4 
+O12 O2- 4 e 0.6229(22) 0.0612(20) 0.6086(7) 1. 0 1.9 
+#Position of 8 Elements of H Are Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+I1 I5+ 0.0096(7) 0.0164(8) 0.0173(8) -.0041(7) 0.0011(6) -.0015(7)
+I2 I5+ 0.0135(8) 0.0157(8) 0.0109(8) -.0007(7) 0.0019(6) -.0005(7)
+I3 I5+ 0.0112(8) 0.0128(8) 0.0173(8) 0.0000(6) 0.0017(6) 0.0005(7)
+I4 I5+ 0.0101(8) 0.0120(8) 0.0173(8) 0.0002(6) 0.0025(6) 0.0019(7)
+#End of data_23772-ICSD
+
+

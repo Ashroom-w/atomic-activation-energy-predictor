@@ -1,0 +1,92 @@
+data_85785-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                85785
+_audit_creation_date               1999/11/30
+_chemical_name_systematic
+;
+Dibarium Dicopper(I) Dicopper Tetrachloride Tetratellurate(IV)
+;
+_chemical_formula_structural       'Ba2 Cu4 Cl4 (Te4 O11)'
+_chemical_formula_sum              'Ba2 Cl4 Cu4 O11 Te4'
+_publ_section_title
+;
+Synthesis and characterization of two new copper tellurites, Ba2 Cu4 
+Te4 O11 Cl4 and Ba Cu2 Te2 O6 Cl2, in supercritical H2 O
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 1998 37 * 4046 4051 INOCAJ
+_publ_author_name                  'Feger, C.R.;Kolis, J.W.'
+_cell_length_a                     9.275(2)
+_cell_length_b                     12.135(2)
+_cell_length_c                     9.263(2)
+_cell_angle_alpha                  98.23(3)
+_cell_angle_beta                   108.35(3)
+_cell_angle_gamma                  110.90(3)
+_cell_volume                       885.25
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.046
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cl1-	-1
+Cu1+	1
+Cu2+	2
+O2-	-2
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 2 i 0.28067(8) 0.5513(6) 0.01879(7) 1. 0 0.0098(3) 
+Ba2 Ba2+ 2 i 0.78471(8) 0.55869(6) 0.52130(7) 1. 0 0.0098(3) 
+Te1 Te4+ 2 i 0.97670(8) 0.24221(7) 0.02612(8) 1. 0 0.0085(4) 
+Te2 Te4+ 2 i 0.22106(9) 0.24132(7) 0.78298(8) 1. 0 0.0084(3) 
+Te3 Te4+ 2 i 0.47654(9) 0.26492(7) 0.55264(8) 1. 0 0.0090(3) 
+Te4 Te4+ 2 i 0.74715(9) 0.26235(7) 0.27196(8) 1. 0 0.0095(3) 
+Cu1 Cu2+ 2 i 0.4002(2) 0.3282(1) 0.1872(2) 1. 0 0.0090(5) 
+Cu2 Cu2+ 2 i 0.8985(2) 0.3280(1) 0.6853(2) 1. 0 0.0092(5) 
+Cu3 Cu1+ 2 i 0.0982(3) 0.0160(2) 0.2371(3) 1. 0 0.054(1) 
+Cu4 Cu1+ 2 i 0.4448(3) -.0178(2) 0.3042(2) 1. 0 0.048(1) 
+Cl1 Cl1- 2 i 0.0384(5) 0.1443(3) 0.3727(4) 1. 0 0.028(2) 
+Cl2 Cl1- 2 i 0.3155(4) 0.0882(3) 0.1548(4) 1. 0 0.024(1) 
+Cl3 Cl1- 2 i 0.4606(4) 0.8447(3) 0.1260(4) 1. 0 0.024(1) 
+Cl4 Cl1- 2 i 0.7102(4) 0.0884(3) 0.5377(4) 1. 0 0.024(1) 
+O1 O2- 2 i -.0905(9) 0.3495(7) 0.1945(8) 1. 0 0.009(3) 
+O2 O2- 2 i -.0558(10) 0.3524(8) -.0876(8) 1. 0 0.013(3) 
+O3 O2- 2 i 0.0532(10) 0.1655(8) 0.8751(9) 1. 0 0.017(4) 
+O4 O2- 2 i 0.1289(9) 0.3502(8) 0.7231(9) 1. 0 0.013(3) 
+O5 O2- 2 i 0.1964(10) 0.3496(8) 0.1666(8) 1. 0 0.012(3) 
+O6 O2- 2 i 0.3814(10) 0.3523(7) -.0216(8) 1. 0 0.011(3) 
+O7 O2- 2 i 0.4117(10) 0.3484(8) 0.6925(8) 1. 0 0.011(3) 
+O8 O2- 2 i 0.454(1) 0.3622(8) 0.4171(8) 1. 0 0.011(3) 
+O9 O2- 2 i 0.6348(10) 0.3621(8) 0.2297(9) 1. 0 0.014(4) 
+O10 O2- 2 i 0.7057(10) 0.3657(8) 0.6703(9) 1. 0 0.013(3) 
+O11 O2- 2 i 0.8840(9) 0.3596(7) 0.4802(8) 1. 0 0.009(2) 
+
+#End of data_85785-ICSD
+
+

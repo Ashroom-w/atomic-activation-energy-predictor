@@ -1,0 +1,72 @@
+data_84558-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                84558
+_audit_creation_date               1999/01/19
+_chemical_name_systematic          'Copper Tungstate'
+_chemical_formula_structural       'Cu (W O4)'
+_chemical_formula_sum              'Cu1 O4 W1'
+_chemical_name_mineral             'Scheelite (Cu-exchanged)'
+_publ_section_title
+;
+Distortion characteristics across the structural phase transition in 
+(Cu1-x Znx) W O4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section B: Structural Science'
+ 1997 53 * 102 112 ASBSDK
+_publ_author_name
+;
+Schofield, P.F.;Knight, K.S.;Redfern, S.A.T.;Cressey, G.
+;
+_cell_length_a                     4.70953(16)
+_cell_length_b                     5.84516(14)
+_cell_length_c                     4.88492(8)
+_cell_angle_alpha                  88.3530(16)
+_cell_angle_beta                   92.5080(14)
+_cell_angle_gamma                  97.2050(15)
+_cell_volume                       133.25
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.015
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Cu1 Cu2+ 2 i 0.5065(5) 0.6608(4) 0.2555(6) 1. 0 0.39(4) 
+W1 W6+ 2 i -.0225(7) 0.1729(5) 0.2447(8) 1. 0 0.36(4) 
+O1 O2- 2 i 0.2635(6) 0.3802(5) 0.4015(6) 1. 0 0.39(4) 
+O2 O2- 2 i 0.2175(6) 0.9090(5) 0.4465(6) 1. 0 0.41(5) 
+O3 O2- 2 i 0.7527(7) 0.3567(5) 0.0745(7) 1. 0 0.56(5) 
+O4 O2- 2 i 0.7845(6) 0.8778(5) 0.0729(7) 1. 0 0.45(4) 
+
+#End of data_84558-ICSD
+
+

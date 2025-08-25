@@ -1,0 +1,76 @@
+data_26526-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                26526
+_audit_creation_date               1981/12/31
+_chemical_name_systematic          'Dithallium Copper Carbonate'
+_chemical_formula_structural       'Tl2 Cu (C O3)2'
+_chemical_formula_sum              'C2 Cu1 O6 Tl2'
+_publ_section_title
+;
+Carbonatdarstellungen durch Schmelzreaktionen unter hohen C O2 -
+Druecken
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1981 477 * 183 195 ZAACAB
+_publ_author_name                  'Ehrhardt, H.;Lemor, R.;Seidel, H.'
+_cell_length_a                     7.583(1)
+_cell_length_b                     9.799(1)
+_cell_length_c                     9.119(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   111.51(1)
+_cell_angle_gamma                  90.
+_cell_volume                       630.4
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.119
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C4+	4
+Cu2+	2
+O2-	-2
+Tl1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Tl1 Tl1+ 4 e 0.2613(2) 0.6084(2) 0.8503(1) 1. 0 1.34 
+Tl2 Tl1+ 4 e 0.1167(2) 0.2021(2) 0.5160(2) 1. 0 1.608 
+Cu1 Cu2+ 4 e 0.4589(5) 0.1107(6) 0.9175(4) 1. 0 0.109 
+O1 O2- 4 e 0.1897(40) 0.0698(42) 0.8600(32) 1. 0 0.95 
+O2 O2- 4 e 0.0338(39) 0.4067(42) 0.6554(32) 1. 0 0.93 
+O3 O2- 4 e 0.2628(33) 0.8754(38) 0.0117(28) 1. 0 0.46 
+O4 O2- 4 e 0.4595(35) 0.3159(38) 0.6203(28) 1. 0 0.57 
+O5 O2- 4 e 0.4376(35) 0.3258(39) 0.8556(29) 1. 0 0.68 
+O6 O2- 4 e 0.4636(35) 0.0109(40) 0.7347(29) 1. 0 0.62 
+C1 C4+ 4 e 0.1406(43) 0.9561(51) 0.9048(35) 1. 0 0.28 
+C2 C4+ 4 e 0.4799(45) 0.3859(56) 0.7478(37) 1. 0 0.55 
+
+#End of data_26526-ICSD
+
+

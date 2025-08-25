@@ -1,0 +1,100 @@
+data_62102-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                62102
+_audit_creation_date               1988/02/22
+_audit_update_record               1999/11/30
+_chemical_name_systematic
+;
+Nonapotassium Trilithium Bis(iodate(VII)) Oxide
+;
+_chemical_formula_structural       'K9 Li3 (I O6)2 O'
+_chemical_formula_sum              'I2 K9 Li3 O13'
+_publ_section_title
+;
+Ein neues Periodat. Zum Aufbau von K9 Li3 I2 O13 = K9 Li3 O (I O6)2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1987 549 * 129 138 ZAACAB
+_publ_author_name                  'Untenecker, H.;Hoppe, R.'
+_cell_length_a                     9.549(2)
+_cell_length_b                     9.549(2)
+_cell_length_c                     11.722(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       925.65
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -6 2 c'
+_symmetry_Int_Tables_number        190
+_refine_ls_R_factor_all            0.062
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -x+y, -z'
+  2	'x-y, -y, -z'
+  3	'y, x, -z'
+  4	'-x, -x+y, z+1/2'
+  5	'x-y, -y, z+1/2'
+  6	'y, x, z+1/2'
+  7	'-x+y, -x, -z+1/2'
+  8	'-y, x-y, -z+1/2'
+  9	'x, y, -z+1/2'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+I7+	7
+K1+	1
+Li1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+I1 I7+ 4 f 0.3333 0.6667 0.9915 1. 0 
+K1 K1+ 6 g 0.7759(4) 0 0 1. 0 
+K2 K1+ 6 h 0.5470(4) 0.8961(4) 0.25 1. 0 
+K3 K1+ 6 h 0.3968(4) 0.1154(4) 0.25 1. 0 
+Li1 Li1+ 6 g 0.461(2) 0 0 1. 0 
+O1 O2- 2 b 0 0 0.25 1. 0 
+O2 O2- 12 i 0.4782(8) 0.8449(8) 0.9002(5) 1. 0 
+O3 O2- 12 i 0.8141(7) 0.3038(7) 0.917 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+I1 I7+ 0.0111(2) 0.0111(2) 0.0083(3) 0 0 0.0055(1)
+K1 K1+ 0.0213(10) 0.0312(15) 0.0453(17) -.0074(14) -.0037(7) 0.0156(8)
+K2 K1+ 0.0260(14) 0.0150(12) 0.0170(11) 0 0 0.0098(11)
+K3 K1+ 0.0296(15) 0.0306(15) 0.0217(12) 0 0 0.0208(13)
+Li1 Li1+ 0.0259(31) 0.0312(32) 0.0150(31) 0.0135(31) 0.0067(15) 0.0156(16)
+O1 O2- 0.0374(29) 0.0374(29) 0.0418(33) 0 0 0.0187(14)
+O2 O2- 0.0118(20) 0.0144(21) 0.0173(20) 0.0034(18) 0.0045(18) 0.0056(17)
+O3 O2- 0.0124(21) 0.0073(20) 0.0223(22) -.0026(19) 0.0051(19) 0.0029(17)
+#End of data_62102-ICSD
+
+

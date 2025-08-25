@@ -1,0 +1,101 @@
+data_28430-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                28430
+_audit_creation_date               1980/01/01
+_audit_update_record               2000/07/15
+_chemical_name_systematic
+;
+Tetrapotassium Thorium Tetrakis(sulfate(VI)) Dihydrate
+;
+_chemical_formula_structural       'K4 Th (S O4)4 (H2 O)2'
+_chemical_formula_sum              'H4 K4 O18 S4 Th1'
+_publ_section_title
+;
+Structure of crystals of K4 (Th (S O4)4 (H2 O)2)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zhurnal Strukturnoi Khimii (Issue-No. from 1981)'
+ 1966 7 * 733 737 ZSTKAI
+2 'Zhurnal Strukturnoi Khimii (Issue-No. from 1981)' 1963 4 * 276 277 ZSTKAI
+_publ_author_name
+;
+Arutyunyan, E.G.;Porai Koshits, M.A.;Molodkin, A.K.
+;
+_cell_length_a                     10.096(5)
+_cell_length_b                     16.752(10)
+_cell_length_c                     9.762(5)
+_cell_angle_alpha                  95.15(1)
+_cell_angle_beta                   95.22(1)
+_cell_angle_gamma                  91.00(1)
+_cell_volume                       1637
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.103
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+  3	'-x+1/2, -y+1/2, -z'
+  4	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+O2-	-2
+S6+	6
+Th4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Th1 Th4+ 4 i 0.483(1) 0.239(1) 0.843(1) 1. 0 0.36(1) 
+K1 K1+ 4 i 0.366(12) 0.131(12) 0.363(12) 1. 0 1.49(1) 
+K2 K1+ 4 i 0.896(12) 0.091(12) 0.784(12) 1. 0 1.69(1) 
+K3 K1+ 2 f 0.75 0.25 0.5 1. 0 2.64(1) 
+K4 K1+ 2 e 0.5 0 0 1. 0 0.95(1) 
+K5 K1+ 4 i 0.761(12) 0.013(12) 0.365(12) 1. 0 1.20(1) 
+S1 S6+ 4 i 0.839(21) 0.302(21) 0.825(21) 1. 0 0.61(1) 
+S2 S6+ 4 i 0.270(21) 0.387(21) 0.017(21) 1. 0 0.56(1) 
+S3 S6+ 4 i 0.561(21) 0.077(21) 0.692(21) 1. 0 0.84(1) 
+S4 S6+ 4 i 0.041(21) 0.123(21) 0.435(21) 1. 0 0.72(1) 
+O1 O2- 4 i 0.712(35) 0.264(35) 0.765(35) 1. 0 1.33(1) 
+O2 O2- 4 i 0.888(35) 0.254(35) -.014(35) 1. 0 1.38(1) 
+O3 O2- 4 i 0.927(35) 0.295(35) 0.714(35) 1. 0 2.14(1) 
+O4 O2- 4 i 0.820(35) 0.387(35) 0.870(35) 1. 0 1.24(1) 
+O5 O2- 4 i 0.342(35) 0.310(35) 0.998(35) 1. 0 1.28(1) 
+O6 O2- 4 i 0.135(35) 0.359(35) 0.059(35) 1. 0 0.98(1) 
+O7 O2- 4 i 0.258(35) 0.431(35) 0.887(35) 1. 0 2.47(1) 
+O8 O2- 4 i 0.334(35) 0.440(35) 0.114(35) 1. 0 2.35(1) 
+O9 O2- 4 i 0.499(35) 0.005(35) 0.696(35) 1. 0 1.39(1) 
+O10 O2- 4 i 0.671(35) 0.073(35) 0.603(35) 1. 0 2.79(1) 
+O11 O2- 4 i 0.607(35) 0.113(35) 0.843(35) 1. 0 0.75(1) 
+O12 O2- 4 i 0.464(35) 0.137(35) 0.634(35) 1. 0 1.11(1) 
+O13 O2- 4 i 0.450(35) 0.305(35) 0.642(35) 1. 0 2.23(1) 
+O14 O2- 4 i 0.581(35) 0.371(35) 0.472(35) 1. 0 2.43(1) 
+O15 O2- 4 i 0.335(35) 0.374(35) 0.471(35) 1. 0 2.20(1) 
+O16 O2- 4 i 0.470(35) 0.451(35) 0.646(35) 1. 0 6.(1) 
+O17 O2- 4 i 0.237(35) 0.231(35) 0.740(35) 1. 2 0.88(1) 
+O18 O2- 4 i 0.563(35) 0.383(35) 0.910(35) 1. 2 1.30(1) 
+#Position of 16 Elements of H Are Undetermined.
+#End of data_28430-ICSD
+
+

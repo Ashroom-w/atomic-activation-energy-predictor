@@ -1,0 +1,74 @@
+data_90827-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                90827
+_audit_creation_date               2002/04/01
+_audit_update_record               2005/10/01
+_chemical_name_systematic
+;
+Dicopper(I) Iron Tetrathiostannate - Alpha
+;
+_chemical_formula_structural       'Cu2 Fe (Sn S4)'
+_chemical_formula_sum              'Cu2 Fe1 S4 Sn1'
+_publ_section_title
+;
+A new structural modification of stannite
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Boletin de la Sociedad Chilena de Quimica' 2000 45 * 605 609 BOCQAX
+_publ_author_name
+;
+Llanos, J.;Tapia, M.;Mujica, C.;Oro-Sole, J.;Gomez-Romero, P.
+;
+_cell_length_a                     5.414(3)
+_cell_length_b                     5.414(3)
+_cell_length_c                     5.414(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       158.69
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -4'
+_symmetry_Int_Tables_number        81
+_refine_ls_R_factor_all            0.06
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y, x, -z'
+  2	'y, -x, -z'
+  3	'-x, -y, z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Fe2+	2
+S2-	-2
+Sn4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sn1 Sn4+ 1 a 0 0 0 1. 0 0.0026(6) 
+Cu1 Cu1+ 2 g 0 0.5 0.5003(8) 1. 0 0.0180(7) 
+Fe1 Fe2+ 1 c 0.5 0.5 0 1. 0 0.0105(7) 
+S1 S2- 4 h 0.2552(3) 0.2551(3) 0.2554(3) 1. 0 0.0070(8) 
+
+#End of data_90827-ICSD
+
+

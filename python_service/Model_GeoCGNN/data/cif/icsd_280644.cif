@@ -1,0 +1,97 @@
+data_280644-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                280644
+_audit_creation_date               2002/04/01
+_audit_update_record               2010/08/01
+_chemical_name_systematic
+;
+Dirubidium Phyllo-tetrathiodicupro(I)titanate
+;
+_chemical_formula_structural       'Rb2 (Ti Cu2 S4)'
+_chemical_formula_sum              'Cu2 Rb2 S4 Ti1'
+_publ_section_title
+;
+New layered materials: syntheses, structures and optical properties 
+of K2 Ti Cu2 S4, Rb2 Ti Cu2 S4, Rb2 Ti Ag2 S4, Cs2 Ti Ag2 S4, and Cs2 
+Ti Cu2 Se4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2001 40 * 2602 2607 INOCAJ
+_publ_author_name                  'Huang, F.-Q.;Ibers, J.A.'
+_cell_length_a                     5.6046(4)
+_cell_length_b                     5.6046(4)
+_cell_length_c                     13.1541(13)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       413.19
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 42/m c m'
+_symmetry_Int_Tables_number        132
+_refine_ls_R_factor_all            0.0227
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y, x, -z+1/2'
+  2	'y, -x, -z+1/2'
+  3	'-y, -x, -z'
+  4	'y, x, -z'
+  5	'-y, x, z+1/2'
+  6	'y, -x, z+1/2'
+  7	'-y, -x, z'
+  8	'y, x, z'
+  9	'x, -y, -z+1/2'
+ 10	'-x, y, -z+1/2'
+ 11	'-x, -y, -z'
+ 12	'x, y, -z'
+ 13	'x, -y, z+1/2'
+ 14	'-x, y, z+1/2'
+ 15	'-x, -y, z'
+ 16	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Rb1+	1
+S2-	-2
+Ti4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Rb1 Rb1+ 4 i 0.23690(5) 0.23690(5) 0 1. 0 
+Ti1 Ti4+ 2 d 0.5 0.5 0.25 1. 0 
+Cu1 Cu1+ 4 e 0 0.5 0.25 1. 0 
+S1 S2- 8 o 0.26316(9) 0.26316(9) 0.34803(8) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Rb1 Rb1+ 0.0116(3) 0.0116(3) 0.0116(3) 0.00002(13) 0 0
+Ti1 Ti4+ 0.0065(4) 0.0065(4) 0.0077(5) 0 0 0
+Cu1 Cu1+ 0.0079(3) 0.0121(3) 0.0122(4) 0 0 0
+S1 S2- 0.0087(3) 0.0087(3) 0.0097(5) 0.0004(2) 0.00103(16) 0.00103(16)
+#End of data_280644-ICSD
+
+

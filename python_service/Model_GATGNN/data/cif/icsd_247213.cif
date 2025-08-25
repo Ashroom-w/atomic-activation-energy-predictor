@@ -1,0 +1,102 @@
+data_247213-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                247213
+_audit_creation_date               2010/08/01
+_chemical_name_systematic          'Barium Copper Cyclosilicate'
+_chemical_formula_structural       'Ba Cu Si2 O6'
+_chemical_formula_sum              'Ba1 Cu1 O6 Si2'
+_publ_section_title
+;
+Structural investigation of quaternary copper oxides with low 
+dimensional magnetic properties
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dissertation Rheinisch-Westfaelische Hochschule Aachen'
+ 2003 2003 * 1 132 DIAACP
+_publ_author_name                  'Sparta, K.'
+_cell_length_a                     10.009(2)
+_cell_length_b                     10.009(2)
+_cell_length_c                     22.467(6)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       2250.75
+_cell_formula_units_Z              16
+_symmetry_space_group_name_H-M     'I 41 c d'
+_symmetry_Int_Tables_number        110
+_refine_ls_R_factor_all            0.0334
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y, -x+1/2, z+3/4'
+  2	'-y, x+1/2, z+1/4'
+  3	'x, -y, z+1/2'
+  4	'-x, -y, z'
+  5	'y, x+1/2, z+3/4'
+  6	'y, -x+1/2, z+1/4'
+  7	'-x, y, z+1/2'
+  8	'x, y, z'
+  9	'-y+1/2, -x, z+1/4'
+ 10	'-y+1/2, x, z+3/4'
+ 11	'x+1/2, -y+1/2, z'
+ 12	'-x+1/2, -y+1/2, z+1/2'
+ 13	'y+1/2, x, z+1/4'
+ 14	'y+1/2, -x, z+3/4'
+ 15	'-x+1/2, y+1/2, z'
+ 16	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cu2+	2
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 16 b 0.2500(3) 0.73868(4) 0 1. 0 0 
+Cu1 Cu2+ 8 a 0 0 0.0638(2) 1. 0 0 
+Cu2 Cu2+ 8 a 0 0 0.1863(2) 1. 0 0 
+Si1 Si4+ 16 b 0.2246(7) 0.5004(8) 0.6260(4) 1. 0 0 
+Si2 Si4+ 16 b 0.2757(7) 0.5018(8) 0.3765(4) 1. 0 0 
+O1 O2- 16 b 0.124(1) 0.625(1) 0.6445(3) 1. 0 0.014(2) 
+O2 O2- 16 b 0.1908(9) 0.4797(9) 0.3113(4) 1. 0 0.010(2) 
+O3 O2- 16 b 0.196(2) 0.525(2) 0.4340(7) 1. 0 0.024(4) 
+O4 O2- 16 b 0.3088(7) 0.4631(8) 0.6805(4) 1. 0 0.009(2) 
+O5 O2- 16 b 0.310(1) 0.534(1) 0.5640(5) 1. 0 0.006(2) 
+O6 O2- 16 b 0.368(1) 0.632(1) 0.3638(4) 1. 0 0.017(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.0131(2) 0.0122(2) 0.0129(1) 0.0000 -0.0019(1) 0.0000
+Cu1 Cu2+ 0.005(2) 0.005(2) 0.016(1) 0.003(1) 0.0000 0.0000
+Cu2 Cu2+ 0.014(3) 0.015(2) 0.008(1) -0.004(2) 0.0000 0.0000
+Si1 Si4+ 0.007(3) 0.008(3) 0.012(3) -0.004(2) 0.0000 0.0000
+Si2 Si4+ 0.007(3) 0.007(3) 0.013(4) 0.0000 -0.007(2) 0.0000
+#End of data_247213-ICSD
+
+

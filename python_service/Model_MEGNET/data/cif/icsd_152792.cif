@@ -1,0 +1,93 @@
+data_152792-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                152792
+_audit_creation_date               2006/10/01
+_chemical_name_systematic
+;
+Triyttrium Copper(I) Silicon Sulfide
+;
+_chemical_formula_structural       'Y3 Cu Si S7'
+_chemical_formula_sum              'Cu1 S7 Si1 Y3'
+_publ_section_title
+;
+Crystal structures of the Y3 Cu Si S7 and Y3 Cu Si Se7 compounds
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Alloys and Compounds' 2005 402 * 201 203 JALCEU
+_publ_author_name
+;
+Gulay, L.D.;Lychmanyuk, O.S.;Stepen' Damm, Yu.;Pietraszko, 
+A.;Olekseyuk, I.D.
+;
+_cell_length_a                     9.854(1)
+_cell_length_b                     9.854(1)
+_cell_length_c                     5.656(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       475.63
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 63'
+_symmetry_Int_Tables_number        173
+_refine_ls_R_factor_all            0.0267
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, x, z+1/2'
+  2	'y, -x+y, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+S2-	-2
+Si4+	4
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Y1 Y3+ 6 c 0.12858(5) 0.35774(5) 0.7451(4) 1. 0 0.0125(1) 
+Cu1 Cu1+ 2 a 0 0 0.7012(5) 1. 0 0.0194(3) 
+Si1 Si4+ 2 b 0.3333 0.6667 0.3333 1. 0 0.0110(5) 
+S1 S2- 2 b 0.3333 0.6667 0.9446(6) 1. 0 0.0134(5) 
+S2 S2- 6 c 0.8353(1) 0.0941(1) 0.7211(4) 1. 0 0.0128(2) 
+S3 S2- 6 c 0.4766(1) 0.8934(1) 0.4818(4) 1. 0 0.0121(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Y1 Y3+ 0.0127(2) 0.0117(2) 0.0134(2) 0.0061(1) 0.0003(3) 0.0006(3)
+Cu1 Cu1+ 0.0154(3) 0.0154(3) 0.0275(9) 0.0076(1) 0.0000 0.0000
+Si1 Si4+ 0.0119(7) 0.0119(7) 0.009(1) 0.0059(4) 0.000 0.000
+S1 S2- 0.0150(7) 0.0150(7) 0.010(1) 0.0075(3) 0.000 0.000
+S2 S2- 0.0125(5) 0.0128(5) 0.0134(7) 0.0064(4) -0.0013(5) -0.0006(5)
+S3 S2- 0.0112(6) 0.0121(6) 0.0124(6) 0.0054(5) -0.0002(5) 0.0001(5)
+#End of data_152792-ICSD
+
+

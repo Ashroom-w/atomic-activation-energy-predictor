@@ -1,0 +1,93 @@
+data_250708-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                250708
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Barium Cobalt Bis(orthophosphate) - Alpha
+;
+_chemical_formula_structural       'Ba (Co P O4)2'
+_chemical_formula_sum              'Ba1 Co2 O8 P2'
+_publ_section_title
+;
+Puzzling polymorphism of layered Ba(CoPO4)2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2013 52 15 8732 8737 INOCAJ
+_publ_author_name
+;
+David, Renald;Kabbour, Houria;Pautrat, Alain;Mentre, Olivier
+;
+_cell_length_a                     9.2110(3)
+_cell_length_b                     5.0040(2)
+_cell_length_c                     8.0851(3)
+_cell_angle_alpha                  90
+_cell_angle_beta                   92.7370(10)
+_cell_angle_gamma                  90
+_cell_volume                       372.23
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/a 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0343
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x+1/2, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Co2+	2
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 2 a 0 0 0 1 0 0.01565(9) 
+Co1 Co2+ 4 e -0.70689(7) -0.06628(11) -0.34815(7) 1 0 0.01439(14) 
+P1 P5+ 4 e -0.36418(11) 0.0054(2) -0.26394(11) 1 0 0.0108(2) 
+O1 O2- 4 e 0.2346(4) -0.3532(7) -0.1410(4) 1 0 0.0215(9) 
+O2 O2- 4 e -0.5216(4) -0.0502(8) -0.2218(4) 1 0 0.0226(10) 
+O3 O2- 4 e -0.3280(4) -0.1126(6) -0.4353(4) 1 0 0.0188(8) 
+O4 O2- 4 e 0.1565(4) -0.8061(7) -0.2595(5) 1 0 0.0243(10) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.01549(16) 0.01914(16) 0.01253(13) -0.00446(13) 0.00282(11) 
+-0.00325(13)
+Co1 Co2+ 0.0155(3) 0.0150(3) 0.0127(2) -0.00003(19) 0.00109(19) 0.00004(18)
+P1 P5+ 0.0111(4) 0.0102(4) 0.0112(4) 0.0002(3) 0.0019(3) 0.0003(3)
+O1 O2- 0.0185(15) 0.0261(17) 0.0194(14) -0.0047(13) -0.0049(12) 0.0006(12)
+O2 O2- 0.0123(14) 0.038(2) 0.0176(14) -0.0028(13) 0.0008(11) 0.0057(14)
+O3 O2- 0.0269(17) 0.0167(14) 0.0132(13) 0.0008(12) 0.0050(11) -0.0007(11)
+O4 O2- 0.0346(20) 0.0118(14) 0.0280(17) 0.0028(13) 0.0159(15) 0.0022(13)
+#End of data_250708-ICSD
+
+

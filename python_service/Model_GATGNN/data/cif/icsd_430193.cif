@@ -1,0 +1,118 @@
+data_430193-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                430193
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Tripotassium Samarium Heptaoxodisilicate
+;
+_chemical_formula_structural       'K3 Sm (Si2 O7)'
+_chemical_formula_sum              'K3 O7 Si2 Sm1'
+_publ_section_title
+;
+Synthesis, structure, and polymorphism of A3 Ln (Si2 O7)  (A=Na, K; 
+Ln=Sm, Ho, Yb)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2016 235 * 100 106 JSSCBI
+_publ_author_name
+;
+Latshaw, Allison M.;Yeon, Jeongho;Smith, Mark D.;zur Loye, Hans-
+Conrad
+;
+_cell_length_a                     9.97640(10)
+_cell_length_b                     9.97640(10)
+_cell_length_c                     14.4844(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       1248.47
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'P 63/m c m'
+_symmetry_Int_Tables_number        193
+_refine_ls_R_factor_all            0.0354
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -x+y, -z+1/2'
+  2	'x-y, -y, -z+1/2'
+  3	'y, x, -z+1/2'
+  4	'-x+y, -x, -z+1/2'
+  5	'-y, x-y, -z+1/2'
+  6	'x, y, -z+1/2'
+  7	'x, x-y, z+1/2'
+  8	'-x+y, y, z+1/2'
+  9	'-y, -x, z+1/2'
+ 10	'x-y, x, z+1/2'
+ 11	'y, -x+y, z+1/2'
+ 12	'-x, -y, z+1/2'
+ 13	'x, x-y, -z'
+ 14	'-x+y, y, -z'
+ 15	'-y, -x, -z'
+ 16	'x-y, x, -z'
+ 17	'y, -x+y, -z'
+ 18	'-x, -y, -z'
+ 19	'-x, -x+y, z'
+ 20	'x-y, -y, z'
+ 21	'y, x, z'
+ 22	'-x+y, -x, z'
+ 23	'-y, x-y, z'
+ 24	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+O2-	-2
+Si4+	4
+Sm3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sm1 Sm3+ 2 a 0.0000 0.0000 0.2500 1 0 0.00712(11) 
+Sm2 Sm3+ 4 d 0.3333 0.6667 0.0000 1 0 0.00729(10) 
+K1 K1+ 12 k 0.33091(8) 0.0000 0.09067(6) 1 0 0.02001(18) 
+K2 K1+ 4 c 0.3333 0.6667 0.2500 1 0 0.0189(3) 
+K3 K1+ 2 b 0.0000 0.0000 0.0000 1 0 0.0174(4) 
+Si1 Si4+ 12 k 0.65878(8) 0.0000 0.14352(6) 1 0 0.00733(17) 
+O1 O2- 24 l 0.6782(2) 0.5249(2) 0.90624(13) 1 0 0.0165(4) 
+O2 O2- 12 k 0.8216(2) 0.0000 0.14536(16) 1 0 0.0134(4) 
+O3 O2- 6 g 0.5975(4) 0.0000 0.2500 1 0 0.0151(7) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sm1 Sm3+ 0.00702(13) 0.00702(13) 0.00733(18) 0.00351(7) 0.000 0.000
+Sm2 Sm3+ 0.00701(11) 0.00701(11) 0.00785(15) 0.00351(6) 0.000 0.000
+K1 K1+ 0.0174(3) 0.0133(3) 0.0279(4) 0.00665(17) 0.0045(3) 0.000
+K2 K1+ 0.0215(5) 0.0215(5) 0.0138(6) 0.0107(2) 0.000 0.000
+K3 K1+ 0.0204(6) 0.0204(6) 0.0114(8) 0.0102(3) 0.000 0.000
+Si1 Si4+ 0.0071(3) 0.0080(4) 0.0072(3) 0.00398(18) -0.0005(2) 0.000
+O1 O2- 0.0186(9) 0.0134(8) 0.0193(8) 0.0094(7) -0.0014(6) 0.0054(6)
+O2 O2- 0.0110(7) 0.0226(12) 0.0105(9) 0.0113(6) -0.0014(7) 0.000
+O3 O2- 0.0150(11) 0.028(2) 0.0066(12) 0.0140(10) 0.000 0.000
+#End of data_430193-ICSD
+
+

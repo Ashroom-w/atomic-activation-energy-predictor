@@ -1,0 +1,122 @@
+data_412949-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                412949
+_audit_creation_date               2003/10/01
+_chemical_name_systematic
+;
+Copper Gadolinium Bis(selenate(IV)) Chloride
+;
+_chemical_formula_structural       'Cu Gd (Se O3)2 Cl'
+_chemical_formula_sum              'Cl1 Cu1 Gd1 O6 Se2'
+_publ_section_title
+;
+Co Sm (Se O3)2 Cl, Cu Gd (Se O3)2 Cl, Mn Sm (Se O3)2 Cl, Cu Gd2 (Se 
+O3)4 und Cu Sm2 (Se O3)4: Uebergangsmetallhaltige Selenite von 
+Samarium und Gadolinium
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2003 629 * 556 562 ZAACAB
+_publ_author_name                  'Wickleder, M.S.;Ben Hamida, M.'
+_cell_length_a                     7.043(4)
+_cell_length_b                     9.096(4)
+_cell_length_c                     12.010(7)
+_cell_angle_alpha                  70.84(4)
+_cell_angle_beta                   73.01(4)
+_cell_angle_gamma                  70.69(4)
+_cell_volume                       671.18
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0299
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Cu2+	2
+Gd3+	3
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Gd1 Gd3+ 2 i 0.25011(5) 0.91183(4) 0.08398(3) 1. 0 
+Gd2 Gd3+ 2 i 0.76463(5) 0.38875(4) 0.57147(3) 1. 0 
+Se1 Se4+ 2 i 0.96683(11) 0.58981(7) 0.25263(6) 1. 0 
+O11 O2- 2 i 0.1254(9) 0.4519(6) 0.1786(5) 1. 0 
+O12 O2- 2 i 0.1140(9) 0.7152(6) 0.2339(5) 1. 0 
+O13 O2- 2 i 0.9871(9) 0.4997(6) 0.3990(5) 1. 0 
+Se2 Se4+ 2 i 0.52874(11) 0.93410(7) 0.25120(6) 1. 0 
+O21 O2- 2 i 0.6267(9) 0.9053(6) 0.6997(5) 1. 0 
+O22 O2- 2 i 0.3609(9) 0.8212(6) 0.2785(5) 1. 0 
+O23 O2- 2 i 0.5396(9) 0.9942(6) 0.0996(5) 1. 0 
+Se3 Se4+ 2 i 0.92021(11) 0.26280(7) 0.09481(6) 1. 0 
+O31 O2- 2 i 1.0654(9) 0.1170(6) 0.1932(5) 1. 0 
+O32 O2- 2 i 0.6904(9) 0.2248(6) 0.1629(6) 1. 0 
+O33 O2- 2 i 0.9958(9) 0.1504(6) 0.9924(5) 1. 0 
+Se4 Se4+ 2 i 0.55900(11) 0.26082(7) 0.40838(6) 1. 0 
+O41 O2- 2 i 0.7966(8) 0.2907(6) 0.3809(5) 1. 0 
+O42 O2- 2 i 0.5610(9) 0.5790(6) 0.6934(5) 1. 0 
+O43 O2- 2 i 0.4593(9) 0.3528(6) 0.5237(5) 1. 0 
+Cu1 Cu2+ 2 i 0.41980(14) 0.37144(10) 0.15988(8) 1. 0 
+Cu2 Cu2+ 2 i 1.07563(14) 0.14801(10) 0.34534(8) 1. 0 
+Cl1 Cl1- 2 i 1.1064(3) 0.1223(2) 0.5385(2) 1. 0 
+Cl2 Cl1- 2 i 0.5734(3) 0.6412(2) 0.0346(2) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Gd1 Gd3+ 0.0128(2) 0.01517(14) 0.0142(2) -0.00301(12) -0.00171(14) 
+-0.00403(12)
+Gd2 Gd3+ 0.0124(2) 0.01430(15) 0.0142(2) -0.00255(12) -0.00167(13) 
+-0.00459(12)
+Se1 Se4+ 0.0120(3) 0.0157(3) 0.0148(3) -0.0021(2) -0.0023(3) -0.0059(2)
+O11 O2- 0.019(3) 0.026(2) 0.027(3) 0.003(2) -0.008(2) -0.017(2)
+O12 O2- 0.024(3) 0.020(2) 0.021(3) -0.009(2) -0.003(2) -0.004(2)
+O13 O2- 0.021(3) 0.022(2) 0.017(3) -0.005(2) -0.004(2) -0.005(2)
+Se2 Se4+ 0.0116(3) 0.0179(3) 0.0147(3) -0.0033(2) -0.0020(3) -0.0052(2)
+O21 O2- 0.013(3) 0.032(3) 0.032(3) -0.005(2) 0.001(2) -0.022(2)
+O22 O2- 0.018(3) 0.023(2) 0.022(3) -0.009(2) -0.007(2) 0.002(2)
+O23 O2- 0.020(3) 0.022(2) 0.016(3) -0.008(2) -0.003(2) -0.004(2)
+Se3 Se4+ 0.0153(4) 0.0153(3) 0.0190(4) -0.0024(2) -0.0046(3) -0.0062(2)
+O31 O2- 0.021(3) 0.026(2) 0.016(2) -0.003(2) -0.006(2) -0.009(2)
+O32 O2- 0.016(3) 0.020(2) 0.054(4) -0.002(2) -0.009(3) -0.006(2)
+O33 O2- 0.021(3) 0.025(2) 0.023(3) 0.000(2) -0.006(2) -0.013(2)
+Se4 Se4+ 0.0136(3) 0.0147(3) 0.0196(4) -0.0016(2) -0.0050(3) -0.0064(2)
+O41 O2- 0.013(3) 0.020(2) 0.034(3) 0.000(2) -0.006(2) -0.015(2)
+O42 O2- 0.019(3) 0.021(2) 0.020(3) -0.001(2) -0.006(2) -0.006(2)
+O43 O2- 0.019(3) 0.024(2) 0.022(3) 0.003(2) -0.004(2) -0.011(2)
+Cu1 Cu2+ 0.0133(4) 0.0236(4) 0.0194(5) 0.0007(3) -0.0029(4) -0.0102(3)
+Cu2 Cu2+ 0.0130(5) 0.0251(4) 0.0181(4) -0.0004(3) -0.0020(4) -0.0113(3)
+Cl1 Cl1- 0.0196(9) 0.0208(7) 0.0194(9) 0.0018(6) -0.0044(7) -0.0090(6)
+Cl2 Cl1- 0.0267(10) 0.0177(7) 0.0187(9) -0.0006(6) -0.0008(7) -0.0075(6)
+#End of data_412949-ICSD
+
+

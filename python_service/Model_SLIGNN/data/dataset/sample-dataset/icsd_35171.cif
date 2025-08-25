@@ -1,0 +1,94 @@
+data_35171-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                35171
+_audit_creation_date               1982/12/31
+_chemical_name_systematic
+;
+Potassium Bis(pentaoxohydroxoiodato(VII)argentate(III)) Octahydrate
+;
+_chemical_formula_structural       'K5 Ag (I O5 O H)2 (H2 O)8'
+_chemical_formula_sum              'H18 Ag1 I2 K5 O20'
+_publ_section_title
+;
+An inorganic complex of silver (III): K5 Ag (I O5 O H)2 (H2 O)8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 1982 44 * 201 207 JSSCBI
+_publ_author_name                  'Masse, R.;Simon, A.'
+_cell_length_a                     21.79(4)
+_cell_length_b                     6.320(3)
+_cell_length_c                     15.16(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   96.14(4)
+_cell_angle_gamma                  90.
+_cell_volume                       2075.75
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 c 1'
+_symmetry_Int_Tables_number        9
+_refine_ls_R_factor_all            0.033
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'x, y, z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ag3+	3
+H1+	1
+I7+	7
+K1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+I1 I7+ 4 a 0.16423(3) 0.0482(1) 0.08187(5) 1. 0 
+I2 I7+ 4 a 0.84144(3) 0.9785(1) 0.91440(5) 1. 0 
+Ag1 Ag3+ 4 a 0.25 0.7490(2) 0 1. 0 
+K1 K1+ 4 a 0.2902(1) 0.0281(4) 0.2862(2) 1. 0 
+K2 K1+ 4 a 0.3836(1) -.0006(5) 0.0626(2) 1. 0 
+K3 K1+ 4 a 0.4878(3) 0.2390(7) 0.2525(4) 1. 0 
+K4 K1+ 4 a 0.7134(1) 0.9696(4) 0.7140(2) 1. 0 
+K5 K1+ 4 a 0.6129(1) -.0003(5) 0.9364(2) 1. 0 
+O1 O2- 4 a 0.3371(4) 0.630(1) 0.3038(6) 1. 0 
+O2 O2- 4 a 0.4135(3) 0.650(1) 0.4621(5) 1. 0 
+O3 O2- 4 a 0.2988(4) 0.777(1) 0.4512(6) 1. 0 
+O4 O2- 4 a 0.3281(4) 0.410(1) 0.5321(4) 1. 0 
+O5 O2- 4 a 0.2585(4) 0.394(1) 0.3853(5) 1. 0 
+O6 O2- 4 a 0.3768(4) 0.273(1) 0.3835(6) 1. 0 
+O7 O2- 4 a 0.6686(4) 0.366(1) 0.6993(5) 1. 0 
+O8 O2- 4 a 0.5864(3) 0.364(1) 0.5422(5) 1. 0 
+O9 O2- 4 a 0.7031(3) 0.213(1) 0.5472(5) 1. 0 
+O10 O2- 4 a 0.6716(4) 0.601(1) 0.4693(6) 1. 0 
+O11 O2- 4 a 0.7420(3) 0.602(1) 0.6126(5) 1. 0 
+O12 O2- 4 a 0.6281(4) 0.728(1) 0.6165(6) 1. 0 
+O13 O2- 4 a 0.5195(5) 0.444(2) 0.8878(9) 1. 0 
+O14 O2- 4 a 0.5725(4) 0.162(1) 0.7680(7) 1. 0 
+O15 O2- 4 a 0.6495(6) 0.682(2) 0.8209(6) 1. 0 
+O16 O2- 4 a 0.5180(5) 0.956(2) 0.5946(8) 1. 0 
+O17 O2- 4 a 0.4797(4) 0.546(2) 0.1149(5) 1. 0 
+O18 O2- 4 a 0.4260(5) 0.838(2) 0.2314(7) 1. 0 
+O19 O2- 4 a 0.3498(6) 0.319(2) 0.1747(7) 1. 0 
+O20 O2- 4 a 0.4761(5) 0.043(2) 0.4223(7) 1. 0 
+#Position of 72 Elements of H Are Undetermined.
+#End of data_35171-ICSD
+
+

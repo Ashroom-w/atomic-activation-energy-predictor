@@ -1,0 +1,92 @@
+data_429695-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                429695
+_audit_creation_date               2016/08/01
+_chemical_name_systematic          'Dicalcium Tetrathiostannate'
+_chemical_formula_structural       'Ca2 Sn S4'
+_chemical_formula_sum              'Ca2 S4 Sn1'
+_publ_section_title
+;
+Ca2 Sn S4: Crystal structure, optical property, and electronic 
+structure
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Crystal Growth' 2016 434 * 67 71 JCRGAE
+_publ_author_name
+;
+Zhou, Molin;Jiang, Xingxing;Li, Chao;Lin, Zheshuai;Yao, Jiyong;Wu, 
+Yicheng
+;
+_cell_length_a                     13.891(3)
+_cell_length_b                     8.1757(16)
+_cell_length_c                     6.5384(13)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       742.55
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0245
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ca2+	2
+S2-	-2
+Sn4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ca1 Ca2+ 4 a 0.5000 0.0000 1.5000 1 0 0.00878(13) 
+Ca2 Ca2+ 4 c 0.22777(4) 0.2500 1.49100(9) 1 0 0.00751(12) 
+Sn1 Sn4+ 4 c 0.406832(14) 0.2500 0.91555(3) 1 0 0.00752(7) 
+S1 S2- 4 c 0.40668(5) 0.2500 1.27589(12) 1 0 0.00868(15) 
+S2 S2- 8 d 0.33080(4) 0.02277(7) 0.74985(8) 1 0 0.00948(12) 
+S3 S2- 4 c 0.56398(5) 0.2500 0.76197(12) 1 0 0.00987(15) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ca1 Ca2+ 0.0109(3) 0.0076(3) 0.0079(3) 0.0018(2) 0.0001(2) -0.0008(2)
+Ca2 Ca2+ 0.0070(3) 0.0081(3) 0.0074(3) 0.000 0.0001(2) 0.000
+Sn1 Sn4+ 0.00811(11) 0.00869(12) 0.00577(11) 0.000 -0.00003(7) 0.000
+S1 S2- 0.0093(3) 0.0107(4) 0.0060(3) 0.000 -0.0002(3) 0.000
+S2 S2- 0.0112(2) 0.0088(3) 0.0084(2) -0.00174(18) -0.0003(2) 0.00072(17)
+S3 S2- 0.0077(3) 0.0130(4) 0.0090(3) 0.000 -0.0011(3) 0.000
+#End of data_429695-ICSD
+
+

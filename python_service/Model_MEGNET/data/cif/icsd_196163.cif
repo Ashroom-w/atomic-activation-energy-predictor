@@ -1,0 +1,100 @@
+data_196163-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                196163
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Pentaeuropium Dimolybdenum(IV/V) Dodecaoxide
+;
+_chemical_formula_structural       'Eu5 Mo2 O12'
+_chemical_formula_sum              'Eu5 Mo2 O12'
+_publ_section_title
+;
+High-temperature salt flux crystal growth of new lanthanide 
+molybdenum oxides, Ln5 Mo2 O12 Ln = Eu, Tb, Dy, Ho, and Er: magnetic 
+coupling within mixed valent Mo(IV/V) rutile-like chains
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2015 54 24 11875 11882 INOCAJ
+_publ_author_name
+;
+Cortese, Anthony J.;Abeysinghe, Dileka;Wilkins, Branford;Smith, Mark 
+D.;Morrison, Gregory;zur Loye, Hans-Conrad
+;
+_cell_length_a                     12.4754(4)
+_cell_length_b                     5.7880(2)
+_cell_length_c                     7.6471(3)
+_cell_angle_alpha                  90
+_cell_angle_beta                   107.8959(11)
+_cell_angle_gamma                  90
+_cell_volume                       525.46
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.0355
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Eu3+	3
+Mo4.5+	4.5
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Eu1 Eu3+ 4 i 0.30807(6) 0.0000 0.64085(14) 1 0 0.00824(16) 
+Eu2 Eu3+ 4 i 0.31434(6) 0.0000 0.17406(15) 1 0 0.00877(17) 
+Eu3 Eu3+ 2 c 0.0000 0.0000 0.5000 1 0 0.00913(18) 
+Mo1 Mo4.5+ 4 g 0.0000 0.21795(17) 0.0000 1 0 0.00796(19) 
+O1 O2- 8 j 0.1611(5) 0.2533(13) 0.0813(16) 1 0 0.0108(12) 
+O2 O2- 8 j 0.3440(6) 0.2494(13) 0.4200(16) 1 0 0.0107(12) 
+O3 O2- 4 i 0.0015(11) 0.0000 0.2014(13) 1 0 0.0095(15) 
+O4 O2- 4 i 0.5009(12) 0.0000 0.1780(14) 1 0 0.0109(16) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Eu1 Eu3+ 0.0089(3) 0.0083(3) 0.0069(4) 0.000 0.0015(3) 0.000
+Eu2 Eu3+ 0.0085(3) 0.0078(3) 0.0098(4) 0.000 0.0025(3) 0.000
+Eu3 Eu3+ 0.0098(4) 0.0101(3) 0.0078(4) 0.000 0.0033(4) 0.000
+Mo1 Mo4.5+ 0.0075(4) 0.0082(4) 0.0087(4) 0.000 0.0034(4) 0.000
+O1 O2- 0.011(3) 0.012(3) 0.010(3) -0.001(2) 0.003(4) -0.007(4)
+O2 O2- 0.014(3) 0.011(3) 0.009(3) -0.002(2) 0.007(4) -0.006(3)
+O3 O2- 0.011(4) 0.009(4) 0.009(4) 0.000 0.004(4) 0.000
+O4 O2- 0.015(4) 0.010(4) 0.011(5) 0.000 0.009(5) 0.000
+#End of data_196163-ICSD
+
+

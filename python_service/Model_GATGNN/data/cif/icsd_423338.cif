@@ -1,0 +1,113 @@
+data_423338-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                423338
+_audit_creation_date               2012/02/01
+_chemical_name_systematic          'Lead Triiron Oxo Tris(phosphate)'
+_chemical_formula_structural       'Pb Fe3 O (P O4)3'
+_chemical_formula_sum              'Fe3 O13 P3 Pb1'
+_publ_section_title
+;
+Crystal growth and structure of the new ferrimagnetic oxyphosphate Pb 
+Fe3 O (P O4)3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'European Journal of Inorganic Chemistry  (online)'
+ 2011 2011 36 5486 5495 EJICFO
+_publ_author_name
+;
+El Hafid, H.;Velazquez, M.;Perez, O.;El Jazouli, A.;Pautrat, 
+A.;Decourt, R.;Veber, P.;Viraphong, O.;Delmas, C.
+;
+_cell_length_a                     7.5826(3)
+_cell_length_b                     6.3759(7)
+_cell_length_c                     10.4245(6)
+_cell_angle_alpha                  90
+_cell_angle_beta                   99.956(5)
+_cell_angle_gamma                  90
+_cell_volume                       496.39
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.0322
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Fe3+	3
+O2-	-2
+P5+	5
+Pb2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 2 e 0.833712(18) 0.25 0.298789(13) 1 0 0.01141(4) 
+Fe1 Fe3+ 2 e 0.84707(7) 0.25 -0.30330(5) 1 0 0.00699(10) 
+Fe2 Fe3+ 2 d 0.5 0 -0.5 1 0 0.00782(10) 
+Fe3 Fe3+ 2 e 0.71248(8) 0.75 0.05849(5) 1 0 0.00885(10) 
+P1 P5+ 2 e 0.18606(12) 0.25 0.61458(9) 1 0 0.00654(17) 
+P2 P5+ 2 e 0.75442(13) 0.75 -0.26219(9) 1 0 0.00712(18) 
+P3 P5+ 2 e 0.71752(14) 0.25 -0.02120(9) 1 0 0.00889(19) 
+O1 O2- 4 f 0.7518(3) 0.0574(3) 0.07040(19) 1 0 0.0137(5) 
+O2 O2- 4 f 0.2896(3) 0.0534(3) 0.5872(2) 1 0 0.0105(4) 
+O3 O2- 2 e 0.7043(5) 0.75 -0.1274(3) 1 0 0.0148(7) 
+O4 O2- 4 f 0.8687(3) -0.0605(3) -0.2881(2) 1 0 0.0109(4) 
+O5 O2- 2 e 0.5222(5) 0.25 -0.0937(3) 1 0 0.0165(7) 
+O6 O2- 2 e 0.6216(4) 0.25 -0.4098(3) 1 0 0.0093(5) 
+O7 O2- 2 e 0.5788(4) 0.75 -0.3666(3) 1 0 0.0094(5) 
+O8 O2- 2 e 0.1548(4) 0.25 0.7582(3) 1 0 0.0097(5) 
+O9 O2- 2 e -0.0085(3) 0.25 0.5416(3) 1 0 0.0098(6) 
+O10 O2- 2 e 0.8461(5) 0.25 -0.1175(3) 1 0 0.0144(7) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.01329(7) 0.00922(7) 0.01189(6) 0 0.00270(4) 0
+Fe1 Fe3+ 0.00839(17) 0.00542(16) 0.00730(16) 0 0.00179(13) 0
+Fe2 Fe3+ 0.00850(17) 0.00648(17) 0.00902(17) 0.00023(14) 0.00306(13) 
+-0.00035(13)
+Fe3 Fe3+ 0.0145(2) 0.00597(17) 0.00599(16) 0 0.00158(14) 0
+P1 P5+ 0.0076(3) 0.0057(3) 0.0066(3) 0 0.0023(2) 0
+P2 P5+ 0.0099(3) 0.0053(3) 0.0061(3) 0 0.0011(2) 0
+P3 P5+ 0.0147(4) 0.0059(3) 0.0064(3) 0 0.0027(3) 0
+O1 O2- 0.0273(10) 0.0055(6) 0.0077(6) -0.0016(7) 0.0015(6) 0.0005(5)
+O2 O2- 0.0116(7) 0.0071(6) 0.0144(7) 0.0012(6) 0.0065(6) 0.0000(6)
+O3 O2- 0.0237(14) 0.0166(12) 0.0052(8) 0 0.0058(9) 0
+O4 O2- 0.0129(7) 0.0052(6) 0.0148(7) -0.0008(6) 0.0029(6) 0.0006(5)
+O5 O2- 0.0124(11) 0.0208(14) 0.0154(12) 0 -0.0005(9) 0
+O6 O2- 0.0096(9) 0.0068(9) 0.0109(9) 0 -0.0001(7) 0
+O7 O2- 0.0101(9) 0.0088(9) 0.0088(8) 0 0.0003(7) 0
+O8 O2- 0.0128(10) 0.0113(10) 0.0054(8) 0 0.0025(7) 0
+O9 O2- 0.0060(8) 0.0154(11) 0.0081(9) 0 0.0013(7) 0
+O10 O2- 0.0195(13) 0.0163(12) 0.0093(9) 0 0.0076(9) 0
+#End of data_423338-ICSD
+
+

@@ -1,0 +1,92 @@
+data_193162-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                193162
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Silicon Dioxide'
+_chemical_formula_structural       'Si O2'
+_chemical_formula_sum              'O2 Si1'
+_chemical_name_mineral             Coesite
+_publ_section_title
+;
+High-pressure crystal chemistry of coesite-I and its transition to 
+coesite-II
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie - Crystalline Materials'
+ 2014 229 11 761 773 ZKCMAJ
+_publ_author_name
+;
+Cernok, Ana;Bykova, Elena;Ballaran, Tiziana Boffa;Liermann, Hanns-
+Peter;Hanfland, Michael;Dubrovinsky, Leonid
+;
+_cell_length_a                     6.5591(10)
+_cell_length_b                     23.2276(14)
+_cell_length_c                     6.7953(9)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   121.062(19)
+_cell_angle_gamma                  90.
+_cell_volume                       886.83
+_cell_formula_units_Z              32
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.036
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Si1 Si4+ 4 e 0.20478(40) -0.20401(8) 0.46914(35) 1. 0 0.00559(47) 
+Si2 Si4+ 4 e 0.32858(42) -0.32003(8) 0.47855(36) 1. 0 0.00543(46) 
+Si3 Si4+ 4 e 0.62880(42) -0.06085(8) 0.94771(35) 1. 0 0.00486(46) 
+Si4 Si4+ 4 e 0.70453(40) -0.30081(8) 0.38018(35) 1. 0 0.00517(46) 
+Si5 Si4+ 4 e 0.89180(41) -0.07579(7) 0.58105(34) 1. 0 0.00510(46) 
+Si6 Si4+ 4 e 0.77086(40) 0.04027(8) 0.55025(34) 1. 0 0.00515(46) 
+Si7 Si4+ 4 e 0.58700(42) -0.18435(7) 0.37450(36) 1. 0 0.00516(45) 
+Si8 Si4+ 4 e 0.72817(41) 0.05686(8) 0.94088(35) 1. 0 0.00533(46) 
+O1 O2- 4 e 0.44079(104) -0.30040(19) 0.33058(88) 1. 0 0.00631(104) 
+O2 O2- 4 e 0.14544(104) -0.27186(19) 0.45578(85) 1. 0 0.00657(105) 
+O3 O2- 4 e 0.88777(104) -0.32975(19) 0.61640(88) 1. 0 0.00662(105) 
+O4 O2- 4 e 0.73734(109) -0.12909(20) 0.47533(91) 1. 0 0.00902(111) 
+O5 O2- 4 e 0.47143(110) -0.19929(20) 0.52022(93) 1. 0 0.00864(107) 
+O6 O2- 4 e 0.73618(113) -0.02535(19) 0.59720(90) 1. 0 0.00888(10) 
+O7 O2- 4 e 0.81220(100) -0.00947(19) 0.01289(85) 1. 0 0.00539(104) 
+O8 O2- 4 e 0.53845(106) -0.06247(19) 0.12206(88) 1. 0 0.00699(107) 
+O9 O2- 4 e 0.08814(105) -0.09258(18) 0.84076(86) 1. 0 0.00531(104) 
+O10 O2- 4 e 0.20972(105) -0.16994(19) 0.67212(87) 1. 0 0.00607(103) 
+O11 O2- 4 e 0.02704(105) -0.17197(19) 0.24174(89) 1. 0 0.00708(108) 
+O12 O2- 4 e 0.76450(110) -0.23356(19) 0.39227(90) 1. 0 0.00832(109) 
+O13 O2- 4 e 0.72586(103) 0.07886(20) 0.71930(87) 1. 0 0.00705(107) 
+O14 O2- 4 e 0.39220(108) -0.04909(20) 0.71465(92) 1. 0 0.00973(114) 
+O15 O2- 4 e 0.71371(107) -0.11932(19) 0.90380(92) 1. 0 0.00928(114) 
+O16 O2- 4 e 0.97940(115) -0.05569(20) 0.41236(94) 1. 0 0.01028(112) 
+
+#End of data_193162-ICSD
+
+

@@ -1,0 +1,106 @@
+data_261215-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                261215
+_audit_creation_date               2011/02/01
+_chemical_name_systematic
+;
+Pentapotassium Pentahydrate Tetratelluroindate
+;
+_chemical_formula_structural       '(K5 (H2 O)5) (In Te4)'
+_chemical_formula_sum              'H10 In1 K5 O5 Te4'
+_publ_section_title
+;
+Aqueous telluridoindate chemistry: water-soluble salts of monomeric, 
+dimeric, and trimeric In/Te anions [In Te4]5-, [In2 Te6]6-, and [In3 
+Te10]11-
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2010 49 23 11216 11222 INOCAJ
+_publ_author_name                  'Heine, J.;Dehnen, S.'
+_cell_length_a                     8.788(3)
+_cell_length_b                     11.111(4)
+_cell_length_c                     20.156(5)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       1968.1
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 21 21 21'
+_symmetry_Int_Tables_number        19
+_refine_ls_R_factor_all            0.0418
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z+1/2'
+  2	'x+1/2, -y+1/2, -z'
+  3	'-x+1/2, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+In3+	3
+K1+	1
+O2-	-2
+Te2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+In1 In3+ 4 a 0.28581(14) 0.51190(13) 0.43197(5) 1 0 0.0089(3) 
+Te1 Te2- 4 a 0.38866(12) 0.52745(13) 0.56260(5) 1 0 0.0114(3) 
+Te2 Te2- 4 a -0.03107(13) 0.48027(12) 0.43379(5) 1 0 0.0108(3) 
+Te3 Te2- 4 a 0.35723(13) 0.72638(12) 0.36888(5) 1 0 0.0104(3) 
+Te4 Te2- 4 a 0.42347(13) 0.31840(13) 0.36961(5) 1 0 0.0130(3) 
+K1 K1+ 4 a 0.6671(5) 0.2988(5) 0.5064(2) 1 0 0.0201(10) 
+K2 K1+ 4 a 0.4865(5) 0.7728(5) 0.69064(19) 1 0 0.0179(9) 
+K3 K1+ 4 a 0.1756(4) 0.8020(5) 0.51971(18) 1 0 0.0165(9) 
+K4 K1+ 4 a 0.7689(5) 0.5666(5) 0.77466(19) 1 0 0.0162(9) 
+O1 O2- 4 a 0.5541(16) 1.0405(17) 0.7446(6) 1 0 0.018(3) 
+O2 O2- 4 a 0.1996(15) 0.8199(17) 0.7161(6) 1 0 0.018(3) 
+O3 O2- 4 a 0.5948(19) 0.766(2) 0.8233(8) 1 0 0.034(4) 
+K5 K1+ 4 a 1.0155(4) 0.4895(4) 0.61007(17) 1 0 0.0122(8) 
+O4 O2- 4 a 1.126(2) 0.4863(17) 0.7354(7) 1 0 0.027(4) 
+O5 O2- 4 a 0.7238(18) 0.460(2) 0.6513(6) 1 0 0.026(4) 
+#Position of  Element of H Is Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+In1 In3+ 0.0132(6) 0.0058(7) 0.0078(5) -0.0006(5) -0.0006(4) 0.0005(4)
+Te1 Te2- 0.0135(6) 0.0125(8) 0.0083(5) -0.0009(4) -0.0011(4) 0.0012(4)
+Te2 Te2- 0.0134(5) 0.0099(7) 0.0090(5) -0.0005(4) 0.0000(4) 0.0007(4)
+Te3 Te2- 0.0148(5) 0.0065(7) 0.0098(4) -0.0020(4) -0.0004(4) 0.0012(4)
+Te4 Te2- 0.0200(6) 0.0079(8) 0.0110(5) 0.0024(5) 0.0025(4) 0.0002(4)
+K1 K1+ 0.023(2) 0.016(3) 0.0218(18) 0.0004(18) -0.0027(15) 0.0076(16)
+K2 K1+ 0.0156(18) 0.020(3) 0.0183(17) 0.0041(16) 0.0037(14) 0.0048(16)
+K3 K1+ 0.0166(19) 0.018(3) 0.0150(16) 0.0000(17) 0.0042(13) 0.0008(15)
+K4 K1+ 0.022(2) 0.011(3) 0.0154(16) -0.0005(17) -0.0033(14) -0.0016(15)
+O1 O2- 0.020(7) 0.014(10) 0.018(6) 0.000(6) 0.004(5) 0.012(5)
+K5 K1+ 0.0160(18) 0.010(3) 0.0108(14) -0.0012(15) 0.0017(13) -0.0004(12)
+O4 O2- 0.055(11) 0.008(11) 0.017(6) -0.003(8) 0.003(6) 0.004(5)
+O5 O2- 0.026(8) 0.035(13) 0.018(6) 0.005(7) -0.002(5) 0.005(6)
+#End of data_261215-ICSD
+
+

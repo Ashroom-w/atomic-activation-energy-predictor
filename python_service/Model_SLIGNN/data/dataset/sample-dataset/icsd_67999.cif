@@ -1,0 +1,114 @@
+data_67999-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                67999
+_audit_creation_date               1995/01/10
+_chemical_name_systematic
+;
+Tricopper Tetrairon(III) Hexakis(vanadate) - Beta
+;
+_chemical_formula_structural       'Cu3 Fe4 (V O4)6'
+_chemical_formula_sum              'Cu3 Fe4 O24 V6'
+_publ_section_title
+;
+beta-Cu3Fe4(VO4)6: Structural study and relationships; physical 
+properties
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 1994 108 * 1 10 JSSCBI
+_publ_author_name
+;
+Lafontaine, M.A.;Greneche, J.M.;Laligant, Y.;Ferey, G.
+;
+_cell_length_a                     6.600(3)
+_cell_length_b                     8.048(4)
+_cell_length_c                     9.759(5)
+_cell_angle_alpha                  106.08(3)
+_cell_angle_beta                   103.72(3)
+_cell_angle_gamma                  102.28(2)
+_cell_volume                       461.86
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.041
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Fe3+	3
+O2-	-2
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu2+ 1 g 0 0.5 0.5 1. 0 
+Cu2 Cu2+ 2 i 0.7226(3) 0.7085(2) 0.2093(2) 1. 0 
+Fe1 Fe3+ 2 i 0.3805(3) 0.9487(3) 0.6078(2) 1. 0 
+Fe2 Fe3+ 2 i 0.0410(3) 0.2035(3) 0.0091(2) 1. 0 
+V1 V5+ 2 i 0.8917(3) 0.8998(3) 0.6644(3) 1. 0 
+V2 V5+ 2 i 0.2208(3) 0.6546(2) 0.2699(3) 1. 0 
+V3 V5+ 2 i 0.5903(3) 0.2681(2) 0.1236(2) 1. 0 
+O1 O2- 2 i 0.0778(13) 0.0591(11) 0.1444(10) 1. 0 
+O2 O2- 2 i 0.5611(14) 0.1363(12) 0.2296(10) 1. 0 
+O3 O2- 2 i 0.1765(14) 0.4381(11) 0.1833(10) 1. 0 
+O4 O2- 2 i 0.9960(14) 0.2843(12) 0.8319(10) 1. 0 
+O5 O2- 2 i 0.2396(14) 0.7842(13) 0.9721(11) 1. 0 
+O6 O2- 2 i 0.8715(14) 0.9775(11) 0.3506(11) 1. 0 
+O7 O2- 2 i 0.5267(14) 0.2340(12) 0.7345(11) 1. 0 
+O8 O2- 2 i 0.3417(14) 0.2373(11) 0.9889(10) 1. 0 
+O9 O2- 2 i 0.3314(14) 0.0362(12) 0.4267(10) 1. 0 
+O10 O2- 2 i 0.2077(14) 0.6913(11) 0.4518(10) 1. 0 
+O11 O2- 2 i 0.6996(15) 0.4854(13) 0.2432(12) 1. 0 
+O12 O2- 2 i 0.1301(14) 0.3131(12) 0.4202(10) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu2+ 0.0261(14) 0.0120(12) 0.0383(17) 0.0075(10) 0.0226(13) 0.0110(12)
+Cu2 Cu2+ 0.0121(9) 0.0207(9) 0.0354(12) 0.0067(7) 0.0132(9) 0.0156(9)
+Fe1 Fe3+ 0.0057(9) 0.0115(10) 0.0124(11) 0.0023(7) 0.0019(8) 0.0070(9)
+Fe2 Fe3+ 0.0055(9) 0.011(1) 0.0139(11) 0.0019(7) 0.0017(8) 0.0064(9)
+V1 V5+ 0.004(1) 0.0094(12) 0.0090(12) 0.0009(8) 0.0012(9) 0.0036(10)
+V2 V5+ 0.0048(11) 0.0105(11) 0.0102(12) 0.0030(9) 0.0015(9) 0.005(1)
+V3 V5+ 0.0045(9) 0.0093(11) 0.0072(10) 0.0014(8) 0.0006(8) 0.0043(9)
+O1 O2- 0.0059(42) 0.0132(45) 0.0115(47) 0.0019(34) -.0033(36) 0.0047(39)
+O2 O2- 0.0114(49) 0.0245(55) 0.0160(54) -.0028(40) 0.0003(42) 0.0039(45)
+O3 O2- 0.0110(49) 0.0111(49) 0.0269(60) 0.0043(37) 0.0063(43) 0.0035(44)
+O4 O2- 0.0088(48) 0.0255(54) 0.0127(51) 0.0069(39) 0.0060(41) 0.0036(44)
+O5 O2- 0.0102(49) 0.0303(57) 0.0284(61) 0.0120(43) 0.0103(45) 0.015(5)
+O6 O2- 0.0101(47) 0.010(5) 0.0220(56) 0.0028(34) 0.0047(43) 0.0037(37)
+O7 O2- 0.0114(48) 0.0291(55) 0.0306(61) 0.0047(40) 0.0152(45) 0.0219(49)
+O8 O2- 0.0101(45) 0.0166(48) 0.0117(48) 0.0049(36) 0.0017(38) 0.006(4)
+O9 O2- 0.0089(48) 0.0286(56) 0.0180(57) 0.0066(40) 0.0104(44) 0.0146(47)
+O10 O2- 0.0152(50) 0.0181(50) 0.0187(54) 0.0079(39) 0.0015(42) 0.0015(43)
+O11 O2- 0.0169(54) 0.0373(63) 0.0408(70) 0.0029(45) 0.0159(51) 0.0172(55)
+O12 O2- 0.0158(51) 0.0256(55) 0.0162(52) -.0027(41) 0.0060(44) 0.0103(44)
+#End of data_67999-ICSD
+
+

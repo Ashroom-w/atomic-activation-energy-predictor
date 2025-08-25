@@ -1,0 +1,102 @@
+data_248720-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                248720
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Dirubidium Dimanganese(II) Tris(tetraoxomolybdate)
+;
+_chemical_formula_structural       'Rb2 Mn2 (Mo O4)3'
+_chemical_formula_sum              'Mn2 Mo3 O12 Rb2'
+_publ_section_title                'Non-centrosymmetric Rb2Mn2(MoO4)3'
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section E. Structure Reports Online'
+ 2014 70 7 i36 i37 ACSEBH
+_publ_author_name
+;
+Bouzidi, Chahira;Zid, Mohamed Faouzi;Driss, Ahmed;Souilem, Amira
+;
+_cell_length_a                     10.9002(9)
+_cell_length_b                     10.9002(9)
+_cell_length_c                     10.9002(9)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       1295.1
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 21 3'
+_symmetry_Int_Tables_number        198
+_refine_ls_R_factor_all            0.0354
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-z+1/2, -x, y+1/2'
+  2	'-y+1/2, -z, x+1/2'
+  3	'-x+1/2, -y, z+1/2'
+  4	'-z, x+1/2, -y+1/2'
+  5	'-y, z+1/2, -x+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'z+1/2, -x+1/2, -y'
+  8	'y+1/2, -z+1/2, -x'
+  9	'x+1/2, -y+1/2, -z'
+ 10	'z, x, y'
+ 11	'y, z, x'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mn2+	2
+Mo6+	6
+O2-	-2
+Rb1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Mo1 Mo6+ 12 b 0.37706(7) 0.52435(7) 0.79714(7) 1 0 0.0157(2) 
+Mn1 Mn2+ 4 a 0.38791(13) 0.61209(13) 1.11209(13) 1 0 0.0197(5) 
+Mn2 Mn2+ 4 a 0.33762(13) 0.83762(13) 0.66238(13) 1 0 0.0227(6) 
+Rb1 Rb1+ 4 a 0.04628(12) 0.54628(12) 0.95372(12) 1 0 0.0487(6) 
+Rb2 Rb1+ 4 a 0.31889(10) 0.18111(10) 0.81889(10) 1 0 0.0371(5) 
+O1 O2- 12 b 0.3993(13) 0.6707(9) 0.7457(11) 1 0 0.083(4) 
+O2 O2- 12 b 0.2720(11) 0.4448(11) 0.7079(10) 1 0 0.083(4) 
+O3 O2- 12 b 0.3323(11) 0.5164(12) 0.9489(8) 1 0 0.084(4) 
+O4 O2- 12 b 0.5171(12) 0.4546(14) 0.7765(13) 1 0 0.109(5) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Mo1 Mo6+ 0.0163(4) 0.0156(4) 0.0152(4) 0.0025(3) -0.0033(3) -0.0012(3)
+Mn1 Mn2+ 0.0197(5) 0.0197(5) 0.0197(5) 0.0016(6) 0.0016(6) -0.0016(6)
+Mn2 Mn2+ 0.0227(6) 0.0227(6) 0.0227(6) -0.0053(6) 0.0053(6) 0.0053(6)
+Rb1 Rb1+ 0.0487(6) 0.0487(6) 0.0487(6) -0.0082(6) 0.0082(6) 0.0082(6)
+Rb2 Rb1+ 0.0371(5) 0.0371(5) 0.0371(5) 0.0042(5) -0.0042(5) 0.0042(5)
+O1 O2- 0.113(10) 0.041(5) 0.096(9) -0.022(7) -0.024(8) 0.029(6)
+O2 O2- 0.099(9) 0.098(9) 0.051(6) -0.054(7) -0.058(6) 0.026(6)
+O3 O2- 0.102(9) 0.128(10) 0.021(4) -0.055(8) 0.022(5) -0.033(6)
+O4 O2- 0.084(9) 0.129(11) 0.113(11) 0.089(9) -0.019(8) 0.004(9)
+#End of data_248720-ICSD
+
+

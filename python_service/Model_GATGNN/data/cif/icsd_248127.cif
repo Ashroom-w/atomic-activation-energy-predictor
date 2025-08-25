@@ -1,0 +1,86 @@
+data_248127-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                248127
+_audit_creation_date               2010/08/01
+_chemical_name_systematic          'Uranyl Diborate'
+_chemical_formula_structural       '(U O2) (B2 O4)'
+_chemical_formula_sum              'B2 O6 U1'
+_publ_section_title
+;
+How are centrosymmetric and noncentrosymmetric structures achieved in 
+uranyl borates ?
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2010 49 6 2948 2953 INOCAJ
+_publ_author_name
+;
+Wang Shuao;Alekseev, E.V.;Stritzinger, J.T.;Depmeier, W.;Albrecht 
+Schmitt, T.E.
+;
+_cell_length_a                     10.4607(9)
+_cell_length_b                     4.1863(4)
+_cell_length_c                     5.6251(5)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   109.7690(10)
+_cell_angle_gamma                  90.00
+_cell_volume                       231.81
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'C 1 2 1'
+_symmetry_Int_Tables_number        5
+_refine_ls_R_factor_all            0.0139
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'x, y, z'
+  3	'-x+1/2, y+1/2, -z'
+  4	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+O2-	-2
+U6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+U1 U6+ 2 a 0.0000 0.0373(4) 0.0000 1 0 0.00859(13) 
+O1 O2- 4 c 0.1098(4) 0.040(4) -0.1784(7) 1 0 0.0209(7) 
+B1 B3+ 4 c -0.1995(7) -0.3570(19) -0.3970(14) 1 0 0.0156(13) 
+O2 O2- 4 c -0.0971(4) -0.470(4) -0.2053(7) 1 0 0.0170(7) 
+O3 O2- 4 c -0.2135(5) -0.0312(13) -0.4039(8) 1 0 0.0229(18) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+U1 U6+ 0.00856(15) 0.00536(15) 0.00807(15) 0.000 -0.00211(8) 0.000
+O1 O2- 0.0215(17) 0.0218(19) 0.0202(17) 0.000(6) 0.0080(14) 0.002(6)
+B1 B3+ 0.013(3) 0.017(3) 0.015(3) 0.000(2) 0.002(3) 0.001(2)
+O2 O2- 0.0170(16) 0.0083(16) 0.0156(16) 0.001(5) -0.0079(13) 0.001(5)
+O3 O2- 0.0144(19) 0.036(6) 0.0096(18) -0.0008(18) -0.0074(15) -0.0019(17)
+#End of data_248127-ICSD
+
+

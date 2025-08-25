@@ -1,0 +1,99 @@
+data_59858-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                59858
+_audit_creation_date               2005/10/01
+_chemical_name_systematic
+;
+Rubidium Diholmium Tricopper(I) Pentasulfide
+;
+_chemical_formula_structural       'Rb Ho2 Cu3 S5'
+_chemical_formula_sum              'Cu3 Ho2 Rb1 S5'
+_publ_section_title                'Rb Ho2 Cu3 S5'
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section E. Structure Reports Online'
+ 2004 60 * i118 i119 ACSEBH
+_publ_author_name                  'Yao,  J.;Ibers, J.A.'
+_cell_length_a                     3.9451(11)
+_cell_length_b                     13.915(4)
+_cell_length_c                     16.408(5)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       900.73
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C m c m'
+_symmetry_Int_Tables_number        63
+_refine_ls_R_factor_all            0.023
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z+1/2'
+  2	'-x, -y, z+1/2'
+  3	'-x, y, z'
+  4	'-x, -y, -z'
+  5	'x, -y, z+1/2'
+  6	'x, y, -z+1/2'
+  7	'x, -y, -z'
+  8	'x, y, z'
+  9	'-x+1/2, y+1/2, -z+1/2'
+ 10	'-x+1/2, -y+1/2, z+1/2'
+ 11	'-x+1/2, y+1/2, z'
+ 12	'-x+1/2, -y+1/2, -z'
+ 13	'x+1/2, -y+1/2, z+1/2'
+ 14	'x+1/2, y+1/2, -z+1/2'
+ 15	'x+1/2, -y+1/2, -z'
+ 16	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Ho3+	3
+Rb1+	1
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 4 c 0.0000 0.43385(4) 0.2500 1 0 0.00977(17) 
+Ho1 Ho3+ 8 f 0.0000 0.307904(13) 0.593727(13) 1 0 0.00644(14) 
+Cu1 Cu1+ 4 c 0.0000 0.15215(6) 0.2500 1 0 0.0116(2) 
+Cu2 Cu1+ 8 f 0.0000 0.08234(4) 0.53920(4) 1 0 0.01149(18) 
+S1 S2- 8 f 0.0000 0.06208(8) 0.11509(7) 1 0 0.0075(2) 
+S2 S2- 4 c 0.0000 0.74007(11) 0.2500 1 0 0.0077(3) 
+S3 S2- 8 f 0.0000 0.33060(8) 0.06943(7) 1 0 0.0075(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Rb1 Rb1+ 0.0112(3) 0.0090(3) 0.0091(3) 0.000 0.000 0.000
+Ho1 Ho3+ 0.00684(18) 0.00646(17) 0.00601(19) 0.000 0.000 -0.00007(6)
+Cu1 Cu1+ 0.0089(4) 0.0129(4) 0.0131(4) 0.000 0.000 0.000
+Cu2 Cu1+ 0.0110(3) 0.0081(3) 0.0154(3) 0.000 0.000 0.0008(2)
+S1 S2- 0.0085(5) 0.0058(5) 0.0083(5) 0.000 0.000 -0.0003(4)
+S2 S2- 0.0081(6) 0.0075(7) 0.0074(7) 0.000 0.000 0.000
+S3 S2- 0.0081(5) 0.0071(4) 0.0074(6) 0.000 0.000 0.0001(5)
+#End of data_59858-ICSD
+
+

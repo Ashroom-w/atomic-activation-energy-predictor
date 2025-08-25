@@ -1,0 +1,84 @@
+data_84635-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                84635
+_audit_creation_date               1999/01/19
+_chemical_name_systematic          'Calcium Bismuth Dioxide Chloride'
+_chemical_formula_structural       'Ca Bi O2 Cl'
+_chemical_formula_sum              'Bi1 Ca1 Cl1 O2'
+_publ_section_title
+;
+Synthesis and structure of Ca Bi O2 Cl and Sr Bi O2 Cl
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 1997 128 * 115 120 JSSCBI
+_publ_author_name
+;
+Fray, S.M.;Milne, C.J.;Lightfoot, P.
+;
+_cell_length_a                     7.7311(1)
+_cell_length_b                     4.1234(1)
+_cell_length_c                     6.3979(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   105.215
+_cell_angle_gamma                  90.
+_cell_volume                       196.81
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.034
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Ca2+	2
+Cl1-	-1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Bi1 Bi3+ 2 e 0.5914(2) 0.25 0.3237(2) 1. 0 
+Ca1 Ca2+ 2 e 0.0778(4) 0.25 0.3245(5) 1. 0 
+O1 O2- 2 e 0.4043(3) 0.25 0.5293(5) 1. 0 
+O2 O2- 2 e 0.8531(3) 0.25 0.5096(6) 1. 0 
+Cl1 Cl1- 2 e 0.8197(2) 0.75 0.0604(4) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Bi1 Bi3+ 0.0103(7) 0.0179(7) 0.011(1) 0 0.0017(6) 0
+Ca1 Ca2+ 0.017(2) 0.007(1) 0.006(2) 0 0.005(1) 0
+O1 O2- 0.011(1) 0.004(1) 0.009(2) 0 0.009(1) 0
+O2 O2- 0.0034(9) 0.003(1) 0.015(2) 0 0.006(1) 0
+Cl1 Cl1- 0.0151(9) 0.0287(9) 0.007(1) 0 0.0031(8) 0
+#End of data_84635-ICSD
+
+

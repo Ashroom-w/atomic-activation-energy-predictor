@@ -1,0 +1,85 @@
+data_262710-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                262710
+_audit_creation_date               2012/08/01
+_chemical_name_systematic          'Cadmium Titanate'
+_chemical_formula_structural       'Cd (Ti O3)'
+_chemical_formula_sum              'Cd1 O3 Ti1'
+_publ_section_title
+;
+The ferroelectric phase of Cd Ti O3: A powder neutron diffraction 
+study
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2011 184 11 2987 2993 JSSCBI
+_publ_author_name
+;
+Kennedy, B.J.;Zhou Qingdi;Avdeev, M.
+;
+_cell_length_a                     5.30689(13)
+_cell_length_b                     5.42239(14)
+_cell_length_c                     7.62000(21)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       219.27
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b n m'
+_symmetry_Int_Tables_number        62
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, z'
+  2	'x, y, -z+1/2'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'x+1/2, -y+1/2, -z'
+  6	'-x, -y, z+1/2'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cd2+	2
+O2-	-2
+Ti4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cd1 Cd2+ 4 c 0.0076(6) 0.5397(5) 0.25 1. 0 0.0108 
+Ti1 Ti4+ 4 a 0 0 0 1. 0 0.0063(9) 
+O1 O2- 4 c -0.0898(5) -0.0273(3) 0.25 1. 0 0.0072 
+O2 O2- 8 d 0.2001(4) 0.2972(4) 0.04815(28) 1. 0 0.0106 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cd1 Cd2+ 0.0110(15) 0.0119(13) 0.0095(14) 0.0076(14) 0.0000 0.0000
+O1 O2- 0.01130(15) 0.0068(14) 0.0018(14) 0.0016(12) 0.0000 0.0000
+O2 O2- 0.0105(8) 0.0079(8) 0.0135(11) -0.0033(10) 0.0012(10) 0.0007(8)
+#End of data_262710-ICSD
+
+

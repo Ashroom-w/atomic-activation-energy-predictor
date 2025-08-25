@@ -1,0 +1,108 @@
+data_420918-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                420918
+_audit_creation_date               2010/08/01
+_chemical_name_systematic
+;
+Pentalanthanum Dioxide Nitride Tetrasulfide
+;
+_chemical_formula_structural       'La5 O2 N S4'
+_chemical_formula_sum              'La5 N1 O2 S4'
+_publ_section_title
+;
+Two structurally related oxide nitride chalcogenides of the 
+lanthanoids: Tb3 O N Se2 and La5 O2 N S4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2010 636 1 149 156 ZAACAB
+_publ_author_name
+;
+Lissner, F.;Strobel, S.;Schleid, T.
+;
+_cell_length_a                     15.7113(3)
+_cell_length_b                     4.09670(10)
+_cell_length_c                     16.8103(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   101.2040(10)
+_cell_angle_gamma                  90.00
+_cell_volume                       1061.37
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.0197
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+La3+	3
+N3-	-3
+O2-	-2
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+La1 La3+ 4 i 0.12450(2) 0.0000 0.02364(2) 1 0 0.00662(10) 
+La2 La3+ 4 i 0.48205(2) 0.0000 0.83271(2) 1 0 0.00761(10) 
+La3 La3+ 4 i 0.23280(2) 0.0000 0.79603(2) 1 0 0.00906(10) 
+La4 La3+ 4 i 0.42111(2) 0.0000 0.40617(2) 1 0 0.00758(10) 
+La5 La3+ 4 i 0.14058(2) 0.0000 0.41319(2) 1 0 0.00920(10) 
+O1 O2- 4 i 0.0022(3) 0.0000 0.9130(3) 1 0 0.0101(8) 
+O2 O2- 4 i 0.3596(3) 0.0000 0.9027(3) 1 0 0.0095(8) 
+N1 N3- 4 i 0.4271(3) 0.0000 0.5501(3) 1 0 0.0090(10) 
+S1 S2- 4 i 0.32247(9) 0.0000 0.09919(9) 1 0 0.0093(3) 
+S2 S2- 4 i 0.16010(10) 0.0000 0.24586(9) 1 0 0.0104(3) 
+S3 S2- 4 i 0.04542(10) 0.0000 0.71336(9) 1 0 0.0101(3) 
+S4 S2- 4 i 0.21329(10) 0.0000 0.59213(9) 1 0 0.0107(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+La1 La3+ 0.00666(17) 0.00548(17) 0.00772(16) 0.000 0.00135(12) 0.000
+La2 La3+ 0.00750(17) 0.00812(18) 0.00741(17) 0.000 0.00193(12) 0.000
+La3 La3+ 0.00793(17) 0.00664(18) 0.01249(17) 0.000 0.00173(12) 0.000
+La4 La3+ 0.00823(17) 0.00681(17) 0.00759(16) 0.000 0.00130(12) 0.000
+La5 La3+ 0.00963(17) 0.00986(18) 0.00843(17) 0.000 0.00256(12) 0.000
+O1 O2- 0.0081(19) 0.011(2) 0.012(2) 0.000 0.0018(16) 0.000
+O2 O2- 0.011(2) 0.006(2) 0.011(2) 0.000 0.0008(16) 0.000
+N1 N3- 0.013(2) 0.009(2) 0.007(2) 0.000 0.0044(19) 0.000
+S1 S2- 0.0087(7) 0.0083(7) 0.0111(7) 0.000 0.0024(5) 0.000
+S2 S2- 0.0123(7) 0.0101(7) 0.0093(6) 0.000 0.0031(5) 0.000
+S3 S2- 0.0114(7) 0.0104(7) 0.0092(7) 0.000 0.0035(5) 0.000
+S4 S2- 0.0088(7) 0.0090(7) 0.0146(7) 0.000 0.0024(5) 0.000
+#End of data_420918-ICSD
+
+

@@ -1,0 +1,86 @@
+data_426639-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                426639
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Barium Periodate'
+_chemical_formula_structural       'Ba5 I2 O12'
+_chemical_formula_sum              'Ba5 I2 O12'
+_publ_section_title
+;
+Ab initio structure determination of barium periodate, Ba5 I2 O12, 
+from powder XRD data
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2014 640 15 3074 3077 ZAACAB
+_publ_author_name
+;
+Kubel, Frank;Pantazi, Mariana;Hagemann, Hans
+;
+_cell_length_a                     19.7474(2)
+_cell_length_b                     5.9006(1)
+_cell_length_c                     10.5773(1)
+_cell_angle_alpha                  90.00000
+_cell_angle_beta                   90.00000
+_cell_angle_gamma                  90.00000
+_cell_volume                       1232.48
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.01
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+I7+	7
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 4 c .04848(10) .25000 .08946(19) 1.00000 0 .0132(3) 
+Ba2 Ba2+ 4 c .14076(9) .25000 .38362(16) 1.00000 0 .0132(3) 
+Ba3 Ba2+ 4 c .19920(8) .25000 .7409(2) 1.00000 0 .0132(3) 
+Ba4 Ba2+ 4 c .34355(10) .25000 .47474(16) 1.00000 0 .0132(3) 
+Ba5 Ba2+ 4 c .42808(9) .25000 .08870(19) 1.00000 0 .0132(3) 
+I1 I7+ 4 c .01318(10) .25000 .7492(2) 1.00000 0 .0085(4) 
+O1 O2- 8 d .0427(6) .5255(19) .3291(12) 1.00000 0 .0290(12) 
+O2 O2- 8 d .1882(7) .007(2) .1828(13) 1.00000 0 .0290(12) 
+O3 O2- 8 d .2887(6) .019(2) .0210(12) 1.00000 0 .0290(12) 
+O4 O2- 8 d .4400(7) .524(2) .3268(14) 1.00000 0 .0290(12) 
+I2 I7+ 4 c .23962(11) .25000 .1007(2) 1.00000 0 .0085(4) 
+O5 O2- 4 c .0733(8) .25000 .6055(18) 1.00000 0 .0290(12) 
+O6 O2- 4 c .3046(7) .25000 .2409(18) 1.00000 0 .0290(12) 
+O7 O2- 4 c .4556(8) .25000 .5999(18) 1.00000 0 .0290(12) 
+O8 O2- 4 c .6783(8) .25000 .5220(17) 1.00000 0 .0290(12) 
+
+#End of data_426639-ICSD
+
+

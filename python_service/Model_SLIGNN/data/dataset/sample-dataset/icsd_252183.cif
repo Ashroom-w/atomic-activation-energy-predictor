@@ -1,0 +1,131 @@
+data_252183-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                252183
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Dicesium Tribarium Bis(diphosphate)
+;
+_chemical_formula_structural       'Cs2 Ba3 (P2 O7)2'
+_chemical_formula_sum              'Ba3 Cs2 O14 P4'
+_publ_section_title
+;
+Three new phosphates with isolated P2O7 units: noncentrosymmetric 
+Cs2Ba3(P2O7)2 and centrosymmetric Cs2BaP2O7 and LiCsBaP2O7
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2016 45 9 3936 3942 DTARAF
+_publ_author_name
+;
+Li, Lin;Han, Shujuan;Lei, Bing-Hua;Wang, Ying;Li, Hongyi;Yang, 
+Zhihua;Pan, Shilie
+;
+_cell_length_a                     9.017(6)
+_cell_length_b                     9.606(6)
+_cell_length_c                     18.689(12)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       1618.79
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 21 21 21'
+_symmetry_Int_Tables_number        19
+_refine_ls_R_factor_all            0.0222
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z+1/2'
+  2	'x+1/2, -y+1/2, -z'
+  3	'-x+1/2, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cs1+	1
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 4 a 0.56707(4) 0.52635(3) 0.009153(19) 1 0 0.01535(8) 
+Ba2 Ba2+ 4 a 0.41629(4) 1.14696(4) 0.115534(19) 1 0 0.01668(8) 
+Ba3 Ba2+ 4 a 0.75150(4) 0.83376(3) 0.163047(18) 1 0 0.01451(8) 
+Cs1 Cs1+ 4 a 0.26748(5) 0.66831(4) 0.16964(2) 1 0 0.02716(10) 
+Cs2 Cs1+ 4 a 0.08267(4) 0.80834(4) 0.37167(2) 1 0 0.02063(9) 
+P1 P5+ 4 a 0.21216(15) 0.40759(14) 0.00549(9) 1 0 0.0132(3) 
+P2 P5+ 4 a 0.48066(15) 0.87333(15) -0.01010(8) 1 0 0.0129(3) 
+P3 P5+ 4 a 0.11923(16) 1.04413(16) 0.20556(8) 1 0 0.0129(3) 
+P4 P5+ 4 a 0.39666(17) 0.95887(16) 0.28590(8) 1 0 0.0151(3) 
+O1 O2- 4 a 0.8544(4) 0.5246(4) 0.0007(3) 1 0 0.0238(10) 
+O2 O2- 4 a 0.3321(4) 0.3882(4) 0.0616(3) 1 0 0.0237(10) 
+O3 O2- 4 a 0.2750(5) 0.4612(4) -0.0643(2) 1 0 0.0281(11) 
+O4 O2- 4 a 0.4533(5) 0.7639(4) -0.0676(3) 1 0 0.0233(10) 
+O5 O2- 4 a 0.6158(4) 0.9661(4) -0.0409(2) 1 0 0.0146(8) 
+O6 O2- 4 a 0.5327(5) 0.8072(5) 0.0587(2) 1 0 0.0265(11) 
+O7 O2- 4 a 0.5076(5) 0.9829(5) 0.2265(2) 1 0 0.0264(10) 
+O8 O2- 4 a 0.4128(5) 0.8170(4) 0.3200(3) 1 0 0.0355(13) 
+O9 O2- 4 a 0.3859(5) 1.0754(5) 0.3397(2) 1 0 0.0256(10) 
+O10 O2- 4 a 0.2344(4) 0.9441(4) 0.2481(2) 1 0 0.0232(10) 
+O11 O2- 4 a 0.1437(5) 1.0076(5) 0.1271(2) 1 0 0.0257(10) 
+O12 O2- 4 a 0.1747(5) 1.1913(4) 0.2197(2) 1 0 0.0243(10) 
+O13 O2- 4 a -0.0329(5) 1.0085(5) 0.2318(3) 1 0 0.0290(11) 
+O14 O2- 4 a 0.1149(4) 0.2807(4) -0.0041(3) 1 0 0.0229(9) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.01268(16) 0.01753(16) 0.01583(18) 0.00006(13) 0.00130(14) 
+-0.00066(13)
+Ba2 Ba2+ 0.01750(18) 0.01691(16) 0.01565(17) -0.00390(15) 0.00049(14) 
+-0.00037(13)
+Ba3 Ba2+ 0.01505(17) 0.01555(17) 0.01293(17) 0.00111(14) -0.00110(14) 
+0.00215(12)
+Cs1 Cs1+ 0.0258(2) 0.0299(2) 0.0258(2) 0.00295(18) -0.00405(17) 
+-0.00886(17)
+Cs2 Cs1+ 0.0205(2) 0.02245(18) 0.01897(19) -0.00187(16) 0.00193(16) 
+-0.00219(14)
+P1 P5+ 0.0109(7) 0.0128(7) 0.0158(8) 0.0013(5) 0.0013(6) 0.0028(6)
+P2 P5+ 0.0112(7) 0.0121(7) 0.0152(8) -0.0015(5) -0.0004(6) -0.0006(6)
+P3 P5+ 0.0119(8) 0.0134(7) 0.0134(8) -0.0002(6) -0.0026(6) 0.0004(6)
+P4 P5+ 0.0139(8) 0.0156(7) 0.0160(8) 0.0022(6) -0.0035(6) 0.0019(6)
+O1 O2- 0.0112(19) 0.028(2) 0.032(3) -0.0021(17) 0.000(2) -0.007(2)
+O2 O2- 0.016(2) 0.022(2) 0.033(3) 0.0035(18) -0.006(2) 0.0045(19)
+O3 O2- 0.041(3) 0.021(2) 0.022(2) 0.006(2) 0.015(2) 0.0067(18)
+O4 O2- 0.027(3) 0.015(2) 0.028(3) -0.0030(18) -0.002(2) -0.0080(18)
+O5 O2- 0.014(2) 0.017(2) 0.012(2) -0.0029(17) 0.0011(15) -0.0010(16)
+O6 O2- 0.027(3) 0.032(3) 0.020(3) -0.008(2) -0.0074(19) 0.012(2)
+O7 O2- 0.021(2) 0.038(3) 0.021(2) 0.004(2) 0.0033(19) 0.000(2)
+O8 O2- 0.026(3) 0.024(2) 0.056(4) -0.002(2) -0.015(2) 0.022(2)
+O9 O2- 0.023(2) 0.034(3) 0.020(2) 0.0055(19) -0.008(2) -0.011(2)
+O10 O2- 0.015(2) 0.017(2) 0.038(3) 0.0001(18) -0.016(2) 0.0057(19)
+O11 O2- 0.030(2) 0.037(3) 0.011(2) -0.004(2) 0.0016(18) -0.0011(19)
+O12 O2- 0.030(3) 0.013(2) 0.030(3) -0.0018(19) -0.014(2) -0.0028(18)
+O13 O2- 0.017(2) 0.043(3) 0.027(3) -0.004(2) -0.0004(19) 0.004(2)
+O14 O2- 0.023(2) 0.014(2) 0.032(3) -0.0016(16) 0.003(2) -0.003(2)
+#End of data_252183-ICSD
+
+

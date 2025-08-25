@@ -1,0 +1,92 @@
+data_109843-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                109843
+_audit_creation_date               2008/02/01
+_audit_update_record               2013/02/01
+_chemical_name_systematic
+;
+Tripotassium Aquatrioxalatotitanate(III) Tetrahydrate
+;
+_chemical_formula_structural       'K3 (Ti (C2 O4)3 (H2 O)) (H2 O)4'
+_chemical_formula_sum              'C6 H10 K3 O17 Ti1'
+_publ_section_title
+;
+A tris(oxalato)-titanium(III) complex. the preparation and structure 
+of potassium aquatrioxalatotitanate(III) tetrahydrate
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganica Chimica Acta' 1990 174 * 205 208 ICHAA3
+_publ_author_name                  'Eve, D.J.;Niven, M.L.'
+_cell_length_a                     20.746(3)
+_cell_length_b                     11.532(2)
+_cell_length_c                     7.328(2)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       1753.17
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.045
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C3+	3
+H1+	1
+K1+	1
+O2-	-2
+Ti3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ti1 Ti3+ 4 c 0.09420 0.25000 0.2006(1) 1. 0 .028(1) 
+K1 K1+ 4 c 0.3967(1) 0.25000 0.3719(2) 1. 0 .038(1) 
+K2 K1+ 4 c 0.4767(1) 0.25000 0.9061(2) 1. 0 .043(1) 
+K3 K1+ 4 c 0.2962(1) 0.25000 0.8356(3) 1. 0 .063(1) 
+O1 O2- 8 d 0.0131(1) 0.1432(3) 0.2436(5) 1. 0 .038(1) 
+O2 O2- 8 d 0.1253(1) 0.0773(3) 0.1569(5) 1. 0 .050(1) 
+O3 O2- 8 d -0.0237(2) -0.0392(3) 0.2710(6) 1. 0 .061(1) 
+O4 O2- 8 d 0.0992(2) -0.1115(3) 0.1664(5) 1. 0 .050(1) 
+C1 C3+ 8 d 0.0191(2) 0.0332(4) 0.2368(7) 1. 0 .039(2) 
+C2 C3+ 8 d 0.0868(2) -0.0086(4) 0.1824(6) 1. 0 .040(2) 
+O5 O2- 4 c 0.1959(2) 0.25000 0.2306(6) 1. 0 .035(1) 
+O6 O2- 4 c 0.1056(2) 0.25000 0.4795(6) 1. 0 .040(2) 
+O7 O2- 4 c 0.2718(2) 0.25000 0.4438(8) 1. 0 .097(3) 
+O8 O2- 4 c 0.1769(2) 0.25000 0.7005(7) 1. 0 .093(3) 
+C3 C3+ 4 c 0.2156(3) 0.25000 0.3924(10) 1. 0 .044(3) 
+C4 C3+ 4 c 0.1625(3) 0.25000 0.5408(9) 1. 0 .048(3) 
+O9 O2- 4 c 0.0794(2) 0.25000 -0.0805(6) 1. 0 .052(2) 
+O10 O2- 8 d 0.8720(2) 0.4073(3) 0.4041(6) 1. 0 .064(2) 
+O11 O2- 8 d 0.7536(2) 0.5327(4) 1.0039(8) 1. 0 .089(2) 
+#Position of  Element of H Is Undetermined.
+#End of data_109843-ICSD
+
+

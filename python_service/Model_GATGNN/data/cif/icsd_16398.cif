@@ -1,0 +1,121 @@
+data_16398-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                16398
+_audit_creation_date               1984/09/04
+_audit_update_record               2012/08/01
+_chemical_name_systematic
+;
+Dipotassium Diaquapentanitrato(V)lanthanate(III)
+;
+_chemical_formula_structural       'K2 (La (N O3)5) (H2 O)2'
+_chemical_formula_sum              'H4 K2 La1 N5 O17'
+_publ_section_title
+;
+The crystal and molecular structure of potassium 
+diaquapentanitratolanthanate(III)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Chemica Scandinavica, Series A: (28,1974-)'
+ 1980 34 * 567 572 ACAPCT
+_publ_author_name
+;
+Eriksson, B.;Larsson, L.O.;Niinisto, L.;Valkonen, J.
+;
+_cell_length_a                     11.336(5)
+_cell_length_b                     21.621(11)
+_cell_length_c                     12.355(9)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       3028.16
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'F d d 2'
+_symmetry_Int_Tables_number        43
+_refine_ls_R_factor_all            0.052
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/4, -y+1/4, z+1/4'
+  2	'-x+1/4, y+1/4, z+1/4'
+  3	'-x, -y, z'
+  4	'x, y, z'
+  5	'x+1/4, -y+3/4, z+3/4'
+  6	'x+3/4, -y+1/4, z+3/4'
+  7	'x+3/4, -y+3/4, z+1/4'
+  8	'-x+1/4, y+3/4, z+3/4'
+  9	'-x+3/4, y+1/4, z+3/4'
+ 10	'-x+3/4, y+3/4, z+1/4'
+ 11	'-x, -y+1/2, z+1/2'
+ 12	'-x+1/2, -y, z+1/2'
+ 13	'-x+1/2, -y+1/2, z'
+ 14	'x, y+1/2, z+1/2'
+ 15	'x+1/2, y, z+1/2'
+ 16	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+La3+	3
+N5+	5
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+La1 La3+ 8 a 0 0 0 1. 0 
+O1 O2- 16 b 0.1869(8) 0.0484(4) 0.0953(8) 1. 0 
+O2 O2- 16 b 0.2226(7) -.0406(4) 0.0185(8) 1. 0 
+O3 O2- 16 b 0.3687(8) 0.0171(5) 0.0767(9) 1. 0 
+O4 O2- 16 b 0.1400(7) 0.0587(4) -.1437(7) 1. 0 
+O5 O2- 16 b -.0468(8) 0.0617(4) -.1750(7) 1. 0 
+O6 O2- 16 b 0.0774(9) 0.10251(5) -.2923(7) 1. 0 
+O7 O2- 16 b 0.037(1) -.0467(4) 0.2078(8) 1. 0 
+O8 O2- 8 a 0 0 0.3598(10) 1. 0 
+O9 O2- 16 b -.0127(8) 0.1235(4) 0.0289(6) 1. 2 
+K1 K1+ 16 b 0.0581(2) 0.1044(1) 0.4818(2) 1. 0 
+N1 N5+ 16 b 0.2627(8) 0.0089(5) 0.0638(8) 1. 0 
+N2 N5+ 16 b 0.0577(9) 0.0753(4) -.2063(7) 1. 0 
+N3 N5+ 8 a 0 0 0.2595(11) 1. 0 
+#Position of 32 Elements of H Are Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+La1 La3+ 0.0166(3) 0.0235 0.0190(2) 0 0 0.0019(3)
+O1 O2- 0.029(4) 0.0335(39) 0.0356(42) -.0072(35) -.0052(37) 0.0074(34)
+O2 O2- 0.0259(36) 0.0350(39) 0.0431(52) -.0080(38) -.0036(38) 0.0044(32)
+O3 O2- 0.0224(40) 0.0597(61) 0.0499(58) -.0103(49) -.0065(42) 0.0020(41)
+O4 O2- 0.0245(38) 0.0435(46) 0.0307(40) -.0110(36) 0.0062(34) -.0058(35)
+O5 O2- 0.0236(38) 0.0366(38) 0.0271(37) -.0085(31) 0.0003(32) -.0026(32)
+O6 O2- 0.0466(55) 0.0435(48) 0.0287(41) -.0101(37) -.0031(40) -.0097(44)
+O7 O2- 0.0509(59) 0.0292(40) 0.0386(49) -.0061(37) -.0097(44) 0.0125(42)
+O8 O2- 0.149(20) 0.066(10) 0.0082(43) 0 0 -0.020(12)
+O9 O2- 0.0327(43) 0.0369(37) 0.0255(36) 0.0036(29) -.0074(35) -.0007(37)
+K1 K1+ 0.0294(11) 0.0346(11) 0.0372(14) -.0003(10) -.0063(11) 0.0021(10)
+N1 N5+ 0.0207(41) 0.0336(47) 0.0298(42) -.0026(36) -.0021(37) 0.0041(36)
+N2 N5+ 0.0276(45) 0.0286(40) 0.0168(33) -.0044(31) 0.0002(34) -.0042(37)
+N3 N5+ 0.060(10) 0.0401(70) 0.0119(46) 0 0 -.0063(64)
+#End of data_16398-ICSD
+
+

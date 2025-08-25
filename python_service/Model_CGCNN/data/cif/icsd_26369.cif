@@ -1,0 +1,94 @@
+data_26369-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                26369
+_audit_creation_date               1981/12/31
+_chemical_name_systematic          'Trirubidium Heptachlorodicuprate'
+_chemical_formula_structural       'Rb3 (Cu2 Cl7)'
+_chemical_formula_sum              'Cl7 Cu2 Rb3'
+_publ_section_title
+;
+Structure of Trirubidium Heptachlorodicuprate(II)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1981 37 * 662 664 ACBCAR
+_publ_author_name                  'Crama, W.J.'
+_cell_length_a                     24.843(4)
+_cell_length_b                     7.216(1)
+_cell_length_c                     7.216(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1293.59
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C c c a Z'
+_symmetry_Int_Tables_number        68
+_refine_ls_R_factor_all            0.022
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, y+1/2, -z'
+  2	'-x+1/2, y+1/2, -z+1/2'
+  3	'x+1/2, -y, -z+1/2'
+  4	'-x, -y, -z'
+  5	'-x, -y+1/2, z'
+  6	'x+1/2, -y+1/2, z+1/2'
+  7	'-x+1/2, y, z+1/2'
+  8	'x, y, z'
+  9	'x+1/2, y, -z'
+ 10	'-x, y, -z+1/2'
+ 11	'x, -y+1/2, -z+1/2'
+ 12	'-x+1/2, -y+1/2, -z'
+ 13	'-x+1/2, -y, z'
+ 14	'x, -y, z+1/2'
+ 15	'-x, y+1/2, z+1/2'
+ 16	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Cu2+	2
+Rb1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Rb1 Rb1+ 4 a 0 0.25 0.25 1. 0 
+Rb2 Rb1+ 8 e 0.1796(1) 0.25 0.25 1. 0 
+Cu1 Cu2+ 8 e 0.4042(1) 0.25 0.25 1. 0 
+Cl1 Cl1- 4 b 0 0.25 0.75 1. 0 
+Cl2 Cl1- 8 e 0.3106(1) 0.25 0.25 1. 0 
+Cl3 Cl1- 16 i 0.0930(1) 0.0312(1) 0.5311(1) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Rb1 Rb1+ 0.0233(2) 0.0279(3) 0.0289(3) 0 0 0
+Rb2 Rb1+ 0.0200(2) 0.0339(2) 0.0346(2) 0 0.0000(4) 0
+Cu1 Cu2+ 0.0152(2) 0.0183(2) 0.0187(2) 0 -.0105(4) 0
+Cl1 Cl1- 0.0142(5) 0.0314(7) 0.0324(7) 0 0 0
+Cl2 Cl1- 0.0512(4) 0.0419(7) 0.0418(6) 0 -.0019(11) 0
+Cl3 Cl1- 0.0336(3) 0.0208(3) 0.0221(3) 0.0015(6) -.0107(5) 0.0024
+#End of data_26369-ICSD
+
+

@@ -1,0 +1,88 @@
+data_252070-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                252070
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Tetrabismuth Pentaoxoborophosphate'
+_chemical_formula_structural       'Bi4 B P O10'
+_chemical_formula_sum              'B1 Bi4 O10 P1'
+_publ_section_title
+;
+New bismuth borophosphate Bi4BPO10: Synthesis, crystal structure, 
+optical and band structure analysis
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Chemistry and Physics' 2015 163 * 286 292 MCHPDR
+_publ_author_name
+;
+Babitsky, Nicolay A.;Leshok, Darya Y.;Mikhaleva, Natalia S.;Kuzubov, 
+Aleksandr A.;Zhereb, Vladimir P.;Kirik, Sergei D.
+;
+_cell_length_a                     22.5731(3)
+_cell_length_b                     14.0523(2)
+_cell_length_c                     5.51487(8)
+_cell_angle_alpha                  90.000000
+_cell_angle_beta                   90.000000
+_cell_angle_gamma                  90.000000
+_cell_volume                       1749.34
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P c a b'
+_symmetry_Int_Tables_number        61
+_refine_ls_R_factor_all            0.081
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'x, y+1/2, -z+1/2'
+  3	'-x+1/2, y, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x, -y+1/2, z+1/2'
+  7	'x+1/2, -y, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Bi3+	3
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 8 c .1935(2) .2868(2) -.0543(7) 1.0 0 0.005 
+Bi2 Bi3+ 8 c .0840(1) .2611(3) .4335(7) 1.0 0 0.004 
+Bi3 Bi3+ 8 c .0751(1) -.0399(2) .5337(8) 1.0 0 0.005 
+Bi4 Bi3+ 8 c .1907(2) -.0209(2) -.0375(7) 1.0 0 0.006 
+O1 O2- 8 c .1131(8) -.1265(8) -.265(3) 1.0 0 0.046 
+O2 O2- 8 c .1146(7) -.1516(8) .297(2) 1.0 0 0.058 
+O3 O2- 8 c .2427(9) .3784(9) -.256(3) 1.0 0 0.018 
+P1 P5+ 8 c .0478(8) .1182(8) .023(8) 1.0 0 0.010 
+O4 O2- 8 c .0054(7) .1004(7) .229(3) 1.0 0 0.014 
+O5 O2- 8 c .0969(7) .1913(9) .044(2) 1.0 0 0.031 
+O6 O2- 8 c .0710(8) .0185(8) -.024(3) 1.0 0 0.015 
+O7 O2- 8 c .0162(7) .1592(8) -.199(3) 1.0 0 0.070 
+B1 B3+ 8 c .1869(9) .0978(9) .577(3) 1.0 0 0.027 
+O8 O2- 8 c .2209(8) .0815(8) .789(3) 1.0 0 0.036 
+O9 O2- 8 c .1857(7) .1965(7) .524(3) 1.0 0 0.010 
+O10 O2- 8 c .1545(7) .0479(9) .396(3) 1.0 0 0.023 
+
+#End of data_252070-ICSD
+
+

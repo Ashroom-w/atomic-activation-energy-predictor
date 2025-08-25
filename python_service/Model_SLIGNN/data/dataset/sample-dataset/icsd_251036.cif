@@ -1,0 +1,85 @@
+data_251036-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                251036
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Calcium Gallium Niobium Oxide (4/1/1/8)
+;
+_chemical_formula_structural       'Ca4 Ga Nb O8'
+_chemical_formula_sum              'Ca4 Ga1 Nb1 O8'
+_publ_section_title
+;
+1:1:1 triple-cation b-site-ordered and oxygen-deficient perovskite 
+Ca4GaNbO8: A member of a family of anion-vacancy-based cation-ordered 
+complex perovskites
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2013 52 7 3795 3802 INOCAJ
+_publ_author_name
+;
+Yang, Tao;Claridge, John B.;Rosseinsky, Matthew J.
+;
+_cell_length_a                     11.185280(62
+_cell_length_b                     5.587870(32)
+_cell_length_c                     14.074270(80
+_cell_angle_alpha                  90
+_cell_angle_beta                   121.55417(31
+_cell_angle_gamma                  90
+_cell_volume                       749.61
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0459
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ca2+	2
+Ga3+	3
+Nb5+	5
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Nb1 Nb5+ 4 e 0.92458 0.75173 0.63157 1 0 0.2556 
+Ga1 Ga3+ 4 e 0.61062 0.70987 0.67131 1 0 0.4585 
+Ca1 Ca2+ 4 e 0.07009 0.24726 0.10005 1 0 0.9535 
+Ca2 Ca2+ 4 e 0.60597 0.77309 0.43123 1 0 0.9535 
+Ca3 Ca2+ 4 e 0.75742 0.27001 0.12325 1 0 0.9535 
+Ca4 Ca2+ 4 e 0.70983 0.23087 0.85988 1 0 0.9535 
+O1 O2- 4 e 0.56845 0.18423 0.43124 1 0 1.2143 
+O2 O2- 4 e 0.09329 0.82291 0.13942 1 0 1.2143 
+O3 O2- 4 e 0.73556 0.81362 0.62795 1 0 1.2143 
+O4 O2- 4 e 0.3198 0.17777 0.18675 1 0 1.2143 
+O5 O2- 4 e 0.38506 0.62051 0.32302 1 0 1.2143 
+O6 O2- 4 e 0.01066 0.06525 0.72518 1 0 1.2143 
+O7 O2- 4 e 0.16526 0.98543 0.96366 1 0 1.2143 
+O8 O2- 4 e 0.85562 0.97471 0.507 1 0 1.2143 
+
+#End of data_251036-ICSD
+
+

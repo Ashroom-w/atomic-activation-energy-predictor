@@ -1,0 +1,88 @@
+data_252153-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                252153
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Scandium Barium Zinc Gallium Oxide (1/1/3/1/7)
+;
+_chemical_formula_structural       'Sc Ba Zn3 Ga O7'
+_chemical_formula_sum              'Ba1 Ga1 O7 Sc1 Zn3'
+_publ_section_title
+;
+Y1-x Scx Ba Zn3 Ga O7 (0 <= x <= 1): structure evolution by Sc-doping 
+and the first example of photocatalytic water reduction in "114" 
+oxides
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2016 55 4 1527 1534 INOCAJ
+_publ_author_name
+;
+Li, Xiaolong;Jiang, Pengfei;Yue, Mufei;Cong, Rihong;Gao, 
+Wenliang;Yang, Tao
+;
+_cell_length_a                     6.201510(21)
+_cell_length_b                     6.201510(21)
+_cell_length_c                     10.095770(42
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  120
+_cell_volume                       336.25
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 63 m c'
+_symmetry_Int_Tables_number        186
+_refine_ls_R_factor_all            0.0374
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -x+y, z+1/2'
+  2	'x-y, -y, z+1/2'
+  3	'y, x, z+1/2'
+  4	'x-y, x, z+1/2'
+  5	'y, -x+y, z+1/2'
+  6	'-x, -y, z+1/2'
+  7	'x, x-y, z'
+  8	'-x+y, y, z'
+  9	'-y, -x, z'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Ga3+	3
+O2-	-2
+Sc3+	3
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Sc1 Sc3+ 2 b 0.6666667 0.3333333 0.87661(24) 1 0 0.476(63) 
+Ba1 Ba2+ 2 b 0.6666667 0.3333333 0.5 1 0 1.269(50) 
+Ga1 Ga3+ 2 a 0 0 0.43776(28) 1 0 0.903(54) 
+Zn1 Zn2+ 6 c 0.171990(85) 0.828010(85) 0.68602(18) 1 0 0.439(52) 
+O1 O2- 6 c 0.50559(70) 0.49441(70) 0.75320(59) 1 0 1.29(13) 
+O2 O2- 2 a 0 0 0.24653(87) 1 0 1.84(20) 
+O3 O2- 6 c 0.17087(46) 0.82913(46) 0.49481(70) 1 0 0.78(15) 
+
+#End of data_252153-ICSD
+
+

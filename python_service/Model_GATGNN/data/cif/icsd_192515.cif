@@ -1,0 +1,77 @@
+data_192515-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                192515
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Bismuth Ferrate'
+_chemical_formula_structural       'Bi (Fe O3)'
+_chemical_formula_sum              'Bi1 Fe1 O3'
+_publ_section_title
+;
+Strain driven structural phase transformations in dysprosium doped Bi 
+Fe O3 ceramics
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary
+;
+Journal of Materials Chemistry C: Materials for Optical and 
+Electronic Devices
+;
+ 2014 2 17 3345 3360 JMCCCX
+_publ_author_name
+;
+Lennox, Robert C.;Price, Mark C.;Jamieson, William;Jura, Marek;Daoud-
+Aladine, Aziz;Murray, Claire A.;Tang, Chiu;Arnold, Donna C.
+;
+_cell_length_a                     9.66381(5)
+_cell_length_b                     5.57867(3)
+_cell_length_c                     5.63436(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   124.8602(2)
+_cell_angle_gamma                  90.
+_cell_volume                       249.25
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 c 1'
+_symmetry_Int_Tables_number        9
+_refine_ls_R_factor_all            0.0791
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'x, y, z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Fe3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 4 a 0.0 0.250 0.0 1. 0 0.0100 
+Fe1 Fe3+ 4 a 0.2208(7) 0.250(2) 0.6640(4) 1. 0 0.0100 
+O1 O2- 4 a -0.021(3) 0.188(5) 0.412(4) 1. 0 0.0100 
+O2 O2- 4 a 0.158(3) 0.473(6) -0.142(6) 1. 0 0.0100 
+O3 O2- 4 a 0.225(3) -0.034(5) -0.151(6) 1. 0 0.0100 
+
+#End of data_192515-ICSD
+
+

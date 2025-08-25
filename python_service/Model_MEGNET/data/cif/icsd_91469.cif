@@ -1,0 +1,79 @@
+data_91469-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                91469
+_audit_creation_date               2002/10/01
+_chemical_name_systematic          'Potassium Phyllo-diselenoindate'
+_chemical_formula_structural       'K (In Se2)'
+_chemical_formula_sum              'In1 K1 Se2'
+_publ_section_title
+;
+Solid state synthesis at intermediate temperature and structural 
+characterization of K In Se2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Hua Hsueh Hsueh Pao' 2000 58 8 1005 1008 HHHPA4
+_publ_author_name
+;
+Wang, P.;Huang, X.-Y.;Liu, Y.-L.;Wei, Y.-G.;Li, J.;Guo, H.-Y.
+;
+_cell_length_a                     11.414(2)
+_cell_length_b                     11.410(2)
+_cell_length_c                     15.586(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   100.60(3)
+_cell_angle_gamma                  90.
+_cell_volume                       1995.18
+_cell_formula_units_Z              16
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.066
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+In3+	3
+K1+	1
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+In1 In3+ 8 f 0.1005(1) 0.1884(1) 0.1560(1) 1. 0 0.018(1) 
+In2 In3+ 8 f 0.1477(1) 0.4368(1) 0.3438(1) 1. 0 0.018(1) 
+Se1 Se2- 8 f 0.2628(2) 0.3119(4) 0.2503(1) 1. 0 0.024(1) 
+Se2 Se2- 8 f 0.2007(2) 0.0619(2) 0.0547(2) 1. 0 0.045(1) 
+Se3 Se2- 4 e 0 0.0501(4) 0.25 1. 0 0.022(1) 
+Se4 Se2- 8 f -.0493(3) 0.3126(3) 0.0534(2) 1. 0 0.056(1) 
+Se5 Se2- 4 e 0 0.5750(4) 0.25 1. 0 0.022(1) 
+K1 K1+ 8 f 0.4671(5) 0.3133(5) 0.1134(4) 1. 0 0.047(2) 
+K2 K1+ 8 f 0.2826(5) 0.0615(5) 0.3825(4) 1. 0 0.044(2) 
+
+#End of data_91469-ICSD
+
+

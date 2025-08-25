@@ -1,0 +1,96 @@
+data_73911-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                73911
+_audit_creation_date               1995/01/10
+_chemical_name_systematic          'Dilanthanum Copper Oxide'
+_chemical_formula_structural       'La2 Cu O4'
+_chemical_formula_sum              'Cu1 La2 O4'
+_publ_section_title
+;
+Simulation study of pressure-induced structural changes in La2CuO4 
+and in La1.83Sr0.17CuO4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Physics and Chemistry of Solids' 1992 53 6 761 770 JPCSAW
+_publ_author_name
+;
+Zhang, Y.;Catlow, C.R.A.;Parker, S.C.;Wall, A.
+;
+_cell_length_a                     3.723
+_cell_length_b                     3.723
+_cell_length_c                     12.87
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       178.39
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'I 4/m m m'
+_symmetry_Int_Tables_number        139
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'y, x, -z'
+  2	'-y, -x, -z'
+  3	'-y, x, -z'
+  4	'y, -x, -z'
+  5	'-x, y, -z'
+  6	'x, -y, -z'
+  7	'x, y, -z'
+  8	'-x, -y, -z'
+  9	'-y, -x, z'
+ 10	'y, x, z'
+ 11	'y, -x, z'
+ 12	'-y, x, z'
+ 13	'x, -y, z'
+ 14	'-x, y, z'
+ 15	'-x, -y, z'
+ 16	'x, y, z'
+ 17	'y+1/2, x+1/2, -z+1/2'
+ 18	'-y+1/2, -x+1/2, -z+1/2'
+ 19	'-y+1/2, x+1/2, -z+1/2'
+ 20	'y+1/2, -x+1/2, -z+1/2'
+ 21	'-x+1/2, y+1/2, -z+1/2'
+ 22	'x+1/2, -y+1/2, -z+1/2'
+ 23	'x+1/2, y+1/2, -z+1/2'
+ 24	'-x+1/2, -y+1/2, -z+1/2'
+ 25	'-y+1/2, -x+1/2, z+1/2'
+ 26	'y+1/2, x+1/2, z+1/2'
+ 27	'y+1/2, -x+1/2, z+1/2'
+ 28	'-y+1/2, x+1/2, z+1/2'
+ 29	'x+1/2, -y+1/2, z+1/2'
+ 30	'-x+1/2, y+1/2, z+1/2'
+ 31	'-x+1/2, -y+1/2, z+1/2'
+ 32	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+La3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+La1 La3+ 4 e 0 0 0.3643 1. 0 
+Cu1 Cu2+ 2 a 0 0 0 1. 0 
+O1 O2- 4 c 0 0.5 0 1. 0 
+O2 O2- 4 e 0 0 0.1731 1. 0 
+
+#End of data_73911-ICSD
+
+

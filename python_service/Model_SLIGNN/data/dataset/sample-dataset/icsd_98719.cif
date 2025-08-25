@@ -1,0 +1,104 @@
+data_98719-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                98719
+_audit_creation_date               2005/04/01
+_chemical_name_systematic
+;
+Pentapotassium Tris(chromato(VI))dioxouranate Nitrate(V) Trihydrate
+;
+_chemical_formula_structural
+;
+K5 ((U O2) (Cr O4)3) (N O3) (H2 O)3
+;
+_chemical_formula_sum              'H6 Cr3 K5 N1 O20 U1'
+_publ_section_title
+;
+Structural topology of potassium uranyl chromates: crystal structures 
+of K8 ((U O2) (Cr O4)4) (N O3)2, K5 ((U O2) (Cr O4)3) (NO3) (H2 O)3, 
+K4 ((U O2)3 (Cr O4)5) (H2 O)8 and K2 ((U O2)2 (Cr O4)3(H2 O)2) (H2 
+O)4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie (1979-2010)' 2003 218 * 725 732 ZEKRDZ
+_publ_author_name                  'Krivovichev, S.V.;Burns, P.C.'
+_cell_length_a                     6.1112(11)
+_cell_length_b                     12.136(2)
+_cell_length_c                     27.464(4)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       2036.88
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 21 21 21'
+_symmetry_Int_Tables_number        19
+_refine_ls_R_factor_all            0.047
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z+1/2'
+  2	'x+1/2, -y+1/2, -z'
+  3	'-x+1/2, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cr6+	6
+H1+	1
+K1+	1
+N5+	5
+O2-	-2
+U6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+U1 U6+ 4 a 0.53203(4) 0.99123(2) 0.787952(9) 1. 0 0.0148(1) 
+Cr1 Cr6+ 4 a 0.4935(3) 0.80375(10) 0.66811(4) 1. 0 0.0162(2) 
+Cr2 Cr6+ 4 a 0.5917(2) 0.98322(13) 0.92328(4) 1. 0 0.0196(3) 
+Cr3 Cr6+ 4 a 0.4405(3) 0.18607(11) 0.68168(5) 1. 0 0.0188(3) 
+K1 K1+ 4 a 0.0113(3) 0.98718(18) 0.67578(6) 1. 0 0.0325(4) 
+K2 K1+ 4 a 0.0137(4) 0.82667(16) 0.87555(6) 1. 0 0.0271(4) 
+K3 K1+ 4 a 0.9828(4) 0.65087(15) 0.66069(7) 1. 0 0.0289(4) 
+K4 K1+ 4 a 0.4641(4) 0.68254(19) 0.95933(7) 1. 0 0.0377(5) 
+K5 K1+ 4 a 0.2035(4) 0.8025(2) 0.53622(8) 1. 0 0.0343(5) 
+N1 N5+ 4 a -0.0414(16) 0.5872(7) 0.9483(3) 1. 0 0.0340(20) 
+O1 O2- 4 a 0.4571(13) 0.8118(5) 0.0411(2) 1. 0 0.0367(17) 
+O2 O2- 4 a 0.8051(12) 0.5286(6) 0.9620(3) 1. 0 0.0520(20) 
+O3 O2- 4 a 0.1110(13) 0.5471(7) 0.9235(3) 1. 0 0.0630(30) 
+O4 O2- 4 a 0.6888(8) 0.9952(6) 0.86573(16) 1. 0 0.0239(12) 
+O5 O2- 4 a 0.2775(11) 0.8206(6) 0.6336(2) 1. 0 0.0282(17) 
+O6 O2- 4 a 0.4689(12) 0.8803(5) 0.7180(2) 1. 0 0.0334(16) 
+O7 O2- 4 a 0.5240(11) 0.1050(5) 0.94359(19) 1. 0 0.0295(14) 
+O8 O2- 4 a 0.3199(13) 0.1495(6) 0.6321(2) 1. 0 0.0348(19) 
+O9 O2- 4 a 0.7931(9) 0.0260(5) 0.76444(19) 1. 0 0.0240(14) 
+O10 O2- 4 a 0.5141(11) 0.6710(4) 0.68411(19) 1. 0 0.0276(14) 
+O11 O2- 4 a 0.2675(9) 0.9597(5) 0.8118(2) 1. 0 0.0239(14) 
+O12 O2- 4 a 0.3825(10) 0.9020(6) 0.9241(2) 1. 0 0.0325(17) 
+O13 O2- 4 a 0.3469(10) 0.3121(5) 0.6961(2) 1. 0 0.0266(15) 
+O14 O2- 4 a 0.3650(10) 0.0977(5) 0.72547(19) 1. 0 0.0258(16) 
+O15 O2- 4 a 0.7866(10) 0.9348(6) 0.9572(2) 1. 0 0.0357(18) 
+O16 O2- 4 a 0.7115(11) 0.8378(6) 0.6378(2) 1. 0 0.0314(17) 
+O17 O2- 4 a 0.7026(9) 0.1890(6) 0.6744(3) 1. 0 0.0371(19) 
+O18 O2- 4 a 0.9250(11) 0.6241(6) 0.5613(2) 1. 2 0.0400(18) 
+O19 O2- 4 a 0.0124(12) 0.7918(5) 0.73620(19) 1. 2 0.0359(16) 
+O20 O2- 4 a 0.1707(13) 0.6474(6) 0.4626(2) 1. 2 0.0450(20) 
+#Position of 24 Elements of H Are Undetermined.
+#End of data_98719-ICSD
+
+

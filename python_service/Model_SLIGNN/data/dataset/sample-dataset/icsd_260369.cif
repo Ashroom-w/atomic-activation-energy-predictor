@@ -1,0 +1,116 @@
+data_260369-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                260369
+_audit_creation_date               2009/08/01
+_audit_update_record               2011/02/01
+_chemical_name_systematic
+;
+Tetrafluorothionitrosyl Xenon Hexafluoroarsenide
+;
+_chemical_formula_structural       '((F4 S) (N Xe)) (As F6)'
+_chemical_formula_sum              'As1 F10 N1 S1 Xe1'
+_publ_section_title
+;
+Solid - state and solution rearrangements of F3 S = N X e F(+) 
+leading to the F4 S - N Xe(+) cation; Syntheses, HF solvolyses, and 
+structural characterizations of [F4 S - N Xe] [As F6] and [F4 S - N 
+H2] [As F6]
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of the American Chemical Society' 2009 131 21 7272 7286 JACSAT
+_publ_author_name
+;
+Smith, G.L.;Mercier, H.P.A.;Schrobilgen, G.J.
+;
+_cell_length_a                     25.9305(12)
+_cell_length_b                     5.0875(3)
+_cell_length_c                     14.8171(8)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   119.5490(10)
+_cell_angle_gamma                  90.00
+_cell_volume                       1700.45
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0224
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As5+	5
+F1-	-1
+N3-	-3
+S6+	6
+Xe2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Xe1 Xe2+ 8 f 0.058561(10) 0.52888(5) 0.182609(19) 1 0 0.01540(10) 
+As1 As5+ 8 f -0.098353(16 0.08232(8) 0.02533(3) 1 0 0.01263(12) 
+S1 S6+ 8 f 0.19619(4) 0.58377(18) 0.32117(8) 1 0 0.0136(2) 
+F1 F1- 8 f 0.23077(10) 0.4251(5) 0.41993(19) 1 0 0.0227(5) 
+F2 F1- 8 f 0.17317(9) 0.3144(4) 0.26014(18) 1 0 0.0188(5) 
+F3 F1- 8 f 0.22639(10) 0.8398(5) 0.38554(19) 1 0 0.0225(5) 
+F4 F1- 8 f 0.23790(10) 0.6034(5) 0.27611(19) 1 0 0.0195(5) 
+N1 N3- 8 f 0.13610(14) 0.7279(6) 0.2837(3) 1 0 0.0153(7) 
+F5 F1- 8 f -0.14885(10) -0.1633(5) -0.0053(2) 1 0 0.0257(6) 
+F6 F1- 8 f -0.04649(10) 0.3368(5) 0.0559(2) 1 0 0.0265(6) 
+F7 F1- 8 f -0.14555(10) 0.2520(5) -0.08510(18) 1 0 0.0262(6) 
+F8 F1- 8 f -0.04880(11) -0.0754(5) 0.1371(2) 1 0 0.0289(6) 
+F9 F1- 8 f -0.12636(11) 0.2458(5) 0.09312(19) 1 0 0.0252(6) 
+F10 F1- 8 f -0.06793(12) -0.0709(5) -0.0408(2) 1 0 0.0315(6) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Xe1 Xe2+ 0.00907(14) 0.02209(16) 0.01408(15) -0.00067(9) 0.00498(11) 
+-0.00065(10)
+As1 As5+ 0.0083(2) 0.0163(2) 0.0118(2) 0.00009(14) 0.00377(16) -0.00115(15)
+S1 S6+ 0.0104(5) 0.0155(5) 0.0139(5) 0.0000(4) 0.0052(4) 0.0010(4)
+F1 F1- 0.0177(12) 0.0262(13) 0.0182(13) -0.0003(10) 0.0042(10) 0.0058(10)
+F2 F1- 0.0149(11) 0.0181(12) 0.0221(12) 0.0000(9) 0.0083(10) -0.0024(10)
+F3 F1- 0.0168(11) 0.0207(12) 0.0241(13) -0.0030(10) 0.0056(11) -0.0036(10)
+F4 F1- 0.0128(11) 0.0253(13) 0.0217(13) 0.0002(9) 0.0095(10) 0.0051(10)
+N1 N3- 0.0103(15) 0.0162(16) 0.0175(17) -0.0021(13) 0.0054(14) -0.0033(13)
+F5 F1- 0.0205(13) 0.0244(13) 0.0321(15) -0.0068(10) 0.0128(12) -0.0013(11)
+F6 F1- 0.0188(12) 0.0256(14) 0.0312(14) -0.0096(10) 0.0092(11) -0.0042(11)
+F7 F1- 0.0205(12) 0.0340(15) 0.0143(12) 0.0022(11) 0.0010(11) 0.0091(11)
+F8 F1- 0.0161(12) 0.0335(15) 0.0258(14) 0.0088(11) 0.0018(11) 0.0112(11)
+F9 F1- 0.0270(13) 0.0291(14) 0.0273(14) 0.0059(11) 0.0194(12) -0.0023(11)
+F10 F1- 0.0309(15) 0.0338(15) 0.0405(17) -0.0014(11) 0.0257(14) -0.0119(12)
+#End of data_260369-ICSD
+
+

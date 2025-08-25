@@ -1,0 +1,98 @@
+data_429335-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                429335
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Potassium Terbium Octaoxoditungstate
+;
+_chemical_formula_structural       'K Tb (W2 O8)'
+_chemical_formula_sum              'K1 O8 Tb1 W2'
+_publ_section_title
+;
+The crystal structure and luminescence quenching of poly- and single-
+crystalline K Y W2 O8 : Tb(3+)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Luminescence' 2015 166 * 289 294 JLUMA8
+_publ_author_name
+;
+Schwung, Sebastian;Rytz, Daniel;Heying, Birgit;Rodewald, Ute 
+Ch.;Niehaus, Oliver;Enseling, David;Juestel, Thomas;Poettgen, Rainer
+;
+_cell_length_a                     10.6586(5)
+_cell_length_b                     10.4073(4)
+_cell_length_c                     7.5762(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   130.754(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       636.62
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0185
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+O2-	-2
+Tb3+	3
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Tb1 Tb3+ 4 e 0.0000 0.27161(2) 0.7500 1 0 0.00748(6) 
+W1 W6+ 8 f 0.195510(15) 0.000043(10) 0.23581(2) 1 0 0.00702(6) 
+K1 K1+ 4 e 0.0000 0.70006(14) 0.7500 1 0 0.0179(2) 
+O1 O2- 8 f 0.1267(3) 0.5787(3) 0.1887(4) 1 0 0.0122(4) 
+O2 O2- 8 f 0.0239(3) 0.1078(2) 0.9714(4) 1 0 0.0101(4) 
+O3 O2- 8 f 0.2265(3) 0.3419(2) 0.1277(4) 1 0 0.0112(4) 
+O4 O2- 8 f 0.1894(3) 0.9250(2) 0.9410(4) 1 0 0.0110(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Tb1 Tb3+ 0.00874(9) 0.00640(10) 0.00699(9) 0.000 0.00501(7) 0.000
+W1 W6+ 0.00681(8) 0.00694(8) 0.00631(8) -0.00015(3) 0.00384(6) 0.00064(3)
+K1 K1+ 0.0178(4) 0.0157(5) 0.0174(5) 0.000 0.0102(4) 0.000
+O1 O2- 0.0109(9) 0.0140(10) 0.0109(10) 0.0025(7) 0.0066(8) -0.0014(7)
+O2 O2- 0.0095(9) 0.0102(10) 0.0083(9) 0.0001(7) 0.0048(8) 0.0022(7)
+O3 O2- 0.0116(9) 0.0100(9) 0.0084(9) -0.0013(7) 0.0050(8) -0.0023(7)
+O4 O2- 0.0123(9) 0.0113(10) 0.0109(9) -0.0005(7) 0.0082(8) -0.0002(7)
+#End of data_429335-ICSD
+
+

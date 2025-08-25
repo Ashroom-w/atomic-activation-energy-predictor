@@ -1,0 +1,140 @@
+data_73491-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                73491
+_audit_creation_date               1994/06/30
+_audit_update_record               2012/08/01
+_chemical_name_systematic
+;
+Decapotassium Tecto-diaquamanganato(II)bis(nonatungstophosphate) 20-
+hydrate
+;
+_chemical_formula_structural
+;
+K10 (Mn4 (H2 O)2 (P W9 O34)2) (H2 O)20
+;
+_chemical_formula_sum              'H44 K10 Mn4 O90 P2 W18'
+_publ_section_title
+;
+A tetranuclear rhomblike cluster of manganese(II). Crystal structure 
+and magnetic properties of the heteropoly complex 
+K10(Mn4(H2O)2(PW9O34)2).20H2O
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 1993 32 15 3378 3381 INOCAJ
+_publ_author_name
+;
+Gomez-Garcia, C.J.;Coronado, E.;Gomez-Romero, P.;Casan-Pastor, N.
+;
+_cell_length_a                     15.866(7)
+_cell_length_b                     21.404(3)
+_cell_length_c                     12.360(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   92.13(2)
+_cell_angle_gamma                  90.
+_cell_volume                       4194.5
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.058
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+Mn2+	2
+O2-	-2
+P5+	5
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+W1 W6+ 4 e 0.30880(4) 0.35348(3) 0.26653(6) 1. 0 0.58(1) 
+W2 W6+ 4 e 0.70529(4) 0.23981(3) 0.97879(6) 1. 0 0.55(1) 
+W3 W6+ 4 e 0.35348(4) 0.38858(3) 0.55761(6) 1. 0 0.59(1) 
+W4 W6+ 4 e 0.11191(4) 0.39845(3) 0.15355(6) 1. 0 0.62(1) 
+W5 W6+ 4 e 0.25405(4) 0.00715(3) 0.22708(6) 1. 0 0.73(1) 
+W6 W6+ 4 e 0.00877(4) 0.29558(3) 0.36161(6) 1. 0 0.63(1) 
+W7 W6+ 4 e 0.70766(4) 0.45725(3) 0.49001(6) 1. 0 0.71(1) 
+W8 W6+ 4 e 0.05158(4) 0.32812(3) 0.63036(6) 1. 0 0.47(1) 
+W9 W6+ 4 e 0.69789(4) 0.04261(3) 0.20655(6) 1. 0 0.54(1) 
+Mn1 Mn2+ 4 e 0.4316(2) 0.0597(1) 0.9642(2) 1. 0 0.72(5) 
+Mn2 Mn2+ 4 e 0.4755(2) 0.0248(1) 0.2194(2) 1. 0 0.78(5) 
+K1 K1+ 4 e 0.2137(5) 0.0776(3) 0.5869(6) 1. 0 4.2(1) 
+K2 K1+ 4 e 0.0541(4) 0.1229(3) 0.2889(7) 1. 0 4.5(2) 
+K3 K1+ 4 e 0.3476(4) 0.1725(3) 0.3021(6) 1. 0 4.4(1) 
+K4 K1+ 4 e 0.0265(3) 0.1825(3) 0.8751(5) 1. 0 3.1(1) 
+K5 K1+ 4 e 0.7712(3) 0.2140(2) 0.2762(4) 1. 0 2.06(9) 
+P1 P5+ 4 e 0.6431(3) 0.0757(2) 0.9313(4) 1. 0 0.43(7) 
+O1 O2- 4 e 0.8908(8) 0.1870(6) 0.714(1) 1. 0 1.2(2) 
+O2 O2- 4 e 0.2514(9) 0.1889(6) 0.493(1) 1. 0 1.5(2) 
+O3 O2- 4 e 0.9507(8) 0.1385(6) 0.100(1) 1. 0 1.3(2) 
+O4 O2- 4 e 0.5792(8) 0.1391(6) 0.526(1) 1. 0 1.3(2) 
+O5 O2- 4 e 0.2031(9) 0.0601(7) 0.360(1) 1. 0 1.7(2) 
+O6 O2- 4 e 0.9444(8) 0.2393(6) 0.306(1) 1. 0 0.9(2) 
+O7 O2- 4 e 0.1407(9) 0.1054(7) 0.975(1) 1. 0 1.8(3) 
+O8 O2- 4 e 0.5104(8) 0.2051(6) 0.242(1) 1. 0 1.2(2) 
+O9 O2- 4 e 0.7046(8) 0.0330(6) 0.345(1) 1. 0 1.1(2) 
+O10 O2- 4 e 0.7858(8) 0.1857(6) 0.053(1) 1. 0 0.9(2) 
+O11 O2- 4 e 0.7534(8) 0.2096(6) 0.850(1) 1. 0 0.9(2) 
+O12 O2- 4 e 0.8568(7) 0.1214(5) 0.903(1) 1. 0 0.7(2) 
+O13 O2- 4 e 0.6400(8) 0.1221(6) 0.196(1) 1. 0 0.8(2) 
+O14 O2- 4 e 0.5726(8) 0.1728(6) 0.742(1) 1. 0 0.8(2) 
+O15 O2- 4 e 0.1985(8) 0.0228(6) 0.137(1) 1. 0 0.8(2) 
+O16 O2- 4 e 0.7229(8) 0.1584(6) 0.660(1) 1. 0 1.2(2) 
+O17 O2- 4 e 0.8279(8) 0.0659(6) 0.718(1) 1. 0 0.9(2) 
+O18 O2- 4 e 0.1055(8) 0.2398(6) 0.399(1) 1. 0 1.3(2) 
+O19 O2- 4 e 0.8729(8) 0.0257(6) 0.040(1) 1. 0 1.1(2) 
+O20 O2- 4 e 0.6417(7) 0.2333(6) 0.103(1) 1. 0 0.7(2) 
+O21 O2- 4 e 0.8017(7) 0.0927(6) 0.187(1) 1. 0 0.7(2) 
+O22 O2- 4 e 0.6847(8) 0.0438(6) 0.616(1) 1. 0 0.8(2) 
+O23 O2- 4 e 0.4914(8) 0.2166(6) 0.016(1) 1. 0 0.8(2) 
+O24 O2- 4 e 0.2333(7) 0.0249(6) 0.839(1) 1. 0 0.8(2) 
+O25 O2- 4 e 0.6819(7) 0.0800(6) 0.821(1) 1. 0 0.7(2) 
+O26 O2- 4 e 0.6147(7) 0.1423(5) 0.961(1) 1. 0 0.6(2) 
+O27 O2- 4 e 0.7137(1) 0.0561(5) 0.014(1) 1. 0 0.5(2) 
+O28 O2- 4 e 0.5695(7) 0.0296(5) 0.9292(9) 1. 0 0.4(2) 
+O29 O2- 4 e 0.5307(7) 0.0591(5) 0.688(1) 1. 0 0.5(2) 
+O30 O2- 4 e 0.3475(8) 0.0470(6) 0.242(1) 1. 0 0.8(2) 
+O31 O2- 4 e 0.4427(8) 0.1356(6) 0.865(1) 1. 0 1.2(2) 
+O32 O2- 4 e 0.3112(8) 0.0763(6) 0.007(1) 1. 0 1.3(2) 
+O33 O2- 4 e 0.4848(7) 0.1024(5) 0.1069(9) 1. 0 0.4(2) 
+O34 O2- 4 e 0.4009(8) -.0031(6) 0.834(1) 1. 0 1.0(2) 
+O35 O2- 4 e 0.499(1) 0.0758(8) 0.368(1) 1. 2 2.4(3) 
+O36 O2- 4 e 0.395(1) 0.0538(8) 0.528(1) 1. 2 2.8(3) 
+O37 O2- 4 e 0.806(1) 0.1320(9) 0.458(2) 1. 2 3.6(4) 
+O38 O2- 4 e 0.086(3) 0.134(2) 0.686(3) 1. 2 11.(1) 
+O39 O2- 4 e 0.989(2) 0.147(1) 0.505(3) 1. 2 8.0(8) 
+O40 O2- 4 e 0.663(1) 0.2457(9) 0.442(2) 1. 2 3.3(4) 
+O41 O2- 4 e 0.170(1) 0.190(1) 0.190(2) 1. 2 4.4(4) 
+O42 O2- 4 e 0.441(1) 0.2251(9) 0.490(2) 1. 2 3.4(4) 
+O43 O2- 4 e 0.280(1) 0.156(1) 0.761(2) 1. 2 3.9(4) 
+O44 O2- 4 e 0.986(2) 0.011(1) 0.821(2) 1. 2 6.8(7) 
+O45 O2- 4 e 0.311(1) 0.207(1) 0.050(2) 1. 2 4.6(5) 
+#Position of 88 Elements of H Are Undetermined.
+#End of data_73491-ICSD
+
+

@@ -1,0 +1,123 @@
+data_412388-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                412388
+_audit_creation_date               2009/02/01
+_audit_update_record               2013/08/01
+_chemical_name_systematic
+;
+Tetrapotassium Niccolo(II)hexatungstate Pentdecahydrate
+;
+_chemical_formula_structural       'K4 (Ni W6 O21) (H2 O)15'
+_chemical_formula_sum              'H30 K4 Ni1 O36 W6'
+_publ_section_title
+;
+Tetrapotassium niccolato(II)hexatungstate 15-hydrate
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Private Communication' 2002 2002 * 1 1 PRICO6
+_publ_author_name                  'Wang Daqi'
+_cell_length_a                     8.009(9)
+_cell_length_b                     10.571(12)
+_cell_length_c                     12.168(14)
+_cell_angle_alpha                  69.073(18)
+_cell_angle_beta                   70.964(17)
+_cell_angle_gamma                  83.70(2)
+_cell_volume                       909.58
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0657
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+Ni2+	2
+O2-	-2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+W1 W6+ 2 i 0.3683(2) 0.4996(2) 0.76867(17) 1 0 0.0425(7) 
+W2 W6+ 2 i 0.65145(19) 0.7349(2) 0.72297(17) 1 0 0.0422(7) 
+W3 W6+ 2 i 0.79779(19) 0.7254(2) 0.94987(16) 1 0 0.0393(7) 
+Ni1 Ni2+ 1 e 0.5000 0.5000 1.0000 1 0 0.044(3) 
+K1 K1+ 2 i 0.7186(18) 1.1521(18) 0.5794(19) 1 0 0.147(8) 
+K2 K1+ 2 i 0.8797(15) 1.1221(19) 0.8280(18) 1 0 0.139(7) 
+O1 O2- 2 i 0.268(3) 0.499(3) 0.958(4) 1 0 0.113(16) 
+O2 O2- 2 i 0.380(3) 0.679(4) 0.751(2) 1 0 0.077(12) 
+O3 O2- 2 i 0.826(4) 0.692(3) 0.812(3) 1 0 0.091(15) 
+O4 O2- 2 i 0.478(3) 0.323(3) 1.060(3) 1 0 0.067(10) 
+O5 O2- 2 i 0.349(3) 0.312(4) 0.880(3) 1 0 0.088(14) 
+O6 O2- 2 i 0.487(2) 0.468(3) 0.645(2) 1 0 0.065(11) 
+O7 O2- 2 i 0.131(3) 0.510(5) 0.767(5) 1 0 0.19(3) 
+O8 O2- 2 i 0.618(4) 0.879(5) 0.711(3) 1 0 0.108(17) 
+O9 O2- 2 i 0.713(7) 0.707(5) 0.580(3) 1 0 0.29(4) 
+O10 O2- 2 i 0.860(4) 0.866(5) 0.930(3) 1 0 0.098(15) 
+O11 O2- 2 i 1.028(3) 0.714(3) 0.931(4) 1 0 0.14(2) 
+O12 O2- 2 i 0.610(3) 1.125(3) 0.788(3) 1 0 0.083(14) 
+O13 O2- 2 i 0.980(4) 1.077(3) 0.635(5) 1 0 0.16(3) 
+O14 O2- 2 i 0.446(4) 1.251(2) 0.568(3) 1 0 0.051(9) 
+O15 O2- 2 i 0.845(3) 1.156(4) 0.377(3) 1 0 0.108(18) 
+O16 O2- 2 i 1.174(4) 1.082(5) 0.831(3) 1 0 0.14(2) 
+O17 O2- 2 i 0.754(4) 1.188(4) 1.014(2) 1 0 0.109(16) 
+O18 O2- 2 i 0.887(4) 1.371(3) 0.736(4) 1 0 0.133(19) 
+#Position of  Element of H Is Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+W1 W6+ 0.0260(10) 0.0740(15) 0.0601(14) 0.0208(10) -0.0365(10) -0.0459(13)
+W2 W6+ 0.0223(10) 0.0738(14) 0.0563(14) 0.0165(9) -0.0314(10) -0.0395(13)
+W3 W6+ 0.0186(9) 0.0728(15) 0.0553(13) 0.0136(9) -0.0287(10) -0.0434(13)
+Ni1 Ni2+ 0.033(5) 0.070(6) 0.054(6) 0.022(5) -0.033(5) -0.038(6)
+K1 K1+ 0.108(12) 0.183(18) 0.25(2) 0.059(13) -0.102(14) -0.162(19)
+K2 K1+ 0.039(7) 0.215(17) 0.244(19) 0.065(9) -0.060(10) -0.178(18)
+O1 O2- 0.042(16) 0.17(3) 0.26(4) 0.037(18) -0.16(2) -0.14(3)
+O2 O2- 0.002(14) 0.16(4) 0.002(16) -0.023(18) 0.027(14) 0.03(2)
+O3 O2- 0.12(2) 0.15(3) 0.13(3) 0.12(2) -0.13(2) -0.15(3)
+O4 O2- 0.016(16) 0.09(3) 0.05(2) -0.107(16) 0.037(16) 0.01(2)
+O5 O2- 0.002(14) 0.19(4) 0.10(3) 0.01(2) 0.046(17) -0.13(3)
+O6 O2- 0.006(12) 0.18(3) 0.09(2) 0.081(16) -0.062(14) -0.12(2)
+O7 O2- 0.017(16) 0.32(5) 0.45(8) 0.07(3) -0.13(3) -0.36(6)
+O8 O2- 0.09(3) 0.18(4) 0.06(2) -0.13(3) 0.07(2) -0.09(3)
+O9 O2- 0.15(5) 0.20(6) 0.50(12) 0.10(4) 0.01(7) -0.23(8)
+O10 O2- 0.05(2) 0.17(4) 0.022(19) -0.11(3) 0.094(19) -0.04(3)
+O11 O2- 0.002(12) 0.19(3) 0.40(6) 0.090(19) -0.10(2) -0.29(4)
+O12 O2- 0.004(12) 0.13(3) 0.21(4) -0.006(15) -0.056(19) -0.14(3)
+O13 O2- 0.14(3) 0.13(3) 0.42(7) 0.13(3) -0.27(4) -0.19(4)
+O14 O2- 0.09(2) 0.002(15) 0.09(2) -0.016(15) -0.05(2) -0.023(18)
+O15 O2- 0.019(15) 0.23(4) 0.20(4) 0.06(2) -0.08(2) -0.19(4)
+O16 O2- 0.12(3) 0.31(5) 0.13(3) 0.20(3) -0.11(3) -0.21(4)
+O17 O2- 0.07(2) 0.26(5) 0.002(15) -0.09(3) -0.039(15) 0.00(2)
+O18 O2- 0.18(3) 0.12(2) 0.32(5) 0.15(2) -0.27(3) -0.19(3)
+#End of data_412388-ICSD
+
+

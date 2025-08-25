@@ -1,0 +1,71 @@
+data_189668-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                189668
+_audit_creation_date               2014/02/01
+_chemical_name_systematic          'Bismuth Phosphate'
+_chemical_formula_structural       'Bi (P O4)'
+_chemical_formula_sum              'Bi1 O4 P1'
+_publ_section_title
+;
+Experimental and theoretical investigations on the polymorphism and 
+metastability of Bi P O4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2013 42 42 14999 15015 DTARAF
+_publ_author_name
+;
+S. N. Achary;D. Errandonea;A. Munoz;P. Rodriguez-Hernandez;F.J. 
+Manjon;P.S.R. Krishna;S.J. Patwe;V. Grover;A.K. Tyagi
+;
+_cell_length_a                     6.7549
+_cell_length_b                     6.9551
+_cell_length_c                     6.4700
+_cell_angle_alpha                  90.0
+_cell_angle_beta                   103.95
+_cell_angle_gamma                  90.0
+_cell_volume                       295
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Bi1 Bi3+ 4 e 0.28394 0.14513 0.08817 1. 0 
+P1 P5+ 4 e 0.29933 0.16215 0.61291 1. 0 
+O1 O2- 4 e 0.25990 0.00537 0.44010 1. 0 
+O2 O2- 4 e 0.37939 0.34210 0.51574 1. 0 
+O3 O2- 4 e 0.46480 0.10182 0.81782 1. 0 
+O4 O2- 4 e 0.11546 0.20505 0.70932 1. 0 
+
+#End of data_189668-ICSD
+
+

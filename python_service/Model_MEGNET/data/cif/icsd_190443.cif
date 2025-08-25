@@ -1,0 +1,73 @@
+data_190443-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                190443
+_audit_creation_date               2014/08/01
+_chemical_name_systematic          'Copper Molybdate'
+_chemical_formula_structural       'Cu (Mo O4)'
+_chemical_formula_sum              'Cu1 Mo1 O4'
+_publ_section_title
+;
+Structure and magnetism of novel copper molybdenum oxides eta - Cu Mo 
+O4 and beta - Cu3 Mo2 O9
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of the Physical Society of Japan' 2013 82 5 054802-1 054802-5 JUPSAU
+_publ_author_name                  'Hara, Shigeo;Sato, Hirohiko'
+_cell_length_a                     6.3518(4)
+_cell_length_b                     6.9857(6)
+_cell_length_c                     7.4472(4)
+_cell_angle_alpha                  73.527(4)
+_cell_angle_beta                   72.9783(17)
+_cell_angle_gamma                  84.954(3)
+_cell_volume                       303
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0235
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Cu1 Cu2+ 2 i 0.81644(5) 0.31342(5) 0.83997(4) 1. 0 0.697(6) 
+Cu2 Cu2+ 2 i 0.18813(5) 0.30446(4) 0.50164(4) 1. 0 0.664(6) 
+Mo1 Mo6+ 2 i 0.21790(3) 0.28052(3) 0.99607(2) 1. 0 0.544(5) 
+Mo2 Mo6+ 2 i 0.78242(3) 0.27595(3) 0.35981(3) 1. 0 0.515(5) 
+O1 O2- 2 i 0.85160(2) 0.3523(2) 0.0782(2) 1. 0 0.77(3) 
+O2 O2- 2 i 0.5033(2) 0.3313(2) 0.4198(2) 1. 0 1.03(3) 
+O3 O2- 2 i 0.1448(2) 0.3660(2) 0.7519(2) 1. 0 0.82(3) 
+O4 O2- 2 i 0.4985(2) 0.3255(2) 0.91540(2) 1. 0 1.04(3) 
+O5 O2- 2 i 0.86340(3) 0.3150(2) 0.5715(2) 1. 0 0.86(3) 
+O6 O2- 2 i 0.2097(3) 0.97550(2) 0.5972(2) 1. 0 1.36(3) 
+O7 O2- 2 i 0.1969(3) 0.0299(2) 0.0444(2) 1. 0 1.38(3) 
+O8 O2- 2 i 0.1448(2) 0.3125(2) 0.2493(2) 1. 0 0.73(3) 
+
+#End of data_190443-ICSD
+
+

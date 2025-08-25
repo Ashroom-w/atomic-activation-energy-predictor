@@ -1,0 +1,67 @@
+data_39768-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                39768
+_audit_creation_date               1995/01/10
+_audit_update_record               2013/08/01
+_chemical_name_systematic          'Aluminium Bromide'
+_chemical_formula_structural       'Al Br3'
+_chemical_formula_sum              'Al1 Br3'
+_publ_section_title
+;
+Crystal structure of aluminium tribromide and triiodide
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zhurnal Neorganicheskoi Khimii' 1994 39 * 552 555 ZNOKAQ
+2 'Russian Journal of Inorganic Chemistry' 1994 39 * 526 529 RJICAQ
+_publ_author_name                  'Troyanov, S.I.'
+_cell_length_a                     7.503(3)
+_cell_length_b                     7.073(3)
+_cell_length_c                     10.273(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   96.39(3)
+_cell_angle_gamma                  90.
+_cell_volume                       541.79
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.057
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+Br1-	-1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Al1 Al3+ 4 e 0.197(1) -.092(1) 0.5510(8) 1. 0 2.3(2) 
+Br1 Br1- 4 e 0.3980(4) 0.0848(5) 0.6675(3) 1. 0 3.53(6) 
+Br2 Br1- 4 e 0.2508(5) -.3910(4) 0.5110(4) 1. 0 3.76(6) 
+Br3 Br1- 4 e -.0806(4) -.0673(5) 0.6452(2) 1. 0 2.85(6) 
+
+#End of data_39768-ICSD
+
+

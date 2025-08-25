@@ -1,0 +1,71 @@
+data_191385-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                191385
+_audit_creation_date               2014/08/01
+_chemical_name_systematic          'Mercury Diiodate(V)'
+_chemical_formula_structural       'Hg (I O3)2'
+_chemical_formula_sum              'Hg1 I2 O6'
+_publ_section_title
+;
+Ab initio calculation of structural, electronic and optical 
+properties of Hg (I O3)2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physica B, Condensed Matter' 2014 433 * 117 121 PHYBE3
+_publ_author_name
+;
+Lagoun, Brahim;Bentria, Bachir;Lefkaier, Ibn Khaldoun
+;
+_cell_length_a                     5.85
+_cell_length_b                     5.79
+_cell_length_c                     9.25
+_cell_angle_alpha                  90
+_cell_angle_beta                   102.90
+_cell_angle_gamma                  90.
+_cell_volume                       305.4
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21 1'
+_symmetry_Int_Tables_number        4
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Hg2+	2
+I5+	5
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Hg1 Hg2+ 2 a 0.5749 0.3387 0.17548 1. 0 
+I1 I5+ 2 a 0.2368 0.324 0.424 1. 0 
+I2 I5+ 2 a 0.9234 0.8576 0.15014 1. 0 
+O1 O2- 2 a 0.4645 0.5259 0.4101 1. 0 
+O2 O2- 2 a 0.9707 0.5099 0.345 1. 0 
+O3 O2- 2 a 0.2649 0.156 0.2577 1. 0 
+O4 O2- 2 a 0.669 0.6639 0.0665 1. 0 
+O5 O2- 2 a 0.7979 0.0059 0.2948 1. 0 
+O6 O2- 2 a 0.8338 0.081 0.0078 1. 0 
+
+#End of data_191385-ICSD
+
+

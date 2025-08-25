@@ -1,0 +1,86 @@
+data_192626-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                192626
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Silicon Dioxide'
+_chemical_formula_structural       'Si O2'
+_chemical_formula_sum              'O2 Si1'
+_chemical_name_mineral             'Ferrierite, siliceous'
+_publ_section_title
+;
+Pressure-induced water intrusion in FER-type zeolites and the 
+influence of extraframework species on structural deformations
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Microporous and Mesoporous Materials' 2014 191 * 27 37 MIMMFJ
+_publ_author_name
+;
+Arletti, Rossella;Vezzalini, Giovanna;Quartieri, Simona;Di Renzo, 
+Francesco;Dmitriev, Vladimir
+;
+_cell_length_a                     18.708(1)
+_cell_length_b                     14.0690(8)
+_cell_length_c                     7.4177(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1952.36
+_cell_formula_units_Z              36
+_symmetry_space_group_name_H-M     'P m n n'
+_symmetry_Int_Tables_number        58
+_refine_ls_R_factor_all            0.048
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z+1/2'
+  2	'x+1/2, y+1/2, -z+1/2'
+  3	'-x, y, z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, y+1/2, -z+1/2'
+  6	'-x+1/2, -y+1/2, z+1/2'
+  7	'x, -y, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Si1 Si4+ 4 e 0.1570(7) 0 0 1. 0 0.016(1) 
+Si2 Si4+ 8 h 0.2744(5) 0.0033(11) 0.2912(11) 1. 0 0.016(1) 
+Si3 Si4+ 8 h 0.0846(4) 0.2026(7) 0.010(2) 1. 0 0.016(1) 
+Si4 Si4+ 8 h 0.3294(6) 0.1992(9) 0.2165(18) 1. 0 0.016(1) 
+Si5 Si4+ 8 h 0.6841(7) 0.7930(10) 0.1908(17) 1. 0 0.016(1) 
+O1 O2- 4 f 0.249(1) 0 0.5 1. 0 0.027(2) 
+O2 O2- 8 h 0.2015(7) 0.014(2) 0.186(2) 1. 0 0.027(2) 
+O3 O2- 8 h 0.1086(7) 0.0935(9) -0.023(4) 1. 0 0.027(2) 
+O4 O2- 8 h 0.6546(8) 0.7782(12) -0.013(2) 1. 0 0.027(2) 
+O5 O2- 4 g 0 0.211(2) 0.040(5) 1. 0 0.027(2) 
+O6 O2- 8 h 0.259(1) 0.250(2) 0.276(4) 1. 0 0.027(2) 
+O7 O2- 8 h 0.1314(10) 0.240(2) 0.183(3) 1. 0 0.027(2) 
+O8 O2- 8 h 0.8941(10) 0.741(2) 0.174(3) 1. 0 0.027(2) 
+O9 O2- 8 h 0.323(1) 0.088(1) 0.236(4) 1. 0 0.027(2) 
+O10 O2- 8 h 0.690(1) 0.901(11) 0.245(4) 1. 0 0.027(2) 
+
+#End of data_192626-ICSD
+
+

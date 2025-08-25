@@ -1,0 +1,105 @@
+data_408570-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                408570
+_audit_creation_date               1999/06/02
+_audit_update_record               2013/08/01
+_chemical_name_systematic
+;
+Dicopper(I) Octa-mue3-bromo-octahedro-hexakis(bromotungstate) - Alpha
+;
+_chemical_formula_structural       'Cu2 (Br8 (W Br)6)'
+_chemical_formula_sum              'Br14 Cu2 W6'
+_publ_section_title
+;
+Two modifications of copper(I) octahedro-hexatungsten(II) 
+tetradecabromide, Cu2 (W6 Br14)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1998 624 * 959 964 ZAACAB
+_publ_author_name
+;
+Zheng, Y.-Q.;Grin', Yu.;Peters, K.;von Schnering, H.G.
+;
+_cell_length_a                     15.126(2)
+_cell_length_b                     9.887(1)
+_cell_length_c                     15.954(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       2385.93
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b c a'
+_symmetry_Int_Tables_number        61
+_refine_ls_R_factor_all            0.073
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z+1/2'
+  3	'-x+1/2, y+1/2, z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'x+1/2, -y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Br1-	-1
+Cu1+	1
+W2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+W1 W2+ 8 c 0.95931(1) 0.1574(2) 0.44889(1) 1. 0 
+W2 W2+ 8 c 0.06334(1) 0.1032(2) 0.57618(1) 1. 0 
+W3 W2+ 8 c 0.09716(1) -.0014(2) 0.42846(1) 1. 0 
+Br1 Br1- 8 c 0.8002(3) 0.0555(5) 0.4441(3) 1. 0 
+Br2 Br1- 8 c 0.6194(3) 0.2422(5) 0.5458(3) 1. 0 
+Br3 Br1- 8 c 0.6495(3) 0.2489(6) 0.3159(3) 1. 0 
+Br4 Br1- 8 c 0.4253(3) 0.2383(5) 0.4028(3) 1. 0 
+Br5 Br1- 8 c 0.9917(3) 0.0510(6) 0.3022(3) 1. 0 
+Br6 Br1- 8 c 0.2388(3) 1.0007(7) 0.3342(3) 1. 0 
+Br7 Br1- 8 c 0.4081(4) 0.1173(5) 0.6225(4) 1. 0 
+Cu1 Cu1+ 8 c 0.2831(4) 0.1300(9) 0.7084(5) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+W1 W2+ 0.0080(8) 0.0043(8) 0.0074(8) 0.0019(7) -.0005(6) 0.0024(7)
+W2 W2+ 0.0059(8) 0.0067(8) 0.0055(7) 0.0006(7) -.0009(6) 0.0003(7)
+W3 W2+ 0.0075(8) 0.0074(8) 0.0056(7) 0.0023(7) 0.0004(6) -.0010(8)
+Br1 Br1- 0.012(2) 0.015(2) 0.013(2) 0.004(2) -.004(2) -.001(2)
+Br2 Br1- 0.013(2) 0.011(2) 0.018(2) 0.005(2) -.001(2) 0.001(2)
+Br3 Br1- 0.017(2) 0.016(2) 0.017(2) 0.004(2) 0.004(2) -.009(2)
+Br4 Br1- 0.014(2) 0.010(2) 0.021(2) -.004(2) 0.001(2) -.005(2)
+Br5 Br1- 0.014(2) 0.023(3) 0.006(2) -.001(2) -.001(2) 0.006(2)
+Br6 Br1- 0.011(2) 0.033(3) 0.014(2) -.002(2) 0.004(2) -.002(2)
+Br7 Br1- 0.025(3) 0.013(2) 0.034(3) -.003(2) 0.007(2) 0.013(2)
+Cu1 Cu1+ 0.016(3) 0.041(5) 0.031(4) -.001(3) 0.004(3) 0.006(3)
+#End of data_408570-ICSD
+
+

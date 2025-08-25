@@ -1,0 +1,93 @@
+data_401295-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                401295
+_audit_creation_date               1995/10/17
+_audit_update_record               2000/07/15
+_chemical_name_systematic          'Copper Antimony Dimolybdate'
+_chemical_formula_structural       'Cu Sb (Mo2 O8)'
+_chemical_formula_sum              'Cu1 Mo2 O8 Sb1'
+_publ_section_title
+;
+Zur Darstellung und Kristallstruktur eines neuen Kupfer-Antimon-
+Oxomolybdats: Cu Sb Mo2 O8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 1995 50 * 717 720 ZNBSEN
+_publ_author_name                  'Szillat, H.;Mueller Buschbaum, H.'
+_cell_length_a                     5.554(2)
+_cell_length_b                     4.916(1)
+_cell_length_c                     21.50998
+_cell_angle_alpha                  90.
+_cell_angle_beta                   93.42(3)
+_cell_angle_gamma                  90.
+_cell_volume                       586.25
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'I 1 2/a 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.081
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z'
+  2	'-x, -y, -z'
+  3	'-x+1/2, y, -z'
+  4	'x, y, z'
+  5	'x, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z+1/2'
+  7	'-x, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Mo6+	6
+O2-	-2
+Sb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Sb1 Sb3+ 4 e 0.75 0.19233(4) 0 1. 0 
+Mo1 Mo6+ 8 f 0.35072(3) 0.25607(3) 0.136680(7) 1. 0 
+Cu1 Cu1+ 4 c 0.75 0.25 0.25 1. 0 
+O1 O2- 8 f 0.4286(2) 0.0909(3) 0.05154(6) 1. 0 
+O2 O2- 8 f 0.1945(3) -.0418(3) 0.15971(6) 1. 0 
+O3 O2- 8 f 0.4130(3) 0.4147(3) 0.20943(7) 1. 0 
+O4 O2- 8 f 0.1090(3) 0.4599(3) 0.10318(7) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sb1 Sb3+ 0.01429(6) 0.00972(6) 0.00415(5) 0 -.00192(5) 0
+Mo1 Mo6+ 0.01049(6) 0.00940(6) 0.00246(5) 0.00016(4) -.00050(5) -.00019(4)
+Cu1 Cu1+ 0.0233(2) 0.0190(2) 0.00851(14) -.00292(13) -.00672(13) 
+0.00241(12)
+O1 O2- 0.0116(5) 0.0126(5) 0.0072(4) -.0003(4) 0.0018(4) -.0037(4)
+O2 O2- 0.0165(5) 0.0123(5) 0.0069(4) -.0030(5) -.0020(4) 0.0019(4)
+O3 O2- 0.0153(5) 0.0134(6) 0.0090(5) -.0004(5) 0.0011(4) -.0011(5)
+O4 O2- 0.0165(5) 0.0125(5) 0.0090(5) -.0009(5) -.0027(4) -.0031(5)
+#End of data_401295-ICSD
+
+

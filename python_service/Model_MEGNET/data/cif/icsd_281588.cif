@@ -1,0 +1,96 @@
+data_281588-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                281588
+_audit_creation_date               2004/10/01
+_audit_update_record               2007/08/01
+_chemical_name_systematic
+;
+Calcium Potassium Cyclo-triphosphate(V)
+;
+_chemical_formula_structural       'Ca K (P3 O9)'
+_chemical_formula_sum              'Ca1 K1 O9 P3'
+_publ_section_title
+;
+Calcium potassium cyclo-triphosphate
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section E. Structure Reports Online'
+ 2004 60 * i15 i17 ACSEBH
+2 'Powder Diffraction' 1989 4 * 40 54 PODIE2
+_publ_author_name                  'Sandstroem, M.;Bostroem, D.'
+_cell_length_a                     6.8090(3)
+_cell_length_b                     6.8090(3)
+_cell_length_c                     10.3760(9)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       416.61
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -6 c 2'
+_symmetry_Int_Tables_number        188
+_refine_ls_R_factor_all            0.024
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, x-y, -z'
+  2	'-x+y, y, -z'
+  3	'-y, -x, -z'
+  4	'x, x-y, z+1/2'
+  5	'-x+y, y, z+1/2'
+  6	'-y, -x, z+1/2'
+  7	'-x+y, -x, -z+1/2'
+  8	'-y, x-y, -z+1/2'
+  9	'x, y, -z+1/2'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ca2+	2
+K1+	1
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ca1 Ca2+ 2 c 0.33333 0.66667 0 1. 0 0.01396(15) 
+K1 K1+ 2 e 0.66667 0.33333 0 1. 0 0.0233(2) 
+P1 P5+ 6 k 0.73221(9) 0.96188(9) 0.75 1. 0 0.01192(13) 
+O1 O2- 6 k 0.8054(3) 0.7734(3) 0.75 1. 0 0.0220(3) 
+O2 O2- 12 l 0.6141(2) 0.9486(2) 0.87205(11) 1. 0 0.0239(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ca1 Ca2+ 0.0153(2) 0.0153(2) 0.0113(3) 0.00765(10) 0 0
+K1 K1+ 0.0220(3) 0.0220(3) 0.0260(4) 0.01100(13) 0 0
+P1 P5+ 0.0098(2) 0.0124(3) 0.0140(2) 0.00589(19) 0 0
+O1 O2- 0.0127(7) 0.0127(7) 0.041(1) 0.0067(7) 0 0
+O2 O2- 0.0284(7) 0.0230(6) 0.0208(6) 0.0131(5) 0.0106(5) 0.0034(5)
+#End of data_281588-ICSD
+
+

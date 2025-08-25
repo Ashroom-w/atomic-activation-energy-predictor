@@ -1,0 +1,78 @@
+data_23959-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                23959
+_audit_creation_date               1986/10/14
+_audit_update_record               2010/08/01
+_chemical_name_systematic          'Cesium Copper Chloride'
+_chemical_formula_structural       'Cs Cu Cl3'
+_chemical_formula_sum              'Cl3 Cs1 Cu1'
+_publ_section_title
+;
+A redetermination of the crystal structure of Cs Cu Cl3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 1966 5 * 277 280 INOCAJ
+2 'Phase Transition' 1992 38 * 127 220 PHTRDP
+_publ_author_name
+;
+Schlueter, A.W.;Jacobson, R.A.;Rundle, R.E.
+;
+_cell_length_a                     7.2157(5)
+_cell_length_b                     7.2157(5)
+_cell_length_c                     18.1777(10)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       819.65
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'P 61 2 2'
+_symmetry_Int_Tables_number        178
+_refine_ls_R_factor_all            0.0505
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, x-y, -z+1/6'
+  2	'-x+y, y, -z+1/2'
+  3	'-y, -x, -z+5/6'
+  4	'-x, -x+y, -z+2/3'
+  5	'x-y, -y, -z'
+  6	'y, x, -z+1/3'
+  7	'x-y, x, z+1/6'
+  8	'y, -x+y, z+5/6'
+  9	'-x, -y, z+1/2'
+ 10	'-x+y, -x, z+2/3'
+ 11	'-y, x-y, z+1/3'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Cs1+	1
+Cu2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cs1 Cs1+ 6 b 0.35458(10) 0.70916(20) 0.25 1. 0 
+Cu1 Cu2+ 6 a 0.0616(3) 0 0 1. 0 
+Cl1 Cl1- 6 b 0.8877(3) 0.7754(6) 0.25 1. 0 
+Cl2 Cl1- 12 c 0.3540(5) 0.2095(5) 0.2418(2) 1. 0 
+
+#End of data_23959-ICSD
+
+

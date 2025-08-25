@@ -1,0 +1,77 @@
+data_161831-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                161831
+_audit_creation_date               2009/02/01
+_audit_update_record               2010/02/01
+_chemical_name_systematic
+;
+Calcium Oxide - Wurtzite-type, Unstable
+;
+_chemical_formula_structural       'Ca O'
+_chemical_formula_sum              'Ca1 O1'
+_publ_section_title
+;
+A first-principle analysis on the phase stabilities, chemical bonds 
+and band gaps of wurtzite structure Ax Zn1-x O alloys (A= Ca, Cd, Mg)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Physics: Condensed Matter' 2008 20 * 235221-1 235221-9 JCOMEL
+_publ_author_name
+;
+Fan, X.-F.;Sun, H.-D.;Shen, Z.-X.;Kuo Jerlai;Lu, Y.-M.
+;
+_cell_length_a                     3.8939
+_cell_length_b                     3.8939
+_cell_length_c                     4.6755
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       61.39
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 63 m c'
+_symmetry_Int_Tables_number        186
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -x+y, z+1/2'
+  2	'x-y, -y, z+1/2'
+  3	'y, x, z+1/2'
+  4	'x-y, x, z+1/2'
+  5	'y, -x+y, z+1/2'
+  6	'-x, -y, z+1/2'
+  7	'x, x-y, z'
+  8	'-x+y, y, z'
+  9	'-y, -x, z'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ca2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ca1 Ca2+ 2 b 0.3333 0.6667 0 1. 0 
+O1 O2- 2 b 0.3333 0.6667 0.4997 1. 0 
+
+#End of data_161831-ICSD
+
+

@@ -1,0 +1,115 @@
+data_250636-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                250636
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Dicerium(IV) Tellurate(IV) Dibromide
+;
+_chemical_formula_structural       '(Ce2 Te7 O17) Br2'
+_chemical_formula_sum              'Br2 Ce2 O17 Te7'
+_publ_section_title
+;
+Cerium (IV) Tellurite Halides [Ce2 Te7 O17]X2 (X = Cl- or Br-): The 
+First Cerium- Containing Cationic Frameworks
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2012 51 19 10083 10085 INOCAJ
+_publ_author_name
+;
+Lin, Jian;Diwu, Juan;Cross, Justin N.;Villa, Eric M.;Albrecht-
+Schmitt, Thomas E.
+;
+_cell_length_a                     9.718(3)
+_cell_length_b                     5.3929(18)
+_cell_length_c                     19.025(6)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   97.067(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       989.49
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 2/n 1'
+_symmetry_Int_Tables_number        13
+_refine_ls_R_factor_all            0.013
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z+1/2'
+  2	'-x+1/2, y, -z+1/2'
+  3	'-x, -y, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Br1-	-1
+Ce4+	4
+O2-	-2
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ce1 Ce4+ 4 g 0.903175(17) 0.13626(3) 0.408548(9) 1 0 0.00523(5) 
+Te1 Te4+ 4 g 0.62254(2) 0.60316(4) 0.410789(10) 1 0 0.00544(5) 
+Te2 Te4+ 2 f 0.7500 0.44340(5) 0.2500 1 0 0.00551(6) 
+Te3 Te4+ 4 g 0.81448(2) 0.32466(3) 0.580257(10) 1 0 0.00535(5) 
+Te4 Te4+ 4 g 1.06989(2) -0.01578(4) 0.243695(10) 1 0 0.00656(5) 
+Br1 Br1- 4 g 0.39091(3) 0.16497(6) 0.421348(17) 1 0 0.01082(7) 
+O1 O2- 4 g 0.6915(2) 0.3634(4) 0.35007(11) 1 0 0.0071(4) 
+O2 O2- 4 g 0.9505(2) 0.5697(4) 0.58904(11) 1 0 0.0095(4) 
+O3 O2- 4 g 1.0489(2) -0.1209(4) 0.33685(11) 1 0 0.0080(4) 
+O4 O2- 4 g 0.7538(2) 0.4047(4) 0.47743(11) 1 0 0.0085(4) 
+O5 O2- 4 g 0.7594(2) 0.8357(4) 0.40018(12) 1 0 0.0100(5) 
+O6 O2- 4 g 0.9176(2) 0.0982(4) 0.53265(11) 1 0 0.0077(4) 
+O7 O2- 4 g 0.8847(2) 0.2113(4) 0.28553(11) 1 0 0.0088(4) 
+O8 O2- 2 e 1.2500 -0.1923(6) 0.2500 1 0 0.0100(6) 
+O9 O2- 4 g 0.9734(2) -0.2767(4) 0.19789(11) 1 0 0.0113(5) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ce1 Ce4+ 0.00557(8) 0.00500(8) 0.00515(8) -0.00034(6) 0.00078(6) 
+-0.00001(6)
+Te1 Te4+ 0.00525(9) 0.00520(10) 0.00604(9) -0.00027(7) 0.00133(7) 
+-0.00028(7)
+Te2 Te4+ 0.00588(13) 0.00538(13) 0.00522(12) 0.000 0.00046(10) 0.000
+Te3 Te4+ 0.00547(10) 0.00503(10) 0.00576(9) -0.00043(7) 0.00155(7) 
+-0.00049(7)
+Te4 Te4+ 0.00615(10) 0.00814(10) 0.00547(9) -0.00079(7) 0.00108(7) 
+0.00102(7)
+Br1 Br1- 0.01138(15) 0.00934(15) 0.01247(15) -0.00159(11) 0.00443(12) 
+-0.00141(12)
+O1 O2- 0.0086(11) 0.0063(10) 0.0069(10) 0.0014(8) 0.0027(8) -0.0010(8)
+O2 O2- 0.0098(11) 0.0063(11) 0.0126(11) -0.0025(8) 0.0022(9) 0.0012(9)
+O3 O2- 0.0080(10) 0.0098(11) 0.0063(10) 0.0025(8) 0.0015(8) 0.0010(8)
+O4 O2- 0.0114(11) 0.0086(11) 0.0051(10) 0.0035(9) -0.0004(8) 0.0001(8)
+O5 O2- 0.0087(11) 0.0095(11) 0.0121(11) -0.0024(8) 0.0021(9) 0.0000(8)
+O6 O2- 0.0093(11) 0.0066(10) 0.0076(10) 0.0020(8) 0.0022(9) -0.0014(8)
+O7 O2- 0.0089(10) 0.0112(11) 0.0064(10) 0.0049(9) 0.0010(9) 0.0023(8)
+O8 O2- 0.0046(15) 0.0109(16) 0.0150(16) 0.000 0.0030(12) 0.000
+O9 O2- 0.0096(11) 0.0148(12) 0.0095(11) -0.0047(9) 0.0008(9) -0.0020(9)
+#End of data_250636-ICSD
+
+

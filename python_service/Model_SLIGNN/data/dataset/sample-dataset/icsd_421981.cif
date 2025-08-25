@@ -1,0 +1,88 @@
+data_421981-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                421981
+_audit_creation_date               2008/08/01
+_audit_update_record               2011/02/01
+_chemical_name_systematic          'Lead Titanate Phosphate'
+_chemical_formula_structural       'Pb Ti P2 O8'
+_chemical_formula_sum              'O8 P2 Pb1 Ti1'
+_publ_section_title                'Private Communication'
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Private Communication' 2010 2010 * 1 1 PRICO6
+_publ_author_name                  'Driss, A.'
+_cell_length_a                     8.2138(10)
+_cell_length_b                     5.164(3)
+_cell_length_c                     14.969(3)
+_cell_angle_alpha                  90
+_cell_angle_beta                   93.38(2)
+_cell_angle_gamma                  90
+_cell_volume                       633.82
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'I 1 2/a 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0165
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z'
+  2	'-x, -y, -z'
+  3	'-x+1/2, y, -z'
+  4	'x, y, z'
+  5	'x, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z+1/2'
+  7	'-x, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+P5+	5
+Pb2+	2
+Ti4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 4 e 0.75 0.67465(7) 0 1 0 0.0186(3) 
+Ti1 Ti4+ 4 d 0.75 0.75 -0.25 1 0 0.0041(4) 
+P1 P5+ 8 f 0.8857(2) 0.2619(4) -0.35635(11) 1 0 0.0045(4) 
+O1 O2- 8 f 0.7672(5) 0.0408(8) -0.3325(3) 1 0 0.0061(10) 
+O2 O2- 8 f 0.9377(6) 0.2134(10) -0.4498(3) 1 0 0.0142(12) 
+O3 O2- 8 f 0.7945(5) 0.5226(9) -0.3511(3) 1 0 0.0089(10) 
+O4 O2- 8 f 1.0279(6) 0.2665(10) -0.2857(3) 1 0 0.0091(10) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.0316(4) 0.0138(3) 0.0099(3) 0 -0.00296(18) 0
+Ti1 Ti4+ 0.0039(10) 0.0022(8) 0.0060(9) 0.0003(7) -0.0012(7) 0.0008(8)
+P1 P5+ 0.0036(10) 0.0033(9) 0.0067(9) 0.0003(7) 0.0002(7) 0.0001(8)
+O1 O2- 0.004(2) 0.001(2) 0.013(2) -0.002(2) -0.0040(18) 0.004(2)
+O2 O2- 0.017(3) 0.013(3) 0.013(3) 0.000(2) 0.007(2) -0.006(2)
+O3 O2- 0.007(2) 0.012(3) 0.008(2) 0.005(2) -0.0013(17) -0.001(2)
+O4 O2- 0.008(3) 0.006(2) 0.013(3) 0.001(2) -0.001(2) 0.000(2)
+#End of data_421981-ICSD
+
+

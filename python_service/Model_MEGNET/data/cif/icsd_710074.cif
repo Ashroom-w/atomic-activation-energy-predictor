@@ -1,0 +1,95 @@
+data_710074-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                710074
+_audit_creation_date               2012/08/01
+_chemical_name_systematic          'Rubidium Chromium(III) Diphosphate'
+_chemical_formula_structural       'Rb Cr (P2 O7)'
+_chemical_formula_sum              'Cr1 O7 P2 Rb1'
+_publ_section_title
+;
+Crystal structure of rubidium chromium diphosphate, Rb Cr P2 O7
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie - New Crystal Structures'
+ 2011 226 4 443 444 ZKNSFT
+_publ_author_name                  'Zhao Dan;Li Feifei'
+_cell_length_a                     7.475(5)
+_cell_length_b                     9.888(6)
+_cell_length_c                     8.226(5)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   106.013(8)
+_cell_angle_gamma                  90.00
+_cell_volume                       584.42
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0374
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cr3+	3
+O2-	-2
+P5+	5
+Rb1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 4 e 0.81363(7) 0.31147(6) 0.45068(6) 1 0 0.01729(18) 
+Cr1 Cr3+ 4 e 0.23733(10) 0.39948(8) 0.26034(9) 1 0 0.00454(19) 
+P1 P5+ 4 e 0.86912(17) 0.59579(12) 0.16780(15) 1 0 0.0046(3) 
+O1 O2- 4 e 0.4443(5) 0.2809(3) 0.2409(4) 1 0 0.0078(7) 
+P2 P5+ 4 e 0.56592(16) 0.63277(13) 0.31220(15) 1 0 0.0053(3) 
+O2 O2- 4 e 0.0101(4) 0.4978(4) 0.2743(4) 1 0 0.0073(7) 
+O3 O2- 4 e 0.3710(5) 0.5748(4) 0.2678(4) 1 0 0.0092(7) 
+O4 O2- 4 e 0.0868(5) 0.2368(3) 0.2579(4) 1 0 0.0083(7) 
+O5 O2- 4 e 0.3199(5) 0.3949(4) 0.5101(5) 1 0 0.0128(8) 
+O6 O2- 4 e 0.6707(5) 0.5532(3) 0.1932(4) 1 0 0.0081(7) 
+O7 O2- 4 e 0.8529(5) 0.5890(4) -0.0165(4) 1 0 0.0117(8) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Rb1 Rb1+ 0.0157(3) 0.0169(3) 0.0176(3) 0.0005(2) 0.0018(2) -0.0025(2)
+Cr1 Cr3+ 0.0056(4) 0.0015(4) 0.0071(4) 0.0005(3) 0.0027(3) 0.0005(3)
+P1 P5+ 0.0057(5) 0.0030(6) 0.0055(5) 0.0006(4) 0.0023(4) 0.0006(4)
+O1 O2- 0.0074(13) 0.0040(13) 0.0126(13) -0.0005(11) 0.0035(11) -0.0009(11)
+P2 P5+ 0.0057(5) 0.0029(6) 0.0082(5) -0.0010(4) 0.0031(4) -0.0001(4)
+O2 O2- 0.0075(13) 0.0059(13) 0.0094(13) 0.0005(11) 0.0037(11) -0.0007(11)
+O3 O2- 0.0089(13) 0.0065(14) 0.0124(14) -0.0021(11) 0.0033(11) -0.0006(11)
+O4 O2- 0.0096(13) 0.0044(13) 0.0110(13) 0.0007(11) 0.0030(11) 0.0000(11)
+O5 O2- 0.0163(14) 0.0116(15) 0.0099(13) -0.0006(12) 0.0024(12) 0.0007(12)
+O6 O2- 0.0081(13) 0.0068(14) 0.0101(13) -0.0002(11) 0.0038(11) -0.0011(11)
+O7 O2- 0.0133(14) 0.0121(14) 0.0104(14) 0.0022(12) 0.0041(11) 0.0003(12)
+#End of data_710074-ICSD
+
+

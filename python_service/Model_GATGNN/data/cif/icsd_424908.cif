@@ -1,0 +1,85 @@
+data_424908-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                424908
+_audit_creation_date               2013/08/01
+_chemical_name_systematic          'Lanthanum Undecafluorodizirconate'
+_chemical_formula_structural       'La (Zr2 F11)'
+_chemical_formula_sum              'F11 La1 Zr2'
+_publ_section_title
+;
+Structural investigation of alpha-LaZr2F11 by coupling X - ray powder 
+diffraction, 19F solid state NMR and DFT calculations
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2013 199 * 326 333 JSSCBI
+_publ_author_name
+;
+Martineau, Charlotte;Legein, Christophe;Body, Monique;Peron, 
+Olivier;Boulard, Brigitte;Fayon, Franck
+;
+_cell_length_a                     7.785(1)
+_cell_length_b                     10.0857(10)
+_cell_length_c                     11.102(1)
+_cell_angle_alpha                  90.000
+_cell_angle_beta                   90.000
+_cell_angle_gamma                  90.000
+_cell_volume                       871.7
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'I b a m'
+_symmetry_Int_Tables_number        72
+_refine_ls_R_factor_all            0.037
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, z+1/2'
+  2	'x, -y, z+1/2'
+  3	'x, y, -z'
+  4	'-x, -y, -z'
+  5	'x, -y, -z+1/2'
+  6	'-x, y, -z+1/2'
+  7	'-x, -y, z'
+  8	'x, y, z'
+  9	'-x+1/2, y+1/2, z'
+ 10	'x+1/2, -y+1/2, z'
+ 11	'x+1/2, y+1/2, -z+1/2'
+ 12	'-x+1/2, -y+1/2, -z+1/2'
+ 13	'x+1/2, -y+1/2, -z'
+ 14	'-x+1/2, y+1/2, -z'
+ 15	'-x+1/2, -y+1/2, z+1/2'
+ 16	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+F1-	-1
+La3+	3
+Zr4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+La1 La3+ 4 a 0.0000 0.0000 0.2500 1.000 0 0.0154(9) 
+Zr1 Zr4+ 8 j 0.3674(3) 0.1808(2) 0.0000 1.000 0 0.0173(9) 
+F1 F1- 4 d 0.5000 0.0000 0.0000 1.000 0 0.023(5) 
+F2 F1- 8 j 0.133(1) 0.278(4) 0.0000 1.000 0 0.050(4) 
+F3 F1- 16 k 0.2353(9) 0.0777(8) 0.123(1) 1.000 0 0.034(3) 
+F4 F1- 16 k 0.4004(9) 0.3109(8) 0.1362(5) 1.000 0 0.034(3) 
+
+#End of data_424908-ICSD
+
+

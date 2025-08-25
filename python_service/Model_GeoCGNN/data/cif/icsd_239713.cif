@@ -1,0 +1,85 @@
+data_239713-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                239713
+_audit_creation_date               2016/08/01
+_chemical_name_systematic          'Dicesium Trivanadate'
+_chemical_formula_structural       'Cs2 V3 O8'
+_chemical_formula_sum              'Cs2 O8 V3'
+_chemical_name_mineral             Fresnoite
+_publ_section_title
+;
+High-pressure behaviour of Cs2 V3 O8 fresnoite
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2016 238 * 252 258 JSSCBI
+_publ_author_name
+;
+Grzechnik, Andrzej;Yeon, Jeongho;zur Loye, Hans-Conrad;Friese, Karen
+;
+_cell_length_a                     9.029(3)
+_cell_length_b                     9.029(3)
+_cell_length_c                     4.718(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       384.62
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 4/m b m'
+_symmetry_Int_Tables_number        127
+_refine_ls_R_factor_all            0.0211
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'y+1/2, x+1/2, -z'
+  2	'-y+1/2, -x+1/2, -z'
+  3	'-y, x, -z'
+  4	'y, -x, -z'
+  5	'x+1/2, -y+1/2, -z'
+  6	'-x+1/2, y+1/2, -z'
+  7	'x, y, -z'
+  8	'-x, -y, -z'
+  9	'-y+1/2, -x+1/2, z'
+ 10	'y+1/2, x+1/2, z'
+ 11	'y, -x, z'
+ 12	'-y, x, z'
+ 13	'-x+1/2, y+1/2, z'
+ 14	'x+1/2, -y+1/2, z'
+ 15	'-x, -y, z'
+ 16	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cs1+	1
+O2-	-2
+V4.67+	4.67
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cs1 Cs1+ 4 h 0.17515(19) 0.32485(19) 0.5 1 0 0.028(4) 
+V1 V4.67+ 4 g 0.1300(4) 0.6300(4) 0 1 0 0.013(2) 
+V2 V4.67+ 2 a 0 0 0 1 0 0.008(3) 
+O1 O2- 2 b 0 0 0.5 1 0 0.027(4) 
+O2 O2- 4 h 0.119(2) 0.619(2) 0.5 1 0 0.027(4) 
+O3 O2- 8 i 0.0830(17) 0.8063(19) 0 1 0 0.027(4) 
+O4 O2- 2 d 0 0.5 0 1 0 0.027(4) 
+
+#End of data_239713-ICSD
+
+

@@ -1,0 +1,100 @@
+data_174185-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                174185
+_audit_creation_date               2010/08/01
+_chemical_name_systematic
+;
+Tetrabarium Samarium Triruthenium(IV,V) Dodecaoxide
+;
+_chemical_formula_structural       'Ba4 Sm Ru3 O12'
+_chemical_formula_sum              'Ba4 O12 Ru3 Sm1'
+_chemical_name_mineral             'Perovskite 12L'
+_publ_section_title
+;
+Magnetic properties of quadruple perovskites Ba4 Ln Ru3 O12 (Ln = La, 
+Nd, Sm-Gd, Dy-Lu)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2010 183 1 33 40 JSSCBI
+_publ_author_name
+;
+Shimoda, Y.;Doi, Y.;Wakeshima, M.;Hinatsu, Y.
+;
+_cell_length_a                     10.207(5)
+_cell_length_b                     5.8989(3)
+_cell_length_c                     29.338(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   91.38(1)
+_cell_angle_gamma                  90
+_cell_volume                       1765.93
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.0238
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+O2-	-2
+Ru4.333+	4.333
+Sm3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Ba1 Ba2+ 4 i 0.330(3) 0 0.537(1) 1. 0 0.60(4) 
+Ba2 Ba2+ 4 i 0.339(3) 0 0.385(1) 1. 0 0.60(4) 
+Ba3 Ba2+ 4 i -0.010(3) 0 0.286(1) 1. 0 0.60(4) 
+Ba4 Ba2+ 4 i 0.331(3) 0 0.798(1) 1. 0 0.60(4) 
+Ba5 Ba2+ 4 i 0.003(3) 0 0.129(1) 1. 0 0.60(4) 
+Ba6 Ba2+ 4 i 0.333(3) 0 0.951(1) 1. 0 0.60(4) 
+Sm1 Sm3+ 4 i 0.328(3) 0 0.668(2) 1. 0 0.47(6) 
+Sm2 Sm3+ 2 a 0 0 0 1. 0 0.47(6) 
+Ru1 Ru4.333+ 2 c 0 0 0.5 1. 0 0.72(5) 
+Ru2 Ru4.333+ 4 i 0.006(4) 0 0.414(1) 1. 0 0.72(5) 
+Ru3 Ru4.333+ 4 i 0.324(4) 0 0.253(1) 1. 0 0.72(5) 
+Ru4 Ru4.333+ 4 i 0.334(4) 0 0.167(1) 1. 0 0.72(5) 
+Ru5 Ru4.333+ 4 i 0.341(4) 0 0.081(1) 1. 0 0.72(5) 
+O1 O2- 4 i 0.157(5) 0 0.459(2) 1. 0 1.0(1) 
+O2 O2- 4 i 0.121(6) 0 0.638(2) 1. 0 1.0(1) 
+O3 O2- 4 i 0.551(5) 0 0.276(2) 1. 0 1.0(1) 
+O4 O2- 4 i 0.823(5) 0 0.790(2) 1. 0 1.0(1) 
+O5 O2- 4 i 0.496(5) 0 0.128(2) 1. 0 1.0(1) 
+O6 O2- 4 i 0.808(6) 0 0.959(2) 1. 0 1.0(1) 
+O7 O2- 8 j 0.424(5) 0.739(6) 0.457(2) 1. 0 1.0(1) 
+O8 O2- 8 j 0.416(4) 0.744(6) 0.617(2) 1. 0 1.0(1) 
+O9 O2- 8 j 0.222(5) 0.746(5) 0.710(2) 1. 0 1.0(1) 
+O10 O2- 8 j 0.095(4) 0.742(5) 0.791(2) 1. 0 1.0(1) 
+O11 O2- 8 j 0.246(4) 0.716(5) 0.880(2) 1. 0 1.0(1) 
+O12 O2- 8 j 0.048(6) 0.705(6) 0.950(2) 1. 0 1.0(1) 
+
+#End of data_174185-ICSD
+
+

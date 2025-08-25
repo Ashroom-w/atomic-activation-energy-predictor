@@ -1,0 +1,92 @@
+data_168814-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                168814
+_audit_creation_date               2011/02/01
+_chemical_name_systematic
+;
+Dibismuth Trioxide - Eta,defective Fluorite Structure
+;
+_chemical_formula_structural       'Bi2 O3'
+_chemical_formula_sum              'Bi2 O3'
+_publ_section_title
+;
+Structures and energetics of Bi2 O3 polymorphs in a defective 
+fluorite family derived by systematic first-principles lattice 
+dynamics calculations
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physical Review, Serie 3. B - Condensed Matter (18,1978-)'
+ 2010 81 * 094117-1 094117-11 PRBMDO
+_publ_author_name
+;
+Matsumoto, A.;Koyama, Y.;Tanaka, I.
+;
+_cell_length_a                     11.42
+_cell_length_b                     11.42
+_cell_length_c                     11.42
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1489.36
+_cell_formula_units_Z              16
+_symmetry_space_group_name_H-M     'P a -3'
+_symmetry_Int_Tables_number        205
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-z+1/2, x+1/2, y'
+  2	'z+1/2, x, -y+1/2'
+  3	'z, -x+1/2, y+1/2'
+  4	'-z, -x, -y'
+  5	'y, -z+1/2, x+1/2'
+  6	'-y+1/2, z+1/2, x'
+  7	'y+1/2, z, -x+1/2'
+  8	'-y, -z, -x'
+  9	'x+1/2, y, -z+1/2'
+ 10	'x, -y+1/2, z+1/2'
+ 11	'-x+1/2, y+1/2, z'
+ 12	'-x, -y, -z'
+ 13	'z+1/2, -x+1/2, -y'
+ 14	'-z+1/2, -x, y+1/2'
+ 15	'-z, x+1/2, -y+1/2'
+ 16	'z, x, y'
+ 17	'-y, z+1/2, -x+1/2'
+ 18	'y+1/2, -z+1/2, -x'
+ 19	'-y+1/2, -z, x+1/2'
+ 20	'y, z, x'
+ 21	'-x+1/2, -y, z+1/2'
+ 22	'-x, y+1/2, -z+1/2'
+ 23	'x+1/2, -y+1/2, -z'
+ 24	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Bi1 Bi3+ 8 c 0.255 0.255 0.255 1. 0 
+Bi2 Bi3+ 24 d 0.977 -0.009 0.259 1. 0 
+O1 O2- 24 d 0.618 0.087 0.135 1. 0 
+O2 O2- 24 d 0.104 0.636 0.681 1. 0 
+
+#End of data_168814-ICSD
+
+

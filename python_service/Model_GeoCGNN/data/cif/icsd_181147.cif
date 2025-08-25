@@ -1,0 +1,73 @@
+data_181147-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                181147
+_audit_creation_date               2012/02/01
+_chemical_name_systematic          'Dimanganese Hexaoxoferroantimonate'
+_chemical_formula_structural       'Mn2 (Fe Sb O6)'
+_chemical_formula_sum              'Fe1 Mn2 O6 Sb1'
+_publ_section_title
+;
+Crystal structure and magnetic properties of double perovskite Mn2 Fe 
+Sb O6
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Research Bulletin' 2011 46 8 1247 1251 MRBUAC
+_publ_author_name
+;
+Tyutyunnik, A.P.;Bazuev, G.V.;Kuznetsov, M.V.;Zainulin, Yu.G.
+;
+_cell_length_a                     5.2431(3)
+_cell_length_b                     5.3935(3)
+_cell_length_c                     7.6358(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   89.963(2)
+_cell_angle_gamma                  90.
+_cell_volume                       215.93
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0152
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Fe3+	3
+Mn2+	2
+O2-	-2
+Sb5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Mn1 Mn2+ 4 e 0.0103(9) 0.0481(6) 0.2502(7) 1. 0 0.029(3) 
+Fe1 Fe3+ 2 d 0.5 0 0 1. 0 0.021(3) 
+Sb1 Sb5+ 2 c 0.5 0 0.5 1. 0 0.025(3) 
+O1 O2- 4 e 0.314(2) 0.315(2) 0.056(2) 1. 0 0.031(6) 
+O2 O2- 4 e 0.303(3) 0.313(2) 0.433(2) 1. 0 0.030(6) 
+O3 O2- 4 e 0.885(2) 0.451(3) 0.240(2) 1. 0 0.028(5) 
+
+#End of data_181147-ICSD
+
+

@@ -1,0 +1,84 @@
+data_193981-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                193981
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Dicopper Cobalt Tetrathiosilicate'
+_chemical_formula_structural       'Cu2 Co (Si S4)'
+_chemical_formula_sum              'Co1 Cu2 S4 Si1'
+_publ_section_title
+;
+X-ray diffraction analysis of stannite, wurtz-stannite and pseudo-
+cubic quaternary compounds by Rietveld method
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Revista Mexicana de Fisico' 2014 60 2 168 175 RMXFAT
+_publ_author_name
+;
+Quintero, M.;Marquina, J.;Quintero, E.;Moreno, E.;Alvarez, S.;Rincon, 
+C.;Grima, P.;Bocaranda, P.;Rivero, D.;Henao, J.A.;Macias, M.A.
+;
+_cell_length_a                     5.2693(1)
+_cell_length_b                     5.2693(1)
+_cell_length_c                     10.3363(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       286.99
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'I -4 2 m'
+_symmetry_Int_Tables_number        121
+_refine_ls_R_factor_all            0.0278
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y, -x, z'
+  2	'y, x, z'
+  3	'y, -x, -z'
+  4	'-y, x, -z'
+  5	'x, -y, -z'
+  6	'-x, y, -z'
+  7	'-x, -y, z'
+  8	'x, y, z'
+  9	'-y+1/2, -x+1/2, z+1/2'
+ 10	'y+1/2, x+1/2, z+1/2'
+ 11	'y+1/2, -x+1/2, -z+1/2'
+ 12	'-y+1/2, x+1/2, -z+1/2'
+ 13	'x+1/2, -y+1/2, -z+1/2'
+ 14	'-x+1/2, y+1/2, -z+1/2'
+ 15	'-x+1/2, -y+1/2, z+1/2'
+ 16	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Co2+	2
+Cu1+	1
+S2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Cu1 Cu1+ 4 d 0 0.5 0.250 1. 0 1.7(1) 
+Co1 Co2+ 2 a 0 0 0 1. 0 0.3(2) 
+Si1 Si4+ 2 b 0 0 0.5 1. 0 0.5(3) 
+S1 S2- 8 i 0.2636(4) 0.2636(4) 0.1203(4) 1. 0 0.36(9) 
+
+#End of data_193981-ICSD
+
+

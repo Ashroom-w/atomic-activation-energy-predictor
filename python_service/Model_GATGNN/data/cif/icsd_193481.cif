@@ -1,0 +1,69 @@
+data_193481-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                193481
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Lanthanum Indium Trioxide'
+_chemical_formula_structural       'La In O3'
+_chemical_formula_sum              'In1 La1 O3'
+_publ_section_title
+;
+Co-existence of cubic and orthorhombic phases in Ba-doped La In O3 
+and their effect on conductivity
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physica B, Condensed Matter' 2015 456 * 250 257 PHYBE3
+_publ_author_name                  'Sood, Kapil;Singh, K.;Pandey, O.P.'
+_cell_length_a                     5.9271
+_cell_length_b                     8.2093
+_cell_length_c                     5.7181
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       278.23
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+In3+	3
+La3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+La1 La3+ 4 c 0.0542 0.250 0.5149 1. 0 
+In1 In3+ 4 a 0 0 0 1. 0 
+O1 O2- 4 c 0.9564 0.250 0.1130 1. 0 
+O2 O2- 8 d 0.2904 0.4292 0.7963 1. 0 
+
+#End of data_193481-ICSD
+
+

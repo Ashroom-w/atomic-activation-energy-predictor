@@ -1,0 +1,80 @@
+data_150365-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                150365
+_audit_creation_date               2006/04/01
+_chemical_name_systematic
+;
+Europium(II) Europium Copper(I) Sulfide
+;
+_chemical_formula_structural       'Eu2 Cu S3'
+_chemical_formula_sum              'Cu1 Eu2 S3'
+_publ_section_title
+;
+Magnetic properties and (151)Eu Mossbauer effects of mixed valence 
+europium copper sulfide, Eu2 Cu S3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2004 177 * 3853 3858 JSSCBI
+_publ_author_name
+;
+Furuuchi, F.;Wakeshima, M.;Hinatsu, Y.
+;
+_cell_length_a                     10.3596(2)
+_cell_length_b                     3.9586(1)
+_cell_length_c                     12.8194(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       525.72
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0213
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Eu2+	2
+Eu3+	3
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Eu1 Eu3+ 4 c 0.0164(2) 0.250 0.7374(1) 1. 0 0.46(5) 
+Eu2 Eu2+ 4 c 0.7801(2) 0.250 0.0014(2) 1. 0 0.55(5) 
+Cu1 Cu1+ 4 c 0.2321(4) 0.250 0.2225(3) 1. 0 0.80(9) 
+S1 S2- 4 c 0.0505(6) 0.250 0.1157(5) 1. 0 0.55(17) 
+S2 S2- 4 c 0.4068(7) 0.250 0.1021(5) 1. 0 0.30(16) 
+S3 S2- 4 c 0.2635(7) 0.250 0.8280(5) 1. 0 0.57(16) 
+
+#End of data_150365-ICSD
+
+

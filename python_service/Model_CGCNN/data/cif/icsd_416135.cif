@@ -1,0 +1,101 @@
+data_416135-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                416135
+_audit_creation_date               2008/08/01
+_chemical_name_systematic          'Hexaaluminium Octaphosphate'
+_chemical_formula_structural       'Al6 P8 O32'
+_chemical_formula_sum              'Al6 O32 P8'
+_publ_section_title
+;
+Ionothermal Materials Synthesis Using Unstable Deep-Eutectic Solvents 
+as Template-Delivery Agents
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Angewandte Chemie. International Edition' 2006 45 30 4962 4966 ACIEF5
+_publ_author_name
+;
+Parnham, E.R.;Drylie, E.A.;Wheatley, P.S.;Slawin, A.M.Z.;Morris, R.E.
+;
+_cell_length_a                     12.8874(3)
+_cell_length_b                     12.8874(3)
+_cell_length_c                     18.3844(9)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  120.00
+_cell_volume                       2644.3
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -3 c 1'
+_symmetry_Int_Tables_number        165
+_refine_ls_R_factor_all            0.0674
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, -y, -z+1/2'
+  2	'-x, -x+y, -z+1/2'
+  3	'y, x, -z+1/2'
+  4	'x-y, x, -z'
+  5	'y, -x+y, -z'
+  6	'-x, -y, -z'
+  7	'-x+y, y, z+1/2'
+  8	'x, x-y, z+1/2'
+  9	'-y, -x, z+1/2'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+P1 P5+ 12 g 0.42668(8) 0.09250(7) 0.07490(5) 1 0 0.0201(2) 
+P2 P5+ 4 d 0.6667 0.3333 -0.09676(8) 1 0 0.0189(3) 
+Al1 Al3+ 12 g 0.47671(9) 0.33078(9) 0.00917(6) 1 0 0.0211(3) 
+O1 O2- 12 g 0.4041(2) 0.1949(2) 0.05464(17) 1 0 0.0300(6) 
+O2 O2- 12 g 0.5627(3) 0.1389(3) 0.06839(16) 1 0 0.0318(6) 
+O3 O2- 12 g 0.3624(3) -0.0044(2) 0.01640(17) 1 0 0.0326(7) 
+O4 O2- 12 g 0.3823(3) 0.0478(3) 0.14954(17) 1 0 0.0383(7) 
+O5 O2- 12 g 0.5496(2) 0.3225(3) -0.06809(16) 1 0 0.0330(6) 
+O6 O2- 4 d 0.6667 0.3333 -0.1768(3) 1 0 0.0308(10) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+P1 P5+ 0.0168(4) 0.0135(4) 0.0294(5) 0.0072(3) 0.0031(3) 0.0031(3)
+P2 P5+ 0.0153(4) 0.0153(4) 0.0262(7) 0.0076(2) 0.000 0.000
+Al1 Al3+ 0.0162(5) 0.0141(5) 0.0344(6) 0.0087(4) 0.0013(4) 0.0018(4)
+O1 O2- 0.0250(13) 0.0161(11) 0.0503(16) 0.0114(10) 0.0037(11) 0.0042(11)
+O2 O2- 0.0206(12) 0.0358(15) 0.0404(15) 0.0152(12) -0.0011(11) -0.0023(12)
+O3 O2- 0.0322(15) 0.0171(12) 0.0491(18) 0.0128(11) -0.0122(12) -0.0068(11)
+O4 O2- 0.0417(17) 0.0357(16) 0.0364(16) 0.0185(14) 0.0145(13) 0.0138(13)
+O5 O2- 0.0206(12) 0.0478(18) 0.0384(15) 0.0228(13) -0.0004(11) -0.0020(13)
+O6 O2- 0.0303(15) 0.0303(15) 0.032(2) 0.0151(8) 0.000 0.000
+#End of data_416135-ICSD
+
+

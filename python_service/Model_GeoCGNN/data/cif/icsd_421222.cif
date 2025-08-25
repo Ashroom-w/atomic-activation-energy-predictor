@@ -1,0 +1,104 @@
+data_421222-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                421222
+_audit_creation_date               2011/02/01
+_chemical_name_systematic
+;
+Cesium Dioxoxvanadium Bis(nitrate(V))
+;
+_chemical_formula_structural       'Cs (V O2) (N O3)2'
+_chemical_formula_sum              'Cs1 N2 O8 V1'
+_publ_section_title
+;
+Synthesis and crystal structure of oxonitrate complexes Cs [V O2 (N 
+O3)2], Cs [Mo O2 (N O3)3], and Mo O2 (N O3)2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary Kristallografiya 2010 55 3 421 428 KRISAJ
+2 'Crystallography Reports' 2010 55 3 386 392 CYSTE3
+_publ_author_name
+;
+Morozov, I.V.;Palamarchuk, D.M.;Kozlovsky, V.F.;Troyanov, S.I.
+;
+_cell_length_a                     6.593(2)
+_cell_length_b                     7.758(2)
+_cell_length_c                     15.005(4)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       767.48
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 21 21 21'
+_symmetry_Int_Tables_number        19
+_refine_ls_R_factor_all            0.035
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z+1/2'
+  2	'x+1/2, -y+1/2, -z'
+  3	'-x+1/2, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cs1+	1
+N5+	5
+O2-	-2
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cs1 Cs1+ 4 a 0.24815(16) 0.14966(7) 0.15640(3) 1 0 0.02283(15) 
+V1 V5+ 4 a 0.6426(2) -0.18556(19) 0.02440(8) 1 0 0.0094(3) 
+N1 N5+ 4 a -0.1342(12) 0.1275(9) 0.3386(4) 1 0 0.0111(14) 
+N2 N5+ 4 a 0.6281(14) 0.4869(12) 0.1113(4) 1 0 0.0189(18) 
+O1 O2- 4 a 0.6869(10) -0.0260(9) 0.0868(4) 1 0 0.0206(19) 
+O2 O2- 4 a 0.3843(10) -0.2020(8) 0.0171(4) 1 0 0.0141(14) 
+O3 O2- 4 a 0.1723(10) 0.5408(8) 0.0867(4) 1 0 0.0125(15) 
+O4 O2- 4 a -0.0856(10) 0.2772(9) 0.3461(5) 1 0 0.0213(15) 
+O5 O2- 4 a -0.1467(15) 0.0444(12) 0.2704(4) 1 0 0.037(2) 
+O6 O2- 4 a 0.3331(10) 0.1498(9) 0.3717(3) 1 0 0.0138(13) 
+O7 O2- 4 a 0.5905(11) 0.4420(10) 0.0335(4) 1 0 0.0214(17) 
+O8 O2- 4 a 0.6350(15) 0.3885(11) 0.1739(4) 1 0 0.038(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cs1 Cs1+ 0.0397(3) 0.0103(2) 0.01850(19) -0.0057(5) 0.0015(4) 0.0003(2)
+V1 V5+ 0.0089(8) 0.0075(8) 0.0119(5) -0.0004(6) -0.0017(5) 0.0008(5)
+N1 N5+ 0.019(4) 0.004(4) 0.011(3) 0.001(3) 0.004(3) 0.000(3)
+N2 N5+ 0.012(5) 0.023(5) 0.021(4) -0.002(4) -0.005(3) -0.001(3)
+O1 O2- 0.029(6) 0.015(4) 0.017(3) -0.002(3) -0.006(3) -0.003(2)
+O2 O2- 0.008(4) 0.016(4) 0.019(2) -0.003(3) 0.000(2) 0.005(3)
+O3 O2- 0.010(4) 0.005(4) 0.022(3) 0.002(2) 0.006(2) -0.002(2)
+O4 O2- 0.024(4) 0.012(3) 0.028(3) 0.003(3) 0.004(3) -0.001(3)
+O5 O2- 0.061(6) 0.032(5) 0.016(3) -0.002(5) -0.002(3) -0.003(3)
+O6 O2- 0.016(3) 0.006(3) 0.020(2) 0.001(3) -0.0010(19) 0.001(2)
+O7 O2- 0.023(5) 0.017(4) 0.024(3) -0.003(3) -0.004(3) -0.007(3)
+O8 O2- 0.064(6) 0.021(5) 0.030(4) -0.005(4) -0.006(3) 0.019(3)
+#End of data_421222-ICSD
+
+

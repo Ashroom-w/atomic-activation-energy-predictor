@@ -1,0 +1,118 @@
+data_426058-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                426058
+_audit_creation_date               2014/08/01
+_chemical_name_systematic
+;
+Cesium Yttrium Tetrakis(catena-phosphate(V))
+;
+_chemical_formula_structural       'Cs Y (P O3)4'
+_chemical_formula_sum              'Cs1 O12 P4 Y1'
+_publ_section_title
+;
+Synthesis and structural characterization of yttrium polyphosphates A 
+Y (P O3)4 (A = Rb, Tl, Cs) and site-selective spectroscopy of Eu(3+) 
+doped samples
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2014 640 5 935 943 ZAACAB
+_publ_author_name
+;
+Oudahmane, Abdelghani;Barros, Anthony;Avignant, Daniel;Zambon, Daniel
+;
+_cell_length_a                     10.2455(5)
+_cell_length_b                     8.8454(4)
+_cell_length_c                     11.1263(6)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   106.515(2)
+_cell_angle_gamma                  90.00
+_cell_volume                       966.72
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0227
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cs1+	1
+O2-	-2
+P5+	5
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cs1 Cs1+ 4 e 0.176671(16) 0.065993(18) 0.459828(13) 1 0 0.01635(4) 
+Y1 Y3+ 4 e 0.002613(19) 0.22659(2) 0.819345(17) 1 0 0.00564(4) 
+P1 P5+ 4 e 0.35357(5) -0.09089(6) 0.24287(5) 1 0 0.00584(9) 
+P2 P5+ 4 e -0.04093(5) 0.17371(6) 0.13053(5) 1 0 0.00576(9) 
+P3 P5+ 4 e 0.25653(5) -0.02732(6) 0.78666(5) 1 0 0.00569(9) 
+P4 P5+ 4 e 0.17198(5) -0.38977(6) 0.47324(5) 1 0 0.00583(9) 
+O1 O2- 4 e 0.36502(15) 0.04570(18) 0.90573(14) 1 0 0.0080(3) 
+O2 O2- 4 e 0.14834(16) 0.08405(18) 0.72681(14) 1 0 0.0089(3) 
+O3 O2- 4 e 0.02182(16) 0.29328(18) 0.24043(14) 1 0 0.0094(3) 
+O4 O2- 4 e 0.39955(17) 0.04283(17) 0.32419(15) 1 0 0.0102(3) 
+O5 O2- 4 e -0.06107(17) 0.24522(19) 0.00664(14) 1 0 0.0102(3) 
+O6 O2- 4 e 0.33319(16) -0.09600(18) 0.70611(14) 1 0 0.0091(3) 
+O7 O2- 4 e 0.23341(16) -0.17640(19) 0.25482(15) 1 0 0.0113(3) 
+O8 O2- 4 e 0.06243(16) -0.28710(18) 0.40120(14) 1 0 0.0100(3) 
+O9 O2- 4 e 0.31277(16) -0.3307(2) 0.51584(14) 1 0 0.0110(3) 
+O10 O2- 4 e 0.03518(16) 0.03010(18) 1.16217(15) 1 0 0.0103(3) 
+O11 O2- 4 e 0.31019(15) 0.34118(17) 0.65091(14) 1 0 0.0082(3) 
+O12 O2- 4 e 0.16856(17) 0.45365(18) 0.40013(14) 1 0 0.0109(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cs1 Cs1+ 0.01931(7) 0.01929(8) 0.00980(6) -0.00405(5) 0.00310(5) 0.00046(5)
+Y1 Y3+ 0.00559(8) 0.00536(8) 0.00587(8) 0.00040(6) 0.00150(6) 0.00059(6)
+P1 P5+ 0.0059(2) 0.0049(2) 0.00619(19) -0.00016(17) 0.00096(15) 0.00062(15)
+P2 P5+ 0.0058(2) 0.0052(2) 0.00623(19) -0.00025(17) 0.00160(15) 0.00012(15)
+P3 P5+ 0.00572(19) 0.0061(2) 0.00543(19) 0.00046(17) 0.00188(15) 
+-0.00019(16)
+P4 P5+ 0.0058(2) 0.0062(2) 0.00492(18) 0.00026(17) 0.00066(15) 0.00008(15)
+O1 O2- 0.0071(6) 0.0096(7) 0.0074(6) -0.0017(5) 0.0022(5) -0.0020(5)
+O2 O2- 0.0094(6) 0.0090(7) 0.0082(6) 0.0033(5) 0.0023(5) 0.0017(5)
+O3 O2- 0.0109(7) 0.0088(7) 0.0084(6) -0.0042(5) 0.0027(5) -0.0031(5)
+O4 O2- 0.0135(7) 0.0066(6) 0.0106(6) -0.0028(5) 0.0034(5) -0.0025(5)
+O5 O2- 0.0112(7) 0.0125(7) 0.0072(6) 0.0020(6) 0.0033(5) 0.0025(5)
+O6 O2- 0.0101(6) 0.0105(7) 0.0080(6) 0.0024(5) 0.0047(5) -0.0009(5)
+O7 O2- 0.0080(6) 0.0117(7) 0.0135(7) -0.0027(6) 0.0023(5) 0.0029(5)
+O8 O2- 0.0094(6) 0.0100(7) 0.0099(6) 0.0032(5) 0.0016(5) 0.0027(5)
+O9 O2- 0.0074(6) 0.0168(8) 0.0080(6) -0.0038(6) 0.0006(5) -0.0012(5)
+O10 O2- 0.0088(6) 0.0065(6) 0.0157(7) 0.0017(5) 0.0038(5) 0.0021(5)
+O11 O2- 0.0063(6) 0.0072(6) 0.0120(6) 0.0000(5) 0.0042(5) -0.0016(5)
+O12 O2- 0.0164(7) 0.0083(6) 0.0065(6) 0.0012(6) 0.0009(5) -0.0021(5)
+#End of data_426058-ICSD
+
+

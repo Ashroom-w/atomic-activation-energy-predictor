@@ -1,0 +1,111 @@
+data_194187-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                194187
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Tetrapotassium Magnesium Tritungstate
+;
+_chemical_formula_structural       'K4 Mg (W O4)3'
+_chemical_formula_sum              'K4 Mg1 O12 W3'
+_publ_section_title
+;
+Effect of the cation size on the framework structures of magnesium 
+tungstate, A4 Mg (W O4)3 (A = Na, K), R2 Mg2 (W O4)3 (R = Rb, Cs)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2015 44 12 5810 5817 DTARAF
+_publ_author_name
+;
+Han, Shujuan;Wang, Ying;Jing, Qun;Wu, Hongping;Pan, Shilie;Yang, 
+Zhihua
+;
+_cell_length_a                     7.7255(14)
+_cell_length_b                     9.9119(19)
+_cell_length_c                     10.0401(18)
+_cell_angle_alpha                  93.249(10)
+_cell_angle_beta                   106.624(10)
+_cell_angle_gamma                  105.781(11)
+_cell_volume                       701.33
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0303
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+Mg2+	2
+O2-	-2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+W1 W6+ 2 i 0.87816(4) 0.35632(4) 0.18603(3) 1 0 0.01914(11) 
+W2 W6+ 2 i 0.76250(5) -0.18861(4) 0.25581(3) 1 0 0.01976(11) 
+W3 W6+ 2 i 0.38113(5) 0.14969(4) 0.38866(4) 1 0 0.02706(11) 
+K1 K1+ 2 i 0.3513(3) 0.4325(2) 0.1129(2) 1 0 0.0274(4) 
+K2 K1+ 1 a 0.0000 0.0000 0.0000 1 0 0.0320(7) 
+K3 K1+ 2 i 0.2204(3) 0.7615(2) 0.22388(19) 1 0 0.0242(4) 
+K4 K1+ 2 i 0.2551(3) 0.4792(2) 0.5264(2) 1 0 0.0345(5) 
+K5 K1+ 1 d 0.5000 0.0000 0.0000 1 0 0.0385(7) 
+Mg1 Mg2+ 2 i 0.8431(5) 0.1219(3) 0.4479(3) 1 0 0.0365(8) 
+O1 O2- 2 i 0.7566(8) -0.0090(6) 0.2683(6) 1 0 0.0266(13) 
+O2 O2- 2 i 0.5538(9) -0.3080(7) 0.2680(6) 1 0 0.0319(15) 
+O3 O2- 2 i 0.3890(8) 0.3248(7) 0.3676(6) 1 0 0.0315(14) 
+O4 O2- 2 i 1.0921(9) 0.4880(7) 0.2096(7) 1 0 0.0361(16) 
+O5 O2- 2 i 0.9645(8) -0.2212(7) 0.3715(6) 1 0 0.0300(14) 
+O6 O2- 2 i 0.6114(9) 0.1502(7) 0.4916(7) 1 0 0.0375(16) 
+O7 O2- 2 i 0.8871(10) 0.3000(8) 0.3531(7) 1 0 0.0432(17) 
+O8 O2- 2 i 0.8443(9) 0.2162(8) 0.0563(7) 1 0 0.0417(17) 
+O9 O2- 2 i 0.3216(9) 0.0525(7) 0.2217(6) 1 0 0.0331(15) 
+O10 O2- 2 i 0.8017(10) -0.0750(8) 0.5337(8) 1 0 0.0479(19) 
+O11 O2- 2 i 0.7760(10) -0.2189(8) 0.0869(8) 1 0 0.0490(19) 
+O12 O2- 2 i 0.6964(11) 0.4346(9) 0.1355(8) 1 0 0.052(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+W1 W6+ 0.02038(18) 0.01844(19) 0.01889(18) 0.00393(14) 0.00802(14) 
+0.00471(14)
+W2 W6+ 0.02142(19) 0.01677(19) 0.02225(19) 0.00549(14) 0.00837(14) 
+0.00531(14)
+W3 W6+ 0.0397(2) 0.01484(19) 0.01827(19) -0.00001(16) 0.00405(16) 
+0.00340(14)
+K1 K1+ 0.0248(9) 0.0298(11) 0.0284(10) 0.0093(9) 0.0097(8) -0.0026(9)
+K2 K1+ 0.0266(14) 0.0267(16) 0.0356(17) 0.0056(13) 0.0002(12) 0.0104(13)
+K3 K1+ 0.0307(10) 0.0212(10) 0.0223(9) 0.0088(8) 0.0100(8) 0.0030(8)
+K4 K1+ 0.0290(11) 0.0351(12) 0.0372(12) 0.0087(10) 0.0089(9) 0.0001(10)
+K5 K1+ 0.0292(15) 0.0424(19) 0.0312(16) 0.0002(14) -0.0012(13) 0.0143(14)
+Mg1 Mg2+ 0.072(2) 0.0142(16) 0.0163(15) 0.0016(16) 0.0135(16) 0.0013(12)
+#End of data_194187-ICSD
+
+

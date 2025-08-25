@@ -1,0 +1,98 @@
+data_171363-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                171363
+_audit_creation_date               2006/10/01
+_chemical_name_systematic
+;
+Potassium Tetradecathiododecamolybdate
+;
+_chemical_formula_structural       'K Mo12 S14'
+_chemical_formula_sum              'K1 Mo12 S14'
+_publ_section_title
+;
+Synthesis, structural evolution, and electrical properties of the 
+novel mo12 cluster compounds K(1+x) Mo12 S14 (x = 0, 1.1, 1.3, and 
+1.6) with a tunnel structure
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2006 45 4 1611 1616 INOCAJ
+_publ_author_name                  'Picard, S.;Gougeon, P.;Potel, M.'
+_cell_length_a                     9.0797(9)
+_cell_length_b                     9.0797(9)
+_cell_length_c                     16.412(6)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  120
+_cell_volume                       1171.75
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -3 1 c'
+_symmetry_Int_Tables_number        163
+_refine_ls_R_factor_all            0.0243
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, y, -z+1/2'
+  2	'x, x-y, -z+1/2'
+  3	'-y, -x, -z+1/2'
+  4	'x-y, x, -z'
+  5	'y, -x+y, -z'
+  6	'-x, -y, -z'
+  7	'x-y, -y, z+1/2'
+  8	'-x, -x+y, z+1/2'
+  9	'y, x, z+1/2'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+Mo2.25+	2.25
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Mo1 Mo2.25+ 12 i 0.15603(3) 0.50328(3) 0.542721(11) 1 0 0.00636(6) 
+Mo2 Mo2.25+ 12 i 0.33087(3) 0.49413(3) 0.684483(11) 1 0 0.00676(6) 
+S1 S2- 12 i 0.03902(8) 0.69397(8) 0.55834(3) 1 0 0.00821(18) 
+S2 S2- 12 i 0.01687(8) 0.35662(8) 0.68091(3) 1 0 0.00997(19) 
+S3 S2- 4 f 0.3333 0.6667 0.43205(6) 1 0 0.0094(2) 
+K1 K1+ 2 c 0.3333 0.6667 0.25 1 0 0.0196(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Mo1 Mo2.25+ 0.00658(8) 0.00699(8) 0.00536(7) 0.00329(7) -0.00046(6) 
+-0.00038(6)
+Mo2 Mo2.25+ 0.00752(8) 0.00787(8) 0.00484(7) 0.00382(7) 0.00050(6) 
+-0.00024(6)
+S1 S2- 0.0078(2) 0.0096(2) 0.00747(19) 0.0046(2) -0.00206(18) -0.00161(18)
+S2 S2- 0.0086(2) 0.0093(3) 0.0093(2) 0.0024(2) 0.00062(19) -0.00053(19)
+S3 S2- 0.0114(3) 0.0114(3) 0.0052(3) 0.00571(13) 0 0
+K1 K1+ 0.0239(5) 0.0239(5) 0.0110(5) 0.0119(2) 0 0
+#End of data_171363-ICSD
+
+

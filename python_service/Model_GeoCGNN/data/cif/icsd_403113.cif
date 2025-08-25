@@ -1,0 +1,75 @@
+data_403113-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                403113
+_audit_creation_date               2002/10/01
+_audit_update_record               2006/04/01
+_chemical_name_systematic
+;
+Tricopper(I) Antimony Sulfide - Gamma, Lt
+;
+_chemical_formula_structural       'Cu3 (Sb S3)'
+_chemical_formula_sum              'Cu3 S3 Sb1'
+_publ_section_title
+;
+Disorder of Cu+ in Cu3 Sb S3: structural investigations of the high- 
+and low-temperature modification
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie (1979-2010)' 1998 213 * 228 236 ZEKRDZ
+2 'Golden Book of Phase Transitions, Wroclaw' 2002 1 * 1 123 GBOPT5
+_publ_author_name                  'Pfitzner, A.'
+_cell_length_a                     7.884(1)
+_cell_length_b                     10.221(1)
+_cell_length_c                     6.624(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       533.78
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 21 21 21'
+_symmetry_Int_Tables_number        19
+_refine_ls_R_factor_all            0.0376
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z+1/2'
+  2	'x+1/2, -y+1/2, -z'
+  3	'-x+1/2, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+S2-	-2
+Sb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Sb1 Sb3+ 4 a 0.2793(4) 0.2462(7) 0.6280(6) 1. 0 1.9(1) 
+S1 S2- 4 a 0.050(2) 0.250(2) 0.878(2) 1. 0 0.9(2) 
+S2 S2- 4 a 0.180(2) 0.066(2) 0.414(2) 1. 0 0.9(2) 
+S3 S2- 4 a 0.169(2) 0.430(2) 0.417(2) 1. 0 0.9(2) 
+Cu1 Cu1+ 4 a 0.3464(11) 0.3967(9) 0.1413(15) 1. 0 3.0(3) 
+Cu2 Cu1+ 4 a 0.1835(11) 0.1031(9) 0.0800(14) 1. 0 3.0(2) 
+Cu3 Cu1+ 4 a 0.0661(11) 0.4700(9) 0.9805(14) 1. 0 2.1(2) 
+
+#End of data_403113-ICSD
+
+

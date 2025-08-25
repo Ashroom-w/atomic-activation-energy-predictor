@@ -1,0 +1,97 @@
+data_78788-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                78788
+_audit_creation_date               1997/11/10
+_audit_update_record               2002/04/01
+_chemical_name_systematic
+;
+Disodium Tetraplatinum Hexaselenide
+;
+_chemical_formula_structural       'Na2 Pt4 Se6'
+_chemical_formula_sum              'Na2 Pt4 Se6'
+_publ_section_title
+;
+Ternaere Thalliumplatin- und Thalliumpalladiumchalkogenide Tl2 M4 X6. 
+Synthesen, Kristallstruktur und Bindungsverhaeltnisse
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1995 621 * 2083 2088 ZAACAB
+_publ_author_name                  'Bronger, W.;Bonsmann, B.'
+_cell_length_a                     7.346(1)
+_cell_length_b                     7.346(1)
+_cell_length_c                     11.618(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       542.96
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 63 m c'
+_symmetry_Int_Tables_number        186
+_refine_ls_R_factor_all            0.046
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -x+y, z+1/2'
+  2	'x-y, -y, z+1/2'
+  3	'y, x, z+1/2'
+  4	'x-y, x, z+1/2'
+  5	'y, -x+y, z+1/2'
+  6	'-x, -y, z+1/2'
+  7	'x, x-y, z'
+  8	'-x+y, y, z'
+  9	'-y, -x, z'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Na1+	1
+Pt2+	2
+Pt4+	4
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Pt1 Pt4+ 2 b 0.3333 0.6667 0 1. 0 
+Pt2 Pt2+ 6 c 0.1675(5) -.1675(5) 0.5060(7) 1. 0 
+Se1 Se2- 6 c 0.1611(9) -.1611(9) 0.8958(6) 1. 0 
+Se2 Se2- 6 c 0.501(1) 0.499(1) 0.1128(6) 1. 0 
+Na1 Na1+ 2 a 0 0 0.192(6) 1. 0 
+Na2 Na1+ 2 b 0.6667 0.3333 0.81(1) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pt1 Pt4+ 0.006(1) 0.006 0.017(2) 0.003 0 0
+Pt2 Pt2+ 0.0084(4) 0.0084 0.0129(7) 0.0042(6) 0.000(1) 0.000(1)
+Se1 Se2- 0.011(1) 0.011(1) 0.013(3) 0.006(2) -0.001(3) 0.001(3)
+Se2 Se2- 0.011(1) 0.011(1) 0.016(3) 0.006(2) 0.000(6) 0.000(6)
+Na1 Na1+ 0.03(2) 0.03 0.00(3) 0.015 0 0
+Na2 Na1+ 0.01(2) 0.01 1.0(8) 0.005 0 0
+#End of data_78788-ICSD
+
+

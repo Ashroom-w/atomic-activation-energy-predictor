@@ -1,0 +1,68 @@
+data_2195-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                2195
+_audit_creation_date               1980/01/01
+_audit_update_record               1999/05/18
+_chemical_name_systematic          '14-sodium Dicadmium Oxide'
+_chemical_formula_structural       'Na14 Cd2 O9'
+_chemical_formula_sum              'Cd2 Na14 O9'
+_publ_section_title                'Zur Kenntnis von Na 14 Cd2 O9'
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1978 441 * 83 85 ZAACAB
+_publ_author_name                  'Brachtel, G.;Hoppe, R.'
+_cell_length_a                     6.75(7)
+_cell_length_b                     6.75(7)
+_cell_length_c                     9.43(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       372.09
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -3'
+_symmetry_Int_Tables_number        147
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, x, -z'
+  2	'y, -x+y, -z'
+  3	'-x, -y, -z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cd2+	2
+Na1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Na1 Na1+ 2 c 0 0 0.2517 1. 0 
+Na2 Na1+ 6 g 0.0673 0.3762 0.5911 1. 0 
+Na3 Na1+ 6 g 0.6808 0.6393 0.0911 1. 0 
+Cd1 Cd2+ 2 d 0.3333 0.6667 0.2618 1. 0 
+O1 O2- 2 d 0.3333 0.6667 0.0389 1. 0 
+O2 O2- 1 a 0 0 0 1. 0 
+O3 O2- 6 g 0.9469 0.6411 0.6629 1. 0 
+
+#End of data_2195-ICSD
+
+

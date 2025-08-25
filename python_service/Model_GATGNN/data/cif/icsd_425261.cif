@@ -1,0 +1,80 @@
+data_425261-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                425261
+_audit_creation_date               2014/02/01
+_chemical_name_systematic
+;
+Cesium Iron(II) Iron(III) Hexafluoride
+;
+_chemical_formula_structural       'Cs Fe2 F6'
+_chemical_formula_sum              'Cs1 F6 Fe2'
+_publ_section_title
+;
+Crystal structure and phase transition mechanisms in Cs Fe2 F6
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2013 200 * 157 164 JSSCBI
+_publ_author_name
+;
+Molokeev, M.S.;Bogdanov, E.V.;Misyul, S.V.;Tressaud, A.;Flerov, I.N.
+;
+_cell_length_a                     7.24433(10)
+_cell_length_b                     7.482292(94)
+_cell_length_c                     10.42376(13)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       565.01
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0112
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cs1+	1
+F1-	-1
+Fe2+	2
+Fe3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Cs1 Cs1+ 4 c -0.01174(30) 0.25 0.37393(12) 1 0 3.012(38) 
+Fe1 Fe3+ 4 a 0 0 0 1 0 1.147(57) 
+Fe2 Fe2+ 4 c 0.77903(51) 0.25 0.73856(38) 1 0 1.123(73) 
+F1 F1- 8 d 0.14999(78) 0.97304(95) 0.14852(69) 1 0 1.96(17) 
+F2 F1- 8 d 0.71844(93) 0.44126(83) 0.59544(72) 1 0 1.83(18) 
+F3 F1- 4 c 0.4601(14) 0.25 0.45021(73) 1 0 2.23(26) 
+F4 F1- 4 c 0.5383(14) 0.25 0.82231(79) 1 0 2.09(25) 
+
+#End of data_425261-ICSD
+
+

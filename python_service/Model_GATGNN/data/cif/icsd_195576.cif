@@ -1,0 +1,78 @@
+data_195576-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                195576
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Dipotassium Nickel Bis(chromate(VI)) Dihydrate
+;
+_chemical_formula_structural       'K2 Ni (Cr O4)2 (H2 O)2'
+_chemical_formula_sum              'H4 Cr2 K2 Ni1 O10'
+_publ_section_title
+;
+Vibrational behavior of (S O4)(2-) guest ions included in K2 Me (Cr 
+O4)2 *2 (H2 O) (Me = Co, Ni) and crystal structures of K2 Me (Cr O4)2 
+* 2(H2 O) (Me = Co, Ni)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Molecular Structure' 2009 920 * 289 296 JMOSB4
+_publ_author_name
+;
+Stoilova, D.;Georgiev, M.;Lengauer, C.L.;Wildner, M.;Marinova, D.
+;
+_cell_length_a                     6.425(1)
+_cell_length_b                     7.355(1)
+_cell_length_c                     5.619(1)
+_cell_angle_alpha                  96.78(2)
+_cell_angle_beta                   106.60(1)
+_cell_angle_gamma                  109.84(1)
+_cell_volume                       232.45
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0647
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cr6+	6
+H1+	1
+K1+	1
+Ni2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Ni1 Ni2+ 1 a 0 0 0 1. 0 2.20(8) 
+K1 K1+ 2 i 0.3259(3) 0.7451(3) 0.7117(5) 1. 0 2.34(7) 
+Cr1 Cr6+ 2 i 0.3086(3) 0.2269(3) 0.6448(4) 1. 0 1.21(5) 
+O1 O2- 2 i 0.2771(5) 0.0949(6) 0.8653(6) 1. 0 1.0 
+O2 O2- 2 i 0.2479(5) 0.0836(8) 0.3631(7) 1. 0 0.78(16) 
+O3 O2- 2 i 0.1230(5) 0.3356(4) 0.6057(21) 1. 0 2.86(21) 
+O4 O2- 2 i 0.5834(11) 0.3917(9) 0.7389(17) 1. 0 1.28(18) 
+O5 O2- 2 i 0.0102(13) 0.2889(8) 0.0395(10) 1. 1 2.22(18) 
+#Position of  Element of H Is Undetermined.
+#End of data_195576-ICSD
+
+

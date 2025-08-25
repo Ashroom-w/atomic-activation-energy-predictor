@@ -1,0 +1,90 @@
+data_856-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                856
+_audit_creation_date               1980/01/01
+_audit_update_record               2011/08/01
+_chemical_name_systematic
+;
+Lead Dipotassium Catena-phosphate(V)
+;
+_chemical_formula_structural       'Pb K2 (P O3)4'
+_chemical_formula_sum              'K2 O12 P4 Pb1'
+_publ_section_title
+;
+Polyphosphate de plomb-potassium Pb K2 (P O3)4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1977 33 * 937 939 ACBCAR
+_publ_author_name                  'Brunel-Lauegt, M.;Guitel, J.C.'
+_cell_length_a                     15.510(1)
+_cell_length_b                     15.550(1)
+_cell_length_c                     9.249(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       2230.68
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P b c a'
+_symmetry_Int_Tables_number        61
+_refine_ls_R_factor_all            0.049
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z+1/2'
+  3	'-x+1/2, y+1/2, z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'x+1/2, -y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+O2-	-2
+P5+	5
+Pb2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Pb1 Pb2+ 8 c 0.10594(3) 0.10126(3) 0.12156(5) 1. 0 0 
+P1 P5+ 8 c 0.0042(2) 0.0993(2) 0.7503(3) 1. 0 0 
+P2 P5+ 8 c 0.0980(2) 0.1695(2) 0.5024(3) 1. 0 0 
+P3 P5+ 8 c 0.2411(2) 0.0524(2) 0.4457(3) 1. 0 0 
+P4 P5+ 8 c 0.3870(2) 0.1627(2) 0.5291(3) 1. 0 0 
+K1 K1+ 8 c 0.2395(2) 0.3052(2) 0.3062(3) 1. 0 0 
+K2 K1+ 8 c 0.3944(2) 0.1000(2) 0.1342(3) 1. 0 0 
+O1 O2- 8 c 0.0158(6) 0.1459(6) 0.5951(9) 1. 0 1.098 
+O2 O2- 8 c 0.1566(6) 0.0863(6) 0.5293(10) 1. 0 1.319 
+O3 O2- 8 c 0.3155(6) 0.0859(6) 0.5525(10) 1. 0 1.316 
+O4 O2- 8 c 0.4281(6) 0.1607(6) 0.6877(10) 1. 0 1. 
+O5 O2- 8 c -.0318(7) 0.0123(7) 0.7208(11) 1. 0 1.7 
+O6 O2- 8 c 0.0833(6) 0.1068(7) 0.8369(10) 1. 0 1.393 
+O7 O2- 8 c 0.0683(6) 0.1740(6) 0.3481(10) 1. 0 1.249 
+O8 O2- 8 c 0.1431(8) 0.2459(6) 0.5650(12) 1. 0 1.506 
+O9 O2- 8 c 0.2404(7) -.0438(6) 0.4566(11) 1. 0 1.386 
+O10 O2- 8 c 0.2478(6) 0.1005(8) 0.3039(10) 1. 0 1.488 
+O11 O2- 8 c 0.4507(7) 0.1318(8) 0.4204(11) 1. 0 1.935 
+O12 O2- 8 c 0.3439(7) 0.2452(7) 0.5140(12) 1. 0 1.667 
+
+#End of data_856-ICSD
+
+

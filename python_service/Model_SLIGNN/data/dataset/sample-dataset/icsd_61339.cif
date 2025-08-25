@@ -1,0 +1,94 @@
+data_61339-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                61339
+_audit_creation_date               1987/03/16
+_chemical_name_systematic          'Lead Copper Diarsenate'
+_chemical_formula_structural       'Pb Cu As2 O7'
+_chemical_formula_sum              'As2 Cu1 O7 Pb1'
+_publ_section_title
+;
+Hydrothermalsynthese und Kristallstruktur des Diarsenates Pb Cu As2 
+O7
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Monatshefte fuer Chemie' 1986 117 * 1343 1348 MOCMB7
+_publ_author_name                  'Pertlik, F.'
+_cell_length_a                     5.553(1)
+_cell_length_b                     8.404(1)
+_cell_length_c                     13.011(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   91.61(2)
+_cell_angle_gamma                  90.
+_cell_volume                       606.95
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.036
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As5+	5
+Cu2+	2
+O2-	-2
+Pb2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Pb1 Pb2+ 4 e 0.70796(4) 0.31962(4) 0.72291(2) 1. 0 
+As1 As5+ 4 e 0.2490(1) 0.5270(1) 0.8418(1) 1. 0 
+As2 As5+ 4 e 0.3273(1) 0.8093(1) 0.9913(1) 1. 0 
+Cu1 Cu2+ 4 e 0.1991(1) 0.1358(1) 0.8832(1) 1. 0 
+O1 O2- 4 e 0.2085(9) 0.1036(7) 0.5368(4) 1. 0 
+O2 O2- 4 e 0.3233(9) 0.3999(7) 0.6049(4) 1. 0 
+O3 O2- 4 e 0.8015(8) 0.1759(7) 0.8950(4) 1. 0 
+O4 O2- 4 e 0.8749(8) 0.3487(7) 0.5161(4) 1. 0 
+O5 O2- 4 e 0.0638(8) 0.1203(7) 0.7378(4) 1. 0 
+O6 O2- 4 e 0.5395(8) 0.0493(7) 0.6936(5) 1. 0 
+O7 O2- 4 e 0.1540(9) 0.8375(7) 0.6526(4) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.0127(1) 0.0119(1) 0.0154(1) -.0004(1) 0.0000(1) -.0018(1)
+As1 As5+ 0.0101(3) 0.0055(3) 0.0074(3) -.0004(2) 0.0000(2) 0.0008(3)
+As2 As5+ 0.0102(2) 0.0079(3) 0.0056(3) 0.0006(2) 0.0008(2) -.0006(3)
+Cu1 Cu2+ 0.0133(3) 0.0067(4) 0.0088(4) -.0006(3) -.0016(3) 0.0003(4)
+O1 O2- 0.0314(27) 0.0089(26) 0.0081(28) 0.0046(23) 0.0026(22) -.0001(24)
+O2 O2- 0.0174(21) 0.0102(26) 0.0114(28) 0.0033(19) -.0028(20) -.0052(24)
+O3 O2- 0.0149(20) 0.0155(25) 0.0029(22) 0.0016(21) 0.0023(17) -.0001(24)
+O4 O2- 0.0127(19) 0.0137(27) 0.0074(25) 0.0006(19) -.0010(18) -.0003(22)
+O5 O2- 0.0101(18) 0.0140(26) 0.0104(26) 0.0034(19) -.0015(18) -.0035(24)
+O6 O2- 0.0101(19) 0.0121(27) 0.0232(32) 0.0014(20) -.0045(19) -.0017(26)
+O7 O2- 0.0182(21) 0.0085(25) 0.0183(30) -.0034(20) 0.0041(21) 0.0004(24)
+#End of data_61339-ICSD
+
+

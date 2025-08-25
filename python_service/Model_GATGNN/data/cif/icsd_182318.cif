@@ -1,0 +1,84 @@
+data_182318-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                182318
+_audit_creation_date               2012/02/01
+_chemical_name_systematic
+;
+Potassium Uranyl(VI) Selenate Hydroxide Hydrate
+;
+_chemical_formula_structural       'K (U O2) (Se O4) (O H) (H2 O)'
+_chemical_formula_sum              'H3 K1 O8 Se1 U1'
+_publ_section_title
+;
+Crystal chemistry of selenates with mineral-like structures. VIII. 
+Butlerite chains in the K (U O2) (Se O4) (O H) (H2 O) structure
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zapiski Vserossijskogo Mineralogicheskogo Obshchestva'
+ 2009 138 * 130 136 ZVMOEK
+_publ_author_name
+;
+Gurzhii, V.V.;Bessonov, A.A.;Krivovichev, S.V.;Tananaev, 
+I.G.;Armbruster, T.;Myasoyedov, B.F.
+;
+_cell_length_a                     8.0413(9)
+_cell_length_b                     8.0362(9)
+_cell_length_c                     11.6032(14)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   106.925(2)
+_cell_angle_gamma                  90.
+_cell_volume                       717.34
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0319
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+O2-	-2
+Se6+	6
+U6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+U1 U6+ 4 e 0.07567(5) 0.10804(5) 0.29888(4) 1. 0 0.01648(16) 
+Se1 Se6+ 4 e -0.29971(13) 0.23716(12) 0.03793(9) 1. 0 0.0119(2) 
+K1 K1+ 4 e -0.4382(3) 0.5323(3) -0.2041(2) 1. 0 0.0209(5) 
+O1 O2- 4 e -0.2840(10) 0.4382(9) 0.0603(7) 1. 0 0.0218(17) 
+O2 O2- 4 e -0.0902(10) 0.0241(9) 0.3537(7) 1. 0 0.0247(17) 
+O3 O2- 4 e -0.3587(9) 0.2055(9) -0.1051(6) 1. 0 0.0188(16) 
+O4 O2- 4 e -0.4416(10) 0.1722(10) 0.1011(6) 1. 0 0.0263(18) 
+O5 O2- 4 e 0.2486(9) 0.1831(10) 0.2464(6) 1. 0 0.0208(17) 
+O6 O2- 4 e 0.0791(10) -0.1398(8) 0.2010(7) 1. 1 0.0198(17) 
+O7 O2- 4 e -0.1133(10) 0.1490(9) 0.0961(7) 1. 0 0.0221(17) 
+O8 O2- 4 e 0.2153(11) 0.2735(10) 0.4835(7) 1. 1 0.031(2) 
+#Position of  Element of H Is Undetermined.
+#End of data_182318-ICSD
+
+

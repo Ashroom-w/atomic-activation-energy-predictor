@@ -1,0 +1,100 @@
+data_29508-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                29508
+_audit_creation_date               1988/05/18
+_chemical_name_systematic          'Copper Selenate(IV) - Iv'
+_chemical_formula_structural       'Cu Se O3'
+_chemical_formula_sum              'Cu1 O3 Se1'
+_publ_section_title
+;
+Die Kristallstrukturen von drei Modifikationen des Cu (Se O3)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie (1979-2010)' 1986 175 * 61 72 ZEKRDZ
+_publ_author_name                  'Effenberger, H.'
+_cell_length_a                     4.736(2)
+_cell_length_b                     8.579(4)
+_cell_length_c                     10.618(5)
+_cell_angle_alpha                  66.69(2)
+_cell_angle_beta                   88.53(2)
+_cell_angle_gamma                  88.40(2)
+_cell_volume                       395.99
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.051
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu2+ 1 a 0 0 0 1. 0 
+Cu2 Cu2+ 1 b 0 0 0.5 1. 0 
+Cu3 Cu2+ 2 i 0.5302(2) 0.0067(1) 0.7455(1) 1. 0 
+Cu4 Cu2+ 2 i 0.9677(2) 0.3570(1) 0.6647(1) 1. 0 
+Se1 Se4+ 2 i 0.4580(1) 0.2689(1) 0.4786(1) 1. 0 
+Se2 Se4+ 2 i 0.4194(2) 0.3071(1) 0.8788(1) 1. 0 
+Se3 Se4+ 2 i 0.9744(2) 0.2530(1) 0.1688(1) 1. 0 
+O1 O2- 2 i 0.2142(11) 0.4023(7) 0.4974(6) 1. 0 
+O2 O2- 2 i 0.6972(11) 0.2226(7) 0.6122(6) 1. 0 
+O3 O2- 2 i 0.3003(11) 0.0751(7) 0.5773(6) 1. 0 
+O4 O2- 2 i 0.7692(11) 0.3007(8) 0.8426(6) 1. 0 
+O5 O2- 2 i 0.3107(11) 0.1184(7) 0.8753(6) 1. 0 
+O6 O2- 2 i 0.2806(12) 0.4466(8) 0.7306(7) 1. 0 
+O7 O2- 2 i 0.6293(11) 0.2149(7) 0.1708(6) 1. 0 
+O8 O2- 2 i 0.0675(12) 0.1962(8) 0.3331(6) 1. 0 
+O9 O2- 2 i 0.1170(11) 0.0780(7) 0.1440(6) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu2+ 0.0098(5) 0.0167(6) 0.0102(6) -.0041(5) 0.0019(5) -.0044(5)
+Cu2 Cu2+ 0.0103(6) 0.0133(6) 0.0104(6) -.0025(5) -.0025(5) -.0018(5)
+Cu3 Cu2+ 0.0089(4) 0.0135(4) 0.0108(4) -.0015(3) -.0021(3) -.0010(4)
+Cu4 Cu2+ 0.0078(4) 0.0150(4) 0.0106(4) -.0024(3) -.0003(3) -.0019(4)
+Se1 Se4+ 0.0079(3) 0.0118(3) 0.0090(3) -.0006(3) 0.0000(2) -.0012(3)
+Se2 Se4+ 0.0082(3) 0.0153(3) 0.0096(3) -.0017(3) 0.0001(3) -.0035(3)
+Se3 Se4+ 0.0094(3) 0.0117(3) 0.0088(3) -.0013(3) -.0010(3) -.0007(3)
+O1 O2- 0.0105(23) 0.0136(25) 0.0144(27) 0.0001(20) 0.0019(20) -.0012(22)
+O2 O2- 0.0086(23) 0.0134(25) 0.0149(28) -.0027(19) -.0031(21) -.0007(23)
+O3 O2- 0.0132(24) 0.0131(25) 0.0137(27) -.0038(20) -.0054(21) -.0008(22)
+O4 O2- 0.0069(23) 0.0304(33) 0.0136(27) -.0028(22) 0.0011(21) -.0050(26)
+O5 O2- 0.0130(25) 0.0177(27) 0.0148(28) -.0048(21) 0.0033(22) -.0068(24)
+O6 O2- 0.0151(26) 0.0176(29) 0.0157(29) -.0030(23) -.0049(23) 0.0008(24)
+O7 O2- 0.0073(23) 0.0162(28) 0.0172(29) -.0011(20) -.0023(21) -.0006(24)
+O8 O2- 0.0206(28) 0.0221(30) 0.0084(26) -.0122(24) -.0006(22) -.0021(24)
+O9 O2- 0.0118(23) 0.0134(25) 0.0137(27) 0.0039(20) -.0039(21) -.0039(23)
+#End of data_29508-ICSD
+
+

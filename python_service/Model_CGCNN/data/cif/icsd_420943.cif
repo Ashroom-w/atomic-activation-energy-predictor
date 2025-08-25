@@ -1,0 +1,97 @@
+data_420943-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                420943
+_audit_creation_date               2010/08/01
+_chemical_name_systematic          'Dilanthanum Carbodiimide Silicate'
+_chemical_formula_structural       'La2 (C N2) (Si O4)'
+_chemical_formula_sum              'C1 La2 N2 O4 Si1'
+_publ_section_title
+;
+Rare earth carbodiimide silicates: Re2 (C N2) (Si O4)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2010 636 6 991 995 ZAACAB
+_publ_author_name
+;
+Kubus, M.;Glaser, J.;Klonkowski, A.;Meyer, H.J.
+;
+_cell_length_a                     6.603(1)
+_cell_length_b                     12.820(2)
+_cell_length_c                     6.562(1)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   105.23(2)
+_cell_angle_gamma                  90.00
+_cell_volume                       535.97
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0375
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C4+	4
+La3+	3
+N3-	-3
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+La1 La3+ 4 e 0.4131(1) 0.09933(6) 0.2186(1) 1 0 0.0144(3) 
+La2 La3+ 4 e 0.0294(1) -0.14538(6) 0.3295(1) 1 0 0.0151(3) 
+Si1 Si4+ 4 e 0.0924(6) -0.0995(3) 0.8115(6) 1 0 0.0150(8) 
+O1 O2- 4 e 0.105(2) 0.0532(8) 0.370(1) 1 0 0.017(2) 
+O2 O2- 4 e 0.253(2) -0.0075(8) -0.085(2) 1 0 0.024(2) 
+O3 O2- 4 e -0.026(2) -0.1656(7) -0.042(2) 1 0 0.016(2) 
+O4 O2- 4 e 0.222(2) -0.1802(8) 0.705(2) 1 0 0.015(2) 
+C1 C4+ 4 e -0.474(2) -0.152(2) 0.272(2) 1 0 0.017(3) 
+N1 N3- 4 e -0.574(2) -0.0974(9) 0.360(2) 1 0 0.024(3) 
+N2 N3- 4 e -0.372(2) -0.2047(9) 0.172(2) 1 0 0.019(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+La1 La3+ 0.0176(5) 0.0098(4) 0.0146(5) 0.0001(3) 0.0023(3) -0.0001(3)
+La2 La3+ 0.0196(5) 0.0106(4) 0.0136(5) -0.0010(3) 0.0018(3) -0.0005(3)
+Si1 Si4+ 0.023(2) 0.006(2) 0.014(2) -0.000(2) 0.001(2) -0.001(2)
+O1 O2- 0.023(5) 0.013(5) 0.013(5) 0.001(4) 0.000(4) 0.003(4)
+O2 O2- 0.030(6) 0.020(5) 0.017(5) -0.008(5) 0.001(4) 0.002(5)
+O3 O2- 0.019(5) 0.012(5) 0.017(5) 0.003(4) 0.002(4) -0.002(4)
+O4 O2- 0.023(5) 0.013(5) 0.011(4) 0.002(4) 0.004(4) -0.002(4)
+C1 C4+ 0.021(8) 0.016(7) 0.012(7) 0.007(7) 0.000(5) 0.006(6)
+N1 N3- 0.032(8) 0.010(6) 0.028(7) 0.000(5) 0.004(6) 0.001(6)
+N2 N3- 0.017(6) 0.015(6) 0.022(6) -0.008(5) 0.001(4) 0.001(5)
+#End of data_420943-ICSD
+
+

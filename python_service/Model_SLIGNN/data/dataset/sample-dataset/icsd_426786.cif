@@ -1,0 +1,95 @@
+data_426786-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                426786
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Strontium Copper Neodymium Trisulfide
+;
+_chemical_formula_structural       'Sr Cu Nd S3'
+_chemical_formula_sum              'Cu1 Nd1 S3 Sr1'
+_publ_section_title
+;
+Sr Cu Nd S3: a new compound with two different crystal structures
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary '22.Jahrestagung der DGK,Berlin, 17-20 Maerz 2014'
+ 2014 1 * MS05-P48 MS05-P48 DUMMY7
+_publ_author_name
+;
+Eberle, Marcel A.;Strobel, Sabine;Schleid, Thomas
+;
+_cell_length_a                     10.5693(7)
+_cell_length_b                     4.0072(3)
+_cell_length_c                     12.8905(9)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       545.95
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0329
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Nd3+	3
+S2-	-2
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sr1 Sr2+ 4 c 0.21172(9) 0.2500 0.00305(7) 1 0 0.0162(3) 
+Cu1 Cu1+ 4 c 0.26733(12) 0.2500 0.27765(9) 1 0 0.0193(3) 
+Nd1 Nd3+ 4 c 0.48347(5) 0.2500 0.76714(4) 1 0 0.0151(2) 
+S1 S2- 4 c 0.2407(2) 0.2500 0.67326(18) 1 0 0.0138(5) 
+S2 S2- 4 c 0.4510(2) 0.2500 0.38014(18) 1 0 0.0143(5) 
+S3 S2- 4 c 0.1026(2) 0.2500 0.39953(19) 1 0 0.0159(5) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sr1 Sr2+ 0.0211(6) 0.0127(5) 0.0147(4) 0.000 0.0001(4) 0.000
+Cu1 Cu1+ 0.0180(7) 0.0210(7) 0.0188(6) 0.000 -0.0014(5) 0.000
+Nd1 Nd3+ 0.0142(3) 0.0132(3) 0.0180(3) 0.000 0.0004(2) 0.000
+S1 S2- 0.0132(11) 0.0149(11) 0.0134(11) 0.000 0.0007(8) 0.000
+S2 S2- 0.0146(12) 0.0128(11) 0.0154(11) 0.000 -0.0004(9) 0.000
+S3 S2- 0.0176(13) 0.0151(12) 0.0150(11) 0.000 -0.0004(9) 0.000
+#End of data_426786-ICSD
+
+

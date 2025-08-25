@@ -1,0 +1,93 @@
+data_59772-ICSD
+#?2010 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                59772
+_audit_creation_date               2005/04/01
+_chemical_name_systematic          'Dilithium Zinc Tritin(IV) Oxide'
+_chemical_formula_structural       'Li2 Zn Sn3 O8'
+_chemical_formula_sum              'Li2 O8 Sn3 Zn1'
+_publ_section_title
+;
+Cation ordering in Li2 M(II) Sn3 O8, M(II) = Mn, Zn
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2002 169 44 52 JSSCBI
+_publ_author_name
+;
+Kovacheva, D.;Trendafilova, T.;Petrov, K.;Hewat, A.
+;
+_cell_length_a                     18.2048(8)
+_cell_length_b                     10.5098(5)
+_cell_length_c                     9.8158(7)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1878.05
+_cell_formula_units_Z              12
+_symmetry_space_group_name_H-M     'C m c 21'
+_symmetry_Int_Tables_number        36
+_refine_ls_R_factor_all            .0629
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+.5'
+  2	'-x, -y, z+.5'
+  3	'-x, y, z'
+  4	'x, y, z'
+  5	'x+.5, -y+.5, z+.5'
+  6	'-x+.5, -y+.5, z+.5'
+  7	'-x+.5, y+.5, z'
+  8	'x+.5, y+.5, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Li1+	1
+O2-	-2
+Sn4+	4
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Sn1 Sn4+ 8 b .0875(6) .0715(9) 0 1. 0 
+Sn2 Sn4+ 8 b .0856(4) .5927(9) .001(2) 1. 0 
+Sn3 Sn4+ 8 b .1726(4) .334(1) .004(2) 1. 0 
+Li1 Li1+ 8 b .249(2) .082(3) .007(3) 1. 0 
+Li2 Li1+ 4 a 0 .836(3) .010(4) 1. 0 
+Li3 Li1+ 4 a 0 .032(3) .293(3) 1. 0 
+Li4 Li1+ 8 b .182(1) .481(3) .279(2) 1. 0 
+Zn1 Zn2+ 4 a 0 .331(4) .190(1) 1. 0 
+Zn2 Zn2+ 8 b .167(1) .831(2) .193(1) 1. 0 
+Sn4 Sn4+ 4 a 0 .669(3) .283(1) 1. 0 
+Sn5 Sn4+ 8 b .168(1) .168(2) .281(1) 1. 0 
+O1 O2- 4 a 0 .159(2) -.108(2) 1. 0 
+O2 O2- 8 b .0834(7) -.078(1) -.121(2) 1. 0 
+O3 O2- 4 a 0 .664(3) -.105(2) 1. 0 
+O4 O2- 8 b .0825(8) .420(1) -.111(2) 1. 0 
+O5 O2- 8 b .2490(9) .415(2) -.119(1) 1. 0 
+O6 O2- 8 b .1651(7) .670(1) -.108(1) 1. 0 
+O7 O2- 8 b .165(1) .171(2) -.103(1) 1. 0 
+O8 O2- 4 a 0 .007(2) .108(2) 1. 0 
+O9 O2- 4 a 0 .520(2) .135(2) 1. 0 
+O10 O2- 8 b .0918(7) .241(2) .128(1) 1. 0 
+O11 O2- 8 b .0773(8) .738(2) .141(2) 1. 0 
+O12 O2- 8 b .1648(9) .014(2) .139(2) 1. 0 
+O13 O2- 8 b .2389(8) .251(1) .147(1) 1. 0 
+O14 O2- 8 b .1653(7) .500(2) .100(2) 1. 0 
+
+#End of data_59772-ICSD
+
+

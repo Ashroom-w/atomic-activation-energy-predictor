@@ -1,0 +1,95 @@
+data_203173-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                203173
+_audit_creation_date               1990/12/27
+_chemical_name_systematic
+;
+Heptabarium Copper Hexairon(III) Fluoride
+;
+_chemical_formula_structural       'Ba7 Cu Fe6 F34'
+_chemical_formula_sum              'Ba7 Cu1 F34 Fe6'
+_publ_section_title
+;
+La structure magnetique du ferrimagnetique monodimensionnel Ba7 Cu 
+Fe6 F34 de type jarlite
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary
+;
+Comptes Rendus Hebdomadaires des Seances de l`Academie des Sciences, 
+Serie C, Sciences Chimiques (1966-)
+;
+ 1989 308 * 1217 1222 CHDCAQ
+_publ_author_name
+;
+Renaudin, J.;Ferey, G.;Drillon, M.;de Kozak, A.;Samouel, M.
+;
+_cell_length_a                     16.892(4)
+_cell_length_b                     11.331(1)
+_cell_length_c                     7.646(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   101.75(2)
+_cell_angle_gamma                  90.
+_cell_volume                       1432.8
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.109
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cu2+	2
+F1-	-1
+Fe3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Ba1 Ba2+ 2 a 0 0 0 1. 0 0.43(9) 
+Ba2 Ba2+ 4 i 0.2625(6) 0 0.128(1) 1. 0 0.43(9) 
+Ba3 Ba2+ 8 j 0.1421(5) 0.3015(6) 0.300(1) 1. 0 0.43(9) 
+Cu1 Cu2+ 2 d 0 0.5 0.5 1. 0 1.11(7) 
+Fe1 Fe3+ 4 i 0.1738(4) 0 0.5427(9) 1. 0 1.11(7) 
+Fe2 Fe3+ 8 j 0.1098(3) 0.2411(4) 0.8009(7) 1. 0 1.11(7) 
+F1 F1- 8 j 0.3812(5) 0.1342(7) 0.031(1) 1. 0 1.27(5) 
+F2 F1- 8 j 0.1344(4) 0.1303(7) 0.995(1) 1. 0 1.27(5) 
+F3 F1- 8 j 0.2770(4) 0.2449(8) 0.197(1) 1. 0 1.27(5) 
+F4 F1- 8 j -.0011(5) 0.2079(6) 0.803(1) 1. 0 1.27(5) 
+F5 F1- 8 j 0.4175(4) 0.1403(7) 0.389(1) 1. 0 1.27(5) 
+F6 F1- 8 j 0.1083(4) 0.1255(8) 0.617(1) 1. 0 1.27(5) 
+F7 F1- 8 j 0.2376(5) 0.1171(6) 0.456(1) 1. 0 1.27(5) 
+F8 F1- 4 i 0.2531(6) 0 0.760(2) 1. 0 1.27(5) 
+F9 F1- 4 i 0.1130(7) 0 0.303(2) 1. 0 1.27(5) 
+F10 F1- 4 i 0.4394(7) 0 0.681(2) 1. 0 1.27(5) 
+
+#End of data_203173-ICSD
+
+

@@ -1,0 +1,75 @@
+data_252028-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                252028
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Idysprosium Nickel Manganese Hexaoxide
+;
+_chemical_formula_structural       'Dy2 Ni Mn O6'
+_chemical_formula_sum              'Dy2 Mn1 Ni1 O6'
+_publ_section_title
+;
+Occurrence of magnetoelectric effect correlated to the Dy order in 
+Dy2NiMnO6 double perovskite
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Applied Physics' 2015 118 6 064104-1 064104-5 JAPIAU
+_publ_author_name
+;
+Masud, Md G.;Dey, K.;Ghosh, A.;Majumdar, S.;Giri, S.
+;
+_cell_length_a                     5.2610
+_cell_length_b                     5.5511
+_cell_length_c                     7.5196
+_cell_angle_alpha                  90
+_cell_angle_beta                   90.164
+_cell_angle_gamma                  90
+_cell_volume                       219.6
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0374
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Dy3+	3
+Mn4+	4
+Ni2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Dy1 Dy3+ 4 e 0.5158 0.568 0.254 1. 0 
+Ni1 Ni2+ 2 d 0.5 0 0 1. 0 
+Mn1 Mn4+ 2 c 0 0.5 0 1. 0 
+O1 O2- 4 e 0.196 0.188 0.951 1. 0 
+O2 O2- 4 e 0.321 0.706 0.951 1. 0 
+O3 O2- 4 e 0.413 0.985 0.244 1. 0 
+
+#End of data_252028-ICSD
+
+

@@ -1,0 +1,121 @@
+data_252241-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                252241
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Potassium Hexamagnesium Bis(diphosphate) Decaoxotriphosphate
+;
+_chemical_formula_structural       'K Mg6 (P2 O7)2 (P3 O10)'
+_chemical_formula_sum              'K1 Mg6 O24 P7'
+_publ_section_title
+;
+K Mg6 (P2 O7)2 P3 O10: A novel phosphate with two distinct anions
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry Communications' 2016 66 * 83 86 ICCOFP
+_publ_author_name
+;
+Shen, Yaoguo;Zeng, Siyuan;Xu, Yingying;Liu, Sijie;Wang, Sasa;Wu, 
+Zhenyue;Zhao, Sangen;Luo, Junhua
+;
+_cell_length_a                     5.2611(3)
+_cell_length_b                     26.3309(14)
+_cell_length_c                     6.3800(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   107.317(6)
+_cell_angle_gamma                  90.00
+_cell_volume                       843.75
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.0405
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+Mg2+	2
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+K1 K1+ 2 e 0.2614(2) 0.7500 0.37504(17) 1 0 0.0161(3) 
+P1 P5+ 4 f 0.30131(15) 0.60947(3) 0.62720(12) 1 0 0.0045(2) 
+P2 P5+ 4 f 0.70159(15) 0.52482(3) 0.79692(12) 1 0 0.0043(2) 
+P3 P5+ 4 f 0.73448(15) 0.66736(3) 0.20162(12) 1 0 0.0046(2) 
+P4 P5+ 2 e 0.4419(2) 0.7500 -0.09031(17) 1 0 0.0046(3) 
+Mg1 Mg2+ 4 f 0.1954(2) 0.59639(4) 1.09280(16) 1 0 0.0064(3) 
+Mg2 Mg2+ 4 f -0.2043(2) 0.54871(4) 0.31205(17) 1 0 0.0089(3) 
+Mg3 Mg2+ 4 f -0.1359(2) 0.68307(4) 0.73370(16) 1 0 0.0064(3) 
+O1 O2- 4 f 0.9267(4) 0.66604(8) 0.0640(3) 1 0 0.0076(5) 
+O2 O2- 4 f 0.5099(4) 0.64798(9) 0.6307(4) 1 0 0.0114(5) 
+O3 O2- 4 f 0.1284(4) 0.59524(8) 0.3971(3) 1 0 0.0065(5) 
+O4 O2- 4 f 0.5930(4) 0.47277(8) 0.8252(3) 1 0 0.0070(5) 
+O5 O2- 4 f 0.5898(4) 0.61823(8) 0.2081(3) 1 0 0.0069(5) 
+O6 O2- 4 f 0.8493(4) 0.69336(8) 0.4179(3) 1 0 0.0086(5) 
+O7 O2- 2 e 0.6419(6) 0.7500 -0.2176(5) 1 0 0.0071(6) 
+O8 O2- 4 f 0.4337(4) 0.55698(9) 0.7255(4) 1 0 0.0125(5) 
+O9 O2- 4 f 0.4854(4) 0.70322(8) 0.0676(3) 1 0 0.0080(5) 
+O10 O2- 4 f 0.8389(4) 0.52578(9) 0.6202(3) 1 0 0.0117(5) 
+O11 O2- 4 f 0.8709(4) 0.54790(8) 1.0128(3) 1 0 0.0058(5) 
+O12 O2- 2 e 0.1517(6) 0.7500 -0.2151(5) 1 0 0.0080(7) 
+O13 O2- 4 f 0.1335(4) 0.62368(8) 0.7770(3) 1 0 0.0070(5) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+K1 K1+ 0.0129(5) 0.0241(6) 0.0124(5) 0.000 0.0055(4) 0.000
+P1 P5+ 0.0039(4) 0.0048(4) 0.0047(4) 0.0001(3) 0.0011(3) -0.0004(3)
+P2 P5+ 0.0036(4) 0.0047(4) 0.0041(4) -0.0004(3) 0.0005(3) -0.0003(3)
+P3 P5+ 0.0047(4) 0.0050(4) 0.0042(4) -0.0004(3) 0.0017(3) -0.0002(3)
+P4 P5+ 0.0039(5) 0.0042(6) 0.0054(5) 0.000 0.0010(4) 0.000
+Mg1 Mg2+ 0.0062(5) 0.0073(6) 0.0059(5) -0.0011(4) 0.0020(4) 0.0006(4)
+Mg2 Mg2+ 0.0082(5) 0.0128(6) 0.0056(5) -0.0051(4) 0.0020(4) -0.0001(4)
+Mg3 Mg2+ 0.0064(5) 0.0070(6) 0.0061(5) 0.0006(4) 0.0025(4) 0.0005(4)
+O1 O2- 0.0078(11) 0.0093(12) 0.0066(10) 0.0004(9) 0.0037(9) 0.0004(9)
+O2 O2- 0.0098(11) 0.0142(12) 0.0100(11) -0.0049(9) 0.0029(9) -0.0019(9)
+O3 O2- 0.0066(10) 0.0085(11) 0.0039(10) 0.0007(9) 0.0008(8) -0.0010(9)
+O4 O2- 0.0060(10) 0.0061(11) 0.0090(10) -0.0004(9) 0.0021(9) -0.0010(9)
+O5 O2- 0.0051(10) 0.0073(11) 0.0082(10) -0.0006(8) 0.0020(8) 0.0012(9)
+O6 O2- 0.0130(11) 0.0076(12) 0.0056(10) -0.0034(9) 0.0034(9) -0.0003(9)
+O7 O2- 0.0073(15) 0.0064(16) 0.0090(15) 0.000 0.0045(12) 0.000
+O8 O2- 0.0090(11) 0.0098(12) 0.0156(12) 0.0040(9) -0.0011(10) 0.0021(10)
+O9 O2- 0.0085(10) 0.0064(12) 0.0099(11) 0.0026(9) 0.0044(9) 0.0048(9)
+O10 O2- 0.0142(11) 0.0150(13) 0.0078(11) -0.0059(9) 0.0059(9) -0.0019(9)
+O11 O2- 0.0059(10) 0.0068(11) 0.0046(10) -0.0003(8) 0.0012(9) -0.0011(8)
+O12 O2- 0.0068(15) 0.0109(17) 0.0063(14) 0.000 0.0019(12) 0.000
+O13 O2- 0.0079(11) 0.0070(11) 0.0068(10) 0.0008(9) 0.0034(9) -0.0003(9)
+#End of data_252241-ICSD
+
+

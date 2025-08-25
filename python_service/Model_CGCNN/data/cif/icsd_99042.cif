@@ -1,0 +1,73 @@
+data_99042-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                99042
+_audit_creation_date               2005/04/01
+_chemical_name_systematic          'Strontium Dicuprate - Hp'
+_chemical_formula_structural       'Sr (Cu2 O3)'
+_chemical_formula_sum              'Cu2 O3 Sr1'
+_publ_section_title
+;
+Pressure-induced buckling of spin ladder in Sr Cu2 O3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of the American Chemical Society' 2004 126 * 8244 8246 JACSAT
+_publ_author_name
+;
+Azuma, M.;Yoshida, H.;Saito, T.;Yamada, T.;Takano, M.
+;
+_cell_length_a                     3.8833(5)
+_cell_length_b                     10.6202(13)
+_cell_length_c                     3.2791(5)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       135.23
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P m m n Z'
+_symmetry_Int_Tables_number        59
+_refine_ls_R_factor_all            0.014
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y+1/2, -z'
+  2	'-x, y+1/2, -z'
+  3	'x+1/2, -y, -z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y+1/2, z'
+  6	'x, -y+1/2, z'
+  7	'-x+1/2, y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Sr1 Sr2+ 2 a 0.250 0.250 0.7530(51) 1. 0 0.6 
+Cu1 Cu2+ 4 e 0.750 0.0711(3) 0.2456(38) 1. 0 0.8 
+O1 O2- 4 e 0.250 0.0698(14) 0.240(18) 1. 0 1.0 
+O2 O2- 2 b 0.750 0.250 0.5095(87) 1. 0 1.0 
+
+#End of data_99042-ICSD
+
+

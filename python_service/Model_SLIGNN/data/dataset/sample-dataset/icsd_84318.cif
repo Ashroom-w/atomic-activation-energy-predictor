@@ -1,0 +1,97 @@
+data_84318-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                84318
+_audit_creation_date               1999/01/19
+_chemical_name_systematic          'Potassium Chromium Diphosphate(V)'
+_chemical_formula_structural       'K Cr (P2 O7)'
+_chemical_formula_sum              'Cr1 K1 O7 P2'
+_publ_section_title
+;
+Synthesis, structure and magnetic susceptibility of K Cr P2 O7, a 
+potential antiferromagnetic magnetoelectric
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary Ferroelectrics 1997 204 * 35 44 FEROA8
+_publ_author_name
+;
+Gentil, S.;Andreica, D.;Lujan, M.;Rivera, J.P.;Kubel, F.;Schmid, H.
+;
+_cell_length_a                     7.3470(7)
+_cell_length_b                     9.909(1)
+_cell_length_c                     8.1730(8)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   106.806(11)
+_cell_angle_gamma                  90.
+_cell_volume                       569.59
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.023
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cr3+	3
+K1+	1
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+K1 K1+ 4 e 0.32159(7) 0.32044(5) 0.44643(6) 1. 0 
+Cr1 Cr3+ 4 e 0.73533(4) 0.10049(3) 0.76161(4) 1. 0 
+P1 P5+ 4 e 0.63247(7) 0.09638(5) 0.33161(6) 1. 0 
+P2 P5+ 4 e 0.94091(7) 0.13644(5) 0.19219(6) 1. 0 
+O1 O2- 4 e 0.9519(2) 0.2852(1) 0.2442(2) 1. 0 
+O2 O2- 4 e 0.1403(2) 0.0792(1) 0.2349(2) 1. 0 
+O3 O2- 4 e 0.8191(2) 0.1059(2) 0.0134(2) 1. 0 
+O4 O2- 4 e 0.8393(2) 0.0579(1) 0.3154(2) 1. 0 
+O5 O2- 4 e 0.5042(2) 0.0051(1) 0.7789(2) 1. 0 
+O6 O2- 4 e 0.5817(2) 0.2640(1) 0.7529(2) 1. 0 
+O7 O2- 4 e 0.6426(2) 0.0913(2) 0.5155(2) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+K1 K1+ 0.0168(2) 0.0224(2) 0.0160(2) -.0013(2) 0.0021(2) -.0009(2)
+Cr1 Cr3+ 0.0068(1) 0.0064(1) 0.0066(1) -.0002(1) 0.0019(1) 0.0000(1)
+P1 P5+ 0.0077(2) 0.0079(2) 0.0069(2) -.0012(2) 0.0026(2) -.0001(2)
+P2 P5+ 0.0073(2) 0.0076(2) 0.0078(2) 0.0004(2) 0.0026(2) -.0003(2)
+O1 O2- 0.0093(6) 0.0081(6) 0.0154(7) 0.0004(5) 0.0038(5) -.0018(5)
+O2 O2- 0.0079(6) 0.0098(6) 0.0179(7) 0.0017(5) 0.0048(5) -.0003(5)
+O3 O2- 0.0163(7) 0.0188(7) 0.0075(6) 0.0001(6) 0.0004(5) -.0016(5)
+O4 O2- 0.0091(6) 0.0116(6) 0.0133(7) 0.0021(5) 0.0050(5) 0.0043(5)
+O5 O2- 0.0091(6) 0.0102(6) 0.0095(6) -.0026(5) 0.0035(5) -.0012(5)
+O6 O2- 0.0095(6) 0.0075(6) 0.0153(7) 0.0008(5) 0.0034(5) -.0006(5)
+O7 O2- 0.0153(7) 0.0222(8) 0.0074(6) -.0054(6) 0.0042(5) -.0011(5)
+#End of data_84318-ICSD
+
+

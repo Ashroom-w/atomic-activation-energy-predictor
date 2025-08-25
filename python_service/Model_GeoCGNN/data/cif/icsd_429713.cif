@@ -1,0 +1,110 @@
+data_429713-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                429713
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Enneasilver(I/II) Tetradeca(dioxodifluorophosphate)
+;
+_chemical_formula_structural       'Ag9 (P O2 F2)14'
+_chemical_formula_sum              'Ag9 F28 O28 P14'
+_publ_section_title
+;
+Ag P O2 F2 and Ag9 (P O2 F2)14: the first Ag(I) and Ag(I)/Ag(II) 
+difluorophosphates with complex crystal structures
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2015 44 45 19478 19486 DTARAF
+_publ_author_name
+;
+Malinowski, Przemyslaw J.;Kurzydlowski, Dominik;Grochala, Wojciech
+;
+_cell_length_a                     9.9060(5)
+_cell_length_b                     10.1870(4)
+_cell_length_c                     24.1460(10)
+_cell_angle_alpha                  90
+_cell_angle_beta                   105.1121(18)
+_cell_angle_gamma                  90
+_cell_volume                       2352.36
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0433
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ag1.56+	1.56
+F1-	-1
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ag1 Ag1.56+ 4 e 0.6694(6) 0.4545(6) 0.2260(3) 1 0 0.0325(12) 
+Ag2 Ag1.56+ 4 e 0.0708(6) 0.3216(6) 0.0779(3) 1 0 0.0325(12) 
+Ag3 Ag1.56+ 2 a 0 0 0 1 0 0.0325(12) 
+Ag4 Ag1.56+ 4 e 0.3319(6) 0.2879(6) 0.2152(2) 1 0 0.0325(12) 
+Ag5 Ag1.56+ 4 e 0.7435(6) 0.4477(6) 0.0878(3) 1 0 0.0325(12) 
+P1 P5+ 4 e 0.3799(11) 0.2154(9) 0.3672(5) 1 0 0.0325(12) 
+P2 P5+ 4 e 0.7673(10) 0.1338(9) 0.0500(5) 1 0 0.0325(12) 
+P3 P5+ 4 e 0.2256(11) 0.0284(10) 0.1251(4) 1 0 0.0325(12) 
+P4 P5+ 4 e 0.6388(10) 0.1154(9) 0.2454(5) 1 0 0.0325(12) 
+P5 P5+ 4 e 0.4203(12) 0.3708(12) 0.0815(5) 1 0 0.0325(12) 
+P6 P5+ 4 e 0.0081(12) 0.1463(11) 0.4344(5) 1 0 0.0325(12) 
+F1 F1- 4 e 0.359(3) 0.3602(11) 0.3755(9) 1 0 0.0325(12) 
+F2 F1- 4 e 0.5378(13) 0.210(3) 0.3801(10) 1 0 0.0325(12) 
+F3 F1- 4 e 0.3898(12) 0.869(2) -0.0392(8) 1 0 0.0325(12) 
+F4 F1- 4 e 0.808(2) 0.0323(16) 0.0969(8) 1 0 0.0325(12) 
+F5 F1- 4 e 0.242(2) 0.6187(11) 0.6314(7) 1 0 0.0325(12) 
+F6 F1- 4 e 0.3441(18) 0.059(2) 0.0985(8) 1 0 0.0325(12) 
+F7 F1- 4 e 0.709(2) 0.084(2) 0.1986(8) 1 0 0.0325(12) 
+F8 F1- 4 e 0.2382(19) 0.667(2) 0.2085(8) 1 0 0.0325(12) 
+F9 F1- 4 e 0.378(2) 0.4951(17) 0.0467(9) 1 0 0.0325(12) 
+F10 F1- 4 e 0.402(3) 0.276(2) 0.0322(8) 1 0 0.0325(12) 
+F11 F1- 4 e 0.1421(14) 0.601(2) 0.0814(9) 1 0 0.0325(12) 
+F12 F1- 4 e 0.017(2) 0.207(2) 0.3783(8) 1 0 0.0325(12) 
+O1 O2- 4 e 0.334(3) 0.1393(12) 0.4117(8) 1 0 0.0325(12) 
+O2 O2- 4 e 0.318(2) 0.180(2) 0.3068(6) 1 0 0.0325(12) 
+O3 O2- 4 e 0.1900(9) 0.5883(18) 0.5011(5) 1 0 0.0325(12) 
+O4 O2- 4 e 0.8222(15) 0.2629(8) 0.0744(7) 1 0 0.0325(12) 
+O5 O2- 4 e 0.0891(15) 0.061(2) 0.0840(4) 1 0 0.0325(12) 
+O6 O2- 4 e 0.2570(16) 0.0866(8) 0.1830(4) 1 0 0.0325(12) 
+O7 O2- 4 e 0.587(2) -0.0062(9) 0.2654(12) 1 0 0.0325(12) 
+O8 O2- 4 e 0.5388(10) 0.2243(14) 0.2260(11) 1 0 0.0325(12) 
+O9 O2- 4 e 0.5709(14) 0.378(3) 0.1132(10) 1 0 0.0325(12) 
+O10 O2- 4 e 0.3195(18) 0.340(3) 0.1149(4) 1 0 0.0325(12) 
+O11 O2- 4 e 0.1009(18) 0.0290(15) 0.4464(8) 1 0 0.0325(12) 
+O12 O2- 4 e 0.027(3) 0.2475(16) 0.4791(8) 1 0 0.0325(12) 
+P7 P5+ 4 e 0.0063(11) 0.3532(13) 0.2196(6) 1 0 0.0325(12) 
+F13 F1- 4 e -0.022(3) 0.2101(15) 0.2285(11) 1 0 0.0325(12) 
+O13 O2- 4 e 0.1255(12) 0.919(2) 0.3099(9) 1 0 0.0325(12) 
+O14 O2- 4 e 0.1270(12) 0.363(3) 0.1937(9) 1 0 0.0325(12) 
+F14 F1- 4 e 0.050(3) 0.399(2) 0.2813(6) 1 0 0.0325(12) 
+
+#End of data_429713-ICSD
+
+

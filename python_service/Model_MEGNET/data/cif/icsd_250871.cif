@@ -1,0 +1,112 @@
+data_250871-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                250871
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Cesium Gallium Bis(selenate(IV))'
+_chemical_formula_structural       'Cs Ga (Se O3)2'
+_chemical_formula_sum              'Cs1 Ga1 O6 Se2'
+_publ_section_title
+;
+New alkali-metal gallium selenites, AGa(SeO3)2 (A = Li, Na, K, and 
+Cs). Effect of cation size on the framework structures and 
+macroscopic centricities
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2013 52 9 5176 5184 INOCAJ
+_publ_author_name                  'Lee, Dong Woo;Ok, Kang Min'
+_cell_length_a                     13.7906(7)
+_cell_length_b                     5.4755(3)
+_cell_length_c                     18.3055(9)
+_cell_angle_alpha                  90
+_cell_angle_beta                   107.612(2)
+_cell_angle_gamma                  90
+_cell_volume                       1317.46
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.032
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cs1+	1
+Ga3+	3
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cs1 Cs1+ 4 i -0.04933(6) 0 0.29248(4) 1 0 0.0168(2) 
+Cs2 Cs1+ 2 a 0 0 0 1 0 0.0298(3) 
+Cs3 Cs1+ 2 d 0.5 0 0.5 1 0 0.0546(5) 
+Se1 Se4+ 4 i -0.23537(9) 0 0.05623(7) 1 0 0.0110(3) 
+Se2 Se4+ 4 i 0.05610(9) 0.5 0.17986(7) 1 0 0.0141(3) 
+Se3 Se4+ 4 i 0.24226(9) 0 0.26647(7) 1 0 0.0113(3) 
+Se4 Se4+ 4 i 0.29485(8) 0.5 0.54584(6) 1 0 0.0095(3) 
+Ga1 Ga3+ 4 i -0.15607(10) -0.5 0.12810(7) 1 0 0.0109(3) 
+Ga2 Ga3+ 4 i 0.20050(10) 0.5 0.36497(7) 1 0 0.0101(3) 
+O1 O2- 4 i 0.1531(6) -0.5 -0.0179(5) 1 0 0.0188(19) 
+O2 O2- 8 j 0.2434(5) -0.2601(10) 0.1080(4) 1 0 0.0188(13) 
+O3 O2- 8 j -0.0322(4) -0.2770(10) 0.1513(3) 1 0 0.0167(13) 
+O4 O2- 4 i 0.0788(6) 0.5 0.2760(5) 1 0 0.022(2) 
+O5 O2- 8 j 0.2744(5) 0.2391(9) 0.3279(4) 1 0 0.0187(13) 
+O6 O2- 4 i -0.1528(6) -0.5 0.2360(5) 1 0 0.0151(17) 
+O7 O2- 8 j 0.1311(4) 0.2418(9) 0.4108(3) 1 0 0.0119(12) 
+O8 O2- 4 i 0.3216(6) 0.5 0.4605(5) 1 0 0.0145(17) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cs1 Cs1+ 0.0159(4) 0.0157(4) 0.0174(4) 0 0.0030(3) 0
+Cs2 Cs1+ 0.0304(7) 0.0349(7) 0.0299(7) 0 0.0177(6) 0
+Cs3 Cs1+ 0.0643(11) 0.0364(8) 0.0917(15) 0 0.0666(11) 0
+Se1 Se4+ 0.0143(6) 0.0098(5) 0.0091(6) 0 0.0040(4) 0
+Se2 Se4+ 0.0137(6) 0.0165(6) 0.0117(6) 0 0.0033(5) 0
+Se3 Se4+ 0.0124(6) 0.0117(5) 0.0105(6) 0 0.0043(4) 0
+Se4 Se4+ 0.0107(5) 0.0090(5) 0.0087(6) 0 0.0029(4) 0
+Ga1 Ga3+ 0.0141(7) 0.0105(6) 0.0082(6) 0 0.0036(5) 0
+Ga2 Ga3+ 0.0139(6) 0.0087(5) 0.0076(6) 0 0.0030(5) 0
+O1 O2- 0.011(4) 0.035(5) 0.009(4) 0 0.002(3) 0
+O2 O2- 0.022(3) 0.018(3) 0.020(3) -0.008(2) 0.012(3) -0.010(3)
+O3 O2- 0.015(3) 0.010(3) 0.024(4) -0.001(2) 0.004(3) 0.000(2)
+O4 O2- 0.014(5) 0.033(5) 0.018(5) 0 0.003(4) 0
+O5 O2- 0.028(4) 0.014(3) 0.018(3) -0.004(2) 0.013(3) -0.008(2)
+O6 O2- 0.014(4) 0.023(4) 0.011(4) 0 0.007(3) 0
+O7 O2- 0.013(3) 0.010(3) 0.014(3) 0.002(2) 0.006(2) 0.004(2)
+O8 O2- 0.014(4) 0.019(4) 0.011(4) 0 0.005(3) 0
+#End of data_250871-ICSD
+
+

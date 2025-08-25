@@ -1,0 +1,112 @@
+data_425551-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                425551
+_audit_creation_date               2014/02/01
+_chemical_name_systematic          'Cobalt Dieuropium Trisilicate'
+_chemical_formula_structural       'Co Eu2 (Si3 O10)'
+_chemical_formula_sum              'Co1 Eu2 O10 Si3'
+_publ_section_title
+;
+Flux synthesis and structural and spectroscopic characterization of a 
+cobalt europium trisilicate
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'European Journal of Inorganic Chemistry  (online)'
+ 2013 2013 19 3405 3411 EJICFO
+_publ_author_name
+;
+Wierzbicka-Wieczorek, Maria;Lenz, Christoph;Giester, Gerald
+;
+_cell_length_a                     6.5638(13)
+_cell_length_b                     6.7208(13)
+_cell_length_c                     16.985(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.02(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       749.28
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.03
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Co2+	2
+Eu3+	3
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Eu1 Eu3+ 4 e 0.89533(2) 0.72889(2) 0.239645(8) 1 0 0.00628(4) 
+Eu2 Eu3+ 4 e 0.22938(2) 0.32094(2) 0.089550(8) 1 0 0.00733(4) 
+Co1 Co2+ 4 e 0.64646(7) 0.94914(7) 0.07699(2) 1 0 0.00787(7) 
+Si1 Si4+ 4 e 0.41753(13) 0.73095(13) 0.21274(5) 1 0 0.00524(13) 
+Si2 Si4+ 4 e 0.15883(13) 0.82316(13) 0.06963(5) 1 0 0.00530(13) 
+Si3 Si4+ 4 e 0.75249(13) 0.43221(13) 0.07873(5) 1 0 0.00529(13) 
+O1 O2- 4 e 0.5811(4) 0.5618(3) 0.23226(14) 1 0 0.0093(4) 
+O2 O2- 4 e 0.2419(4) 0.7605(4) 0.27762(14) 1 0 0.0090(4) 
+O3 O2- 4 e 0.5614(3) 0.9201(3) 0.19120(13) 1 0 0.0072(3) 
+O4 O2- 4 e 0.2865(4) 0.6736(3) 0.13044(13) 1 0 0.0078(4) 
+O5 O2- 4 e -0.0403(4) 0.9109(4) 0.11064(14) 1 0 0.0115(4) 
+O6 O2- 4 e 0.3125(4) 0.9977(3) 0.04180(13) 1 0 0.0083(4) 
+O7 O2- 4 e 0.1089(4) 0.6787(4) -0.00588(13) 1 0 0.0088(4) 
+O8 O2- 4 e 0.6635(4) 0.6331(4) 0.04050(13) 1 0 0.0088(4) 
+O9 O2- 4 e 0.9312(3) 0.4639(4) 0.14265(13) 1 0 0.0089(4) 
+O10 O2- 4 e 0.5876(4) 0.2695(4) 0.10909(13) 1 0 0.0080(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Eu1 Eu3+ 0.00672(7) 0.00476(7) 0.00737(6) -0.00055(4) -0.00106(4) 
+-0.00010(4)
+Eu2 Eu3+ 0.00728(7) 0.00863(7) 0.00607(6) 0.00172(4) -0.00013(4) 
+-0.00114(4)
+Co1 Co2+ 0.00914(16) 0.00907(17) 0.00541(14) 0.00022(13) 0.00078(12) 
+0.00048(12)
+Si1 Si4+ 0.0046(3) 0.0055(3) 0.0056(3) -0.0001(2) 0.0003(2) 0.0007(2)
+Si2 Si4+ 0.0057(3) 0.0051(3) 0.0051(3) -0.0005(2) -0.0002(2) -0.0006(2)
+Si3 Si4+ 0.0054(3) 0.0054(3) 0.0050(3) -0.0003(2) 0.0001(2) -0.0004(2)
+O1 O2- 0.0074(8) 0.0059(9) 0.0147(9) 0.0015(7) -0.0015(7) 0.0012(7)
+O2 O2- 0.0066(8) 0.0123(10) 0.0080(8) -0.0005(7) 0.0010(7) -0.0016(7)
+O3 O2- 0.0091(8) 0.0053(8) 0.0070(8) -0.0022(7) 0.0010(6) 0.0009(6)
+O4 O2- 0.0089(8) 0.0076(9) 0.0068(8) 0.0001(7) -0.0023(7) 0.0006(6)
+O5 O2- 0.0089(9) 0.0149(11) 0.0108(9) 0.0037(8) 0.0004(7) -0.0027(8)
+O6 O2- 0.0111(9) 0.0068(8) 0.0072(8) -0.0023(7) 0.0007(7) 0.0009(6)
+O7 O2- 0.0093(8) 0.0105(9) 0.0065(8) -0.0017(7) 0.0018(7) -0.0032(7)
+O8 O2- 0.0112(9) 0.0071(8) 0.0080(8) 0.0011(7) 0.0002(7) 0.0022(7)
+O9 O2- 0.0062(8) 0.0125(10) 0.0079(8) 0.0000(7) -0.0004(6) -0.0022(7)
+O10 O2- 0.0059(8) 0.0102(9) 0.0079(8) -0.0018(7) 0.0008(7) 0.0010(7)
+#End of data_425551-ICSD
+
+

@@ -1,0 +1,119 @@
+data_71156-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                71156
+_audit_creation_date               1993/01/06
+_chemical_name_systematic
+;
+Hexapotassium Disodium Bis(hydrogentellurato)dihydroxoplatinate 
+Dodecahydrate
+;
+_chemical_formula_structural
+;
+K6 Na2 (Pt (O H)2 (H Te O6)2) (H2 O)12
+;
+_chemical_formula_sum              'H28 K6 Na2 O26 Pt1 Te2'
+_publ_section_title
+;
+Coordination chemistry of higher oxidation states.37. Tellurato 
+complexes of palladium(IV) and platinum(V). Crystal structures of 
+Na8K2H4(Pd2Te4O24H2).20H2O and K6Na2(Pt(OH)2(HTeO6)2).12H2O
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 1991 30 * 967 971 INOCAJ
+_publ_author_name
+;
+Levason, W.;Spicer, M.D.;Webster, M.
+;
+_cell_length_a                     21.099(11)
+_cell_length_b                     6.778(3)
+_cell_length_c                     9.041(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   92.10(4)
+_cell_angle_gamma                  90.
+_cell_volume                       1292.08
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.041
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+Na1+	1
+O2-	-2
+Pt4+	4
+Te6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Pt1 Pt4+ 2 a 0 0 0 1. 0 
+Te1 Te6+ 4 i 0.12646(4) 0 0.8435(1) 1. 0 
+K1 K1+ 4 i 0.0400(2) 0.5 0.7071(4) 1. 0 
+K2 K1+ 4 i 0.1908(2) 0 0.4856(5) 1. 0 
+K3 K1+ 4 i 0.1949(2) 0.5 0.9749(4) 1. 0 
+Na1 Na1+ 4 i 0.1330(3) 0.5 0.3319(7) 1. 0 
+O1 O2- 4 i 0.0553(4) 0 0.1861(11) 1. 0 
+O2 O2- 8 j 0.0624(3) 0.1867(9) -.0892(7) 1. 0 
+O3 O2- 4 i 0.0725(5) 0 0.6468(12) 1. 0 
+O4 O2- 4 i 0.1695(5) 0 0.0283(13) 1. 0 
+O5 O2- 8 j 0.1723(3) 0.2064(11) 0.7624(8) 1. 0 
+O6 O2- 8 j 0.0618(4) 0.2578(11) 0.4076(9) 1. 0 
+O7 O2- 8 j 0.2026(3) 0.2574(11) 0.2418(9) 1. 0 
+O8 O2- 4 i 0.1757(6) 0.5 0.5753(12) 1. 0 
+O9 O2- 4 i 0.0711(5) 0.5 0.1056(12) 1. 0 
+#Position of 56 Elements of H Are Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pt1 Pt4+ 0.0065(4) 0.0073(4) 0.0063(4) 0 0.0005(3) 0
+Te1 Te6+ 0.0109(5) 0.0107(5) 0.0105(6) 0 0.0012(4) 0
+K1 K1+ 0.0318(20) 0.0317(20) 0.0272(22) 0 -.0006(18) 0
+K2 K1+ 0.0346(21) 0.0406(23) 0.0311(23) 0 0.0094(19) 0
+K3 K1+ 0.0273(19) 0.0385(22) 0.0274(22) 0 0.0011(17) 0
+Na1 Na1+ 0.0201(30) 0.0149(30) 0.0205(33) 0 -.0025(27) 0
+O1 O2- 0.0134(49) 0.0197(54) 0.0101(54) 0 -.0048(44) 0
+O2 O2- 0.0215(33) 0.0076(31) 0.0130(35) 0.0043(31) 0.0055(29) 0.0011(30)
+O3 O2- 0.0363(67) 0.0427(73) 0.0078(57) 0 0.0038(53) 0
+O4 O2- 0.0169(53) 0.0399(71) 0.0226(64) 0 -.011(5) 0
+O5 O2- 0.0167(33) 0.021(4) 0.0253(41) -.0029(31) 0.0048(32) 0.0017(34)
+O6 O2- 0.0359(42) 0.0238(40) 0.0311(47) 0.0001(39) 0.0111(38) 0.0010(39)
+O7 O2- 0.0244(37) 0.0234(41) 0.0338(46) 0.0053(35) 0.0028(35) -.0008(37)
+O8 O2- 0.0467(77) 0.0435(77) 0.0136(62) 0 -.0153(58) 0
+O9 O2- 0.0415(69) 0.0252(61) 0.0082(57) 0 -.0077(53) 0
+#End of data_71156-ICSD
+
+

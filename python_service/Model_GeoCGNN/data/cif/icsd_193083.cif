@@ -1,0 +1,91 @@
+data_193083-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                193083
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Calcium Carbonate'
+_chemical_formula_structural       'Ca (C O3)'
+_chemical_formula_sum              'C1 Ca1 O3'
+_chemical_name_mineral             Calcite
+_publ_section_title
+;
+Puzzling calcite-III dimorphism: crystallography, high-pressure 
+behavior, and pathway of single-crystal transitions
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physics and Chemistry of Minerals' 2015 42 1 29 43 PCMIDU
+_publ_author_name
+;
+Pippinger, T.;Miletich, R.;Merlini, M.;Lotti, P.;Schouwink, P.;Yagi, 
+T.;Crichton, W.A.;Hanfland, M.
+;
+_cell_length_a                     6.2162(9)
+_cell_length_b                     7.3616(8)
+_cell_length_c                     12.4154(15)
+_cell_angle_alpha                  93.485(9)
+_cell_angle_beta                   98.888(11)
+_cell_angle_gamma                  106.636(11)
+_cell_volume                       534.51
+_cell_formula_units_Z              10
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.1032
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C4+	4
+Ca2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ca1 Ca2+ 2 i 0.3417(14) 0.6528(7) 0.5617(6) 1. 0 0.0184(5) 
+Ca2 Ca2+ 2 i -0.2213(14) 0.8763(7) 0.3822(6) 1. 0 0.0184(5) 
+Ca3 Ca2+ 2 i 0.0230(14) 0.4836(7) 0.7851(6) 1. 0 0.0184(5) 
+Ca4 Ca2+ 2 i 0.9099(14) 0.9313(7) 0.8284(6) 1. 0 0.0184(5) 
+Ca5 Ca2+ 2 i 0.5068(14) 0.7529(7) 0.0195(6) 1. 0 0.0184(5) 
+O1 O2- 2 i 0.9046(23) 0.8099(15) 0.0252(10) 1. 0 0.0174(7) 
+O2 O2- 2 i 0.4151(29) 0.5038(16) 0.8792(12) 1. 0 0.0174(7) 
+O3 O2- 2 i -0.2863(23) 0.5923(16) 0.7886(12) 1. 0 0.0174(7) 
+O4 O2- 2 i 0.1560(31) 0.8810(16) 0.4764(12) 1. 0 0.0174(7) 
+O5 O2- 2 i 0.3525(24) 0.4491(16) 0.7024(10) 1. 0 0.0174(7) 
+O6 O2- 2 i -0.3060(23) 0.6632(15) 0.5266(10) 1. 0 0.0174(7) 
+O7 O2- 2 i -0.0455(25) 0.5352(14) 0.6000(10) 1. 0 0.0174(7) 
+O8 O2- 2 i 0.1530(32) 0.7518(17) 0.9222(13) 1. 0 0.0174(7) 
+O9 O2- 2 i 0.6652(24) 0.9175(15) 0.1954(10) 1. 0 0.0174(7) 
+O10 O2- 2 i 0.5449(31) 0.1231(16) 0.2864(13) 1. 0 0.0174(7) 
+O11 O2- 2 i 0.4126(24) 0.0349(15) 0.1059(10) 1. 0 0.0174(7) 
+O12 O2- 2 i 0.3891(24) 0.7960(15) 0.3888(10) 1. 0 0.0174(7) 
+O13 O2- 2 i 0.1523(24) 0.6520(16) 0.0787(10) 1. 0 0.0174(7) 
+O14 O2- 2 i -0.0195(32) 0.8242(17) 0.6652(13) 1. 0 0.0174(7) 
+O15 O2- 2 i 0.0835(24) 0.8340(15) 0.2885(10) 1. 0 0.0174(7) 
+C1 C4+ 2 i -0.4991(22) 0.5126(22) 0.7909(10) 1. 0 0.0130(15) 
+C2 C4+ 2 i -0.1220(24) 0.6789(16) 0.5946(11) 1. 0 0.0130(15) 
+C3 C4+ 2 i 0.0562(25) 0.7329(20) 0.0059(11) 1. 0 0.0130(15) 
+C4 C4+ 2 i 0.5428(26) 0.0310(17) 0.1957(10) 1. 0 0.0130(15) 
+C5 C4+ 2 i 0.2106(25) 0.8505(29) 0.3824(10) 1. 0 0.0130(15) 
+
+#End of data_193083-ICSD
+
+

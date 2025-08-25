@@ -1,0 +1,102 @@
+data_430714-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                430714
+_audit_creation_date               2016/08/01
+_chemical_name_systematic          'Dineodymium Octaborate'
+_chemical_formula_structural       'Nd2 B8 O15'
+_chemical_formula_sum              'B8 Nd2 O15'
+_publ_section_title
+;
+RE2 B8 O15(RE = La, Pr, Nd). Syntheses of three new rare earth 
+borates isotypic to Ce2 B8 O15
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 2016 71 5 535 542 ZNBSEN
+_publ_author_name
+;
+Glaetzle, Matthias;Hoerder, Gregor J.;Huppertz, Hubert
+;
+_cell_length_a                     9.1005(3)
+_cell_length_b                     4.1979(2)
+_cell_length_c                     12.4597(5)
+_cell_angle_alpha                  90
+_cell_angle_beta                   116.8540(10)
+_cell_angle_gamma                  90
+_cell_volume                       424.66
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 2/c 1'
+_symmetry_Int_Tables_number        13
+_refine_ls_R_factor_all            0.0173
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Nd3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Nd1 Nd3+ 4 g 0.14085(2) 0.26006(2) 0.44721(2) 1 0 0.00572(4) 
+O1 O2- 4 g 0.02582(17) 0.2588(2) 0.57746(12) 1 0 0.0058(2) 
+O2 O2- 4 g 0.13925(14) 0.8773(3) 0.73607(10) 1 0 0.00454(19) 
+O3 O2- 4 g 0.27738(14) 0.6201(3) 0.26292(10) 1 0 0.0048(2) 
+O4 O2- 4 g 0.28399(16) 0.7762(3) 0.62069(11) 1 0 0.0049(2) 
+O5 O2- 4 g 0.33638(15) 0.8118(3) 0.45865(11) 1 0 0.0054(2) 
+O6 O2- 4 g 0.57168(14) 0.8761(3) 0.66112(10) 1 0 0.00481(19) 
+O7 O2- 4 g 0.44025(14) 0.3692(3) 0.58758(11) 1 0 0.0055(2) 
+O8 O2- 2 e 0.0000 0.3549(4) 0.7500 1 0 0.0076(3) 
+B1 B3+ 4 g 0.1064(2) 0.2158(4) 0.70402(17) 1 0 0.0046(3) 
+B2 B3+ 4 g 0.2832(2) 0.7306(4) 0.73417(17) 1 0 0.0041(3) 
+B3 B3+ 4 g 0.5937(2) 0.2157(4) 0.62638(17) 1 0 0.0039(3) 
+B4 B3+ 4 g 0.4121(2) 0.7081(4) 0.58490(17) 1 0 0.0041(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Nd1 Nd3+ 0.00482(5) 0.00625(5) 0.00609(5) 0.00042(3) 0.00246(4) -0.00067(3)
+O1 O2- 0.0064(5) 0.0059(5) 0.0040(5) 0.0007(4) 0.0014(4) 0.0003(3)
+O2 O2- 0.0046(5) 0.0035(5) 0.0063(5) 0.0004(4) 0.0031(4) 0.0006(4)
+O3 O2- 0.0042(5) 0.0041(5) 0.0050(5) 0.0001(4) 0.0011(4) -0.0009(4)
+O4 O2- 0.0044(5) 0.0076(5) 0.0036(5) 0.0009(4) 0.0025(4) 0.0004(4)
+O5 O2- 0.0055(5) 0.0074(5) 0.0034(5) 0.0014(4) 0.0022(4) 0.0008(4)
+O6 O2- 0.0040(5) 0.0038(5) 0.0051(4) -0.0004(4) 0.0008(4) 0.0008(4)
+O7 O2- 0.0038(5) 0.0036(5) 0.0083(5) 0.0006(4) 0.0018(4) 0.0001(4)
+O8 O2- 0.0083(8) 0.0048(7) 0.0127(8) 0.000 0.0075(6) 0.000
+B1 B3+ 0.0037(7) 0.0043(7) 0.0053(7) 0.0003(5) 0.0016(6) 0.0004(5)
+B2 B3+ 0.0031(7) 0.0040(7) 0.0052(7) 0.0000(5) 0.0019(6) 0.0001(5)
+B3 B3+ 0.0027(7) 0.0052(7) 0.0032(6) 0.0001(5) 0.0009(5) 0.0001(5)
+B4 B3+ 0.0031(7) 0.0053(7) 0.0038(7) -0.0001(5) 0.0014(6) 0.0008(5)
+#End of data_430714-ICSD
+
+

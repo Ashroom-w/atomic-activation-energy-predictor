@@ -1,0 +1,106 @@
+data_425704-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                425704
+_audit_creation_date               2013/08/01
+_chemical_name_systematic
+;
+Dibarium Cadmium Bis(cyclo-triborate)
+;
+_chemical_formula_structural       'Ba2 Cd (B3 O6)2'
+_chemical_formula_sum              'B6 Ba2 Cd1 O12'
+_publ_section_title
+;
+Ba2 Cd (B3 O6)2: A congruent-melting compound with isolated B3 O6 
+units
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2013 639 6 988 993 ZAACAB
+_publ_author_name
+;
+Dong, Xiaoyu;Cui, Liang;Shi, Yunjing;Pan, Shilie;Zhou, 
+Zhongxiang;Yang, Zhihua;Zhang, Bingbing;Jiang, Xiangzhan;Yang, 
+Yun;Chen, Zhaohui;Huang, Zhenjun
+;
+_cell_length_a                     7.143(3)
+_cell_length_b                     7.143(3)
+_cell_length_c                     17.405(16)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  120.00
+_cell_volume                       769.07
+_cell_formula_units_Z              3
+_symmetry_space_group_name_H-M     'R -3 H'
+_symmetry_Int_Tables_number        148
+_refine_ls_R_factor_all            0.0276
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, x, -z'
+  2	'y, -x+y, -z'
+  3	'-x, -y, -z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+  7	'x-y+2/3, x+1/3, -z+1/3'
+  8	'x-y+1/3, x+2/3, -z+2/3'
+  9	'y+2/3, -x+y+1/3, -z+1/3'
+ 10	'y+1/3, -x+y+2/3, -z+2/3'
+ 11	'-x+2/3, -y+1/3, -z+1/3'
+ 12	'-x+1/3, -y+2/3, -z+2/3'
+ 13	'-x+y+2/3, -x+1/3, z+1/3'
+ 14	'-x+y+1/3, -x+2/3, z+2/3'
+ 15	'-y+2/3, x-y+1/3, z+1/3'
+ 16	'-y+1/3, x-y+2/3, z+2/3'
+ 17	'x+2/3, y+1/3, z+1/3'
+ 18	'x+1/3, y+2/3, z+2/3'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Ba2+	2
+Cd2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cd1 Cd2+ 3 a 1.0000 0.0000 1.0000 1 0 0.0117(3) 
+Ba1 Ba2+ 6 c 1.0000 0.0000 0.790961(16) 1 0 0.0136(2) 
+B1 B3+ 18 f 0.8386(7) 0.2858(6) 0.91899(19) 1 0 0.0130(6) 
+O1 O2- 18 f 1.0021(4) 0.2499(4) 0.91365(14) 1 0 0.0162(5) 
+O2 O2- 18 f 0.8786(4) 0.5003(4) 0.92089(14) 1 0 0.0184(5) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cd1 Cd2+ 0.0098(3) 0.0098(3) 0.0154(3) 0.00492(14) 0.000 0.000
+Ba1 Ba2+ 0.0091(3) 0.0091(3) 0.0226(3) 0.00455(13) 0.000 0.000
+B1 B3+ 0.0076(16) 0.0082(17) 0.0225(15) 0.0034(14) -0.0020(13) -0.0012(13)
+O1 O2- 0.0105(12) 0.0121(12) 0.0276(11) 0.0068(10) 0.0015(9) 0.0012(9)
+O2 O2- 0.0092(12) 0.0096(11) 0.0373(13) 0.0054(10) -0.0016(9) -0.0020(10)
+#End of data_425704-ICSD
+
+

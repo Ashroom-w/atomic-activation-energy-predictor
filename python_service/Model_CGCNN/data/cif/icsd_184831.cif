@@ -1,0 +1,86 @@
+data_184831-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                184831
+_audit_creation_date               2012/08/01
+_chemical_name_systematic
+;
+Pentastrontium Tris(phosphate(V)) Bromide
+;
+_chemical_formula_structural       'Sr5 (P O4)3 Br'
+_chemical_formula_sum              'Br1 O12 P3 Sr5'
+_chemical_name_mineral             'Strontioapatite, bromian'
+_publ_section_title
+;
+Apatite-structured compounds: synthesis and high-temperature 
+investigation
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Chemistry and Physics' 2012 132 2-3 773 781 MCHPDR
+2 'Zeitschrift fuer Kristallographie - New Crystal Structures'
+ 2000 215 * 345 346 ZKNSFT
+_publ_author_name
+;
+Knyazev, A.V.;Chernorukov, N.G.;Bulanov, E.N
+;
+_cell_length_a                     9.805(1)
+_cell_length_b                     9.805(1)
+_cell_length_c                     7.302(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       607.95
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 63/m'
+_symmetry_Int_Tables_number        176
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, -x, -z+1/2'
+  2	'-y, x-y, -z+1/2'
+  3	'x, y, -z+1/2'
+  4	'x-y, x, -z'
+  5	'y, -x+y, -z'
+  6	'-x, -y, -z'
+  7	'x-y, x, z+1/2'
+  8	'y, -x+y, z+1/2'
+  9	'-x, -y, z+1/2'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Br1-	-1
+O2-	-2
+P5+	5
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Sr1 Sr2+ 4 f 0.3333 0.6667 0.002 1. 0 
+Sr2 Sr2+ 6 h 0.256 -.009 0.25 1. 0 
+P1 P5+ 6 h 0.409 0.373 0.25 1. 0 
+O1 O2- 6 h 0.343 0.484 0.25 1. 0 
+O2 O2- 6 h 0.588 0.465 0.25 1. 0 
+O3 O2- 12 i 0.358 0.269 0.078 1. 0 
+Br1 Br1- 2 b 0 0 0 1. 0 
+
+#End of data_184831-ICSD
+
+

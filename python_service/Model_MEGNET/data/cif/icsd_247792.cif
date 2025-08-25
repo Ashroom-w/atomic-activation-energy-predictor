@@ -1,0 +1,75 @@
+data_247792-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                247792
+_audit_creation_date               2013/08/01
+_chemical_name_systematic
+;
+Strontium Dysprosium Ruthenium Oxide (2/1/1/6)
+;
+_chemical_formula_structural       'Sr2 Dy Ru O6'
+_chemical_formula_sum              'Dy1 O6 Ru1 Sr2'
+_publ_section_title
+;
+Electronic, crystal structure and morphological properties of the Sr2 
+Dy Ru O6 double perovskite
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Letters' 2012 82 * 116 119 MLETDJ
+_publ_author_name
+;
+Triana, C.A.;Landinez Tellez, D.A.;Arbey Rodriguez, J.;Fajardo, 
+F.;Roa-Rojas, J.
+;
+_cell_length_a                     5.7774(2)
+_cell_length_b                     5.7948(2)
+_cell_length_c                     8.1848(2)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90.18(3)
+_cell_angle_gamma                  90
+_cell_volume                       274.02
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Dy3+	3
+O2-	-2
+Ru5+	5
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Sr1 Sr2+ 4 e 0.5035(6) 0.5123(5) 0.2500(5) 1. 0 
+Dy1 Dy3+ 2 c 0.0000(0) 0.5000(0) 0.0000(0) 1. 0 
+Ru1 Ru5+ 2 d 0.5000(0) 0.0000(0) 0.0000(0) 1. 0 
+O1 O2- 4 e 0.2256(0) 0.1917(0) 0.9569(0) 1. 0 
+O2 O2- 4 e 0.3118(0) 0.7271(0) 0.9569(0) 1. 0 
+O3 O2- 4 e 0.4103(2) 0.9842(0) 0.2317(2) 1. 0 
+
+#End of data_247792-ICSD
+
+

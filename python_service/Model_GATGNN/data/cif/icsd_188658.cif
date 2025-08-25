@@ -1,0 +1,108 @@
+data_188658-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                188658
+_audit_creation_date               2014/02/01
+_chemical_name_systematic          'Dineodymium Dititanium Heptaoxide'
+_chemical_formula_structural       'Nd2 (Ti2 O7)'
+_chemical_formula_sum              'Nd2 O7 Ti2'
+_publ_section_title
+;
+Redetermination of Nd2 Ti2 O7: a non-centrosymmetric structure with 
+perovskite-type slabs
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section E. Structure Reports Online'
+ 2013 69 4 i19 i19 ACSEBH
+_publ_author_name
+;
+Nobuo Ishizawa;Keisuke Ninomiya;Terutoshi Sakakura;Jun Wang
+;
+_cell_length_a                     7.67470(10)
+_cell_length_b                     13.0025(2)
+_cell_length_c                     5.46400(10)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  98.5165(5)
+_cell_volume                       539.24
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 1 21'
+_symmetry_Int_Tables_number        4
+_refine_ls_R_factor_all            0.0244
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, z+1/2'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Nd3+	3
+O2-	-2
+Ti4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Nd1 Nd3+ 2 a 0.22817(5) 0.906931(15) 0.75507(4) 1 0 0.00599(5) 
+Nd2 Nd3+ 2 a 0.14522(4) 0.574954(15) 0.34489(4) 1 0 0.00563(5) 
+Nd3 Nd3+ 2 a 0.71953(5) 0.881350(15) 0.74678(4) 1 0 0.00533(5) 
+Nd4 Nd3+ 2 a 0.64866(4) 0.612953(17) 0.28408(4) 1 0 0.00796(5) 
+Ti1 Ti4+ 2 a 0.47020(19) 0.87935(5) 0.25800(16) 1 0 0.00463(15) 
+Ti2 Ti4+ 2 a 0.41480(19) 0.67491(5) 0.78904(13) 1 0 0.00476(16) 
+Ti3 Ti4+ 2 a 0.96662(19) 0.88160(5) 0.25934(16) 1 0 0.00437(15) 
+Ti4 Ti4+ 2 a 0.92426(19) 0.67911(5) 0.78238(14) 1 0 0.00521(16) 
+O1 O2- 2 a 0.5306(4) 0.9810(2) 0.5246(6) 1 0 0.0050(6) 
+O2 O2- 2 a 0.5001(5) 0.7695(3) 0.4494(7) 1 0 0.0081(6) 
+O3 O2- 2 a 0.4073(5) 0.5586(2) 0.5773(6) 1 0 0.0064(5) 
+O4 O2- 2 a 0.2248(6) 0.8923(2) 0.3081(6) 1 0 0.0099(5) 
+O5 O2- 2 a 0.1746(6) 0.6954(2) 0.6923(6) 1 0 0.0072(5) 
+O6 O2- 2 a 0.4338(5) 0.8188(2) 0.9387(6) 1 0 0.0044(5) 
+O7 O2- 2 a 0.3756(5) 0.6078(3) 0.0680(7) 1 0 0.0114(7) 
+O8 O2- 2 a 0.9591(5) 0.9796(3) 0.5265(6) 1 0 0.0079(6) 
+O9 O2- 2 a 0.8867(5) 0.7715(3) 0.4553(7) 1 0 0.0073(6) 
+O10 O2- 2 a 0.8731(5) 0.5702(2) 0.5633(6) 1 0 0.0065(5) 
+O11 O2- 2 a 0.7275(6) 0.9089(2) 0.1730(6) 1 0 0.0062(5) 
+O12 O2- 2 a 0.6740(6) 0.6933(2) 0.8421(6) 1 0 0.0084(5) 
+O13 O2- 2 a 0.9747(5) 0.8155(2) 0.9432(6) 1 0 0.0072(6) 
+O14 O2- 2 a 0.9226(5) 0.5940(2) 0.0518(6) 1 0 0.0063(6) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Nd1 Nd3+ 0.00488(8) 0.00601(7) 0.00701(8) 0.00062(9) -0.00008(13) 
+0.00075(7)
+Nd2 Nd3+ 0.00502(8) 0.00630(7) 0.00558(8) 0.00087(10) -0.00014(11) 
+-0.00051(6)
+Nd3 Nd3+ 0.00446(8) 0.00581(7) 0.00580(8) 0.00100(9) -0.00004(12) 
+0.00079(6)
+Nd4 Nd3+ 0.00543(9) 0.01077(8) 0.00800(9) 0.00231(10) -0.00042(12) 
+-0.00119(6)
+Ti1 Ti4+ 0.0050(3) 0.0047(2) 0.0043(2) 0.0010(4) 0.0009(7) 0.0001(2)
+Ti2 Ti4+ 0.0042(3) 0.0046(2) 0.0052(3) -0.0002(3) 0.0013(6) -0.00020(18)
+Ti3 Ti4+ 0.0041(3) 0.0049(2) 0.0044(2) 0.0014(3) 0.0011(7) 0.0000(2)
+Ti4 Ti4+ 0.0055(3) 0.0045(2) 0.0056(3) 0.0003(4) 0.0013(7) -0.0005(2)
+#End of data_188658-ICSD
+
+

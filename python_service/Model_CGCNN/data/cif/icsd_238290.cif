@@ -1,0 +1,116 @@
+data_238290-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238290
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Thorium Tetraarsenic(III) Tetraarsenic(V) Oxide
+;
+_chemical_formula_structural       'Th As8 O18'
+_chemical_formula_sum              'As8 O18 Th1'
+_publ_section_title
+;
+Th (As(III)4 As(V)4 O18): a mixed-valent oxoarsenic(III)/arsenic(V) 
+actinide compound obtained under extreme conditions
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2014 53 16 8194 8196 INOCAJ
+_publ_author_name
+;
+Yu, Na;Klepov, Vladislav V.;Kegler, Philip;Bosbach, Dirk;Albrecht-
+Schmitt, Thomas E.;Alekseev, Evgeny V.
+;
+_cell_length_a                     18.2148(3)
+_cell_length_b                     5.19792(7)
+_cell_length_c                     17.3588(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   99.1298(14)
+_cell_angle_gamma                  90.00
+_cell_volume                       1622.68
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.016
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As3+	3
+As5+	5
+O2-	-2
+Th4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Th1 Th4+ 4 e 0.0000 0.27975(2) 0.2500 1 0 0.00674(4) 
+As1 As3+ 8 f 0.123737(14) 0.82030(5) -0.018597(15 1 0 0.01058(5) 
+As2 As3+ 8 f -0.310739(14 0.64050(5) 0.137405(15) 1 0 0.01149(5) 
+As3 As5+ 8 f -0.151021(13 0.78393(5) 0.223400(14) 1 0 0.00800(5) 
+As4 As5+ 8 f 0.001298(14) 0.77363(5) 0.091883(14) 1 0 0.00803(5) 
+O1 O2- 8 f -0.21222(11) 0.7013(4) 0.14184(12) 1 0 0.0161(4) 
+O2 O2- 8 f -0.20818(10) 0.9030(4) 0.28480(11) 1 0 0.0157(4) 
+O3 O2- 8 f -0.07044(11) 0.8829(4) 0.02281(11) 1 0 0.0138(3) 
+O4 O2- 8 f -0.10741(10) 0.5296(4) 0.26538(11) 1 0 0.0141(3) 
+O5 O2- 8 f -0.03239(10) 0.5264(4) 0.13465(11) 1 0 0.0119(3) 
+O6 O2- 8 f 0.06473(10) 0.6497(4) 0.03857(11) 1 0 0.0128(3) 
+O7 O2- 8 f 0.19226(11) 0.9249(4) 0.05859(11) 1 0 0.0162(4) 
+O8 O2- 8 f -0.09877(10) 1.0109(4) 0.19267(11) 1 0 0.0129(3) 
+O9 O2- 8 f 0.04150(10) 1.0103(4) 0.14771(11) 1 0 0.0120(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Th1 Th4+ 0.00729(5) 0.00563(5) 0.00712(5) 0.000 0.00063(4) 0.000
+As1 As3+ 0.00999(11) 0.01302(11) 0.00853(10) -0.00056(8) 0.00086(8) 
+-0.00144(8)
+As2 As3+ 0.00976(11) 0.01219(11) 0.01224(11) -0.00129(8) 0.00083(8) 
+-0.00022(8)
+As3 As5+ 0.00711(10) 0.00821(10) 0.00854(10) -0.00045(7) 0.00083(8) 
+0.00004(7)
+As4 As5+ 0.00926(11) 0.00728(10) 0.00730(10) -0.00092(7) 0.00052(8) 
+0.00062(7)
+O1 O2- 0.0108(8) 0.0257(10) 0.0112(8) -0.0094(7) 0.0001(7) -0.0023(7)
+O2 O2- 0.0107(8) 0.0218(9) 0.0152(8) 0.0015(7) 0.0036(7) -0.0064(7)
+O3 O2- 0.0148(8) 0.0133(8) 0.0116(8) 0.0013(7) -0.0032(6) 0.0012(6)
+O4 O2- 0.0133(8) 0.0123(8) 0.0176(9) 0.0044(6) 0.0048(7) 0.0030(7)
+O5 O2- 0.0136(8) 0.0109(7) 0.0113(8) -0.0020(6) 0.0019(6) 0.0043(6)
+O6 O2- 0.0149(8) 0.0103(8) 0.0147(8) -0.0008(6) 0.0065(7) -0.0011(6)
+O7 O2- 0.0115(8) 0.0216(9) 0.0139(8) -0.0014(7) -0.0026(6) -0.0056(7)
+O8 O2- 0.0132(8) 0.0124(8) 0.0129(8) -0.0060(6) 0.0012(6) 0.0002(6)
+O9 O2- 0.0127(8) 0.0112(8) 0.0121(8) -0.0018(6) 0.0023(6) -0.0047(6)
+#End of data_238290-ICSD
+
+

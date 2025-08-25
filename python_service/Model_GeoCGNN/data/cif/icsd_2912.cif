@@ -1,0 +1,97 @@
+data_2912-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                2912
+_audit_creation_date               1980/01/01
+_audit_update_record               2013/08/01
+_chemical_name_systematic
+;
+Potassium Pentahydrogenbis(phosphate)
+;
+_chemical_formula_structural       'K H5 (P O4)2'
+_chemical_formula_sum              'H5 K1 O8 P2'
+_publ_section_title
+;
+The crystal structure of K H5 (P O4)2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Chemica Scandinavica (1-27,1973-42,1988)' 1971 25 * 512 522 ACSAA4
+_publ_author_name                  'Philippot, E.;Lindqvist, O.'
+_cell_length_a                     7.849(2)
+_cell_length_b                     10.688(2)
+_cell_length_c                     9.557(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   114.35(2)
+_cell_angle_gamma                  90.
+_cell_volume                       730.42
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.133
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+K1 K1+ 4 e 0.7906(2) 0.3769(1) 0.3607(1) 1. 0 
+P1 P5+ 4 e 0.3529(2) 0.2256(1) 0.2121(1) 1. 0 
+P2 P5+ 4 e 0.8895(2) 0.0703(1) 0.2712(1) 1. 0 
+O1 O2- 4 e 0.1463(5) 0.2162(4) 0.1101(4) 1. 0 
+O2 O2- 4 e 0.4584(5) 0.2883(4) 0.1249(4) 1. 0 
+O3 O2- 4 e 0.4242(5) 0.0880(4) 0.2478(5) 1. 0 
+O4 O2- 4 e 0.4035(6) 0.2994(4) 0.3575(4) 1. 0 
+O5 O2- 4 e 0.7749(7) -.0032(4) 0.1207(5) 1. 0 
+O6 O2- 4 e 0.0808(6) 0.0028(4) 0.3455(5) 1. 0 
+O7 O2- 4 e 0.9180(5) 0.1985(4) 0.2166(4) 1. 0 
+O8 O2- 4 e 0.7924(5) 0.0769(4) 0.3762(4) 1. 0 
+#Position of 20 Elements of H Are Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+K1 K1+ 0.041(1) 0.033(1) 0.032(1) -.001(1) 0.012(1) 0.003(1)
+P1 P5+ 0.027(1) 0.032(1) 0.023(1) 0.002(1) 0.012(1) -.003(1)
+P2 P5+ 0.031(1) 0.026(1) 0.027(1) -.001(1) 0.013(1) 0.000(1)
+O1 O2- 0.030(2) 0.062(4) 0.029(2) 0.002(2) 0.012(2) 0.001(2)
+O2 O2- 0.038(2) 0.036(3) 0.028(2) -.006(2) 0.016(2) -.003(2)
+O3 O2- 0.036(2) 0.023(3) 0.049(3) 0.001(2) 0.018(2) -.003(2)
+O4 O2- 0.045(2) 0.033(3) 0.023(2) 0.005(2) 0.014(2) -.001(2)
+O5 O2- 0.075(2) 0.040(3) 0.029(2) 0.017(2) 0.021(2) 0.003(2)
+O6 O2- 0.049(3) 0.055(3) 0.040(2) 0.025(2) 0.028(3) 0.016(2)
+O7 O2- 0.034(2) 0.022(3) 0.057(3) 0.000(2) 0.021(2) 0.002(2)
+O8 O2- 0.028(2) 0.042(3) 0.031(3) 0.003(2) 0.014(2) 0.003(2)
+#End of data_2912-ICSD
+
+

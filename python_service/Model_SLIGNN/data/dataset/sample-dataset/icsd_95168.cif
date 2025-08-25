@@ -1,0 +1,80 @@
+data_95168-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                95168
+_audit_creation_date               2003/10/01
+_audit_update_record               2007/08/01
+_chemical_name_systematic          'Didysprosium Cuprotetragermanate'
+_chemical_formula_structural       'Dy2 (Cu Ge4 O12)'
+_chemical_formula_sum              'Cu1 Dy2 Ge4 O12'
+_publ_section_title
+;
+Crystal structure and influence of the rare-earth on the magnetic 
+structure of copper germanates R2 Cu Ge4 O12
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Alloys and Compounds' 2002 344 * 379 384 JALCEU
+2
+;
+Prace Naukowe - Wyzsza Szkola Pedagogiczna Czestochowa, Chemia i 
+Ochrona Srodowiska
+;
+ 1986 1 * 256 260 PNWSCG
+3 'Powder Diffraction' 1986 1 * 256 260 PODIE2
+_publ_author_name                  'Cascales, C.;Monge, M.A.'
+_cell_length_a                     7.2131(2)
+_cell_length_b                     7.9801(3)
+_cell_length_c                     4.9019(2)
+_cell_angle_alpha                  86.798(2)
+_cell_angle_beta                   102.673(2)
+_cell_angle_gamma                  113.914(2)
+_cell_volume                       251.48
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0244
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Dy3+	3
+Ge4+	4
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Dy1 Dy3+ 2 i 0.2305(4) 0.4526(3) 0.0436(6) 1. 0 0.20(6) 
+Ge1 Ge4+ 2 i 0.3804(9) 0.2037(7) 0.5788(10) 1. 0 0.68(7) 
+Ge2 Ge4+ 2 i 0.1692(8) 0.7815(7) 0.5465(11) 1. 0 0.68(7) 
+Cu1 Cu2+ 1 a 0 0 0 1. 0 0.65(16) 
+O1 O2- 2 i 0.2250(10) 0.1870(10) 0.2534(14) 1. 0 0.43(7) 
+O2 O2- 2 i -0.0029(11) 0.8030(10) 0.2481(15) 1. 0 0.43(7) 
+O3 O2- 2 i 0.3049(11) -0.0037(6) 0.7342(14) 1. 0 0.43(7) 
+O4 O2- 2 i 0.3446(10) 0.7192(10) 0.4243(16) 1. 0 0.43(7) 
+O5 O2- 2 i 0.4210(12) 0.3852(10) 0.7804(15) 1. 0 0.43(7) 
+O6 O2- 2 i 0.0611(11) 0.6150(10) 0.7665(14) 1. 0 0.43(7) 
+
+#End of data_95168-ICSD
+
+

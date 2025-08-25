@@ -1,0 +1,115 @@
+data_430368-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                430368
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Rubidium Diantimony Bis(sulfate(VI)) Phosphate(V)
+;
+_chemical_formula_structural       'Rb Sb2 (S O4)2 (P O4)'
+_chemical_formula_sum              'O12 P1 Rb1 S2 Sb2'
+_publ_section_title
+;
+A Sb2 (S O4)2 (P O4) (A = H3 O+, K, Rb): layered structure containing 
+ordered sulfate and phosphate anions
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2016 642 4 343 349 ZAACAB
+_publ_author_name
+;
+Zhao, Xiao;Mei, Dajiang;Xu, Jingli;Wu, Yuandong
+;
+_cell_length_a                     5.1531(14)
+_cell_length_b                     7.957(2)
+_cell_length_c                     12.845(3)
+_cell_angle_alpha                  81.801(7)
+_cell_angle_beta                   87.676(6)
+_cell_angle_gamma                  86.703(7)
+_cell_volume                       520.16
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.049
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+P5+	5
+Rb1+	1
+S6+	6
+Sb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 2 i 0.2755(3) 0.6643(2) 0.35240(12) 1 0 0.0405(4) 
+Sb1 Sb3+ 2 i 0.21923(12) 0.76446(8) 0.03560(5) 1 0 0.0096(2) 
+Sb2 Sb3+ 2 i 0.81102(13) 0.19304(9) 0.32568(5) 1 0 0.0122(2) 
+S1 S6+ 2 i 0.2579(5) 0.2111(3) 0.47269(19) 1 0 0.0130(5) 
+S2 S6+ 2 i 0.2918(5) 0.1102(3) 0.15690(18) 1 0 0.0113(5) 
+P1 P5+ 2 i 0.7336(5) 0.5325(3) 0.13995(19) 1 0 0.0077(5) 
+O1 O2- 2 i 0.2324(16) 0.2097(12) 0.5847(6) 1 0 0.0232(18) 
+O2 O2- 2 i 0.2558(16) 0.0454(11) 0.4387(7) 1 0 0.0228(18) 
+O3 O2- 2 i 0.4941(15) 0.3000(11) 0.4324(6) 1 0 0.0193(17) 
+O4 O2- 2 i 0.0322(14) 0.3194(10) 0.4218(6) 1 0 0.0159(15) 
+O5 O2- 2 i 0.5653(16) 0.1025(12) 0.1825(7) 1 0 0.0251(19) 
+O6 O2- 2 i 0.1798(17) 0.9451(11) 0.1857(6) 1 0 0.0212(17) 
+O7 O2- 2 i 0.2670(17) 0.1694(11) 0.0440(6) 1 0 0.0218(17) 
+O8 O2- 2 i 0.1466(16) 0.2355(11) 0.2168(7) 1 0 0.0213(17) 
+O9 O2- 2 i 0.7509(14) 0.4327(10) 0.0477(6) 1 0 0.0151(15) 
+O10 O2- 2 i 0.4869(14) 0.6481(10) 0.1357(6) 1 0 0.0140(15) 
+O11 O2- 2 i 0.0265(14) 0.3628(10) 0.8600(6) 1 0 0.0128(14) 
+O12 O2- 2 i 0.7118(14) 0.4222(10) 0.2493(6) 1 0 0.0142(15) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Rb1 Rb1+ 0.0397(8) 0.0462(9) 0.0343(7) 0.0008(6) 0.0005(6) -0.0028(6)
+Sb1 Sb3+ 0.0092(3) 0.0089(4) 0.0105(3) -0.0008(2) 0.0001(2) -0.0002(2)
+Sb2 Sb3+ 0.0138(4) 0.0101(4) 0.0120(3) -0.0013(2) -0.0013(2) 0.0007(2)
+S1 S6+ 0.0090(11) 0.0173(13) 0.0119(11) -0.0018(9) -0.0001(8) 0.0010(9)
+S2 S6+ 0.0124(11) 0.0108(12) 0.0098(11) -0.0014(9) 0.0007(8) 0.0008(9)
+P1 P5+ 0.0049(10) 0.0090(12) 0.0090(11) -0.0014(9) 0.0005(8) -0.0004(9)
+O1 O2- 0.022(4) 0.036(5) 0.012(4) -0.006(4) 0.004(3) -0.002(3)
+O2 O2- 0.018(4) 0.019(4) 0.031(5) -0.001(3) -0.004(3) -0.002(3)
+O3 O2- 0.013(4) 0.025(4) 0.019(4) -0.006(3) 0.003(3) 0.003(3)
+O4 O2- 0.010(3) 0.018(4) 0.020(4) 0.003(3) -0.005(3) -0.004(3)
+O5 O2- 0.017(4) 0.028(5) 0.030(5) 0.003(3) -0.003(3) -0.005(4)
+O6 O2- 0.028(4) 0.017(4) 0.020(4) -0.005(3) 0.001(3) -0.003(3)
+O7 O2- 0.030(4) 0.023(4) 0.012(4) -0.002(3) -0.005(3) 0.005(3)
+O8 O2- 0.023(4) 0.016(4) 0.023(4) -0.001(3) 0.015(3) 0.000(3)
+O9 O2- 0.013(4) 0.018(4) 0.014(3) 0.002(3) -0.001(3) -0.002(3)
+O10 O2- 0.012(3) 0.014(4) 0.015(3) 0.003(3) -0.002(3) -0.001(3)
+O11 O2- 0.011(3) 0.016(4) 0.012(3) -0.004(3) 0.000(3) -0.003(3)
+O12 O2- 0.016(4) 0.012(4) 0.014(3) -0.001(3) 0.001(3) -0.001(3)
+#End of data_430368-ICSD
+
+

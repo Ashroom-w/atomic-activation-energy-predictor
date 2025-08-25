@@ -1,0 +1,100 @@
+data_247337-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                247337
+_audit_creation_date               2011/02/01
+_audit_update_record               2013/08/01
+_chemical_name_systematic
+;
+Tristrontium Wolframate(VI) - Gamma
+;
+_chemical_formula_structural       'Sr3 (W O6)'
+_chemical_formula_sum              'O6 Sr3 W1'
+_publ_section_title
+;
+Crystal structure and phase transitions in Sr3 W O6
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2010 49 13 6058 6065 INOCAJ
+_publ_author_name
+;
+King, G.;Abakumov, A.M.;Hadermann, J.;Alekseeva, A.M.;Rozova, 
+M.G.;Perkisas, T.;Woodward, P.M.;van Tendeloo, G.;Antipov, E.V.
+;
+_cell_length_a                     10.2363(1)
+_cell_length_b                     17.9007(1)
+_cell_length_c                     11.9717(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   125.585(1)
+_cell_angle_gamma                  90.
+_cell_volume                       1784
+_cell_formula_units_Z              12
+_symmetry_space_group_name_H-M     'C 1 c 1'
+_symmetry_Int_Tables_number        9
+_refine_ls_R_factor_all            0.026
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'x, y, z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Sr2+	2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sr1 Sr2+ 4 a 0.50266(61) 0.47763(30) 0.28216(53) 1. 0 0.0278(1) 
+Sr2 Sr2+ 4 a 0.94274(84) 0.32775(33) 0.71985(39) 1. 0 0.0278(1) 
+Sr3 Sr2+ 4 a 0.04074(95) 0.31836(31) 0.25321(54) 1. 0 0.0278(1) 
+Sr4 Sr2+ 4 a 0.22866(12) 0.85252(47) 0.87456(10) 1. 0 0.0278(1) 
+Sr5 Sr2+ 4 a 0.26340(12) 0.99334(40) 0.14374(55) 1. 0 0.0278(1) 
+Sr6 Sr2+ 4 a -.25704(12) 0.99295(45) -.11631(63) 1. 0 0.0278(1) 
+Sr7 Sr2+ 4 a 0.22114(84) 0.33568(48) 0.08266(71) 1. 0 0.0278(1) 
+Sr8 Sr2+ 4 a 0.75290(12) 0.67839(67) 0.85866(77) 1. 0 0.0278(1) 
+Sr9 Sr2+ 4 a 0.74830(13) 0.16240(61) 0.13655(80) 1. 0 0.0278(1) 
+W1 W6+ 4 a 0 0.50208(87) 0 1. 0 0.0042(1) 
+W2 W6+ 4 a 0.50323(18) 0.33566(90) 0.50431(14) 1. 0 0.0042(1) 
+W3 W6+ 4 a 0.50404(18) 0.66555(92) 0.50048(15) 1. 0 0.0042(1) 
+O1 O2- 4 a 0.77938(40) 0.50888(63) 0.86162(48) 1. 0 0.0340(1) 
+O2 O2- 4 a 0.22242(58) 0.48685(45) 0.09408(84) 1. 0 0.0340(1) 
+O3 O2- 4 a 0.99354(10) 0.42854(23) 0.87465(48) 1. 0 0.0340(1) 
+O4 O2- 4 a 0.02806(15) 0.57439(58) 0.13147(86) 1. 0 0.0340(1) 
+O5 O2- 4 a 0.02650(13) 0.57692(56) 0.89220(89) 1. 0 0.0340(1) 
+O6 O2- 4 a 0.00083(55) 0.41548(58) 0.09313(60) 1. 0 0.0340(1) 
+O7 O2- 4 a 0.48256(18) 0.41125(82) 0.61105(12) 1. 0 0.0340(1) 
+O8 O2- 4 a 0.52120(10) 0.57691(34) 0.42910(48) 1. 0 0.0340(1) 
+O9 O2- 4 a 0.49644(50) 0.61568(38) 0.63417(47) 1. 0 0.0340(1) 
+O10 O2- 4 a 0.34292(56) 0.27265(44) 0.49274(11) 1. 0 0.0340(1) 
+O11 O2- 4 a 0.49583(14) 0.71442(21) 0.35612(57) 1. 0 0.0340(1) 
+O12 O2- 4 a -.26551(50) 0.66583(70) -.36891(99) 1. 0 0.0340(1) 
+O13 O2- 4 a 0.49927(87) 0.76303(39) 0.57213(60) 1. 0 0.0340(1) 
+O14 O2- 4 a 0.33513(13) 0.38273(52) 0.33814(69) 1. 0 0.0340(1) 
+O15 O2- 4 a 0.67479(11) 0.39007(39) 0.50652(12) 1. 0 0.0340(1) 
+O16 O2- 4 a 0.66417(12) 0.27838(58) -.33300(64) 1. 0 0.0340(1) 
+O17 O2- 4 a 0.27407(11) 0.66669(72) 0.38728(80) 1. 0 0.0340(1) 
+O18 O2- 4 a 0.53250(15) 0.26436(42) 0.40265(39) 1. 0 0.0340(1) 
+
+#End of data_247337-ICSD
+
+

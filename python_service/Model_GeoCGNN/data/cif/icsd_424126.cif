@@ -1,0 +1,107 @@
+data_424126-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                424126
+_audit_creation_date               2012/08/01
+_chemical_name_systematic          'Dicesium Uranyl Bis(chromate(VI))'
+_chemical_formula_structural       'Cs2 (U O2) (Cr O4)2'
+_chemical_formula_sum              'Cr2 Cs2 O10 U1'
+_publ_section_title
+;
+Synthesis and structural characterization of the new compound U Er2 
+O2 S3 and the evidence for the old compound U2 Er O2 S3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2012 187 3 286 290 JSSCBI
+_publ_author_name
+;
+Siidra, O.I.;Nazarchuk, E.V.;Krivovichev, S.V.
+;
+_cell_length_a                     7.829(6)
+_cell_length_b                     8.588(6)
+_cell_length_c                     9.796(7)
+_cell_angle_alpha                  74.729(13)
+_cell_angle_beta                   71.576(13)
+_cell_angle_gamma                  74.179(13)
+_cell_volume                       589.77
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0226
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cr6+	6
+Cs1+	1
+O2-	-2
+U6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+U1 U6+ 2 i 0.46072(3) 0.57422(2) 0.190029(19) 1 0 0.01701(7) 
+Cr1 Cr6+ 2 i 0.27004(12) 0.73670(10) 0.54166(9) 1 0 0.02271(19) 
+Cr2 Cr6+ 2 i 0.75688(12) 0.17921(10) 0.03551(9) 1 0 0.02391(19) 
+Cs1 Cs1+ 2 i 0.23951(5) 0.12992(4) 0.22698(4) 1 0 0.03117(10) 
+Cs2 Cs1+ 2 i 0.15631(5) 0.27676(5) 0.66260(4) 1 0 0.03685(11) 
+O1 O2- 2 i 0.5973(5) 0.3616(4) 0.0519(4) 1 0 0.0281(9) 
+O2 O2- 2 i 0.6516(5) 0.6708(5) 0.1001(4) 1 0 0.0338(9) 
+O3 O2- 2 i 0.2296(5) 0.8228(5) 0.1376(4) 1 0 0.0312(9) 
+O4 O2- 2 i 0.4022(6) 0.7286(5) 0.3695(4) 1 0 0.0320(9) 
+O5 O2- 2 i 0.2661(5) 0.4787(5) 0.2793(4) 1 0 0.0354(10) 
+O6 O2- 2 i 0.9500(6) 0.1848(6) 0.0539(5) 1 0 0.0523(13) 
+O7 O2- 2 i 0.6749(7) 0.0264(6) 0.1467(5) 1 0 0.0524(13) 
+O8 O2- 2 i 0.0849(6) 0.6705(7) 0.5651(6) 1 0 0.0595(14) 
+O9 O2- 2 i 0.2097(7) 0.9235(5) 0.5645(5) 1 0 0.0503(13) 
+O10 O2- 2 i 0.6170(7) 0.3858(6) 0.3387(5) 1 0 0.0669(18) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+U1 U6+ 0.02020(11) 0.01707(10) 0.01400(10) -0.00178(7) -0.00615(7) 
+-0.00352(7)
+Cr1 Cr6+ 0.0288(5) 0.0195(4) 0.0163(4) 0.0034(4) -0.0081(3) -0.0039(3)
+Cr2 Cr6+ 0.0259(5) 0.0206(4) 0.0240(5) 0.0061(4) -0.0128(4) -0.0060(3)
+Cs1 Cs1+ 0.0353(2) 0.02681(19) 0.0312(2) -0.00884(16) -0.00651(16) 
+-0.00567(14)
+Cs2 Cs1+ 0.0341(2) 0.0348(2) 0.0449(2) -0.00534(17) -0.01932(17) 
+-0.00405(17)
+O1 O2- 0.035(2) 0.0231(19) 0.024(2) 0.0115(17) -0.0153(17) -0.0107(15)
+O2 O2- 0.031(2) 0.045(3) 0.030(2) -0.0177(19) -0.0025(17) -0.0096(18)
+O3 O2- 0.039(2) 0.029(2) 0.025(2) 0.0059(18) -0.0122(18) -0.0141(17)
+O4 O2- 0.044(3) 0.036(2) 0.020(2) -0.0132(19) -0.0054(17) -0.0108(17)
+O5 O2- 0.034(2) 0.030(2) 0.041(2) -0.0162(19) 0.0019(19) -0.0102(18)
+O6 O2- 0.031(3) 0.066(3) 0.070(3) 0.008(2) -0.027(2) -0.032(3)
+O7 O2- 0.055(3) 0.033(3) 0.055(3) -0.002(2) -0.008(2) 0.002(2)
+O8 O2- 0.032(3) 0.076(4) 0.073(4) -0.017(3) 0.002(2) -0.035(3)
+O9 O2- 0.080(4) 0.027(2) 0.037(3) 0.003(2) -0.013(2) -0.0138(19)
+O10 O2- 0.092(4) 0.064(4) 0.032(3) 0.042(3) -0.041(3) -0.018(2)
+#End of data_424126-ICSD
+
+

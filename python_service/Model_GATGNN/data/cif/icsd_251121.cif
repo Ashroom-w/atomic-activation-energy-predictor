@@ -1,0 +1,90 @@
+data_251121-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                251121
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Dilanthanum Zinc Oxyselenide'
+_chemical_formula_structural       'La2 O2 Zn Se2'
+_chemical_formula_sum              'La2 O2 Se2 Zn1'
+_publ_section_title
+;
+Structural characterization and physical properties of the new 
+transition metal oxyselenide La2O2ZnSe2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2013 52 4 2078 2085 INOCAJ
+_publ_author_name
+;
+Tuxworth, Andrew J.;McCabe, Emma E.;Free, David G.;Clark, Stewart 
+J.;Evans, John S.O.
+;
+_cell_length_a                     22.93317(21)
+_cell_length_b                     17.800426(57
+_cell_length_c                     5.732410(58)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       2340.08
+_cell_formula_units_Z              16
+_symmetry_space_group_name_H-M     'C m c a'
+_symmetry_Int_Tables_number        64
+_refine_ls_R_factor_all            0.0443
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y+1/2, z+1/2'
+  2	'-x, y+1/2, -z+1/2'
+  3	'-x, y, z'
+  4	'-x, -y, -z'
+  5	'x, y+1/2, -z+1/2'
+  6	'x, -y+1/2, z+1/2'
+  7	'x, -y, -z'
+  8	'x, y, z'
+  9	'-x+1/2, -y, z+1/2'
+ 10	'-x+1/2, y, -z+1/2'
+ 11	'-x+1/2, y+1/2, z'
+ 12	'-x+1/2, -y+1/2, -z'
+ 13	'x+1/2, y, -z+1/2'
+ 14	'x+1/2, -y, z+1/2'
+ 15	'x+1/2, -y+1/2, -z'
+ 16	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+La3+	3
+O2-	-2
+Se2-	-2
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+La1 La3+ 8 e 0.25 0.18113(31) 0.25 1 0 0.267(87) 
+La2 La3+ 8 f 0 -0.17850(28) -0.22286(64) 1 0 0.158(72) 
+La3 La3+ 16 g -0.37455(19) 0.31853(19) 0.26742(45) 1 0 0.270(61) 
+Zn1 Zn2+ 8 d -0.42982(27) 0 0 1 0 0.90(11) 
+Zn2 Zn2+ 8 d -0.18926(50) 0 0 1 0 0.401(77) 
+Se1 Se2- 8 e 0.25 0.41737(65) 0.25 1 0 0.60(12) 
+Se2 Se2- 8 f 0 -0.41478(41) -0.21089(87) 1 0 0.715(98) 
+Se3 Se2- 16 g -0.37346(27) 0.08353(38) 0.26001(58) 1 0 0.448(68) 
+O1 O2- 16 g -0.31212(51) 0.24693(21) 0.5032(18) 1 0 0.664(80) 
+O2 O2- 16 g 0.43757(44) 0.24871(35) 0.52431(85) 1 0 0.260(65) 
+
+#End of data_251121-ICSD
+
+

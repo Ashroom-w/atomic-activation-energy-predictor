@@ -1,0 +1,86 @@
+data_202805-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                202805
+_audit_creation_date               1989/12/04
+_audit_update_record               2006/04/01
+_chemical_name_systematic          'Dipotassium Tetrachlorozincate'
+_chemical_formula_structural       'K2 (Zn Cl4)'
+_chemical_formula_sum              'Cl4 K2 Zn1'
+_publ_section_title
+;
+Neutron structural study of the ferroelectric phase of K2 Zn Cl4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary Ferroelectrics 1988 79 * 117 120 FEROA8
+2 'Golden Book of Phase Transitions, Wroclaw' 2002 1 * 1 123 GBOPT5
+_publ_author_name
+;
+Quilichini, M.;Heger, G.;Schweiss, P.
+;
+_cell_length_a                     26.740(1)
+_cell_length_b                     12.399(1)
+_cell_length_c                     7.252(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       2404.4
+_cell_formula_units_Z              12
+_symmetry_space_group_name_H-M     'P n a 21'
+_symmetry_Int_Tables_number        33
+_refine_ls_R_factor_all            0.065
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+K1+	1
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+K1 K1+ 4 a 0.2124(3) 0.4192(8) 0.2279(13) 1. 0 3.6 
+K2 K1+ 4 a 0.0428(3) 0.0762(9) 0.2908(18) 1. 0 5.2 
+K3 K1+ 4 a 0.3786(3) 0.0927(9) 0.2671(18) 1. 0 6.2 
+K4 K1+ 4 a 0.1657(3) 0.8141(6) 0.2432(11) 1. 0 2.6 
+K5 K1+ 4 a 0.3324(3) 0.6882(7) 0.2249(13) 1. 0 3.4 
+K6 K1+ 4 a 0.4988(3) 0.8123(5) 0.2959(11) 1. 0 2.7 
+Zn1 Zn2+ 4 a 0.0718(1) 0.4192(4) 0.25 1. 0 1.9 
+Zn2 Zn2+ 4 a 0.2401(1) 0.0833(4) 0.2380(6) 1. 0 1.8 
+Zn3 Zn2+ 4 a 0.4055(1) 0.4189(4) 0.2806(7) 1. 0 2.2 
+Cl1 Cl1- 4 a 0.1589(1) 0.0651(2) 0.3047(8) 1. 0 4.3 
+Cl2 Cl1- 4 a 0.3227(1) 0.4367(3) 0.3136(9) 1. 0 4.4 
+Cl3 Cl1- 4 a 0.4919(1) 0.0557(2) 0.1781(7) 1. 0 2.9 
+Cl4 Cl1- 4 a 0.1124(1) 0.5749(2) 0.3134(7) 1. 0 3.4 
+Cl5 Cl1- 4 a 0.2792(1) 0.9236(2) 0.1647(7) 1. 0 3.5 
+Cl6 Cl1- 4 a 0.4444(1) 0.5792(2) 0.3100(9) 1. 0 5.5 
+Cl7 Cl1- 4 a 0.1114(1) 0.3564(3) 0.9918(7) 1. 0 3.5 
+Cl8 Cl1- 4 a 0.2554(1) 0.2069(2) 0.0222(7) 1. 0 3.6 
+Cl9 Cl1- 4 a 0.4302(1) 0.3486(4) 1.0127(8) 1. 0 5.5 
+Cl10 Cl1- 4 a 0.0649(1) 0.8079(3) 1.0024(7) 1. 0 5.4 
+#Position of 4 Elements of Cl Are Undetermined.
+#End of data_202805-ICSD
+
+

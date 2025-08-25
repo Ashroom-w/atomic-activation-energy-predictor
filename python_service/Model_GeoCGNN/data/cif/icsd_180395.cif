@@ -1,0 +1,73 @@
+data_180395-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                180395
+_audit_creation_date               2011/08/01
+_chemical_name_systematic          'Dibismuth Dititanate'
+_chemical_formula_structural       'Bi2 (Ti2 O7)'
+_chemical_formula_sum              'Bi2 O7 Ti2'
+_publ_section_title
+;
+First-principles calculation of the structure and dielectric 
+properties of Bi2 Ti2 O7
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physical Review, Serie 3. B - Condensed Matter (18,1978-)'
+ 2010 82 * 155103-1 155103-10 PRBMDO
+_publ_author_name                  'Patterson, C.H.'
+_cell_length_a                     7.33340
+_cell_length_b                     10.37100
+_cell_length_c                     7.33340
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       557.74
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n a 21'
+_symmetry_Int_Tables_number        33
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+O2-	-2
+Ti4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Bi1 Bi3+ 4 a 0.46821 0.02436 0.01883 1. 0 
+Bi2 Bi3+ 4 a 0.22034 0.23870 0.71964 1. 0 
+Ti1 Ti4+ 4 a 0.49128 0.49330 0.99697 1. 0 
+Ti2 Ti4+ 4 a 0.25941 0.76040 0.75377 1. 0 
+O1 O2- 4 a 0.30771 0.62654 0.55680 1. 0 
+O2 O2- 4 a 0.79348 0.11688 0.06149 1. 0 
+O3 O2- 4 a 0.71201 0.62190 0.95715 1. 0 
+O4 O2- 4 a 0.17647 0.13538 0.44955 1. 0 
+O5 O2- 4 a 0.51184 0.81992 0.74272 1. 0 
+O6 O2- 4 a 0.99726 0.92673 0.25312 1. 0 
+O7 O2- 4 a 0.52092 0.87681 0.24008 1. 0 
+
+#End of data_180395-ICSD
+
+

@@ -1,0 +1,86 @@
+data_190898-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                190898
+_audit_creation_date               2014/08/01
+_chemical_name_systematic          'Dirubidium Diiron Oxide Diarsenate'
+_chemical_formula_structural       'Rb2 Fe2 O (As O4)2'
+_chemical_formula_sum              'As2 Fe2 O9 Rb2'
+_publ_section_title
+;
+Complex magnetic behavior of the sawtooth Fe chains in Rb2 Fe2 O (As 
+O4)2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physical Review, Serie 3. B - Condensed Matter (18,1978-)'
+ 2014 89 1 014426-1 014426-9 PRBMDO
+_publ_author_name
+;
+Garlea, V.Ovidiu;Sanjeewa, Liurukara D.;McGuire, Michael A.;Kumar, 
+Pramod;Sulejmanovic, Dino;He, Jian;Hwu, Shiou-Jyh
+;
+_cell_length_a                     8.5331(2)
+_cell_length_b                     5.7892(2)
+_cell_length_c                     18.611(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       919.38
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0347
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As5+	5
+Fe3+	3
+O2-	-2
+Rb1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 4 c 0.8888(1) 0.250 0.8628(1) 1. 0 0.023(1) 
+Rb2 Rb1+ 4 c 0.0379(1) 0.250 0.2679(1) 1. 0 0.028(1) 
+Fe1 Fe3+ 4 c 0.2844(1) 0.250 0.4347(1) 1. 0 0.009(1) 
+Fe2 Fe3+ 4 b 0 0 0.5 1. 0 0.009(1) 
+As1 As5+ 4 c 0.8204(1) 0.250 0.6426(2) 1. 0 0.010(1) 
+As2 As5+ 4 c 0.6758(1) 0.250 0.4440(2) 1. 0 0.008(1) 
+O1 O2- 4 c 0.0580(1) 0.250 0.4375(3) 1. 0 0.009(1) 
+O2 O2- 4 c 0.9610(1) 0.250 0.5760(3) 1. 0 0.010(1) 
+O3 O2- 8 d 0.7666(1) 0.0108(1) 0.4785(2) 1. 0 0.015(1) 
+O4 O2- 4 c 0.4923(1) 0.250 0.4744(4) 1. 0 0.014(1) 
+O5 O2- 8 d 0.7043(1) 0.0127(1) 0.6338(2) 1. 0 0.018(1) 
+O6 O2- 4 c 0.6843(1) 0.250 0.3556(3) 1. 0 0.018(1) 
+O7 O2- 4 c 0.9130(2) 0.250 0.7197(3) 1. 0 0.025(1) 
+
+#End of data_190898-ICSD
+
+

@@ -1,0 +1,84 @@
+data_168909-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                168909
+_audit_creation_date               2011/02/01
+_chemical_name_systematic          'Trilanthanum Tantalum Heptaoxide'
+_chemical_formula_structural       'La3 Ta O7'
+_chemical_formula_sum              'La3 O7 Ta1'
+_publ_section_title
+;
+La3 Ta O7 derivatives with Weberite structure type: possible 
+electrolytes for solid oxide fuel cells and high temperature 
+electrolysers
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Comptes Rendus Chimie' 2010 13 * 1351 1358 CRCOCR
+_publ_author_name
+;
+Preux, N.;Rolle, A.;Merlin, C.;Benamira, M.;Malys, M.;Estournes, 
+C.;Rubbens, A.;Vannier, R.N.
+;
+_cell_length_a                     11.123(5)
+_cell_length_b                     7.904(7)
+_cell_length_c                     7.667(8)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       674.05
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C m c m'
+_symmetry_Int_Tables_number        63
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z+1/2'
+  2	'-x, -y, z+1/2'
+  3	'-x, y, z'
+  4	'-x, -y, -z'
+  5	'x, -y, z+1/2'
+  6	'x, y, -z+1/2'
+  7	'x, -y, -z'
+  8	'x, y, z'
+  9	'-x+1/2, y+1/2, -z+1/2'
+ 10	'-x+1/2, -y+1/2, z+1/2'
+ 11	'-x+1/2, y+1/2, z'
+ 12	'-x+1/2, -y+1/2, -z'
+ 13	'x+1/2, -y+1/2, z+1/2'
+ 14	'x+1/2, y+1/2, -z+1/2'
+ 15	'x+1/2, -y+1/2, -z'
+ 16	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+La3+	3
+O2-	-2
+Ta5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+La1 La3+ 4 a 0 0 0 1. 0 
+La2 La3+ 8 g 0.25(1) 0.25(1) 0.25 1. 0 
+Ta1 Ta5+ 4 b 0 0.5 0 1. 0 
+O1 O2- 4 c 0 0.50(1) 0.25 1. 0 
+O2 O2- 16 h 0.12(3) 0.32(2) 0.00(1) 1. 0 
+O3 O2- 8 g 0.135(1) 0.00(1) 0.25 1. 0 
+
+#End of data_168909-ICSD
+
+

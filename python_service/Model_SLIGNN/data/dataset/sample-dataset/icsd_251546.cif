@@ -1,0 +1,100 @@
+data_251546-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                251546
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Potassium Indium Bis(tellurate(IV))
+;
+_chemical_formula_structural       'K In (Te O3)2'
+_chemical_formula_sum              'In1 K1 O6 Te2'
+_publ_section_title
+;
+Cooperative effects of cation size and variable coordination modes of 
+Te4+ on the frameworks of new alkali metal indium tellurites, 
+NaIn(TeO3)2, KIn(TeO3)2, RbInTe3O8, and CsInTe3O8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2014 53 20 11328 11334 INOCAJ
+_publ_author_name
+;
+Bae, Su-whan;Kim, Choong-Yeol;Lee, Dong Woo;Ok, Kang Min
+;
+_cell_length_a                     13.3038(2)
+_cell_length_b                     5.8336(10)
+_cell_length_c                     8.2510(10)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       640.35
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0169
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+In3+	3
+K1+	1
+O2-	-2
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Te1 Te4+ 4 c 0.30259(2) -0.25 0.48908(3) 1 0 0.01164(11) 
+Te2 Te4+ 4 c 0.07518(2) -0.25 0.78599(3) 1 0 0.01039(11) 
+In1 In3+ 4 c 0.40741(2) 0.25 0.71222(3) 1 0 0.00965(11) 
+K1 K1+ 4 c 0.13060(9) 0.25 0.49500(11) 1 0 0.0179(2) 
+O1 O2- 8 d 0.29865(16) -0.0056(4) 0.6338(3) 1 0 0.0200(5) 
+O2 O2- 4 c 0.1639(2) -0.25 0.4482(3) 1 0 0.0150(6) 
+O3 O2- 8 d 0.00599(15) -0.0072(3) 0.6937(3) 1 0 0.0142(5) 
+O4 O2- 4 c 0.0123(3) -0.25 0.9882(3) 1 0 0.0153(7) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Te1 Te4+ 0.01056(17) 0.01084(17) 0.01352(17) 0 -0.00013(10) 0
+Te2 Te4+ 0.01018(17) 0.00888(17) 0.01211(18) 0 -0.00101(10) 0
+In1 In3+ 0.01057(17) 0.00838(18) 0.01000(19) 0 0.00011(11) 0
+K1 K1+ 0.0185(6) 0.0155(5) 0.0197(6) 0 -0.0024(4) 0
+O1 O2- 0.0161(12) 0.0152(12) 0.0286(13) -0.0031(8) -0.0016(10) -0.0075(9)
+O2 O2- 0.0132(16) 0.0189(16) 0.0128(15) 0 -0.0037(12) 0
+O3 O2- 0.0190(13) 0.0096(11) 0.0141(12) 0.0051(9) 0.0024(8) 0.0014(8)
+O4 O2- 0.0185(18) 0.0193(17) 0.0081(15) 0 0.0008(11) 0
+#End of data_251546-ICSD
+
+

@@ -1,0 +1,92 @@
+data_291223-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                291223
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Dicerium Zinc Dioxide Diselenide'
+_chemical_formula_structural       'Ce2 Zn O2 Se2'
+_chemical_formula_sum              'Ce2 O2 Se2 Zn1'
+_publ_section_title
+;
+Synthesis, structural characterization, and physical properties of 
+the new transition metal oxyselenide Ce2 O2 Zn Se2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2015 54 4 1563 1571 INOCAJ
+_publ_author_name
+;
+Ainsworth, Chris M.;Wang, Chun-Hai;Tucker, Matthew G.;Evans, John 
+S.O.
+;
+_cell_length_a                     28.3595(4)
+_cell_length_b                     5.67087(8)
+_cell_length_c                     17.71308(6)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       2848.68
+_cell_formula_units_Z              20
+_symmetry_space_group_name_H-M     'I m c b'
+_symmetry_Int_Tables_number        72
+_refine_ls_R_factor_all            0.0108
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z'
+  2	'x+1/2, -y, z'
+  3	'-x, y, z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z'
+  6	'-x+1/2, y, -z'
+  7	'x, -y, -z'
+  8	'x, y, z'
+  9	'x, y+1/2, -z+1/2'
+ 10	'x, -y+1/2, z+1/2'
+ 11	'-x+1/2, y+1/2, z+1/2'
+ 12	'-x+1/2, -y+1/2, -z+1/2'
+ 13	'-x, -y+1/2, z+1/2'
+ 14	'-x, y+1/2, -z+1/2'
+ 15	'x+1/2, -y+1/2, -z+1/2'
+ 16	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ce3+	3
+O2-	-2
+Se2-	-2
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Ce1 Ce3+ 16 k 0.1992(3) 0.7405(11) 0.3191(4) 1 0 0.473(19) 
+Ce2 Ce3+ 16 k 0.3998(3) 0.7698(10) 0.3188(4) 1 0 0.473(19) 
+Ce3 Ce3+ 8 j 0 0.7766(14) 0.8200(6) 1 0 0.473(19) 
+O1 O2- 8 g 0.75 0 0.2560(4) 1 0 0.63(3) 
+O2 O2- 16 k 0.8504(3) 0.486(3) 0.2500(2) 1 0 0.63(3) 
+O3 O2- 16 k -0.0501(4) -0.0251(17) 0.2517(3) 1 0 0.63(3) 
+Se1 Se2- 16 k 0.7002(4) 0.2542(10) 0.0831(3) 1 0 0.87(2) 
+Se2 Se2- 16 k 0.8991(3) 0.2305(8) 0.0878(2) 1 0 0.87(2) 
+Se3 Se2- 8 j 0 0.7250(13) 0.0845(5) 1 0 0.87(2) 
+Zn1 Zn2+ 8 i 0.0551(3) 0.5 0 1 0 1.19(3) 
+Zn2 Zn2+ 8 h 0.1515(4) 0 0 1 0 1.19(3) 
+Zn3 Zn2+ 4 b 0.75 0 0.5 1 0 1.19(3) 
+
+#End of data_291223-ICSD
+
+

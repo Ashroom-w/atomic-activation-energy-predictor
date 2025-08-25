@@ -1,0 +1,80 @@
+data_184887-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                184887
+_audit_creation_date               2013/02/01
+_chemical_name_systematic          'Holmium Phyllo-manganate(III)'
+_chemical_formula_structural       'Ho (Mn O3)'
+_chemical_formula_sum              'Ho1 Mn1 O3'
+_publ_section_title
+;
+Room temperature ferroelectricity in multiferroic Ho Mn O3 ceramics
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physica B, Condensed Matter' 2012 407 12 2072 2077 PHYBE3
+2 'Chemistry of Materials' 2001 13 * 1497 1505 CMATEX
+_publ_author_name
+;
+Rout, P.P.;Pradhan, S.K.;Das, S.K.;Roul, B.K.
+;
+_cell_length_a                     6.158
+_cell_length_b                     6.158
+_cell_length_c                     11.398
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  120
+_cell_volume                       374.32
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'P 63 c m'
+_symmetry_Int_Tables_number        185
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, x-y, z+1/2'
+  2	'-x+y, y, z+1/2'
+  3	'-y, -x, z+1/2'
+  4	'x-y, x, z+1/2'
+  5	'y, -x+y, z+1/2'
+  6	'-x, -y, z+1/2'
+  7	'-x, -x+y, z'
+  8	'x-y, -y, z'
+  9	'y, x, z'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ho3+	3
+Mn3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Ho1 Ho3+ 2 a 0 0 0.273 1. 0 0 
+Ho2 Ho3+ 4 b 0.3333 0.6667 0.231 1. 0 0 
+Mn1 Mn3+ 6 c 0.322 0 0 1. 0 0 
+O1 O2- 6 c 0.305 0 0.160 1. 0 0 
+O2 O2- 6 c 0.643 0 0.333 1. 0 0 
+O3 O2- 2 a 0 0 0.476 1. 0 0 
+O4 O2- 4 b 0.3333 0.6667 0.017 1. 0 0.63(6) 
+
+#End of data_184887-ICSD
+
+

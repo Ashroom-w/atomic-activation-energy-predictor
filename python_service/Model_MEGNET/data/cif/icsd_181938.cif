@@ -1,0 +1,105 @@
+data_181938-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                181938
+_audit_creation_date               2012/02/01
+_audit_update_record               2013/02/01
+_chemical_name_systematic
+;
+Dipraseodymium Dimanganese Trioxide Diselenide
+;
+_chemical_formula_structural       'Pr2 O2 Mn2 O Se2'
+_chemical_formula_sum              'Mn2 O3 Pr2 Se2'
+_publ_section_title
+;
+Synthesis, structure and properties of several new oxychalcogenide 
+materials with the general formula  A2 O2 M2 O Se2  (A= La-Sm, M= Fe, 
+Mn)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2011 23 * 1625 1635 CMATEX
+_publ_author_name
+;
+Free, D.G.;Withers, N.D.;Hickey, P.J.;Evans, J.S.O.
+;
+_cell_length_a                     4.08616(3)
+_cell_length_b                     4.09417(4)
+_cell_length_c                     18.5539(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       310.4
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'I m m m'
+_symmetry_Int_Tables_number        71
+_refine_ls_R_factor_all            0.0461
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, y, -z'
+  2	'x, -y, z'
+  3	'-x, y, z'
+  4	'-x, -y, -z'
+  5	'-x, -y, z'
+  6	'-x, y, -z'
+  7	'x, -y, -z'
+  8	'x, y, z'
+  9	'x+1/2, y+1/2, -z+1/2'
+ 10	'x+1/2, -y+1/2, z+1/2'
+ 11	'-x+1/2, y+1/2, z+1/2'
+ 12	'-x+1/2, -y+1/2, -z+1/2'
+ 13	'-x+1/2, -y+1/2, z+1/2'
+ 14	'-x+1/2, y+1/2, -z+1/2'
+ 15	'x+1/2, -y+1/2, -z+1/2'
+ 16	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mn2+	2
+O2-	-2
+Pr3+	3
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pr1 Pr3+ 4 i 0.5 0.5 0.18826(3) 1. 0 0.0071(3) 
+Mn1 Mn2+ 2 b 0.5 0 0 1. 0 0.0028(7) 
+Mn2 Mn2+ 2 d 0 0.5 0 1. 0 0.021(1) 
+Se1 Se2- 4 i 0 0 0.10167(3) 1. 0 0.0134(3) 
+O1 O2- 4 j 0.5 0 0.2512(2) 1. 0 0.0090(3) 
+O2 O2- 2 c 0.5 0.5 0 1. 0 0.0535(7) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pr1 Pr3+ 0.0043(5) 0.0068(6) 0.0101(4) 0. 0. 0.
+Mn1 Mn2+ 0.0025(9) 0.001(1) 0.006(1) 0. 0. 0.
+Mn2 Mn2+ 0.005(1) 0.034(2) 0.022(2) 0. 0. 0.
+Se1 Se2- 0.0091(5) 0.0184(6) 0.0129(2) 0. 0. 0.
+O1 O2- 0.0065(6) 0.0090(7) 0.0115(3) 0. 0. 0.
+O2 O2- 0.003(1) 0.013(1) 0.144(1) 0. 0. 0.
+#End of data_181938-ICSD
+
+

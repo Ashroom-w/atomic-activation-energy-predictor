@@ -1,0 +1,132 @@
+data_423997-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                423997
+_audit_creation_date               2013/02/01
+_chemical_name_systematic
+;
+Hexabismuth Tris(selenate(IV)) Pentaoxo Dibromide
+;
+_chemical_formula_structural       'Bi6 (Se O3)3 O5 Br2'
+_chemical_formula_sum              'Bi6 Br2 O14 Se3'
+_publ_section_title
+;
+Bi6 (Se O3)3 O5 Br2: A new bismuth oxo-selenite bromide
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2012 196 12 232 237 JSSCBI
+_publ_author_name
+;
+Berdonosov, P.S.;Olenev, A.V.;Kirsanova, M.A.;Lebed, J.B.;Dolgikh, 
+V.A.
+;
+_cell_length_a                     7.1253(7)
+_cell_length_b                     10.9720(10)
+_cell_length_c                     12.1170(10)
+_cell_angle_alpha                  67.765(7)
+_cell_angle_beta                   82.188(8)
+_cell_angle_gamma                  78.445(7)
+_cell_volume                       857.19
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0669
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Br1-	-1
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 2 i 0.45879(16) 0.36114(10) 0.63818(9) 1 0 0.0219(3) 
+Bi2 Bi3+ 2 i 0.93581(16) 0.18518(10) 0.67342(9) 1 0 0.0234(3) 
+Bi3 Bi3+ 2 i 0.86373(16) 0.54151(10) 0.62070(9) 1 0 0.0230(3) 
+Bi4 Bi3+ 2 i 1.19438(16) 0.08249(10) -0.00693(9) 1 0 0.0228(3) 
+Bi5 Bi3+ 2 i 0.71021(16) 0.29410(10) 0.93172(9) 1 0 0.0217(3) 
+Bi6 Bi3+ 2 i 0.68354(18) 0.24573(11) 0.38702(9) 1 0 0.0251(3) 
+Br1 Br1- 2 i 0.4030(6) 0.3870(3) 1.1572(3) 1 0 0.0358(7) 
+Br2 Br1- 2 i 0.9441(5) 0.1889(4) 0.1684(3) 1 0 0.0347(7) 
+Se1 Se4+ 2 i 1.4667(4) -0.0139(3) -0.2068(2) 1 0 0.0224(6) 
+Se2 Se4+ 2 i 1.7588(4) -0.1072(3) -0.4320(2) 1 0 0.0248(6) 
+Se3 Se4+ 2 i 0.1847(4) 0.4482(3) 0.8663(2) 1 0 0.0220(6) 
+O1 O2- 2 i 0.208(3) 0.534(2) 0.7142(18) 1 0 0.026(4) 
+O2 O2- 2 i 0.734(3) 0.325(2) 0.7427(15) 1 0 0.022(4) 
+O3 O2- 2 i 1.093(3) -0.1117(19) 0.0781(17) 1 0 0.024(4) 
+O4 O2- 2 i 1.039(3) 0.375(2) 0.5752(17) 1 0 0.026(5) 
+O5 O2- 2 i 0.413(3) 0.459(2) 0.4385(19) 1 0 0.029(5) 
+O6 O2- 2 i 1.431(3) -0.092(2) -0.0545(19) 1 0 0.029(5) 
+O7 O2- 2 i 0.687(3) 0.252(2) 0.5614(15) 1 0 0.022(4) 
+O8 O2- 2 i 1.022(3) 0.360(2) 0.862(2) 1 0 0.028(4) 
+O9 O2- 2 i 0.378(3) 0.3278(18) 0.8824(17) 1 0 0.024(4) 
+O10 O2- 2 i 1.279(4) 0.115(2) -0.224(2) 1 0 0.034(5) 
+O11 O2- 2 i 0.653(3) 0.051(2) 0.803(2) 1 0 0.030(5) 
+O12 O2- 2 i 1.019(3) 0.189(2) 0.452(2) 1 0 0.030(5) 
+O13 O2- 2 i 0.743(5) 0.021(2) 0.438(2) 1 0 0.042(7) 
+O14 O2- 2 i 0.370(4) 0.204(2) 0.458(2) 1 0 0.037(5) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Bi1 Bi3+ 0.0207(5) 0.0220(5) 0.0216(5) -0.0026(4) -0.0005(4) -0.0069(3)
+Bi2 Bi3+ 0.0220(5) 0.0212(5) 0.0258(5) -0.0008(4) -0.0034(4) -0.0080(3)
+Bi3 Bi3+ 0.0213(5) 0.0265(5) 0.0228(5) -0.0033(4) -0.0025(4) -0.0105(4)
+Bi4 Bi3+ 0.0224(5) 0.0229(5) 0.0229(5) -0.0034(4) -0.0009(4) -0.0085(3)
+Bi5 Bi3+ 0.0230(5) 0.0222(5) 0.0195(5) -0.0021(4) -0.0019(4) -0.0076(3)
+Bi6 Bi3+ 0.0319(6) 0.0238(5) 0.0208(5) -0.0076(4) -0.0023(4) -0.0078(3)
+Br1 Br1- 0.0395(19) 0.0386(17) 0.0290(14) -0.0016(14) -0.0017(13) 
+-0.0144(12)
+Br2 Br1- 0.0322(17) 0.0441(18) 0.0281(14) 0.0027(14) -0.0014(12) 
+-0.0181(12)
+Se1 Se4+ 0.0232(14) 0.0216(12) 0.0220(12) -0.0034(10) -0.0016(11) 
+-0.0077(9)
+Se2 Se4+ 0.0242(15) 0.0253(13) 0.0254(13) -0.0023(11) 0.0035(11) 
+-0.0123(10)
+Se3 Se4+ 0.0213(13) 0.0235(13) 0.0215(12) -0.0013(10) -0.0017(10) 
+-0.0096(9)
+O1 O2- 0.004(8) 0.049(13) 0.030(10) -0.010(8) 0.005(7) -0.018(9)
+O2 O2- 0.021(10) 0.030(10) 0.013(8) -0.002(8) 0.004(7) -0.009(7)
+O3 O2- 0.032(12) 0.021(9) 0.023(9) -0.007(8) 0.000(8) -0.012(7)
+O4 O2- 0.032(12) 0.024(10) 0.022(9) 0.009(9) -0.003(8) -0.013(7)
+O5 O2- 0.023(11) 0.036(11) 0.035(11) -0.003(9) -0.009(9) -0.021(9)
+O6 O2- 0.028(11) 0.022(10) 0.033(11) -0.014(9) -0.003(9) 0.001(8)
+O7 O2- 0.019(9) 0.038(10) 0.016(7) 0.004(8) -0.013(7) -0.017(7)
+O8 O2- 0.016(10) 0.033(11) 0.040(11) 0.003(8) -0.005(9) -0.022(9)
+O9 O2- 0.037(12) 0.012(8) 0.024(9) -0.003(8) -0.005(9) -0.006(6)
+O10 O2- 0.029(12) 0.025(10) 0.037(12) -0.001(9) 0.002(10) -0.003(8)
+O11 O2- 0.023(11) 0.045(13) 0.039(11) -0.022(10) 0.013(9) -0.032(10)
+O12 O2- 0.014(10) 0.045(13) 0.039(12) 0.005(9) -0.008(9) -0.029(10)
+O13 O2- 0.08(2) 0.014(9) 0.033(11) -0.023(11) 0.018(12) -0.004(8)
+O14 O2- 0.034(13) 0.035(12) 0.042(13) -0.007(10) 0.004(10) -0.015(10)
+#End of data_423997-ICSD
+
+

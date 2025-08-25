@@ -1,0 +1,104 @@
+data_86226-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                86226
+_audit_creation_date               1999/11/30
+_chemical_name_systematic
+;
+Manganese Copper Bis(ditellurate(IV))
+;
+_chemical_formula_structural       'Mn Cu (Te2 O5)2'
+_chemical_formula_sum              'Cu1 Mn1 O10 Te4'
+_publ_section_title
+;
+Hydrothermalsynthese und Kristallstruktur von Mn Cu (Te2 O5)2 - ein 
+Vertreter des Denningit-Typs
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary
+;
+Oesterreische Akademie der Wissenschaften, Mathematich-
+Naturwissenschaftliche Klasse, Sitzungsberichte
+;
+ 1991 128 * 31 34 OAWCAY
+_publ_author_name                  'Miletich, R.'
+_cell_length_a                     8.727(2)
+_cell_length_b                     8.727(2)
+_cell_length_c                     12.822(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       976.53
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 42/n b c Z'
+_symmetry_Int_Tables_number        133
+_refine_ls_R_factor_all            0.036
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'y, x, -z+1/2'
+  2	'-y, x+1/2, -z+1/2'
+  3	'y+1/2, -x, -z+1/2'
+  4	'-y+1/2, -x+1/2, -z+1/2'
+  5	'x+1/2, y+1/2, -z'
+  6	'-x+1/2, y, -z'
+  7	'x, -y+1/2, -z'
+  8	'-x, -y, -z'
+  9	'-y, -x, z+1/2'
+ 10	'y, -x+1/2, z+1/2'
+ 11	'-y+1/2, x, z+1/2'
+ 12	'y+1/2, x+1/2, z+1/2'
+ 13	'-x+1/2, -y+1/2, z'
+ 14	'x+1/2, -y, z'
+ 15	'-x, y+1/2, z'
+ 16	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Mn2+	2
+O2-	-2
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Mn1 Mn2+ 4 a 0.25 0.25 0 1. 0 
+Cu1 Cu2+ 4 c 0.25 0.25 0.25 1. 0 
+Te1 Te4+ 16 k 0.03838(4) 0.56692(4) 0.38215(3) 1. 0 
+O1 O2- 16 k 0.1702(4) 0.1096(4) 0.3629(3) 1. 0 
+O2 O2- 16 k 0.0215(4) 0.3767(4) 0.4515(3) 1. 0 
+O3 O2- 8 j 0.5506(4) 0.5506(4) 0.25 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Mn1 Mn2+ 0.0138(6) 0.0150(6) 0.0116(4) 0 0 0
+Cu1 Cu2+ 0.0203(4) 0.0203(4) 0.0125(4) -.0061(4) 0 0
+Te1 Te4+ 0.0133(1) 0.0133(1) 0.0118(1) 0.0007(1) 0.0001(1) 0.0011(1)
+O1 O2- 0.0117(13) 0.0213(15) 0.0176(14) -.001(1) 0.0016(9) -.0007(10)
+O2 O2- 0.0259(16) 0.0121(15) 0.0121(11) 0.0021(11) 0.0004(10) 0.0019(10)
+O3 O2- 0.0295(16) 0.0295(16) 0.0122(17) -.0109(21) -.0049(12) 0.0049(12)
+#End of data_86226-ICSD
+
+

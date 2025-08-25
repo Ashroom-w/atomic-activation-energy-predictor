@@ -1,0 +1,70 @@
+data_94687-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                94687
+_audit_creation_date               2003/10/01
+_chemical_name_systematic          'Copper Selenide (3/2)'
+_chemical_formula_structural       'Cu3 Se2'
+_chemical_formula_sum              'Cu3 Se2'
+_chemical_name_mineral             Umangite
+_publ_section_title
+;
+Klockmannite, Cu Se: structure, properties and phase stability from 
+ab initio modelling
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section B: Structural Science'
+ 2002 58 * 437 447 ASBSDK
+_publ_author_name                  'Milman, V.'
+_cell_length_a                     6.308
+_cell_length_b                     6.308
+_cell_length_c                     4.350
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       173.09
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -4 21 m'
+_symmetry_Int_Tables_number        113
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y+1/2, -x+1/2, z'
+  2	'y, -x, -z'
+  3	'y+1/2, x+1/2, z'
+  4	'-y, x, -z'
+  5	'x+1/2, -y+1/2, -z'
+  6	'-x, -y, z'
+  7	'-x+1/2, y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Cu2+	2
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu2+ 2 a 0 0 0 1. 0 
+Cu2 Cu1+ 4 e 0.6430 0.8570 0.2475 1. 0 
+Se1 Se2- 4 e 0.2655 0.7655 0.2586 1. 0 
+
+#End of data_94687-ICSD
+
+

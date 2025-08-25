@@ -1,0 +1,77 @@
+data_180531-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                180531
+_audit_creation_date               2011/08/01
+_chemical_name_systematic          'Rubidium Iron Dioxide'
+_chemical_formula_structural       'Rb Fe O2'
+_chemical_formula_sum              'Fe1 O2 Rb1'
+_publ_section_title
+;
+A neutron diffraction study of structural and magnetic 
+transformations in A Fe O2  (A= K, Rb, Cs)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Physics: Condensed Matter' 2010 22 * 426001-1 426001-9 JCOMEL
+_publ_author_name
+;
+Sheptyakov, D.;Ali, N.Z.;Jansen, M.
+;
+_cell_length_a                     5.7197(1)
+_cell_length_b                     11.5141(2)
+_cell_length_c                     16.3457(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1076.48
+_cell_formula_units_Z              16
+_symmetry_space_group_name_H-M     'P b c a'
+_symmetry_Int_Tables_number        61
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z+1/2'
+  3	'-x+1/2, y+1/2, z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'x+1/2, -y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Fe3+	3
+O2-	-2
+Rb1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Rb1 Rb1+ 8 c 0.749(1) 0.5105(5) 0.4371(5) 1. 0 1.65(4) 
+Rb2 Rb1+ 8 c 0.3009(7) 0.2390(4) 0.6866(4) 1. 0 1.65(4) 
+Fe1 Fe3+ 8 c 0.7554(5) 0.0056(3) 0.1900(3) 1. 0 0.55(3) 
+Fe2 Fe3+ 8 c 0.7842(4) 0.2396(3) 0.5631(3) 1. 0 0.55(3) 
+O1 O2- 8 c 0.4431(10) 0.9825(5) 0.2208(4) 1. 0 1.30(5) 
+O2 O2- 8 c 0.8285(11) 0.9022(5) 0.1058(4) 1. 0 1.30(5) 
+O3 O2- 8 c 0.8028(12) 0.1551(5) 0.1484(4) 1. 0 1.30(5) 
+O4 O2- 8 c 0.5766(10) 0.2836(6) 0.4805(3) 1. 0 1.30(5) 
+
+#End of data_180531-ICSD
+
+

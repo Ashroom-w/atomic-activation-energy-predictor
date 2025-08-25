@@ -1,0 +1,95 @@
+data_429261-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                429261
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Europium Tungstate'
+_chemical_formula_structural       'Eu W O4'
+_chemical_formula_sum              'Eu1 O4 W1'
+_publ_section_title
+;
+Synthesis, characterization, and properties of reduced europium 
+molybdates and tungstates
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2015 229 * 173 180 JSSCBI
+_publ_author_name
+;
+Abeysinghe, Dileka;Gerke, Birgit;Morrison, Gregory;Hsieh, Chun 
+H.;Smith, Mark D.;Poettgen, Rainer;Makris, Thomas M.;zur Loye, Hans-
+Conrad
+;
+_cell_length_a                     5.4145(3)
+_cell_length_b                     5.4145(3)
+_cell_length_c                     11.9494(11)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       350.31
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'I 41/a Z'
+_symmetry_Int_Tables_number        88
+_refine_ls_R_factor_all            0.0263
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y+3/4, x+3/4, -z+3/4'
+  2	'y+1/4, -x+3/4, -z+3/4'
+  3	'x, y+1/2, -z'
+  4	'-x, -y, -z'
+  5	'y+1/4, -x+1/4, z+1/4'
+  6	'-y+3/4, x+1/4, z+1/4'
+  7	'-x, -y+1/2, z'
+  8	'x, y, z'
+  9	'-y+1/4, x+1/4, -z+1/4'
+ 10	'y+3/4, -x+1/4, -z+1/4'
+ 11	'x+1/2, y, -z+1/2'
+ 12	'-x+1/2, -y+1/2, -z+1/2'
+ 13	'y+3/4, -x+3/4, z+3/4'
+ 14	'-y+1/4, x+3/4, z+3/4'
+ 15	'-x+1/2, -y, z+1/2'
+ 16	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Eu2+	2
+O2-	-2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Eu1 Eu2+ 4 b 0.0000 0.2500 0.6250 1 0 0.0103(2) 
+W1 W6+ 4 a 0.0000 0.2500 0.1250 1 0 0.0093(2) 
+O1 O2- 16 f 0.1393(7) 0.0139(7) 0.2067(3) 1 0 0.0131(8) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Eu1 Eu2+ 0.0101(2) 0.0101(2) 0.0106(3) 0.000 0.000 0.000
+W1 W6+ 0.0081(2) 0.0081(2) 0.0116(3) 0.000 0.000 0.000
+O1 O2- 0.0111(19) 0.0142(19) 0.0139(19) 0.0023(15) 0.0002(14) 0.0001(15)
+#End of data_429261-ICSD
+
+

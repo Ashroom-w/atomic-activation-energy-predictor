@@ -1,0 +1,77 @@
+data_262396-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                262396
+_audit_creation_date               2012/08/01
+_chemical_name_systematic          'Distrontium Manganese Digermanate'
+_chemical_formula_structural       'Sr2 Mn (Ge2 O7)'
+_chemical_formula_sum              'Ge2 Mn1 O7 Sr2'
+_publ_section_title
+;
+Magnetic and neutron diffraction study on Melilite-type oxides Sr2 M 
+Ge2 O7 (M = Mn, Co)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2012 51 7 3572 3578 INOCAJ
+_publ_author_name
+;
+Endo, T.;Doi, Y.;Hinatsu, Y.;Ohoyama, K.
+;
+_cell_length_a                     8.2833(26)
+_cell_length_b                     8.2833(26)
+_cell_length_c                     5.3096(16)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       364.31
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -4 21 m'
+_symmetry_Int_Tables_number        113
+_refine_ls_R_factor_all            0.0434
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y+1/2, -x+1/2, z'
+  2	'y, -x, -z'
+  3	'y+1/2, x+1/2, z'
+  4	'-y, x, -z'
+  5	'x+1/2, -y+1/2, -z'
+  6	'-x, -y, z'
+  7	'-x+1/2, y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ge4+	4
+Mn2+	2
+O2-	-2
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Sr1 Sr2+ 4 e 0.1659(2) 0.6660(2) 0.50161(3) 1.0 0 0.22(5) 
+Mn1 Mn2+ 2 a 0 0 0 1.0 0 0.15(9) 
+Ge1 Ge4+ 4 e 0.6408(1) 0.1408(1) 0.9427(4) 1.0 0 0.24(5) 
+O1 O2- 2 c 0 0.5 0.1860(7) 1.0 0 0.24(5) 
+O2 O2- 4 e 0.6387(2) 0.1387(2) 0.2674(5) 1.0 0 0.34(6) 
+O3 O2- 8 f 0.0800(2) 0.1842(2) 0.2167(4) 1.0 0 0.29(5) 
+
+#End of data_262396-ICSD
+
+

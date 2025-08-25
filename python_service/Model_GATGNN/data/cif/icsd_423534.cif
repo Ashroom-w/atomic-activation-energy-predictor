@@ -1,0 +1,111 @@
+data_423534-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                423534
+_audit_creation_date               2013/02/01
+_chemical_name_systematic          'Strontium Zinc Pentaruthenate'
+_chemical_formula_structural       'Sr Zn Ru5 O11'
+_chemical_formula_sum              'O11 Ru5 Sr1 Zn1'
+_publ_section_title
+;
+Ruthenate-ferrites A M Ru5 O11 (A = Sr, Ba; M= Ni, Zn): Distortion of 
+kagome nets via metal-metal bonding
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie - Crystalline Materials'
+ 2012 227 8 545 551 ZKCMAJ
+_publ_author_name
+;
+Shlyk, L.;Strobel, S.;Schleid, T.;Niewa, R.
+;
+_cell_length_a                     11.7271(2)
+_cell_length_b                     11.7271(2)
+_cell_length_c                     13.4246(4)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  120.00
+_cell_volume                       1598.87
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P 63/m'
+_symmetry_Int_Tables_number        176
+_refine_ls_R_factor_all            0.0266
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, -x, -z+1/2'
+  2	'-y, x-y, -z+1/2'
+  3	'x, y, -z+1/2'
+  4	'x-y, x, -z'
+  5	'y, -x+y, -z'
+  6	'-x, -y, -z'
+  7	'x-y, x, z+1/2'
+  8	'y, -x+y, z+1/2'
+  9	'-x, -y, z+1/2'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Ru3.6+	3.6
+Sr2+	2
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sr1 Sr2+ 2 d 0.6667 0.3333 0.2500 1 0 0.0099(5) 
+Sr2 Sr2+ 6 h 0.14716(10) 0.32403(12) 0.2500 1 0 0.0114(2) 
+Ru1 Ru3.6+ 4 e 0.0000 0.0000 0.14938(7) 1 0 0.00333(19) 
+Ru2 Ru3.6+ 12 i 0.24042(5) 0.26845(5) 0.00399(4) 1 0 0.00382(13) 
+Ru3 Ru3.6+ 12 i -0.00193(8) 0.49132(5) 0.15528(4) 1 0 0.00353(12) 
+Ru4 Ru3.6+ 12 i 0.24498(6) 0.49143(5) 0.00073(7) 1 0 0.00363(13) 
+Zn1 Zn2+ 2 c 0.3333 0.6667 0.2500 1 0 0.0185(7) 
+Zn2 Zn2+ 6 h 0.32930(14) 0.17676(11) 0.2500 1 0 0.0106(3) 
+O1 O2- 12 i 0.0678(5) 0.1746(5) 0.0794(4) 1 0 0.0064(11) 
+O2 O2- 12 i 0.5856(5) 0.1704(4) 0.0769(4) 1 0 0.0051(11) 
+O3 O2- 12 i 0.0972(5) 0.6766(4) 0.0984(4) 1 0 0.0066(9) 
+O4 O2- 12 i 0.5925(5) 0.6649(4) 0.0719(4) 1 0 0.0058(10) 
+O5 O2- 6 h 0.1444(8) 0.0963(7) 0.2500 1 0 0.0084(16) 
+O6 O2- 6 h 0.1507(8) 0.5420(8) 0.2500 1 0 0.0099(18) 
+O7 O2- 6 h 0.6416(7) 0.0869(8) 0.2500 1 0 0.0116(14) 
+O8 O2- 6 h 0.4194(8) 0.0814(8) 0.2500 1 0 0.0065(14) 
+O9 O2- 4 f 0.3333 0.6667 0.4250(7) 1 0 0.0069(19) 
+O10 O2- 12 i 0.3295(5) 0.1878(4) 0.4163(3) 1 0 0.0055(8) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sr1 Sr2+ 0.0073(7) 0.0073(7) 0.0151(11) 0.0037(4) 0.000 0.000
+Sr2 Sr2+ 0.0139(4) 0.0101(7) 0.0127(5) 0.0079(4) 0.000 0.000
+Ru1 Ru3.6+ 0.0020(2) 0.0020(2) 0.0060(4) 0.00099(12) 0.000 0.000
+Ru2 Ru3.6+ 0.0021(2) 0.0028(2) 0.0063(2) 0.0010(2) -0.0002(3) -0.0002(3)
+Ru3 Ru3.6+ 0.0025(2) 0.0024(2) 0.0057(2) 0.00133(19) 0.0001(3) -0.00027(18)
+Ru4 Ru3.6+ 0.0024(3) 0.0032(2) 0.0056(3) 0.0016(2) -0.0004(3) -0.0005(2)
+Zn1 Zn2+ 0.0044(9) 0.0044(9) 0.047(2) 0.0022(4) 0.000 0.000
+Zn2 Zn2+ 0.0040(8) 0.0036(5) 0.0242(7) 0.0018(5) 0.000 0.000
+#End of data_423534-ICSD
+
+

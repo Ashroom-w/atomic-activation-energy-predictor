@@ -1,0 +1,76 @@
+data_191121-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                191121
+_audit_creation_date               2014/08/01
+_chemical_name_systematic          'Strontium Beryllium Diborate'
+_chemical_formula_structural       'Sr Be (B2 O5)'
+_chemical_formula_sum              'B2 Be1 O5 Sr1'
+_publ_section_title
+;
+Sr Be B2 O5: Growth, crystal structure and optical properties
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Alloys and Compounds' 2014 593 * 256 260 JALCEU
+_publ_author_name
+;
+Yao, Wenjiao;Wang, Xiaoshan;Huang, Hongwei;Xu, Tao;Jiang, 
+Xingxing;Wang, Xiaoyang;Lin, Zheshuai;Chen, Chuangtian
+;
+_cell_length_a                     5.2259(10)
+_cell_length_b                     3.8555(8)
+_cell_length_c                     17.511(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   97.883
+_cell_angle_gamma                  90.
+_cell_volume                       349.49
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0487
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Be2+	2
+O2-	-2
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sr1 Sr2+ 4 e 0.78680(8) 0.14646(12) 0.57132(1) 1. 0 0.0043(9) 
+O1 O2- 4 e 0.0903(7) 0.6264(9) 0.6342(2) 1. 0 0.0056(5) 
+O2 O2- 4 e 0.8739(6) -0.0264(10) 0.7198(2) 1. 0 0.0056(2) 
+O3 O2- 4 e 0.5466(7) 0.6162(9) 0.6285(2) 1. 0 0.0050(7) 
+O4 O2- 4 e 0.1458(6) -0.498(1) 0.7743(2) 1. 0 0.0039(16) 
+O5 O2- 4 e 0.2579(7) 0.3044(10) 0.5359(2) 1. 0 0.0077(5) 
+B1 B3+ 4 e 0.3007(9) 0.5110(15) 0.5994(3) 1. 0 0.0037(9) 
+B2 B3+ 4 e 0.1156(10) -0.2217(16) 0.7139(3) 1. 0 0.0049(3) 
+Be1 Be2+ 4 e 0.8950(11) 0.2665(18) 0.7858(4) 1. 0 0.0036(11) 
+
+#End of data_191121-ICSD
+
+

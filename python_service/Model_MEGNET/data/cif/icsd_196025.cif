@@ -1,0 +1,78 @@
+data_196025-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                196025
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Manganese Carbonate'
+_chemical_formula_structural       'Mn (C O3)'
+_chemical_formula_sum              'C1 Mn1 O3'
+_chemical_name_mineral             'Rhodochrosite - HP'
+_publ_section_title
+;
+The Mn C O3 - II high-pressure polymorph of rhodocrosite
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'American Mineralogist' 2015 100 11-12 2625 2629 AMMIAY
+_publ_author_name
+;
+Merlini, Marco;Hanfland, Michael;Gemmi, Mauro
+;
+_cell_length_a                     2.928(2)
+_cell_length_b                     4.816(4)
+_cell_length_c                     5.545(4)
+_cell_angle_alpha                  101.71(7)
+_cell_angle_beta                   94.99(7)
+_cell_angle_gamma                  89.90(7)
+_cell_volume                       76.26
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C4+	4
+Mn2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Mn1 Mn2+ 2 i 0.199(2) 0.3067(14) 0.7244(10) 1 0 0.012(5) 
+O1 O2- 2 i 0.697(13) 0.045(8) 0.849(5) 1 0 0.021(4) 
+O2 O2- 2 i 0.716(9) 0.595(6) 0.880(4) 1 0 0.002(2) 
+O3 O2- 2 i -0.335(11) 0.236(7) 0.436(4) 1 0 0.015(4) 
+C1 C4+ 2 i 0.575(15) 0.788(10) 0.760(6) 1 0 0.010(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Mn1 Mn2+ 0.019(9) 0.005(9) 0.016(4) -0.001(9) 0.010(6) 0.003(6)
+#End of data_196025-ICSD
+
+

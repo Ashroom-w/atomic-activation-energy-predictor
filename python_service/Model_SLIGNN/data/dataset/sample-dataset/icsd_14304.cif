@@ -1,0 +1,85 @@
+data_14304-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                14304
+_audit_creation_date               1980/01/01
+_audit_update_record               2015/02/01
+_chemical_name_systematic
+;
+Copper(I) Lead Trithioarsenate(III)
+;
+_chemical_formula_structural       'Pb Cu As S3'
+_chemical_formula_sum              'As1 Cu1 Pb1 S3'
+_chemical_name_mineral             Seligmannite
+_publ_section_title
+;
+Verfeinerung der Kristallstruktur von Bournonit ((Sb S3)2 Cu2 Pb Pb) 
+und von Seligmannit ((As S3)2 Cu2 Pb Pb)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary
+;
+Zeitschrift fuer Kristallographie, Kristallgeometrie, Kristallphysik, 
+Kristallchemie (-144,1977)
+;
+ 1970 131 * 397 417 ZEKGAX
+_publ_author_name
+;
+Edenharter, A.;Nowacki, W.;Takeuchi, Y.
+;
+_cell_length_a                     8.076(2)
+_cell_length_b                     8.737(5)
+_cell_length_c                     7.634(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       538.66
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n 21 m'
+_symmetry_Int_Tables_number        31
+_refine_ls_R_factor_all            0.026
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, z+1/2'
+  2	'-x, y+1/2, -z+1/2'
+  3	'x, y, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As3+	3
+Cu1+	1
+Pb2+	2
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Pb1 Pb2+ 2 a 0.07903(8) 0.00610(9) 0 1. 0 
+Pb2 Pb2+ 2 a 0.55368(8) 0.19272(10) 0.5 1. 0 
+As1 As3+ 2 a 0.06319(23) 0.07360(22) 0.5 1. 0 
+As2 As3+ 2 a 0.49593(26) 0.15737(22) 0 1. 0 
+Cu1 Cu1+ 4 b 0.27430(26) 0.42756(27) 0.24108(27) 1. 0 
+S1 S2- 2 a 0.24854(54) 0.27905(44) 0 1. 0 
+S2 S2- 2 a 0.22196(48) 0.29237(42) 0.5 1. 0 
+S3 S2- 4 b 0.1042(4) 0.64340(32) 0.22935(41) 1. 0 
+S4 S2- 4 b 0.55870(34) 0.49398(37) 0.27527(43) 1. 0 
+
+#End of data_14304-ICSD
+
+

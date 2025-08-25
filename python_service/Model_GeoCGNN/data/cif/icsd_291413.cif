@@ -1,0 +1,78 @@
+data_291413-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                291413
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Manganese Tellurium Molybdate(VI)'
+_chemical_formula_structural       'Mn Te Mo O6'
+_chemical_formula_sum              'Mn1 Mo1 O6 Te1'
+_publ_section_title
+;
+Relationship between structure and cleavage behavior in the nonlinear 
+optical crystal Mn Te Mo O6
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Crystal Growth' 2015 419 * 25 30 JCRGAE
+_publ_author_name
+;
+Jin, Chengguo;Huang, Lingxiong;Yang, Junsheng;Wan, Mingjie;Li, 
+Zhen;Cao, Qilong;Huang, Duohui;Shao, Juxiang;Wang, Fanhou
+;
+_cell_length_a                     5.269(3)
+_cell_length_b                     5.269(3)
+_cell_length_c                     9.014(11)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       250.25
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -4 21 m'
+_symmetry_Int_Tables_number        113
+_refine_ls_R_factor_all            0.0494
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y+1/2, -x+1/2, z'
+  2	'y, -x, -z'
+  3	'y+1/2, x+1/2, z'
+  4	'-y, x, -z'
+  5	'x+1/2, -y+1/2, -z'
+  6	'-x, -y, z'
+  7	'-x+1/2, y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mn2+	2
+Mo6+	6
+O2-	-2
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Mn1 Mn2+ 2 a 0.5 0.5 1 1. 0 0.026(1) 
+Te1 Te4+ 2 c 0 0.5 0.7501(1) 1. 0 0.009(1) 
+Mo1 Mo6+ 2 c 0.5 0 0.6891(2) 1. 0 0.010(1) 
+O1 O2- 4 e 0.6810(20) 0.1810(20) 0.5726(18) 1. 0 0.026(2) 
+O2 O2- 4 e 0.2810(30) 0.2190(30) 0.7915(19) 1. 0 0.034(2) 
+O3 O2- 4 e 0.1910(20) 0.6910(20) 0.8878(16) 1. 0 0.018(2) 
+
+#End of data_291413-ICSD
+
+

@@ -1,0 +1,86 @@
+data_88236-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                88236
+_audit_creation_date               2001/07/16
+_chemical_name_systematic          'Dicopper(I) Silicon Selenide'
+_chemical_formula_structural       'Cu2 Si Se3'
+_chemical_formula_sum              'Cu2 Se3 Si1'
+_publ_section_title
+;
+Synthesis, structure, and electronic properties of Cu2 Si Q3 (Q = S, 
+Se)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Alloys and Compounds' 1999 290 * 91 96 JALCEU
+_publ_author_name
+;
+Chen, X.-A.;Wada, H.;Sato, A.;Nozaki, H.
+;
+_cell_length_a                     6.669(1)
+_cell_length_b                     11.797(1)
+_cell_length_c                     6.633(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   107.67(1)
+_cell_angle_gamma                  90.
+_cell_volume                       497.23
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 c 1'
+_symmetry_Int_Tables_number        9
+_refine_ls_R_factor_all            0.028
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'x, y, z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Se2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu1+ 4 a 0 0.4106(1) 0 1. 0 
+Cu2 Cu1+ 4 a 0.0127(2) 0.2453(1) 0.5029(2) 1. 0 
+Si1 Si4+ 4 a 0.0312(2) 0.0835(1) 0.0249(2) 1. 0 
+Se1 Se2- 4 a 0.3832(2) 0.0838(1) 0.1191(1) 1. 0 
+Se2 Se2- 4 a 0.3912(2) 0.2620(1) 0.6251(2) 1. 0 
+Se3 Se2- 4 a 0.3938(2) 0.4237(1) 0.1495(2) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu1+ 0.026(1) 0.019(1) 0.020(1) 0.002(1) 0.008(1) 0.001(1)
+Cu2 Cu1+ 0.021(1) 0.021(1) 0.020(1) 0.001(1) 0.006(1) -.002(1)
+Si1 Si4+ 0.009(1) 0.010(1) 0.007(1) -.001(1) 0.003(1) 0.001(1)
+Se1 Se2- 0.009(1) 0.012(1) 0.012(1) 0.000(1) 0.003(1) 0.000(1)
+Se2 Se2- 0.012(1) 0.009(1) 0.013(1) -.002(1) 0.004(1) 0.001(1)
+Se3 Se2- 0.010(1) 0.010(1) 0.008(1) -.001(1) 0.002(1) 0.001(1)
+#End of data_88236-ICSD
+
+

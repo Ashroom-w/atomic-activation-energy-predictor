@@ -1,0 +1,78 @@
+data_5206-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                5206
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Calcium Magnesium Disilicate (hp)'
+_chemical_formula_structural       'Ca Mg O6 Si2'
+_chemical_formula_sum              'Ca1 Mg1 O6 Si2'
+_chemical_name_mineral             Beta-diopside
+_publ_section_title
+;
+Beta-diopside, a new ultrahigh-pressure polymorph of CaMgSi2O6 with 
+six-coordinated silicon
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Geophysical Research Letters' 2012 39 * L24307-! L24307-4 GPRLAJ
+_publ_author_name
+;
+Plonka, A.M.;Dera, P.;Irmen, Peyton;Rivers, M L.;Ehm, L.;Parise, J.B.
+;
+_cell_length_a                     9.053(4)
+_cell_length_b                     7.677(3)
+_cell_length_c                     4.7514(12)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   96.34(2)
+_cell_angle_gamma                  90.00
+_cell_volume                       328.2
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0563
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ca2+	2
+Mg2+	2
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ca1 Ca2+ 4 e 0.7393(5) 0.0675(5) 0.0901(7) 1 0 0.0061(9) 
+Mg1 Mg2+ 4 e 0.2420(10) 0.1641(7) 0.4032(15) 1 0 0.0031(15) 
+Si1 Si4+ 4 e 0.5108(8) 0.1660(6) 0.4627(12) 1 0 0.0060(13) 
+Si2 Si4+ 4 e 0.0316(9) 0.8543(6) 0.2634(14) 1 0 0.0078(13) 
+O1 O2- 4 e 0.1056(16) 0.0289(17) 0.198(2) 1 0 0.010(3) 
+O2 O2- 4 e 0.6154(13) 0.2932(18) 0.267(2) 1 0 0.005(3) 
+O3 O2- 4 e 0.3913(15) 0.4831(16) 0.086(2) 1 0 0.004(3) 
+O4 O2- 4 e 0.394(2) 0.1693(14) 0.113(3) 1 0 0.005(3) 
+O5 O2- 4 e 0.143(2) 0.3516(14) 0.217(3) 1 0 0.005(3) 
+O6 O2- 4 e 0.1082(15) 0.7090(16) 0.069(3) 1 0 0.007(3) 
+
+#End of data_5206-ICSD
+
+

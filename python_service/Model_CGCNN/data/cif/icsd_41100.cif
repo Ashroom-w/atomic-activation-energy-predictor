@@ -1,0 +1,71 @@
+data_41100-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                41100
+_audit_creation_date               2000/07/15
+_audit_update_record               2007/08/01
+_chemical_name_systematic          'Potassium Dieuropium(II) Iodide'
+_chemical_formula_structural       'K Eu2 I5'
+_chemical_formula_sum              'Eu2 I5 K1'
+_publ_section_title
+;
+Synthesis and structure of A Eu I3 (A= Rb, Cs) and A Eu2 I5 (A= K, 
+Rb, Cs)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Alloys and Compounds' 1992 181 * 511 514 JALCEU
+_publ_author_name                  'Cao, B.;Wang, S.;Zhao, X.'
+_cell_length_a                     9.936(1)
+_cell_length_b                     8.929(1)
+_cell_length_c                     14.226(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.02(1)
+_cell_angle_gamma                  90.
+_cell_volume                       1262.11
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Eu2+	2
+I1-	-1
+K1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+K1 K1+ 4 e 0.5070(4) 0.0526(4) 0.8313(3) 1. 0 0.046 
+Eu1 Eu2+ 4 e 0.0013(2) 0.0287(2) 0.8212(1) 1. 0 0.034 
+Eu2 Eu2+ 4 e 0.2494(2) 0.4240(2) 0.0075(1) 1. 0 0.028 
+I1 I1- 4 e 0.9568(2) 0.1646(2) 0.5957(2) 1. 0 0.031 
+I2 I1- 4 e 0.2189(2) 0.0427(2) 0.0021(2) 1. 0 0.033 
+I3 I1- 4 e 0.5405(2) 0.1766(3) 0.5824(2) 1. 0 0.041 
+I4 I1- 4 e 0.2324(2) 0.3118(2) 0.7816(2) 1. 0 0.035 
+I5 I1- 4 e 0.7791(2) 0.3376(3) 0.8154(2) 1. 0 0.04 
+
+#End of data_41100-ICSD
+
+

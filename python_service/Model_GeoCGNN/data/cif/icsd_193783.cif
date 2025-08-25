@@ -1,0 +1,108 @@
+data_193783-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                193783
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Dicesium Zinc Octathiotrigermanate'
+_chemical_formula_structural       'Cs2 Zn (Ge3 S8)'
+_chemical_formula_sum              'Cs2 Ge3 S8 Zn1'
+_publ_section_title
+;
+Cs2 M(II) M(IV)3 Q8 (Q = S, Se, Te): An extensive family of layered 
+semiconductors with diverse band gaps
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2013 25 16 3344 3356 CMATEX
+_publ_author_name
+;
+Morris, Collin D.;Li, Hao;Jin, Hosub;Malliakas, Christos D.;Peters, 
+John A.;Trikalitis, Pantelis N.;Freeman, Arthur J.;Wessels, Bruce 
+W.;Kanatzidis, Mercouri G.
+;
+_cell_length_a                     7.2624(4)
+_cell_length_b                     16.9801(9)
+_cell_length_c                     12.6231(8)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   97.706(5)
+_cell_angle_gamma                  90.00
+_cell_volume                       1542.57
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0428
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cs1+	1
+Ge4+	4
+S2-	-2
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+S1 S2- 4 e 0.0194(2) 0.23655(8) 0.16703(13) 1 0 0.0298(3) 
+S2 S2- 4 e 0.5077(2) 0.25101(8) 0.15786(14) 1 0 0.0323(3) 
+S3 S2- 4 e 0.4805(2) -0.03053(7) 0.34418(12) 1 0 0.0271(3) 
+S4 S2- 4 e 0.7772(2) 0.14130(7) 0.37838(12) 1 0 0.0298(3) 
+S5 S2- 4 e -0.1702(2) 0.14346(7) -0.12489(12) 1 0 0.0255(3) 
+S6 S2- 4 e -0.2832(2) 0.06617(7) 0.13215(12) 1 0 0.0267(3) 
+S7 S2- 4 e 0.3112(2) 0.14701(8) -0.12688(12) 1 0 0.0267(3) 
+S8 S2- 4 e -0.0084(2) -0.04404(8) 0.34591(14) 1 0 0.0319(3) 
+Zn1 Zn2+ 4 e 0.04555(8) 0.14582(3) -0.22831(5) 1 0 0.01782(12) 
+Ge1 Ge4+ 4 e -0.27001(8) 0.02228(3) 0.30109(5) 1 0 0.02307(13) 
+Ge2 Ge4+ 4 e -0.23210(8) 0.18556(3) 0.20997(5) 1 0 0.02359(13) 
+Ge3 Ge4+ 4 e 0.45583(9) -0.14464(3) 0.23644(6) 1 0 0.02937(14) 
+Cs1 Cs1+ 4 e 0.21652(6) 0.06136(2) 0.10460(3) 1 0 0.03258(11) 
+Cs2 Cs1+ 4 e 0.28070(7) 0.15274(2) 0.44246(4) 1 0 0.03948(12) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+S1 S2- 0.0270(7) 0.0200(5) 0.0444(8) -0.0039(5) 0.0122(6) -0.0071(5)
+S2 S2- 0.0269(7) 0.0246(6) 0.0434(8) 0.0039(5) -0.0026(6) -0.0094(5)
+S3 S2- 0.0260(7) 0.0200(5) 0.0366(7) -0.0026(5) 0.0091(5) -0.0031(5)
+S4 S2- 0.0382(8) 0.0194(5) 0.0321(7) -0.0032(5) 0.0052(6) -0.0033(5)
+S5 S2- 0.0234(6) 0.0249(6) 0.0288(6) -0.0005(4) 0.0058(5) -0.0009(5)
+S6 S2- 0.0326(7) 0.0183(5) 0.0297(6) -0.0033(5) 0.0060(5) -0.0024(4)
+S7 S2- 0.0208(6) 0.0277(6) 0.0316(7) -0.0009(5) 0.0042(5) 0.0022(5)
+S8 S2- 0.0271(7) 0.0256(6) 0.0417(8) 0.0045(5) -0.0005(6) -0.0066(5)
+Zn1 Zn2+ 0.0155(3) 0.0119(2) 0.0263(3) -0.00009(17) 0.0038(2) 0.00061(18)
+Ge1 Ge4+ 0.0232(3) 0.0150(2) 0.0313(3) -0.00066(18) 0.0046(2) -0.00044(19)
+Ge2 Ge4+ 0.0228(3) 0.0147(2) 0.0335(3) -0.00078(18) 0.0046(2) -0.00082(19)
+Ge3 Ge4+ 0.0265(3) 0.0225(3) 0.0392(3) -0.0001(2) 0.0050(3) 0.0004(2)
+Cs1 Cs1+ 0.0342(2) 0.02539(17) 0.0390(2) 0.00182(13) 0.00808(15) 
+0.00058(13)
+Cs2 Cs1+ 0.0434(3) 0.03236(19) 0.0419(2) 0.00189(15) 0.00263(18) 
+-0.00048(15)
+#End of data_193783-ICSD
+
+

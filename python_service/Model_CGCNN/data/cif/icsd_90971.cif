@@ -1,0 +1,88 @@
+data_90971-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                90971
+_audit_creation_date               2002/04/01
+_chemical_name_systematic
+;
+Dicopper Iron Tetrairon(III) Hexaphosphate(V)
+;
+_chemical_formula_structural       'Cu2 Fe5 (P O4)6'
+_chemical_formula_sum              'Cu2 Fe5 O24 P6'
+_publ_section_title
+;
+New mixed-valent iron(II/III) phosphates, Cu3-x Fe4+x (P O4)6
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2000 150 * 159 166 JSSCBI
+_publ_author_name
+;
+Belik, A.A.;Malakho, A.P.;Pokholov, K.V.;Lazoryak, B.I.;Khasanov, 
+S.S.
+;
+_cell_length_a                     7.9434(2)
+_cell_length_b                     9.3089(2)
+_cell_length_c                     6.2654(2)
+_cell_angle_alpha                  107.564(2)
+_cell_angle_beta                   101.040(2)
+_cell_angle_gamma                  105.643(2)
+_cell_volume                       406.11
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.032
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Fe2+	2
+Fe3+	3
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Fe1 Fe2+ 1 a 0 0 0 1. 0 0.5(1) 
+Fe2 Fe3+ 2 i 0.4517(7) 0.1178(6) 0.3840(9) 1. 0 0.1(1) 
+Cu1 Cu2+ 2 i 0.8073(5) 0.2750(5) 0.2659(7) 1. 0 0.7(1) 
+Fe3 Fe3+ 2 i 0.7218(6) 0.5260(6) 0.0488(8) 1. 0 0.1(1) 
+P1 P5+ 2 i 0.597(1) 0.835(1) 0.099(1) 1. 0 0.8(2) 
+P2 P5+ 2 i 0.227(1) 0.3703(8) 0.398(1) 1. 0 0.1(2) 
+P3 P5+ 2 i 0.146(1) 0.7688(9) 0.233(1) 1. 0 0.6(2) 
+O1 O2- 2 i 0.034(2) 0.237(2) 0.277(2) 1. 0 0.2(1) 
+O2 O2- 2 i 0.540(2) -.083(2) 0.321(3) 1. 0 0.2(1) 
+O3 O2- 2 i 0.276(2) 0.466(2) 0.249(3) 1. 0 0.2(1) 
+O4 O2- 2 i 0.362(2) 0.280(2) 0.443(3) 1. 0 0.2(1) 
+O5 O2- 2 i 0.262(2) 0.774(2) 0.468(3) 1. 0 0.2(1) 
+O6 O2- 2 i 0.555(2) 0.649(2) 0.068(2) 1. 0 0.2(1) 
+O7 O2- 2 i 0.800(2) -.080(2) 0.114(3) 1. 0 0.2(1) 
+O8 O2- 2 i 0.532(2) 0.163(2) 0.121(3) 1. 0 0.2(1) 
+O9 O2- 2 i 0.801(2) 0.335(2) -.017(3) 1. 0 0.2(1) 
+O10 O2- 2 i 0.753(2) 0.506(2) 0.354(3) 1. 0 0.2(1) 
+O11 O2- 2 i 0.201(2) -.055(2) 0.231(2) 1. 0 0.2(1) 
+O12 O2- 2 i -.055(2) 0.705(2) 0.208(3) 1. 0 0.2(1) 
+
+#End of data_90971-ICSD
+
+

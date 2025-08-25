@@ -1,0 +1,93 @@
+data_421566-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                421566
+_audit_creation_date               2011/08/01
+_chemical_name_systematic          'Octacesium Diindate'
+_chemical_formula_structural       'Cs8 In2 O7'
+_chemical_formula_sum              'Cs8 In2 O7'
+_publ_section_title
+;
+Crystal structures of new alkali metal-rich oxometallates: Rubidium 
+aluminate tetrahydroxide, Rb9 (Al O4) (O H)4, rubidium orthogallate, 
+Rb5 Ga O4, cesium bis-chromate(IV) oxide, Cs10 (Cr O4)2 O, and cesium 
+diindate, Cs8 In2 O7
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 2010 65 12 1416 1426 ZNBSEN
+_publ_author_name                  'Bender, J.;Wohlfart, A.;Hoch, C.'
+_cell_length_a                     7.4102(6)
+_cell_length_b                     18.6087(14)
+_cell_length_c                     7.2380(6)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   119.150(8)
+_cell_angle_gamma                  90.00
+_cell_volume                       871.67
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0342
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cs1+	1
+In3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+In1 In3+ 4 e 0.14558(11) 0.09781(4) 0.00115(11) 1 0 0.00552(16) 
+Cs1 Cs1+ 4 e 0.23326(11) 0.00417(4) 0.46701(10) 1 0 0.01103(15) 
+Cs2 Cs1+ 4 e 0.24017(11) 0.20839(4) 0.46311(12) 1 0 0.01326(16) 
+Cs3 Cs1+ 4 e 0.35967(11) 0.58448(4) 0.50653(12) 1 0 0.01427(17) 
+Cs4 Cs1+ 4 e 0.77791(11) 0.30673(4) 0.04321(12) 1 0 0.01325(17) 
+O1 O2- 2 a 0.0000 0.0000 0.0000 1 0 0.012(2) 
+O2 O2- 4 e 0.0429(12) 0.6780(4) 0.4894(13) 1 0 0.0114(15) 
+O3 O2- 4 e 0.1569(13) 0.3933(5) 0.2242(13) 1 0 0.0152(16) 
+O4 O2- 4 e 0.4298(12) 0.0994(5) 0.2678(12) 1 0 0.0147(16) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+In1 In3+ 0.0061(3) 0.0049(3) 0.0051(3) -0.0003(2) 0.0023(2) -0.0003(2)
+Cs1 Cs1+ 0.0126(3) 0.0112(3) 0.0082(3) 0.0002(2) 0.0042(2) 0.0001(2)
+Cs2 Cs1+ 0.0141(3) 0.0139(3) 0.0126(3) 0.0017(3) 0.0072(3) -0.0001(2)
+Cs3 Cs1+ 0.0114(3) 0.0153(3) 0.0180(3) 0.0017(3) 0.0086(3) 0.0005(3)
+Cs4 Cs1+ 0.0107(3) 0.0110(3) 0.0135(3) 0.0025(2) 0.0023(2) -0.0023(2)
+O1 O2- 0.018(6) 0.006(5) 0.011(5) -0.006(4) 0.007(4) 0.001(4)
+O2 O2- 0.015(4) 0.005(3) 0.018(4) -0.003(3) 0.011(3) 0.001(3)
+O3 O2- 0.016(4) 0.023(4) 0.010(4) -0.004(3) 0.008(3) -0.003(3)
+O4 O2- 0.010(4) 0.021(4) 0.006(3) -0.003(3) -0.002(3) 0.000(3)
+#End of data_421566-ICSD
+
+

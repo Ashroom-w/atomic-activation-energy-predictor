@@ -1,0 +1,90 @@
+data_20147-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                20147
+_audit_creation_date               1981/12/31
+_audit_update_record               1999/06/02
+_chemical_name_systematic
+;
+Potassium Zirconium Silicate Hydrate *
+;
+_chemical_formula_structural       'K2 Zr Si3 O9 (H2 O)'
+_chemical_formula_sum              'H2 K2 O10 Si3 Zr1'
+_chemical_name_mineral             Kostylevite
+_publ_section_title
+;
+The crystal structure of the new natural zirconosilicate K4 Zr2 Si6 
+O18 (H2 O)2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Doklady Akademii Nauk SSSR' 1981 256 * 860 863 DANKAS
+_publ_author_name
+;
+Ilyukhin, V.V.;Khomyakov, A.P.;Shumyatskaya, N.G.;Voronkov, 
+A.A.;Nevskii, N.N.;Belov, N.V.
+;
+_cell_length_a                     6.565(2)
+_cell_length_b                     13.171(4)
+_cell_length_c                     11.727(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  105.26
+_cell_volume                       978.25
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 1 21/b'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.056
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+O2-	-2
+Si4+	4
+Zr4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Zr1 Zr4+ 4 e 0.1223(1) 0.2205(1) 0.7834(1) 1. 0 0.72(1) 
+Si1 Si4+ 4 e 0.8438(3) 0.1557(1) 0.0275(1) 1. 0 0.68(4) 
+Si2 Si4+ 4 e 0.5885(3) 0.1513(1) 0.8132(1) 1. 0 0.64(3) 
+Si3 Si4+ 4 e 0.7909(3) 0.0181(1) 0.2357(1) 1. 0 0.61(3) 
+K1 K1+ 4 e 0.7950(3) 0.0853(1) 0.5484(1) 1. 0 1.78(4) 
+K2 K1+ 4 e 0.6816(4) 0.8849(2) 0.8831(2) 1. 0 3.03(6) 
+O1 O2- 4 e 0.8037(9) 0.2003(4) 0.7470(4) 1. 0 1.06(11) 
+O2 O2- 4 e 0.0573(9) 0.1920(5) 0.9536(5) 1. 0 1.24(11) 
+O3 O2- 4 e 0.4391(9) 0.2298(4) 0.8145(5) 1. 0 1.20(11) 
+O4 O2- 4 e 0.1649(10) 0.3775(4) 0.8129(5) 1. 0 1.12(11) 
+O5 O2- 4 e 0.1943(10) 0.2557(4) 0.6115(5) 1. 0 1.20(11) 
+O6 O2- 4 e 0.077(1) 0.0636(4) 0.7326(5) 1. 0 1.21(11) 
+O7 O2- 4 e 0.6372(10) 0.1103(5) 0.9436(5) 1. 0 1.41(12) 
+O8 O2- 4 e 0.8495(10) 0.0525(5) 0.1024(5) 1. 0 1.38(12) 
+O9 O2- 4 e 0.4662(9) 0.0376(4) 0.7568(4) 1. 0 1.01(10) 
+O10 O2- 4 e 0.40298(14) 0.1243(6) 0.4927(7) 1. 2 2.83(18) 
+#Position of 8 Elements of H Are Undetermined.
+#End of data_20147-ICSD
+
+

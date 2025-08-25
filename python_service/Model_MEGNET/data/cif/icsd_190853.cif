@@ -1,0 +1,118 @@
+data_190853-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                190853
+_audit_creation_date               2014/08/01
+_audit_update_record               2015/02/01
+_chemical_name_systematic
+;
+Iron(II) Antimony Oxide Bromide (7/10/18/8)
+;
+_chemical_formula_structural       'Fe7 Sb10 O18 Br8'
+_chemical_formula_sum              'Br8 Fe7 O18 Sb10'
+_publ_section_title
+;
+Quaternaere Oxidhalogenide der Gruppe 15
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dissertation Regensburg Univ.' 2010 1 * 1 132 DUMMY3
+_publ_author_name                  'Pohla, P.'
+_cell_length_a                     9.999(9)
+_cell_length_b                     10.036(9)
+_cell_length_c                     10.13(1)
+_cell_angle_alpha                  72.67(7)
+_cell_angle_beta                   64.49(5)
+_cell_angle_gamma                  64.79(6)
+_cell_volume                       821.87
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0271
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Br1-	-1
+Fe2+	2
+O2-	-2
+Sb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Fe1 Fe2+ 2 i 0.1455(1) 0.2652(1) 0.3006(1) 1. 0 0.0019(1) 
+Fe2 Fe2+ 2 i 0.4830(1) 0.3610(1) 0.1321(1) 1. 0 0.0020(1) 
+Fe3 Fe2+ 2 i 0.8422(1) 0.4667(1) 0.5949(1) 1. 0 0.0021(1) 
+Fe4 Fe2+ 1 d 0.5 0 0 1. 0 0.0026(1) 
+Sb1 Sb3+ 2 i 0.8339(1) 0.0859(1) 0.4782(1) 1. 0 0.0019(1) 
+Sb2 Sb3+ 2 i 0.8290(1) 0.1388(1) 0.8678(1) 1. 0 0.0018(1) 
+Sb3 Sb3+ 2 i 0.5179(1) 0.3258(1) 0.7692(1) 1. 0 0.0018(1) 
+Sb4 Sb3+ 2 i 0.1754(1) 0.5686(1) 0.0338(1) 1. 0 0.0018(1) 
+Sb5 Sb3+ 2 i 0.1877(1) 0.2108(1) 0.6522(1) 1. 0 0.0018(1) 
+Br1 Br1- 2 i 0.8584(1) 0.4433(1) 0.3170(1) 1. 0 0.0024(1) 
+Br2 Br1- 2 i 0.4788(1) 0.3569(1) 0.3934(1) 1. 0 0.0025(1) 
+Br3 Br1- 2 i 0.2166(1) 0.2190(1) 0.0141(1) 1. 0 0.0024(1) 
+Br4 Br1- 2 i 0.4337(1) 0.0656(1) 0.2836(1) 1. 0 0.0029(1) 
+O1 O2- 2 i 0.2400(5) 0.4386(5) 0.2045(5) 1. 0 0.0019(1) 
+O2 O2- 2 i -.0627(5) -.0859(5) 0.6112(5) 1. 0 0.0021(1) 
+O3 O2- 2 i 0.0946(5) 0.3447(5) 0.5020(5) 1. 0 0.0018(1) 
+O4 O2- 2 i 0.4335(5) 0.4521(4) 0.9235(5) 1. 0 0.0018(1) 
+O5 O2- 2 i 0.7528(5) 0.3002(5) 0.7073(5) 1. 0 0.0020(1) 
+O6 O2- 2 i 0.4033(5) 0.8508(5) 0.0926(6) 1. 0 0.0022(1) 
+O7 O2- 2 i 0.9778(5) 0.2700(5) 0.8119(5) 1. 0 0.0021(1) 
+O8 O2- 2 i 0.1280(6) 0.0439(5) 0.6517(6) 1. 0 0.0024(1) 
+O9 O2- 2 i 0.7181(5) 0.2793(5) 0.0179(5) 1. 0 0.0019(1) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Fe1 Fe2+ 0.0020(1) 0.0016(1) 0.0022(1) -0.0009(1) -0.0005(1) -0.0003(1)
+Fe2 Fe2+ 0.0017(1) 0.0022(1) 0.0021(1) -0.0007(1) -0.0004(1) -0.0006(1)
+Fe3 Fe2+ 0.0023(1) 0.0018(1) 0.0021(1) -0.0011(1) -0.0001(1) -0.0005(1)
+Fe4 Fe2+ 0.0024(1) 0.0018(1) 0.0034(1) -0.0013(1) -0.0006(1) 0.0000(1)
+Sb1 Sb3+ 0.0019(1) 0.0015(1) 0.0022(1) -0.0006(1) -0.0006(1) -0.0005(1)
+Sb2 Sb3+ 0.0019(1) 0.0014(1) 0.0020(1) -0.0007(1) -0.0004(1) -0.0004(1)
+Sb3 Sb3+ 0.0019(1) 0.0018(1) 0.0020(1) -0.0008(1) -0.0005(1) -0.0006(1)
+Sb4 Sb3+ 0.0020(1) 0.0017(1) 0.0019(1) -0.0008(1) -0.0007(1) -0.0003(1)
+Sb5 Sb3+ 0.0016(1) 0.0018(1) 0.0019(1) -0.0006(1) -0.0005(1) -0.0003(1)
+Br1 Br1- 0.0022(1) 0.0024(1) 0.0026(1) -0.0006(1) -0.0008(1) -0.0006(1)
+Br2 Br1- 0.0025(1) 0.0029(1) 0.0022(1) -0.0012(1) -0.0008(1) -0.0002(1)
+Br3 Br1- 0.0024(1) 0.0019(1) 0.0029(1) -0.0007(1) -0.0009(1) -0.0004(1)
+Br4 Br1- 0.0025(1) 0.0025(1) 0.0036(1) -0.0004(1) -0.0012(1) -0.0009(1)
+O1 O2- 0.0019(2) 0.0019(2) 0.0018(3) -0.0006(2) -0.0005(2) -0.0005(2)
+O2 O2- 0.0024(2) 0.0015(2) 0.0021(3) -0.0007(2) -0.0007(2) 0.0000(2)
+O3 O2- 0.0018(2) 0.0016(2) 0.0020(3) -0.0006(2) -0.0005(2) -0.0003(2)
+O4 O2- 0.0021(2) 0.0012(2) 0.0019(3) -0.0005(2) -0.0006(2) -0.0004(2)
+O5 O2- 0.0017(2) 0.0020(2) 0.0021(3) -0.0009(2) -0.0004(2) -0.0002(2)
+O6 O2- 0.0015(2) 0.0015(2) 0.0033(3) -0.0008(2) -0.0005(2) -0.0002(2)
+O7 O2- 0.0023(2) 0.0021(2) 0.0023(3) -0.0010(2) -0.0007(2) -0.0006(2)
+O8 O2- 0.0027(2) 0.0020(2) 0.0028(3) -0.0010(2) -0.0006(2) -0.0009(2)
+O9 O2- 0.0019(2) 0.0017(2) 0.0022(3) -0.0007(2) -0.0005(2) -0.0005(2)
+#End of data_190853-ICSD
+
+

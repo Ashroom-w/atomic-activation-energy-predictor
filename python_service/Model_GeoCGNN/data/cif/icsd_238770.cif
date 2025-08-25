@@ -1,0 +1,87 @@
+data_238770-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238770
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Iron Oxide (13/19)'
+_chemical_formula_structural       'Fe13 O19'
+_chemical_formula_sum              'Fe13 O19'
+_publ_section_title
+;
+The crystal structures of Mg2 Fe2 C4 O13, with tetrahedrally 
+coordinated carbon, and Fe13 O19, synthesized at deep mantle 
+conditions
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'American Mineralogist' 2015 100 8-9 2001 2004 AMMIAY
+_publ_author_name
+;
+Merlini, Marco;Hanfland, Michael;Salamat, Ashkan;Petitgirard, 
+Sylvain;Mueller, Harald
+;
+_cell_length_a                     19.2330(18)
+_cell_length_b                     2.5820(13)
+_cell_length_c                     9.550(11)
+_cell_angle_alpha                  90
+_cell_angle_beta                   118.39(3)
+_cell_angle_gamma                  90
+_cell_volume                       417.21
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Fe2.923+	2.923
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Fe1 Fe2.923+ 4 i 0.4267(5) -0.5 0.4606(5) 1 0 0.0128(11) 
+Fe2 Fe2.923+ 4 i 0.2641(4) 0 0.3647(4) 1 0 0.0110(10) 
+Fe3 Fe2.923+ 4 i 0.4645(4) -1 0.2289(5) 1 0 0.0134(11) 
+Fe4 Fe2.923+ 4 i 0.6273(4) -1 0.3428(5) 1 0 0.0110(10) 
+Fe5 Fe2.923+ 4 i 0.3501(4) 0 -0.0691(4) 1 0 0.0120(10) 
+Fe6 Fe2.923+ 2 a 0.5 -0.5 0 1 0 0.0181(16) 
+Fe7 Fe2.923+ 4 i 0.3142(4) 0 0.1576(5) 1 0 0.0107(10) 
+O1 O2- 2 d 0.5 0 0.5 1 0 0.022(8) 
+O2 O2- 4 i 0.4017(16) -0.5 0.258(2) 1 0 0.017(5) 
+O3 O2- 4 i 0.3012(16) 0.5 0.5243(19) 1 0 0.006(4) 
+O4 O2- 4 i 0.1609(15) 0 0.2278(18) 1 0 0.007(4) 
+O5 O2- 4 i 0.4525(19) -0.5 0.664(2) 1 0 0.026(5) 
+O6 O2- 4 i 0.367(2) 0 0.426(2) 1 0 0.018(5) 
+O7 O2- 4 i 0.3024(18) -0.5 -0.003(2) 1 0 0.015(4) 
+O8 O2- 4 i 0.2469(13) 0 -0.2223(17) 1 0 0.000(4) 
+O9 O2- 4 i 0.5692(16) -0.5 -0.059(2) 1 0 0.013(4) 
+O10 O2- 4 i 0.4566(17) 0 -0.130(2) 1 0 0.011(4) 
+
+#End of data_238770-ICSD
+
+

@@ -1,0 +1,127 @@
+data_238062-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238062
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Octarubidium Thorium Hexakis(molybdate)
+;
+_chemical_formula_structural       'Rb8 Th (Mo O4)6'
+_chemical_formula_sum              'Mo6 O24 Rb8 Th1'
+_publ_section_title
+;
+High-temperature phase transitions, spectroscopic properties, and 
+dimensionality reduction in rubidium thorium molybdate family
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2014 53 6 3088 3098 INOCAJ
+_publ_author_name
+;
+Xiao, Bin;Gesing, Thorsten M.;Kegler, Philip;Modolo, 
+Giuseppe;Bosbach, Dirk;Schlenz, Hartmut;Suleimanov, Evgeny 
+V.;Alekseev, Evgeny V.
+;
+_cell_length_a                     10.7163(3)
+_cell_length_b                     18.0594(4)
+_cell_length_c                     14.9941(4)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   103.417(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       2822.6
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0464
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mo6+	6
+O2-	-2
+Rb1+	1
+Th4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Th1 Th4+ 4 e 0.0000 0.26930(2) 0.2500 1 0 0.01158(11) 
+Mo1 Mo6+ 8 f -0.20207(5) 0.08524(3) 0.15637(4) 1 0 0.01113(13) 
+Mo2 Mo6+ 8 f 0.29245(6) 0.25090(3) 0.15012(4) 1 0 0.01022(13) 
+Mo3 Mo6+ 8 f -0.19285(6) 0.40829(3) 0.14569(4) 1 0 0.01084(13) 
+Rb1 Rb1+ 4 e 0.0000 -0.08618(6) 0.2500 1 0 0.0182(2) 
+Rb2 Rb1+ 8 f 0.10690(7) 0.07771(4) 0.04985(5) 1 0 0.01947(17) 
+Rb3 Rb1+ 8 f 0.10129(7) 0.42081(4) 0.04546(5) 1 0 0.01680(16) 
+Rb4 Rb1+ 4 e -0.5000 0.08894(6) 0.2500 1 0 0.0189(2) 
+Rb5 Rb1+ 8 f -0.41936(9) 0.25284(4) 0.04518(5) 1 0 0.02032(17) 
+O1 O2- 8 f -0.1350(5) 0.3871(3) 0.2651(3) 1 0 0.0198(11) 
+O2 O2- 8 f -0.1255(5) 0.3272(3) 0.1045(3) 1 0 0.0185(11) 
+O3 O2- 8 f -0.1265(5) 0.4874(3) 0.1088(3) 1 0 0.0167(10) 
+O4 O2- 8 f 0.3629(6) 0.2508(4) 0.2670(4) 1 0 0.0293(15) 
+O5 O2- 8 f -0.3588(5) 0.4081(3) 0.1047(4) 1 0 0.0171(11) 
+O6 O2- 8 f 0.1190(5) 0.2452(3) 0.1360(4) 1 0 0.0180(11) 
+O7 O2- 8 f 0.3394(5) 0.3308(3) 0.1005(4) 1 0 0.0216(12) 
+O8 O2- 8 f 0.3480(5) 0.1740(3) 0.1000(4) 1 0 0.0203(11) 
+O9 O2- 8 f -0.2049(7) 0.0487(4) 0.2633(4) 1 0 0.0362(16) 
+O10 O2- 8 f -0.1251(6) 0.0204(3) 0.1013(4) 1 0 0.0253(12) 
+O11 O2- 8 f -0.1195(6) 0.1741(3) 0.1685(4) 1 0 0.0311(14) 
+O12 O2- 8 f -0.3609(5) 0.0942(3) 0.0949(4) 1 0 0.0213(12) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Th1 Th4+ 0.01145(17) 0.01250(18) 0.01009(16) 0.000 0.00110(12) 0.000
+Mo1 Mo6+ 0.0100(3) 0.0109(3) 0.0114(3) -0.0007(2) 0.0002(2) -0.0021(2)
+Mo2 Mo6+ 0.0098(3) 0.0115(3) 0.0090(3) 0.0006(2) 0.0015(2) -0.0003(2)
+Mo3 Mo6+ 0.0104(3) 0.0103(3) 0.0104(3) -0.0014(2) -0.0004(2) 0.0022(2)
+Rb1 Rb1+ 0.0171(5) 0.0251(5) 0.0116(4) 0.000 0.0019(4) 0.000
+Rb2 Rb1+ 0.0211(4) 0.0198(4) 0.0170(3) -0.0019(3) 0.0034(3) 0.0014(3)
+Rb3 Rb1+ 0.0183(3) 0.0178(4) 0.0143(3) 0.0020(3) 0.0040(3) 0.0016(3)
+Rb4 Rb1+ 0.0147(5) 0.0277(6) 0.0132(4) 0.000 0.0011(4) 0.000
+Rb5 Rb1+ 0.0270(4) 0.0185(4) 0.0144(3) 0.0000(3) 0.0026(3) -0.0031(2)
+O1 O2- 0.020(3) 0.026(3) 0.013(2) 0.006(2) 0.003(2) 0.004(2)
+O2 O2- 0.025(3) 0.014(3) 0.015(2) 0.003(2) 0.003(2) -0.001(2)
+O3 O2- 0.021(3) 0.015(3) 0.015(2) -0.001(2) 0.007(2) 0.001(2)
+O4 O2- 0.031(3) 0.041(4) 0.013(3) -0.001(3) -0.001(2) 0.000(2)
+O5 O2- 0.010(2) 0.017(3) 0.022(3) 0.001(2) 0.0011(19) 0.001(2)
+O6 O2- 0.010(2) 0.019(3) 0.023(3) 0.000(2) 0.002(2) -0.004(2)
+O7 O2- 0.022(3) 0.021(3) 0.021(3) -0.002(2) 0.002(2) 0.005(2)
+O8 O2- 0.018(3) 0.020(3) 0.024(3) 0.006(2) 0.007(2) -0.004(2)
+O9 O2- 0.041(4) 0.047(4) 0.018(3) 0.001(3) 0.001(3) 0.004(3)
+O10 O2- 0.029(3) 0.022(3) 0.026(3) 0.004(3) 0.010(2) -0.005(2)
+O11 O2- 0.027(3) 0.023(3) 0.041(3) -0.018(3) 0.003(3) -0.008(3)
+O12 O2- 0.014(2) 0.024(3) 0.022(3) -0.004(2) -0.005(2) 0.001(2)
+#End of data_238062-ICSD
+
+

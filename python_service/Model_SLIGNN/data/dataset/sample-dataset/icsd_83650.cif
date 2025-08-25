@@ -1,0 +1,81 @@
+data_83650-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                83650
+_audit_creation_date               1998/06/26
+_chemical_name_systematic
+;
+Copper Diiron(III) Bis(diphosphate(V))
+;
+_chemical_formula_structural       'Cu Fe2 (P2 O7)2'
+_chemical_formula_sum              'Cu1 Fe2 O14 P4'
+_publ_section_title
+;
+Copper(II) diiron(III) pyrophosphate
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section C: Crystal Structure Communications'
+ 1996 52 * 1597 1599 ACSCEE
+_publ_author_name
+;
+Boutfessi, A.;Boukhari, A.;Holt, E.M.
+;
+_cell_length_a                     6.589(1)
+_cell_length_b                     5.163(1)
+_cell_length_c                     15.633(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   91.99(3)
+_cell_angle_gamma                  90.
+_cell_volume                       531.5
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.042
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Fe3+	3
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cu1 Cu2+ 2 a 0 0 0 1. 0 0.026(1) 
+Fe1 Fe3+ 4 e 0.3348(1) 0.2430(1) 0.1195(1) 1. 0 0.021(1) 
+P1 P5+ 4 e 0.3565(1) 0.2781(2) -.0947(1) 1. 0 0.021(1) 
+P2 P5+ 4 e -.0515(1) 0.2541(2) 0.8314(1) 1. 0 0.021(1) 
+O1 O2- 4 e 0.2440(4) 0.2024(6) -.0130(3) 1. 0 0.025(1) 
+O2 O2- 4 e 0.1895(4) 0.2815(6) 0.8292(2) 1. 0 0.026(1) 
+O3 O2- 4 e -.0814(4) -.0036(5) 0.8809(2) 1. 0 0.024(1) 
+O4 O2- 4 e 0.8676(4) 0.4751(5) 0.8820(2) 1. 0 0.026(1) 
+O5 O2- 4 e 0.8713(4) 0.2281(6) 0.7413(2) 1. 0 0.027(1) 
+O6 O2- 4 e 0.5118(4) 0.0828(6) 0.8829(2) 1. 0 0.028(1) 
+O7 O2- 4 e 0.4357(4) 0.5519(6) -.0876(2) 1. 0 0.026(1) 
+
+#End of data_83650-ICSD
+
+

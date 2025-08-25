@@ -1,0 +1,81 @@
+data_182343-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                182343
+_audit_creation_date               2012/02/01
+_audit_update_record               2013/08/01
+_chemical_name_systematic          'Dieuropium Trimolybdate - Alpha'
+_chemical_formula_structural       'Eu2 (Mo O4)3'
+_chemical_formula_sum              'Eu2 Mo3 O12'
+_publ_section_title
+;
+Electrical transport and anomalous structural behavior of alpha - Eu2 
+(Mo O4)3 at high temperature
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Solid State Communications' 2011 151 * 1654 1658 SSCOA4
+_publ_author_name
+;
+Guzman-Afonso, C.;Torres, M.E.;Gonzalez-Silgo, C.;Sabalisck, 
+N.;Gonzalez-Platas, J.;Matesanz, E.;Mujica, A.
+;
+_cell_length_a                     7.48805(4)
+_cell_length_b                     11.52048(7)
+_cell_length_c                     11.6217(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   108.797(3)
+_cell_angle_gamma                  90.
+_cell_volume                       949.09
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0635
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Eu3+	3
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Eu1 Eu3+ 8 f 0.1696(14) 0.625 0.0902(9) 1. 0 0.68(15) 
+Mo1 Mo6+ 8 f 0.1507(13) 0.1135(7) 0.0678(9) 1. 0 0.4(2) 
+Mo2 Mo6+ 4 e 0 0.3715(11) 0.250 1. 0 0.9(2) 
+O1 O2- 8 f 0.970(4) 0.0451(14) 0.095(2) 1. 0 1.3(4) 
+O2 O2- 8 f 0.829(4) 0.552(2) 0.027(2) 1. 0 1.3(4) 
+O3 O2- 8 f 0.739(5) 0.2801(14) 0.676(3) 1. 0 1.3(4) 
+O4 O2- 8 f 0.317(5) 0.7801(14) 0.131(3) 1. 0 1.3(4) 
+O5 O2- 8 f 0.864(4) 0.462(2) 0.275(2) 1. 0 1.3(4) 
+O6 O2- 8 f 0.561(5) 0.7199(14) 0.954(3) 1. 0 1.3(4) 
+
+#End of data_182343-ICSD
+
+

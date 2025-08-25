@@ -1,0 +1,104 @@
+data_72401-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                72401
+_audit_creation_date               1994/01/19
+_audit_update_record               2006/04/01
+_chemical_name_systematic
+;
+Potassium Zinc Phosphate(V) - Alpha
+;
+_chemical_formula_structural       'K Zn (P O4)'
+_chemical_formula_sum              'K1 O4 P1 Zn1'
+_publ_section_title
+;
+Die Kristallstruktur von alpha-K Zn P O4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 1992 47 * 1249 1254 ZNBSEN
+2 'Phase Transition' 1992 38 * 127 220 PHTRDP
+_publ_author_name
+;
+Andratschke, M.;Range, K.J.;Haase, H.;Klement, U.
+;
+_cell_length_a                     18.155(2)
+_cell_length_b                     18.155(2)
+_cell_length_c                     8.504(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       2427.43
+_cell_formula_units_Z              24
+_symmetry_space_group_name_H-M     'P 63'
+_symmetry_Int_Tables_number        173
+_refine_ls_R_factor_all            0.077
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, x, z+1/2'
+  2	'y, -x+y, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+O2-	-2
+P5+	5
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Zn1 Zn2+ 6 c 0.1673(2) 0.1535(1) 0.73 1. 0 0.0032(9) 
+Zn2 Zn2+ 6 c 0.6649(2) 0.0019(1) 0.1082(4) 1. 0 0.0119(6) 
+Zn3 Zn2+ 6 c 0.4989(2) 0.3295(1) 0.7370(7) 1. 0 0.0185(8) 
+Zn4 Zn2+ 6 c 0.3336(2) 0.5023(2) 0.7352(8) 1. 0 0.0203(9) 
+P1 P5+ 6 c 0.3287(5) 0.3321(5) 0.7182(11) 1. 0 0.0124(14) 
+P2 P5+ 6 c 0.3409(5) 0.5067(5) 0.1269(13) 1. 0 0.0179(22) 
+P3 P5+ 6 c 0.1726(4) 0.1591(3) 0.1204(9) 1. 0 0.0013(13) 
+P4 P5+ 6 c 0.4956(5) 0.6689(6) 0.6303(13) 1. 0 0.0198(23) 
+K1 K1+ 6 c 0.1511(3) 0.3310(4) 0.9303(13) 1. 0 0.0172(15) 
+K2 K1+ 6 c 0.5222(5) 0.5196(5) 0.9254(15) 1. 0 0.0335(20) 
+K3 K1+ 6 c 0.3346(4) 0.1392(4) 0.9135(12) 1. 0 0.0158(15) 
+K4 K1+ 2 a 0 0 0.4655(21) 1. 0 0.0240(31) 
+K5 K1+ 2 b 0.3333 0.6667 0.4183(19) 1. 0 0.0144(29) 
+K6 K1+ 2 b 0.3333 0.6667 0.9277(19) 1. 0 0.0125(28) 
+O1 O2- 6 c 0.1283(8) 0.0795(9) 0.2391(27) 1. 0 0.0036(36) 
+O2 O2- 6 c 0.0441(9) 0.1803(9) 0.4529(23) 1. 0 0.0038(38) 
+O3 O2- 6 c 0.3843(15) 0.2958(16) 0.6735(29) 1. 0 0.0263(75) 
+O4 O2- 6 c 0.3555(12) 0.4147(12) 0.6313(31) 1. 0 0.0126(33) 
+O5 O2- 6 c 0.1151(8) 0.2009(8) 0.1159(21) 1. 0 0.0032(32) 
+O6 O2- 6 c -.0755(15) 0.5481(15) 0.1801(28) 1. 0 0.0231(74) 
+O7 O2- 6 c 0.2847(18) 0.5400(19) 0.1858(35) 1. 0 0.0424(94) 
+O8 O2- 6 c 0.4059(16) 0.6121(16) 0.6790(31) 1. 0 0.0253(76) 
+O9 O2- 6 c 0.2576(11) 0.2238(11) 0.2024(24) 1. 0 0.0020(48) 
+O10 O2- 6 c 0.5291(19) 0.7519(19) 0.7230(31) 1. 0 0.0630(99) 
+O11 O2- 6 c 0.4130(18) 0.1104(18) 0.6923(35) 1. 0 0.0450(97) 
+O12 O2- 6 c 0.2747(15) 0.0359(16) 0.1714(30) 1. 0 0.0222(71) 
+O13 O2- 6 c 0.195(2) 0.4789(20) 0.4575(39) 1. 0 0.067(11) 
+O14 O2- 6 c 0.3310(15) 0.3435(15) 0.8875(28) 1. 0 0.0344(66) 
+O15 O2- 6 c 0.1381(21) 0.5802(22) 0.2328(31) 1. 0 0.085(13) 
+O16 O2- 6 c 0.6184(22) 0.4725(21) 0.4636(33) 1. 0 0.077(12) 
+
+#End of data_72401-ICSD
+
+

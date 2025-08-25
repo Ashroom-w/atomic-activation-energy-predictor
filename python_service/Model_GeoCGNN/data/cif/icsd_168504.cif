@@ -1,0 +1,106 @@
+data_168504-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                168504
+_audit_creation_date               2011/02/01
+_audit_update_record               2013/02/01
+_chemical_name_systematic
+;
+Lanthanum Divanadium Hexaoxide Iodate
+;
+_chemical_formula_structural       'La V2 O6 (I O3)'
+_chemical_formula_sum              'I1 La1 O9 V2'
+_publ_section_title
+;
+Synthesis, crystal structures and properties of three new 
+lanthanum(III) vanadium iodates
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2010 39 * 7960 7967 DTARAF
+_publ_author_name
+;
+Sun Chuan Fu;Hu Ting;Xu Xiang;Mao Jiang Gao
+;
+_cell_length_a                     7.077(2)
+_cell_length_b                     14.620(5)
+_cell_length_c                     7.305(2)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       755.82
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b c m'
+_symmetry_Int_Tables_number        57
+_refine_ls_R_factor_all            0.023
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, y+1/2, z'
+  3	'x, y, -z+1/2'
+  4	'-x, -y, -z'
+  5	'-x, y+1/2, -z+1/2'
+  6	'x, -y+1/2, -z'
+  7	'-x, -y, z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+I5+	5
+La3+	3
+O2-	-2
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+La1 La3+ 4 d -0.84946(4) -0.048294(18 0.2500 1 0 0.00578(13) 
+V1 V5+ 4 c -0.53129(11) -0.2500 0.0000 1 0 0.0056(2) 
+V2 V5+ 4 d -1.18239(11) -0.27141(5) 0.2500 1 0 0.0055(2) 
+I1 I5+ 4 d -1.29821(5) 0.05704(2) 0.2500 1 0 0.00665(14) 
+O1 O2- 8 e -1.1759(3) -0.00762(17) 0.0724(4) 1 0 0.0091(5) 
+O2 O2- 4 d -1.5220(5) 0.0019(3) 0.2500 1 0 0.0193(9) 
+O3 O2- 8 e -0.6648(4) -0.15940(18) 0.0435(4) 1 0 0.0131(6) 
+O4 O2- 4 d -0.4673(5) -0.2799(2) 0.2500 1 0 0.0091(7) 
+O5 O2- 4 c -0.2599(5) -0.2500 0.0000 1 0 0.0127(8) 
+O6 O2- 4 d -1.0124(5) -0.1958(2) 0.2500 1 0 0.0155(9) 
+O7 O2- 4 d -0.9154(5) 0.1261(2) 0.2500 1 0 0.0110(8) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+La1 La3+ 0.00959(19) 0.00698(19) 0.0010(2) 0.00065(9) 0.000 0.000
+V1 V5+ 0.0092(4) 0.0066(4) 0.0010(4) 0.000 0.000 -0.0003(3)
+V2 V5+ 0.0080(4) 0.0075(4) 0.0010(4) 0.0010(3) 0.000 0.000
+I1 I5+ 0.0091(2) 0.0100(2) 0.0010(2) 0.00159(10) 0.000 0.000
+O1 O2- 0.0137(12) 0.0117(12) 0.0017(12) 0.0031(9) 0.0007(10) -0.0014(10)
+O2 O2- 0.0108(17) 0.029(2) 0.019(2) -0.0065(15) 0.000 0.000
+O3 O2- 0.0193(14) 0.0163(13) 0.0036(14) 0.0060(10) 0.0024(11) -0.0006(11)
+O4 O2- 0.0114(16) 0.0141(16) 0.0018(18) 0.0006(14) 0.000 0.000
+O5 O2- 0.0118(17) 0.024(2) 0.003(2) 0.000 0.000 0.0028(15)
+O6 O2- 0.020(2) 0.0146(19) 0.012(2) -0.0067(16) 0.000 0.000
+O7 O2- 0.0168(18) 0.0090(16) 0.007(2) -0.0033(14) 0.000 0.000
+#End of data_168504-ICSD
+
+

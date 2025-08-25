@@ -1,0 +1,100 @@
+data_196167-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                196167
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Pentaerbium Dimolybdenum(IV/V) Dodecaoxide
+;
+_chemical_formula_structural       'Er5 Mo2 O12'
+_chemical_formula_sum              'Er5 Mo2 O12'
+_publ_section_title
+;
+High-temperature salt flux crystal growth of new lanthanide 
+molybdenum oxides, Ln5 Mo2 O12 Ln = Eu, Tb, Dy, Ho, and Er: magnetic 
+coupling within mixed valent Mo(IV/V) rutile-like chains
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2015 54 24 11875 11882 INOCAJ
+_publ_author_name
+;
+Cortese, Anthony J.;Abeysinghe, Dileka;Wilkins, Branford;Smith, Mark 
+D.;Morrison, Gregory;zur Loye, Hans-Conrad
+;
+_cell_length_a                     12.1871(18)
+_cell_length_b                     5.7044(8)
+_cell_length_c                     7.4581(11)
+_cell_angle_alpha                  90
+_cell_angle_beta                   107.884(3)
+_cell_angle_gamma                  90
+_cell_volume                       493.43
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.0367
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Er3+	3
+Mo4.5+	4.5
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Er1 Er3+ 4 i 0.30607(7) 0.0000 0.63941(19) 1 0 0.0137(2) 
+Er2 Er3+ 4 i 0.31459(8) 0.0000 0.17740(19) 1 0 0.0135(2) 
+Er3 Er3+ 2 c 0.0000 0.0000 0.5000 1 0 0.0143(2) 
+Mo1 Mo4.5+ 4 g 0.0000 0.2186(2) 0.0000 1 0 0.0133(3) 
+O1 O2- 8 j 0.1636(7) 0.2555(15) 0.085(3) 1 0 0.0137(17) 
+O2 O2- 8 j 0.3455(7) 0.2477(14) 0.422(3) 1 0 0.0147(18) 
+O3 O2- 4 i 0.0008(16) 0.0000 0.2036(19) 1 0 0.019(3) 
+O4 O2- 4 i 0.4998(14) 0.0000 0.1815(19) 1 0 0.014(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Er1 Er3+ 0.0130(4) 0.0126(4) 0.0152(6) 0.000 0.0038(5) 0.000
+Er2 Er3+ 0.0121(4) 0.0131(4) 0.0155(5) 0.000 0.0045(4) 0.000
+Er3 Er3+ 0.0132(5) 0.0150(5) 0.0155(6) 0.000 0.0057(6) 0.000
+Mo1 Mo4.5+ 0.0129(6) 0.0125(6) 0.0155(8) 0.000 0.0057(8) 0.000
+O1 O2- 0.013(4) 0.012(4) 0.011(6) 0.003(3) -0.004(8) 0.003(5)
+O2 O2- 0.011(4) 0.008(3) 0.025(7) -0.002(3) 0.006(8) 0.001(6)
+O3 O2- 0.024(7) 0.018(6) 0.018(7) 0.000 0.011(7) 0.000
+O4 O2- 0.003(5) 0.013(5) 0.025(7) 0.000 0.000(6) 0.000
+#End of data_196167-ICSD
+
+

@@ -1,0 +1,75 @@
+data_16940-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                16940
+_audit_creation_date               1986/10/16
+_audit_update_record               2004/10/01
+_chemical_name_systematic
+;
+Potassium Zinc Bromide Dihydrate - Alpha
+;
+_chemical_formula_structural       'K Zn Br3 (H2 O)2'
+_chemical_formula_sum              'H4 Br3 K1 O2 Zn1'
+_publ_section_title
+;
+Die Kristallstruktur des alpha-K Zn Br3 * (H2 O)2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary Naturwissenschaften 1966 53 * 177 177 NATWAY
+_publ_author_name                  'Brehler, B.;Follner, H.'
+_cell_length_a                     6.71
+_cell_length_b                     12.42
+_cell_length_c                     13.02
+_cell_angle_alpha                  90.
+_cell_angle_beta                   130.3
+_cell_angle_gamma                  90.
+_cell_volume                       827.54
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.051
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Br1-	-1
+H1+	1
+K1+	1
+O2-	-2
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Br1 Br1- 4 e 0.2753(2) 0.1021(1) 0.0240(1) 1. 0 2.56 
+Br2 Br1- 4 e 0.2808(2) 0.1072(1) 0.3315(1) 1. 0 2.82 
+Br3 Br1- 4 e 0.2769(2) 0.4001(1) 0.1752(1) 1. 0 2.66 
+Zn1 Zn2+ 4 e 0.4814(2) 0.5726(1) 0.2413(1) 1. 0 2.16 
+O1 O2- 4 e 0.1854(13) 0.6870(5) 0.1453(7) 1. 2 2.62 
+O2 O2- 4 e 0.2060(14) 0.8163(6) 0.3176(7) 1. 2 3.05 
+K1 K1+ 4 e 0.2572(4) 0.6702(2) 0.4934(2) 1. 0 3.1 
+#Position of 16 Elements of H Are Undetermined.
+#End of data_16940-ICSD
+
+

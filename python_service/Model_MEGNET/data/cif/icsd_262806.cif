@@ -1,0 +1,88 @@
+data_262806-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                262806
+_audit_creation_date               2012/08/01
+_audit_update_record               2013/02/01
+_chemical_name_systematic
+;
+Manganese(III) Vanadium Oxide (5/1/8)
+;
+_chemical_formula_structural       'Mn5 V O8'
+_chemical_formula_sum              'Mn5 O8 V1'
+_publ_section_title
+;
+Synthesis and characterization of the new mixed valent compound Mn5 V 
+O8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2012 638 7-8 1134 1140 ZAACAB
+_publ_author_name
+;
+Clemens, O.;Haberkorn, R.;Kohlmann, H.;Springborg, M.;Beck, H.P.
+;
+_cell_length_a                     19.5605(10)
+_cell_length_b                     6.2184(3)
+_cell_length_c                     5.4276(3)
+_cell_angle_alpha                  90
+_cell_angle_beta                   100.078(4)
+_cell_angle_gamma                  90
+_cell_volume                       650
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.014
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mn2+	2
+Mn3+	3
+O2-	-2
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Mn1 Mn3+ 2 a 0 0 0 1. 0 0.52(5) 
+Mn2 Mn3+ 2 b 0 0.5 0 1. 0 0.52(5) 
+Mn3 Mn2+ 4 i 0.6317(2) 0 0.7569(7) 1. 0 0.52(5) 
+Mn4 Mn2+ 4 h 0 0.2418(6) 0.5 1. 0 0.52(5) 
+Mn5 Mn2+ 8 j 0.6320(2) 0.7411(4) 0.2550(4) 1. 0 0.52(5) 
+V1 V5+ 4 i 0.2135(2) 0 0.7987(8) 1. 0 0.08(9) 
+O1 O2- 8 j 0.1835(3) 0.7772(8) 0.644(1) 1. 0 0.85(7) 
+O2 O2- 8 j 0.5539(3) 0.2230(8) 0.891(1) 1. 0 0.85(7) 
+O3 O2- 4 i 0.4346(4) 0 0.620(1) 1. 0 0.85(7) 
+O4 O2- 4 i 0.9420(4) 0 0.659(1) 1. 0 0.85(7) 
+O5 O2- 4 i 0.1873(4) 0 0.083(1) 1. 0 0.85(7) 
+O6 O2- 4 i 0.6921(4) 0 0.141(1) 1. 0 0.85(7) 
+
+#End of data_262806-ICSD
+
+

@@ -1,0 +1,103 @@
+data_252184-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                252184
+_audit_creation_date               2016/08/01
+_chemical_name_systematic          'Dicesium Barium Diphosphate'
+_chemical_formula_structural       'Cs2 Ba (P2 O7)'
+_chemical_formula_sum              'Ba1 Cs2 O7 P2'
+_publ_section_title
+;
+Three new phosphates with isolated P2O7 units: noncentrosymmetric 
+Cs2Ba3(P2O7)2 and centrosymmetric Cs2BaP2O7 and LiCsBaP2O7
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2016 45 9 3936 3942 DTARAF
+_publ_author_name
+;
+Li, Lin;Han, Shujuan;Lei, Bing-Hua;Wang, Ying;Li, Hongyi;Yang, 
+Zhihua;Pan, Shilie
+;
+_cell_length_a                     10.758(3)
+_cell_length_b                     6.182(2)
+_cell_length_c                     13.867(4)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   105.215(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       889.91
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0261
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cs1+	1
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cs1 Cs1+ 4 e 0.36191(4) 0.23535(6) 0.84331(4) 1 0 0.03241(15) 
+Cs2 Cs1+ 4 e 0.64078(3) 0.22385(6) 0.67402(3) 1 0 0.02218(14) 
+Ba1 Ba2+ 4 e 0.75112(2) 0.25734(5) 0.99147(2) 1 0 0.01346(12) 
+P1 P5+ 4 e 0.45925(12) 0.7237(2) 0.63545(10) 1 0 0.0130(3) 
+P2 P5+ 4 e 0.96823(12) 0.2401(2) 0.64149(10) 1 0 0.0129(3) 
+O1 O2- 4 e 0.8991(3) 0.0291(6) 0.6444(3) 1 0 0.0193(8) 
+O2 O2- 4 e 0.5975(3) 0.7130(6) 0.6310(3) 1 0 0.0265(9) 
+O3 O2- 4 e 0.3946(3) 0.5050(6) 0.6262(3) 1 0 0.0280(9) 
+O4 O2- 4 e 0.4610(4) 0.8125(7) 0.7447(3) 1 0 0.0310(10) 
+O5 O2- 4 e 0.3805(4) 0.8937(6) 0.5685(3) 1 0 0.0288(9) 
+O6 O2- 4 e 1.0777(4) 0.2223(7) 0.5935(4) 1 0 0.0395(12) 
+O7 O2- 4 e 0.8799(4) 0.4260(6) 0.6028(3) 1 0 0.0368(11) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cs1 Cs1+ 0.0209(2) 0.0186(2) 0.0616(3) -0.00077(13) 0.01782(18) 
+-0.00233(16)
+Cs2 Cs1+ 0.0187(2) 0.0166(2) 0.0323(2) 0.00098(12) 0.00846(15) -0.00177(13)
+Ba1 Ba2+ 0.01267(18) 0.01388(19) 0.01411(19) -0.00049(10) 0.00399(12) 
+-0.00109(10)
+P1 P5+ 0.0128(6) 0.0132(6) 0.0127(6) 0.0012(5) 0.0029(5) 0.0005(5)
+P2 P5+ 0.0133(6) 0.0132(6) 0.0128(6) 0.0010(5) 0.0045(5) 0.0018(4)
+O1 O2- 0.0195(18) 0.0137(18) 0.0249(19) -0.0036(14) 0.0058(15) -0.0009(15)
+O2 O2- 0.0193(19) 0.026(2) 0.040(2) 0.0044(16) 0.0168(18) 0.0064(17)
+O3 O2- 0.022(2) 0.020(2) 0.039(2) -0.0078(16) 0.0024(17) -0.0064(18)
+O4 O2- 0.044(2) 0.030(2) 0.018(2) 0.021(2) 0.0051(17) -0.0041(17)
+O5 O2- 0.031(2) 0.026(2) 0.026(2) 0.0074(18) 0.0018(17) 0.0100(17)
+O6 O2- 0.044(3) 0.032(2) 0.058(3) -0.011(2) 0.041(2) -0.010(2)
+O7 O2- 0.022(2) 0.020(2) 0.060(3) 0.0035(17) -0.004(2) 0.013(2)
+#End of data_252184-ICSD
+
+

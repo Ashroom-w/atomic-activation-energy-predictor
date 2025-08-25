@@ -1,0 +1,94 @@
+data_425786-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                425786
+_audit_creation_date               2013/08/01
+_chemical_name_systematic
+;
+Dirubidium Oxopentachlorochromate(V)
+;
+_chemical_formula_structural       'Rb2 (Cr O Cl5)'
+_chemical_formula_sum              'Cl5 Cr1 O1 Rb2'
+_publ_section_title
+;
+Chromium(V) oxide trichloride, and some pentachlorido-oxido-
+chromate(V) salts: structures and spectroscopic characterization
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2013 639 6 906 910 ZAACAB
+_publ_author_name
+;
+Hector, Andrew L.;Levason, William;Light, Mark E.;Reid, 
+Gillian;Sardar, Kripasindhu;Zhang, Wenjian
+;
+_cell_length_a                     13.6471(7)
+_cell_length_b                     9.9175(5)
+_cell_length_c                     6.9562(4)
+_cell_angle_alpha                  90.0
+_cell_angle_beta                   90.0
+_cell_angle_gamma                  90.0
+_cell_volume                       941.49
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.041
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Cr5+	5
+O2-	-2
+Rb1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 8 d 0.36106(11) 0.00394(25) 0.19155(19) 1.0 0 0.0757 
+Cr1 Cr5+ 4 c 0.09582(29) 0.25 0.1789(6) 1.0 0 0.11595 
+O1 O2- 4 c 0.0102(14) 0.25 0.0159(24) 1.0 0 0.072(5) 
+Cl1 Cl1- 4 c 0.0064(5) 0.25 0.4488(9) 1.0 0 0.0939(28) 
+Cl2 Cl1- 4 c 0.2370(4) 0.25 0.4408(7) 1.0 0 0.0655(24) 
+Cl3 Cl1- 4 c 0.2256(5) 0.25 -0.0240(7) 1.0 0 0.0581(23) 
+Cl4 Cl1- 8 d 0.11045(23) 0.01595(27) 0.2136(5) 1.0 0 0.0634(10) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Rb1 Rb1+ 0.0692(10) 0.0688(8) 0.0891(12) -0.0050(17) 0.0006(13) -0.0170(19)
+Cr1 Cr5+ 0.244(5) 0.0759(24) 0.0281(24) 0.0 0.038(4) 0.0
+#End of data_425786-ICSD
+
+

@@ -1,0 +1,76 @@
+data_167564-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                167564
+_audit_creation_date               2011/02/01
+_chemical_name_systematic          'Diyttrium Titanate - Alpha'
+_chemical_formula_structural       'Y2 Ti O5'
+_chemical_formula_sum              'O5 Ti1 Y2'
+_publ_section_title
+;
+Prediction of structural, electronic and elastic properties of Y2 Ti2 
+O7 and Y2 Ti2 O5
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Materialia' 2010 58 * 1536 1543 ACMAFD
+_publ_author_name
+;
+Yong Ji Ang;Smith, J.R.;Odette, G.R.
+;
+_cell_length_a                     10.47
+_cell_length_b                     3.70
+_cell_length_c                     11.34
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       439.3
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Ti4+	4
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Y1 Y3+ 4 c 0.1151 0.250 0.2240 1. 0 
+Y2 Y3+ 4 c 0.1362 0.250 0.5568 1. 0 
+Ti1 Ti4+ 4 c 0.1740 0.250 0.8811 1. 0 
+O1 O2- 4 c 0.4935 0.250 0.1040 1. 0 
+O2 O2- 4 c 0.2233 0.250 0.0433 1. 0 
+O3 O2- 4 c 0.2570 0.250 0.7310 1. 0 
+O4 O2- 4 c 0.5071 0.250 0.6567 1. 0 
+O5 O2- 4 c 0.2652 0.250 0.3842 1. 0 
+
+#End of data_167564-ICSD
+
+

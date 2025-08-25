@@ -1,0 +1,91 @@
+data_237605-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                237605
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Nonabarium Diyttrium Hexasilicate'
+_chemical_formula_structural       'Ba9 Y2 Si6 O24'
+_chemical_formula_sum              'Ba9 O24 Si6 Y2'
+_publ_section_title
+;
+An efficient, thermally stable cerium-based silicate phosphor for 
+solid state white lighting
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2013 52 14 8010 8016 INOCAJ
+_publ_author_name
+;
+Brgoch, Jakoah;Borg, Christopher K.H.;Denault, Kristin 
+A.;Mikhailovsky, Alexander;DenBaars, Steven P.;Seshadri, Ram
+;
+_cell_length_a                     10.03005(1)
+_cell_length_b                     10.03005(1)
+_cell_length_c                     22.16229(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       1930.84
+_cell_formula_units_Z              3
+_symmetry_space_group_name_H-M     'R -3 H'
+_symmetry_Int_Tables_number        148
+_refine_ls_R_factor_all            0.117
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, x, -z'
+  2	'y, -x+y, -z'
+  3	'-x, -y, -z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+  7	'x-y+2/3, x+1/3, -z+1/3'
+  8	'x-y+1/3, x+2/3, -z+2/3'
+  9	'y+2/3, -x+y+1/3, -z+1/3'
+ 10	'y+1/3, -x+y+2/3, -z+2/3'
+ 11	'-x+2/3, -y+1/3, -z+1/3'
+ 12	'-x+1/3, -y+2/3, -z+2/3'
+ 13	'-x+y+2/3, -x+1/3, z+1/3'
+ 14	'-x+y+1/3, -x+2/3, z+2/3'
+ 15	'-y+2/3, x-y+1/3, z+1/3'
+ 16	'-y+1/3, x-y+2/3, z+2/3'
+ 17	'x+2/3, y+1/3, z+1/3'
+ 18	'x+1/3, y+2/3, z+2/3'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+O2-	-2
+Si4+	4
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 3 a 0 0 0 1. 0 0.00169(4) 
+Ba2 Ba2+ 6 c 0.3333 0.6667 0.00429(5) 1. 0 0.00111(2) 
+Ba3 Ba2+ 18 f 0.03060(1) 0.66967(9) 0.10900(3) 1. 0 0.00084(1) 
+Y1 Y3+ 6 c 0 0 0.16475(7) 1. 0 0.00039(7) 
+Si1 Si4+ 18 f 0.3382(6) 0.01976(2) 0.07365(9) 1. 0 0.00021(5) 
+O1 O2- 18 f 0.3600(6) 0.0664(5) 0.0023(2) 1. 0 0.00022(4) 
+O2 O2- 18 f 0.4868(8) 0.1620(8) 0.1096(3) 1. 0 0.00022(4) 
+O3 O2- 18 f -0.009(1) 0.1685(8) 0.0991(3) 1. 0 0.00022(4) 
+O4 O2- 18 f 0.1347(8) 0.4716(8) 0.0928(2) 1. 0 0.00022(4) 
+
+#End of data_237605-ICSD
+
+

@@ -1,0 +1,100 @@
+data_429987-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                429987
+_audit_creation_date               2016/08/01
+_chemical_name_systematic          'Dibarium Diarsenate(V)'
+_chemical_formula_structural       'Ba2 As2 O7'
+_chemical_formula_sum              'As2 Ba2 O7'
+_publ_section_title
+;
+Insights into formation conditions, crystal structures, and thermal 
+behavior of hydrous and anhydrous barium arsenates
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Crystal Growth and Design' 2016 16 2 908 921 CGDEFU
+_publ_author_name                  'Weil, Matthias'
+_cell_length_a                     7.3812(18)
+_cell_length_b                     7.3996(18)
+_cell_length_c                     13.326(3)
+_cell_angle_alpha                  86.446(6)
+_cell_angle_beta                   83.116(6)
+_cell_angle_gamma                  89.792(6)
+_cell_volume                       721.19
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0525
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As5+	5
+Ba2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 2 i 0.12095(12) 0.65375(12) 0.36152(7) 1 0 0.01149(18) 
+Ba2 Ba2+ 2 i 0.73534(12) 0.23621(11) 0.34768(7) 1 0 0.01155(18) 
+Ba3 Ba2+ 2 i 0.28941(12) 0.33251(11) 0.86158(7) 1 0 0.01164(18) 
+Ba4 Ba2+ 2 i 0.33385(11) 0.08657(11) 0.15699(7) 1 0 0.00950(17) 
+As1 As5+ 2 i 0.4019(2) 0.23272(19) 0.60480(11) 1 0 0.0087(3) 
+As2 As5+ 2 i 0.20195(19) 0.18529(18) 0.41057(11) 1 0 0.0084(3) 
+As3 As5+ 2 i 0.1979(2) 0.57545(19) 0.10845(11) 1 0 0.0084(3) 
+As4 As5+ 2 i 0.80713(19) 0.15722(19) 0.08590(11) 1 0 0.0086(3) 
+O1 O2- 2 i 0.0254(13) 0.5134(12) 0.1923(7) 1 0 0.012(2) 
+O2 O2- 2 i 0.1267(14) 0.0142(13) 0.3538(8) 1 0 0.016(2) 
+O3 O2- 2 i 0.2600(15) 0.3966(14) 0.6454(8) 1 0 0.018(2) 
+O4 O2- 2 i 0.2864(13) 0.1015(12) 0.5234(7) 1 0 0.0118(19) 
+O5 O2- 2 i 0.3184(14) 0.0029(13) 0.9577(7) 1 0 0.015(2) 
+O6 O2- 2 i 0.3019(14) 0.4072(13) 0.0510(7) 1 0 0.014(2) 
+O7 O2- 2 i 0.6674(14) 0.2963(12) 0.1533(7) 1 0 0.013(2) 
+O8 O2- 2 i 0.3640(14) 0.3034(13) 0.3371(8) 1 0 0.015(2) 
+O9 O2- 2 i 0.5951(15) 0.3012(13) 0.5385(8) 1 0 0.018(2) 
+O10 O2- 2 i 0.4238(14) 0.0835(13) 0.7020(8) 1 0 0.014(2) 
+O11 O2- 2 i 0.0242(14) 0.3194(12) 0.4471(7) 1 0 0.013(2) 
+O12 O2- 2 i 0.9696(15) 0.0695(14) 0.1500(8) 1 0 0.019(2) 
+O13 O2- 2 i 0.0863(13) 0.7085(12) 0.0175(7) 1 0 0.0095(18) 
+O14 O2- 2 i 0.3350(14) 0.7109(13) 0.1614(8) 1 0 0.015(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.0128(4) 0.0124(4) 0.0092(4) -0.0030(3) -0.0007(3) -0.0016(3)
+Ba2 Ba2+ 0.0138(4) 0.0105(4) 0.0111(4) -0.0008(3) -0.0044(3) -0.0014(3)
+Ba3 Ba2+ 0.0132(4) 0.0121(4) 0.0096(4) 0.0036(3) -0.0017(3) 0.0000(3)
+Ba4 Ba2+ 0.0093(4) 0.0094(4) 0.0098(4) -0.0001(3) -0.0010(3) -0.0007(3)
+As1 As5+ 0.0079(7) 0.0091(7) 0.0093(7) 0.0011(5) -0.0016(5) -0.0020(6)
+As2 As5+ 0.0090(7) 0.0087(6) 0.0080(7) 0.0011(5) -0.0017(5) -0.0020(5)
+As3 As5+ 0.0094(6) 0.0084(6) 0.0076(7) 0.0008(5) -0.0012(5) -0.0011(5)
+As4 As5+ 0.0083(7) 0.0093(7) 0.0083(7) -0.0005(5) -0.0013(5) -0.0003(5)
+#End of data_429987-ICSD
+
+

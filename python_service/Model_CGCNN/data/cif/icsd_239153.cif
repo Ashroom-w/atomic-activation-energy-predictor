@@ -1,0 +1,102 @@
+data_239153-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                239153
+_audit_creation_date               2016/08/01
+_chemical_name_systematic          'Aluminium Vanadium Ditellurate(IV)'
+_chemical_formula_structural       'Al V Te2 O8'
+_chemical_formula_sum              'Al1 O8 Te2 V1'
+_publ_section_title
+;
+Synthesis and characterization of three new layered vanadium 
+tellurites, M V Te2 O8 (M = Al, Ga, and Mn): Three-dimensional (3-d) 
+antiferromagnetic behavior of Mn V Te2 O8 with a zigzag S = 2 spin 
+chain
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2016 55 3 1347 1353 INOCAJ
+_publ_author_name
+;
+Bae, Su-whan;Yoo, Jisun;Lee, Suheon;Choi, Kwang Yong;Ok, Kang Min
+;
+_cell_length_a                     7.9351(10)
+_cell_length_b                     4.8413(7)
+_cell_length_c                     16.342(2)
+_cell_angle_alpha                  90
+_cell_angle_beta                   93.720(10)
+_cell_angle_gamma                  90
+_cell_volume                       626.47
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0389
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+O2-	-2
+Te4+	4
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Te1 Te4+ 4 e -0.05042(9) 1.23440(15) 0.27908(4) 1 0 0.0135(2) 
+Te2 Te4+ 4 e -0.13682(10) 0.33575(13) 0.06968(5) 1 0 0.0141(2) 
+V1 V5+ 4 e 0.3428(2) 1.2759(3) 0.07153(11) 1 0 0.0129(4) 
+Al1 Al3+ 4 e 0.1635(3) 0.7512(6) 0.17560(16) 1 0 0.0122(5) 
+O1 O2- 4 e -0.0180(9) 0.9241(13) 0.2144(4) 1 0 0.0186(18) 
+O2 O2- 4 e 0.0459(8) 0.5806(13) 0.0798(4) 1 0 0.0128(17) 
+O3 O2- 4 e 0.3608(9) 0.5689(13) 0.1384(4) 1 0 0.0149(17) 
+O4 O2- 4 e 0.3488(8) 0.9293(13) 0.2493(4) 1 0 0.0133(16) 
+O5 O2- 4 e 0.1960(9) 1.0465(13) 0.0993(4) 1 0 0.0150(17) 
+O6 O2- 4 e -0.1926(9) 1.3883(14) 0.1797(4) 1 0 0.0144(16) 
+O7 O2- 4 e -0.2977(9) 0.6088(13) 0.0340(4) 1 0 0.0152(16) 
+O8 O2- 4 e 0.5242(9) 1.1263(14) 0.0798(4) 1 0 0.0183(17) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Te1 Te4+ 0.0137(4) 0.0138(4) 0.0130(4) 0.0002(3) 0.0010(3) -0.0002(3)
+Te2 Te4+ 0.0159(4) 0.0130(4) 0.0133(4) -0.0006(3) -0.0009(3) 0.0006(3)
+V1 V5+ 0.0159(9) 0.0133(9) 0.0094(8) -0.0020(9) -0.0008(7) -0.0006(9)
+Al1 Al3+ 0.0145(14) 0.0109(13) 0.0086(13) 0.0018(12) 0.0006(11) -0.0005(11)
+O1 O2- 0.019(4) 0.006(4) 0.031(5) -0.006(3) -0.001(4) -0.005(3)
+O2 O2- 0.014(4) 0.010(4) 0.015(4) -0.006(3) 0.001(3) 0.000(3)
+O3 O2- 0.014(4) 0.016(4) 0.015(4) -0.004(3) 0.000(3) -0.004(3)
+O4 O2- 0.010(4) 0.018(4) 0.012(4) 0.000(3) -0.001(3) -0.006(3)
+O5 O2- 0.015(4) 0.017(4) 0.013(4) 0.001(3) -0.002(3) 0.000(3)
+O6 O2- 0.015(4) 0.017(4) 0.012(4) 0.005(3) 0.002(3) 0.000(3)
+O7 O2- 0.022(4) 0.008(4) 0.016(4) 0.003(3) 0.005(3) 0.004(3)
+O8 O2- 0.024(5) 0.019(4) 0.013(4) 0.003(3) 0.004(3) -0.001(3)
+#End of data_239153-ICSD
+
+

@@ -1,0 +1,89 @@
+data_262000-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                262000
+_audit_creation_date               2012/02/01
+_chemical_name_systematic          'Dicesium (uranyl(VI)) Tetrabromide'
+_chemical_formula_structural       'Cs2 (U O2) Br4'
+_chemical_formula_sum              'Br4 Cs2 O2 U1'
+_publ_section_title
+;
+Structural studies coupling X-ray diffraction and high-energy X-ray 
+scattering in the U O2 (2+) - H Br aq system
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2011 50 21 10748 10754 INOCAJ
+_publ_author_name
+;
+Wilson, R.E.;Skanthakumar, S.;Cahill, C.L.;Soderholm, L.
+;
+_cell_length_a                     6.3504(10)
+_cell_length_b                     9.7421(16)
+_cell_length_c                     9.9266(16)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   104.510(2)
+_cell_angle_gamma                  90.00
+_cell_volume                       594.53
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0292
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Br1-	-1
+Cs1+	1
+O2-	-2
+U6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+U1 U6+ 2 a 0.0000 0.0000 0.0000 1 0 0.00638(7) 
+Br1 Br1- 4 e 0.16008(8) 0.06121(5) 0.28506(5) 1 0 0.01003(10) 
+Br2 Br1- 4 e 0.25792(8) 0.76098(5) 0.02877(5) 1 0 0.01256(10) 
+O1 O2- 4 e 0.2136(6) 0.4012(4) 0.4626(4) 1 0 0.0120(6) 
+Cs1 Cs1+ 4 e 0.32355(5) 0.38246(3) 0.16050(3) 1 0 0.01008(8) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+U1 U6+ 0.00746(11) 0.00552(11) 0.00601(11) -0.00126(7) 0.00138(8) 
+-0.00046(7)
+Br1 Br1- 0.0134(2) 0.0097(2) 0.00607(19) -0.00115(16) 0.00070(15) 
+-0.00102(14)
+Br2 Br1- 0.0125(2) 0.0085(2) 0.0156(2) 0.00210(16) 0.00159(17) -0.00208(16)
+O1 O2- 0.0127(15) 0.0110(15) 0.0133(16) 0.0037(13) 0.0051(13) 0.0017(12)
+Cs1 Cs1+ 0.01126(13) 0.00970(13) 0.00888(13) -0.00101(9) 0.00178(10) 
+0.00077(9)
+#End of data_262000-ICSD
+
+

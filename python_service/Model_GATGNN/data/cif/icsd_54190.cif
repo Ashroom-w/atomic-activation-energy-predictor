@@ -1,0 +1,85 @@
+data_54190-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                54190
+_audit_creation_date               2002/10/01
+_audit_update_record               2011/02/01
+_chemical_name_systematic
+;
+Tricopper Bismuth Bis(selenate(IV)) Dioxide Chloride
+;
+_chemical_formula_structural       'Cu3 Bi (Se O3)2 O2 Cl'
+_chemical_formula_sum              'Bi1 Cl1 Cu3 O8 Se2'
+_publ_section_title
+;
+Syntheses, crystal structures and magnetic properties of francisite 
+compounds Cu3 Bi (Se O3)2 O2 X (X= Cl, Br and I)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Materials Chemistry' 2001 11 * 1152 1157 JMACEP
+_publ_author_name
+;
+Millet, P.;Bastide, B.;Pashchenko, V.;Gnatchenko, S.;Gapon, V.;Ksari, 
+Y.;Stepanov, A.
+;
+_cell_length_a                     6.3540(4)
+_cell_length_b                     9.6350(5)
+_cell_length_c                     7.2330(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       442.81
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P m m n Z'
+_symmetry_Int_Tables_number        59
+_refine_ls_R_factor_all            0.0281
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y+1/2, -z'
+  2	'-x, y+1/2, -z'
+  3	'x+1/2, -y, -z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y+1/2, z'
+  6	'x, -y+1/2, z'
+  7	'-x+1/2, y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Cl1-	-1
+Cu2+	2
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 2 a 0.25 0.25 0.24120(5) 1. 0 0.0094(1) 
+Se1 Se4+ 4 e 0.25 0.55698(7) 0.60975(9) 1. 0 0.0094(1) 
+Cu1 Cu2+ 4 c 0 0 0 1. 0 0.0156(2) 
+Cu2 Cu2+ 2 a 0.25 0.25 0.7920(2) 1. 0 0.0094(1) 
+Cl1 Cl1- 2 b 0.25 0.75 0.1496(5) 1. 0 0.0420(9) 
+O1 O2- 4 e 0.25 0.1141(5) 0.9922(6) 1. 0 0.011(1) 
+O2 O2- 8 g 0.0427(7) 0.5828(5) 0.7547(5) 1. 0 0.0202(9) 
+O3 O2- 4 e 0.25 0.1162(6) 0.5882(7) 1. 0 0.022(1) 
+
+#End of data_54190-ICSD
+
+

@@ -1,0 +1,101 @@
+data_424288-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                424288
+_audit_creation_date               2013/02/01
+_chemical_name_systematic
+;
+Trilead Tellurate(IV) Tetrachloride
+;
+_chemical_formula_structural       'Pb3 (Te O3) Cl4'
+_chemical_formula_sum              'Cl4 O3 Pb3 Te1'
+_publ_section_title
+;
+Syntheses, crystal structures and properties of a new lead(II) or 
+bismuth(III) selenites and tellurite
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2012 41 * 9532 9542 DTARAF
+_publ_author_name
+;
+Zhang Suyun;Hu Chunli;Li Peixin;Jiang Hailong;Mao Jianggao
+;
+_cell_length_a                     7.427(4)
+_cell_length_b                     15.993(8)
+_cell_length_c                     8.483(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1007.61
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n a 21'
+_symmetry_Int_Tables_number        33
+_refine_ls_R_factor_all            0.0373
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+O2-	-2
+Pb2+	2
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 4 a 0.79461(10) 0.52355(4) 0.85178(8) 1 0 0.01799(18) 
+Pb2 Pb2+ 4 a 0.54559(11) 0.31124(4) 1.13272(11) 1 0 0.02179(19) 
+Pb3 Pb2+ 4 a 0.55712(10) 0.31527(4) 1.63587(10) 1 0 0.01482(17) 
+Te1 Te4+ 4 a 0.34389(17) 0.47936(6) 0.92115(13) 1 0 0.0132(3) 
+O1 O2- 4 a 0.5482(14) 0.4194(5) 0.8519(14) 1 0 0.008(2) 
+O2 O2- 4 a 0.485(2) 0.5736(7) 0.9508(13) 1 0 0.021(3) 
+O3 O2- 4 a 0.3659(19) 0.4388(8) 1.1276(15) 1 0 0.021(3) 
+Cl1 Cl1- 4 a 0.8993(7) 0.3942(3) 0.6267(6) 1 0 0.0199(10) 
+Cl2 Cl1- 4 a 0.8702(8) 0.4009(3) 1.1381(7) 1 0 0.0272(11) 
+Cl3 Cl1- 4 a 0.7471(6) 0.2159(2) 1.3824(5) 1 0 0.0168(11) 
+Cl4 Cl1- 4 a 0.7452(6) 0.2172(2) 1.8851(5) 1 0 0.0214(12) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.0176(4) 0.0177(3) 0.0186(3) 0.0002(3) -0.0021(3) 0.0011(3)
+Pb2 Pb2+ 0.0160(4) 0.0213(4) 0.0280(4) 0.0039(3) -0.0001(4) 0.0044(3)
+Pb3 Pb2+ 0.0170(4) 0.0104(3) 0.0171(3) 0.0024(3) 0.0001(4) 0.0000(3)
+Te1 Te4+ 0.0142(6) 0.0089(5) 0.0164(6) -0.0001(5) 0.0007(5) -0.0003(4)
+O1 O2- 0.010(3) 0.008(3) 0.007(3) 0.003(3) 0.000(3) -0.002(3)
+O2 O2- 0.029(9) 0.012(6) 0.023(7) -0.014(6) 0.002(6) -0.009(5)
+O3 O2- 0.013(7) 0.035(7) 0.014(6) 0.013(6) 0.003(7) -0.003(6)
+Cl1 Cl1- 0.015(2) 0.016(2) 0.028(2) 0.0027(19) 0.004(2) -0.004(2)
+Cl2 Cl1- 0.024(3) 0.030(3) 0.027(2) -0.008(2) -0.006(3) 0.004(2)
+Cl3 Cl1- 0.017(3) 0.0128(18) 0.021(3) 0.0047(16) -0.001(2) -0.0010(19)
+Cl4 Cl1- 0.023(3) 0.019(2) 0.022(3) 0.0070(18) 0.000(2) 0.001(2)
+#End of data_424288-ICSD
+
+

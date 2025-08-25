@@ -1,0 +1,76 @@
+data_238110-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238110
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Potassium Trivanadate'
+_chemical_formula_structural       'K V3 O8'
+_chemical_formula_sum              'K1 O8 V3'
+_publ_section_title
+;
+A comparative insight of potassium vanadates as positive electrode 
+materials for Li batteries: influence of the long-range and local 
+structure
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2014 53 3 1764 1772 INOCAJ
+_publ_author_name
+;
+Baddour-Hadjean, Rita;Boudaoud, Arezki;Bach, Stephane;Emery, 
+Nicolas;Pereira-Ramos, Jean-Pierre
+;
+_cell_length_a                     4.9777(2)
+_cell_length_b                     8.3833(2)
+_cell_length_c                     7.6414(2)
+_cell_angle_alpha                  90
+_cell_angle_beta                   96.967(2)
+_cell_angle_gamma                  90
+_cell_volume                       316.52
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.05
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+O2-	-2
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+K1 K1+ 2 e 0.9529(16) 0.25 0.0639(6) 1. 0 0.035(6) 
+V1 V5+ 2 e 0.9216(12) 0.25 0.5800(5) 1. 0 0.006(1) 
+V2 V5+ 4 f 0.4410(8) 0.0551(4) 0.69151(29) 1. 0 0.006(1) 
+O1 O2- 2 e 0.5843(25) 0.25 0.7626(12) 1. 0 -0.007(4) 
+O2 O2- 2 e 0.1223(33) 0.25 0.4384(14) 1. 0 0.022(5) 
+O3 O2- 4 f 0.6916(19) 0.0810(13) 0.5055(9) 1. 0 0.018(3) 
+O4 O2- 4 f 0.1326(18) 0.0933(11) 0.7443(10) 1. 0 0.013(3) 
+O5 O2- 4 f 0.4343(24) 0.0670(11) 0.1660(9) 1. 0 0.020(3) 
+
+#End of data_238110-ICSD
+
+

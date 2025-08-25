@@ -1,0 +1,120 @@
+data_430641-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                430641
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Dibarium Decaoxo-diindium-trisilicate Sulfide
+;
+_chemical_formula_structural       'Ba2 In2 Si3 O10 S'
+_chemical_formula_sum              'Ba2 In2 O10 S1 Si3'
+_publ_section_title
+;
+Face-shared octahedral dimer In2 O7 S2 in the non-centrosymmetric 
+barium indiumsilicate oxysulfide Ba2 In2 Si3 O10 S
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'European Journal of Inorganic Chemistry  (online)'
+ 2016 2016 12 1846 1850 EJICFO
+_publ_author_name
+;
+Guo, Wei-Huan;Jiang, Xiao-Ming;Liu, Bin-Wen;Wu, Jia-Wei;Li, Shu-
+Fang;Zeng, Hui-Yi;Guo, Guo-Cong;Huang, Jin-Shun
+;
+_cell_length_a                     23.060(6)
+_cell_length_b                     5.2954(13)
+_cell_length_c                     8.779(2)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       1072.02
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P c a 21'
+_symmetry_Int_Tables_number        29
+_refine_ls_R_factor_all            0.0163
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z'
+  2	'-x+1/2, y, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+In3+	3
+O2-	-2
+S2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 4 a 0.77553(2) 0.35863(2) 0.60380(2) 1 0 0.00806(1) 
+Ba2 Ba2+ 4 a 0.59325(2) 0.37298(2) 0.75541(2) 1 0 0.00827(1) 
+In1 In3+ 4 a 0.93517(2) 0.38220(2) 0.77495(2) 1 0 0.00611(1) 
+In2 In3+ 4 a 0.84814(2) 0.95249(2) 0.93505(2) 1 0 0.00596(1) 
+S1 S2- 4 a 0.84682(2) 0.49488(3) 0.93060(3) 1 0 0.00892(4) 
+Si1 Si4+ 4 a 0.98775(2) 0.87082(4) 0.99965(2) 1 0 0.00525(5) 
+Si2 Si4+ 4 a 0.89297(2) 0.87977(4) 0.56100(2) 1 0 0.00428(5) 
+Si3 Si4+ 4 a 0.70373(2) 0.87998(4) 0.80986(2) 1 0 0.00435(5) 
+O1 O2- 4 a 0.98566(2) 0.67459(9) 0.86143(6) 1 0 0.01029(14) 
+O2 O2- 4 a 0.89283(2) 0.57921(9) 0.57981(6) 1 0 0.01008(14) 
+O3 O2- 4 a 0.70309(2) 0.57896(9) 0.80632(5) 1 0 0.00815(14) 
+O4 O2- 4 a 0.66056(2) 0.97471(8) 0.95089(6) 1 0 0.01018(13) 
+O5 O2- 4 a 0.54987(2) 0.98411(10) 0.97205(5) 1 0 0.00997(15) 
+O6 O2- 4 a 0.51109(2) 0.73220(10) 0.66396(6) 1 0 0.00982(15) 
+O7 O2- 4 a 0.43618(2) 0.91738(9) 0.98923(5) 1 0 0.00727(15) 
+O8 O2- 4 a 0.38354(2) 0.95304(9) 0.71294(5) 1 0 0.00720(14) 
+O9 O2- 4 a 0.26486(2) 0.98125(10) 0.84709(6) 1 0 0.01126(15) 
+O10 O2- 4 a 0.17771(2) 0.97885(9) 0.65901(6) 1 0 0.01054(15) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.00811(2) 0.00719(2) 0.00888(2) 0.00011(2) 0.00120(2) -0.00003(2)
+Ba2 Ba2+ 0.00637(2) 0.00926(2) 0.00918(2) 0.00061(2) 0.00104(2) 0.00059(2)
+In1 In3+ 0.00472(2) 0.00534(2) 0.00827(2) -0.00104(2) 0.00058(2) 
+-0.00170(2)
+In2 In3+ 0.00492(2) 0.00661(2) 0.00634(2) -0.00047(2) 0.00026(2) 
+-0.00006(2)
+S1 S2- 0.01031(8) 0.00530(7) 0.01116(7) 0.00100(8) 0.00301(9) 0.00052(10)
+Si1 Si4+ 0.00506(10) 0.00278(8) 0.00792(9) 0.00074(8) 0.00010(8) 0.00031(8)
+Si2 Si4+ 0.00325(9) 0.00419(9) 0.00538(9) 0.00059(8) -0.00015(8) 0.00107(7)
+Si3 Si4+ 0.00420(9) 0.00442(9) 0.00442(9) -0.00049(8) 0.00004(8) 0.00122(7)
+O1 O2- 0.0067(2) 0.0094(3) 0.0148(2) -0.0034(2) -0.0023(2) -0.0047(2)
+O2 O2- 0.0111(3) 0.0059(2) 0.0133(3) 0.0001(2) -0.0032(3) -0.0013(2)
+O3 O2- 0.0102(3) 0.0032(2) 0.0111(3) 0.0004(2) -0.0003(2) 0.00096(19)
+O4 O2- 0.0105(2) 0.0085(2) 0.0116(2) -0.0042(2) 0.0051(3) -0.0001(2)
+O5 O2- 0.0069(2) 0.0138(3) 0.0092(3) 0.0023(2) -0.0001(2) -0.00097(19)
+O6 O2- 0.0074(3) 0.0076(3) 0.0144(3) 0.0031(2) -0.0013(2) 0.0049(2)
+O7 O2- 0.0033(3) 0.0086(3) 0.0100(3) -0.0001(2) -0.0035(2) 0.00074(19)
+O8 O2- 0.0090(3) 0.0049(2) 0.0077(2) 0.0043(2) -0.0017(2) -0.00070(19)
+O9 O2- 0.0056(3) 0.0081(3) 0.0201(3) 0.0013(2) -0.0059(3) -0.0037(2)
+O10 O2- 0.0143(3) 0.0090(2) 0.0084(2) -0.0045(2) -0.0039(2) -0.0012(2)
+#End of data_430641-ICSD
+
+

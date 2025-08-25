@@ -1,0 +1,89 @@
+data_187198-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                187198
+_audit_creation_date               2013/08/01
+_chemical_name_systematic          'Samarium Vanadate'
+_chemical_formula_structural       'Sm (V O3)'
+_chemical_formula_sum              'O3 Sm1 V1'
+_publ_section_title
+;
+X - ray diffraction study of the temperature-induced structural phase 
+transitions in Sm V O3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physical Review, Serie 3. B - Condensed Matter (18,1978-)'
+ 2012 85 22 224102-1 224102-7 PRBMDO
+_publ_author_name
+;
+Johnson, R.D.;Tang, C.C.;Evans, I.R.;Bland, S.R.;Free, D.G.;Beale, 
+T.A.W.;Hatton, P.D.;Bouchenoire, L.;Prabhakaran, D.;Boothroyd, A.T.
+;
+_cell_length_a                     5.395
+_cell_length_b                     5.620
+_cell_length_c                     7.633
+_cell_angle_alpha                  90.075
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       231.43
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 21/b 1 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0624
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, z'
+  2	'x+1/2, -y+1/2, -z'
+  3	'-x, -y, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Sm3+	3
+V3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Sm1 Sm3+ 4 e 0.51488(4) 0.94118(4) 0.75002(4) 1. 0 
+V1 V3+ 2 b 0.5 0.5 0.5 1. 0 
+V2 V3+ 2 a 0.5 0.5 0 1. 0 
+O1 O2- 4 e 0.202(1) 0.3031(8) 0.4489(7) 1. 0 
+O2 O2- 4 e 0.696(1) 0.2078(8) 0.9486(6) 1. 0 
+O3 O2- 4 e 0.5952(5) 0.4650(6) 0.2510(8) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sm1 Sm3+ 0.01725(10) 0.01603(8) 0.01584(9) -0.00038(8) -0.00073(10) 
+-0.00040(18)
+V1 V3+ 0.0155(8) 0.0173(6) 0.0169(6) -0.0004(4) 0.0002(8) 0.0009(6)
+V2 V3+ 0.0165(8) 0.0154(6) 0.0176(6) -0.0007(4) 0.0003(8) 0.0001(6)
+O1 O2- 0.017(3) 0.020(2) 0.030(3) -0.0001(18) 0.0007(18) -0.004(2)
+O2 O2- 0.0180(14) 0.0201(19) 0.0183(16) -0.0042(18) 0.0068(13) 0.002(2)
+O3 O2- 0.010(3) 0.023(3) 0.027(3) -0.0052(18) 0.0018(17) -0.0041(18)
+#End of data_187198-ICSD
+
+

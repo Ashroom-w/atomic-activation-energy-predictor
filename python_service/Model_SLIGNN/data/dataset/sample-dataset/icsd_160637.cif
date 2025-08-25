@@ -1,0 +1,95 @@
+data_160637-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                160637
+_audit_creation_date               2009/02/01
+_audit_update_record               2010/08/01
+_chemical_name_systematic          'Gallium Zinc Nitride Oxide'
+_chemical_formula_structural       'Ga Zn N O'
+_chemical_formula_sum              'Ga1 N1 O1 Zn1'
+_publ_section_title
+;
+First-principles studies of the structural and electronic properties 
+of the (Ga1-x Znx) (N1-x Ox) solid solution photocatalyst
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Physical Chemistry C' 2008 112 * 3439 3446 JPCCCK
+_publ_author_name
+;
+Jensen, L.L.;Muckerman, J.T.;Newton, M.D.
+;
+_cell_length_a                     6.412
+_cell_length_b                     6.412
+_cell_length_c                     10.326
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       367.66
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P 1'
+_symmetry_Int_Tables_number        1
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ga3+	3
+N3-	-3
+O2-	-2
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+N1 N3- 1 a 0.166667 0.833333 0.1885354 1. 0 
+N2 N3- 1 a 0.666667 0.333333 0.6885354 1. 0 
+N3 N3- 1 a 0.333333 0.666667 0.9385354 1. 0 
+N4 N3- 1 a 0.833333 0.166667 0.4385354 1. 0 
+N5 N3- 1 a 0.166667 0.333333 0.1885354 1. 0 
+N6 N3- 1 a 0.666667 0.833333 0.1885354 1. 0 
+N7 N3- 1 a 0.333333 0.166667 0.4385354 1. 0 
+N8 N3- 1 a 0.833333 0.666667 0.4385354 1. 0 
+O1 O2- 1 a 0.166667 0.833333 0.6885354 1. 0 
+O2 O2- 1 a 0.666667 0.333333 0.1885354 1. 0 
+O3 O2- 1 a 0.333333 0.666667 0.4385354 1. 0 
+O4 O2- 1 a 0.833333 0.166667 0.9385354 1. 0 
+O5 O2- 1 a 0.166667 0.333333 0.6885354 1. 0 
+O6 O2- 1 a 0.666667 0.833333 0.6885354 1. 0 
+O7 O2- 1 a 0.333333 0.166667 0.9385354 1. 0 
+O8 O2- 1 a 0.833333 0.666667 0.9385354 1. 0 
+Ga1 Ga3+ 1 a 0.166667 0.833333 -0.0000360 1. 0 
+Ga2 Ga3+ 1 a 0.666667 0.333333 0.4999640 1. 0 
+Ga3 Ga3+ 1 a 0.333333 0.666667 0.7499640 1. 0 
+Ga4 Ga3+ 1 a 0.833333 0.166667 0.2499640 1. 0 
+Ga5 Ga3+ 1 a 0.166667 0.333333 -0.0000360 1. 0 
+Ga6 Ga3+ 1 a 0.666667 0.833333 -0.0000360 1. 0 
+Ga7 Ga3+ 1 a 0.333333 0.166667 0.2499640 1. 0 
+Ga8 Ga3+ 1 a 0.833333 0.666667 0.2499640 1. 0 
+Zn1 Zn2+ 1 a 0.166667 0.833333 0.4999640 1. 0 
+Zn2 Zn2+ 1 a 0.666667 0.333333 -0.0000360 1. 0 
+Zn3 Zn2+ 1 a 0.333333 0.666667 0.2499640 1. 0 
+Zn4 Zn2+ 1 a 0.833333 0.166667 0.7499640 1. 0 
+Zn5 Zn2+ 1 a 0.166667 0.333333 0.4999640 1. 0 
+Zn6 Zn2+ 1 a 0.666667 0.833333 0.4999640 1. 0 
+Zn7 Zn2+ 1 a 0.333333 0.166667 0.7499640 1. 0 
+Zn8 Zn2+ 1 a 0.833333 0.666667 0.7499640 1. 0 
+
+#End of data_160637-ICSD
+
+

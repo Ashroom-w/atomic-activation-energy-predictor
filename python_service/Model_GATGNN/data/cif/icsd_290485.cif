@@ -1,0 +1,83 @@
+data_290485-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                290485
+_audit_creation_date               2014/02/01
+_chemical_name_systematic          'Dibarium Cobalt Digermanate'
+_chemical_formula_structural       'Ba2 Co (Ge2 O7)'
+_chemical_formula_sum              'Ba2 Co1 Ge2 O7'
+_publ_section_title
+;
+Determination of the magnetic order and the crystal symmetry in the 
+multiferroic ground state of Ba2 Co Ge2 O7
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physical Review, Serie 3. B - Condensed Matter (18,1978-)'
+ 2012 86 10 104401-1 104401-6 PRBMDO
+_publ_author_name
+;
+Hutanu, V.;Sazonov, A.;Meven, M.;Murakawa, H.;Tokura, Y.;Bordacs, 
+S.;Kezsmarki, I.;Nafradi, B.
+;
+_cell_length_a                     11.803(4)
+_cell_length_b                     11.803(4)
+_cell_length_c                     5.500(19)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       766.21
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C m m 2'
+_symmetry_Int_Tables_number        35
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z'
+  2	'-x, y, z'
+  3	'-x, -y, z'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z'
+  6	'-x+1/2, y+1/2, z'
+  7	'-x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Co2+	2
+Ge4+	4
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 4 d 0.33423(27) 0 0.4926(14) 1. 0 0.0011(5) 
+Ba2 Ba2+ 4 e 0.5 0.66498(25) 0.5079(13) 1. 0 0.0008(5) 
+Co1 Co2+ 4 c 0.25 0.75 0 1. 0 0.0021(9) 
+Ge1 Ge4+ 4 d 0.14100(18) 0 0.0401(13) 1. 0 0.0025(4) 
+Ge2 Ge4+ 4 e 0.5 0.85953(17) 0.9598(13) 1. 0 0.0022(4) 
+O1 O2- 2 a 0 0 0.1583(14) 1. 0 0.0038(7) 
+O2 O2- 2 b 0.5 0 0.8396(14) 1. 0 0.0044(7) 
+O3 O2- 4 d 0.13789(27) 0 0.7298(13) 1. 0 0.0041(5) 
+O4 O2- 4 e 0.5 0.86198(25) 0.2706(13) 1. 0 0.0044(5) 
+O5 O2- 8 f 0.19739(19) 0.88184(16) 0.1881(16) 1. 0 0.0043(4) 
+O6 O2- 8 f 0.38173(18) 0.80280(16) 0.8110(12) 1. 0 0.0043(4) 
+
+#End of data_290485-ICSD
+
+

@@ -1,0 +1,122 @@
+data_262058-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                262058
+_audit_creation_date               2012/02/01
+_chemical_name_systematic
+;
+Bismuth Manganese Oxide (1/1/2.81) - Ordered Model
+;
+_chemical_formula_structural       'Bi Mn O2.81'
+_chemical_formula_sum              'Bi1 Mn1 O2.81'
+_publ_section_title
+;
+Low-temperature vacuum reduction of Bi Mn O3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2011 50 16 7685 7689 INOCAJ
+_publ_author_name
+;
+Belik, A.A.;Matsushita, Y.;Tanaka, M.;Takayama-Muromachi, E.
+;
+_cell_length_a                     15.88552(5)
+_cell_length_b                     15.88552(5)
+_cell_length_c                     15.88552(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       4008.71
+_cell_formula_units_Z              64
+_symmetry_space_group_name_H-M     'I -4 3 d'
+_symmetry_Int_Tables_number        220
+_refine_ls_R_factor_all            0.0327
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y+1/4, -x+3/4, z+3/4'
+  2	'y+3/4, -x+1/4, -z+3/4'
+  3	'-y+3/4, x+3/4, -z+1/4'
+  4	'y+1/4, x+1/4, z+1/4'
+  5	'z+1/2, -x+1/2, -y'
+  6	'-z+1/2, -x, y+1/2'
+  7	'-z, x+1/2, -y+1/2'
+  8	'z, x, y'
+  9	'z+3/4, -y+1/4, -x+3/4'
+ 10	'-z+3/4, y+3/4, -x+1/4'
+ 11	'-z+1/4, -y+3/4, x+3/4'
+ 12	'z+1/4, y+1/4, x+1/4'
+ 13	'-y, z+1/2, -x+1/2'
+ 14	'y+1/2, -z+1/2, -x'
+ 15	'-y+1/2, -z, x+1/2'
+ 16	'y, z, x'
+ 17	'-x+3/4, z+3/4, -y+1/4'
+ 18	'-x+1/4, -z+3/4, y+3/4'
+ 19	'x+3/4, -z+1/4, -y+3/4'
+ 20	'x+1/4, z+1/4, y+1/4'
+ 21	'-x+1/2, -y, z+1/2'
+ 22	'-x, y+1/2, -z+1/2'
+ 23	'x+1/2, -y+1/2, -z'
+ 24	'x, y, z'
+ 25	'-y+3/4, -x+1/4, z+1/4'
+ 26	'y+1/4, -x+3/4, -z+1/4'
+ 27	'-y+1/4, x+1/4, -z+3/4'
+ 28	'y+3/4, x+3/4, z+3/4'
+ 29	'z, -x, -y+1/2'
+ 30	'-z, -x+1/2, y'
+ 31	'-z+1/2, x, -y'
+ 32	'z+1/2, x+1/2, y+1/2'
+ 33	'z+1/4, -y+3/4, -x+1/4'
+ 34	'-z+1/4, y+1/4, -x+3/4'
+ 35	'-z+3/4, -y+1/4, x+1/4'
+ 36	'z+3/4, y+3/4, x+3/4'
+ 37	'-y+1/2, z, -x'
+ 38	'y, -z, -x+1/2'
+ 39	'-y, -z+1/2, x'
+ 40	'y+1/2, z+1/2, x+1/2'
+ 41	'-x+1/4, z+1/4, -y+3/4'
+ 42	'-x+3/4, -z+1/4, y+1/4'
+ 43	'x+1/4, -z+3/4, -y+1/4'
+ 44	'x+3/4, z+3/4, y+3/4'
+ 45	'-x, -y+1/2, z'
+ 46	'-x+1/2, y, -z'
+ 47	'x, -y, -z+1/2'
+ 48	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Mn2.63+	2.63
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Bi1 Bi3+ 16 c 0.36278(11) 0.36278(11) 0.36278(11) 1. 0 0.84(6) 
+Bi2 Bi3+ 48 e 0.13248(12) 0.36782(12) 0.87991(15) 1. 0 0.73(2) 
+Mn1 Mn2.63+ 16 c 0.2473(9) 0.2473(9) 0.2473(9) 1. 0 0.6(3) 
+Mn2 Mn2.63+ 24 d 0.2483(10) 0 0.25 1. 0 0.6(3) 
+Mn3 Mn2.63+ 24 d 0.0043(8) 0 0.25 1. 0 0.6(3) 
+O1 O2- 24 d 0.628(4) 0 0.25 1. 0 10.(2) 
+O2 O2- 12 b 0.875 0 0.25 1. 0 0.4(4) 
+O3 O2- 48 e 0.1326(18) 0.7076(14) 0.5019(14) 1. 0 0.4(4) 
+O4 O2- 48 e 0.1326(14) -0.0082(13) 0.0380(13) 1. 0 0.4(4) 
+O5 O2- 48 e 0.7273(15) 0.3814(23) 0.2573(14) 1. 0 0.4(4) 
+
+#End of data_262058-ICSD
+
+

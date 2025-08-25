@@ -1,0 +1,93 @@
+data_73561-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                73561
+_audit_creation_date               1994/06/30
+_audit_update_record               2000/07/15
+_chemical_name_systematic
+;
+Copper(I) Lutetium Ditungsten Oxide - Beta
+;
+_chemical_formula_structural       'Cu Lu W2 O8'
+_chemical_formula_sum              'Cu1 Lu1 O8 W2'
+_publ_section_title
+;
+Ein Beitrag zur Kristallstruktur von beta-Cu Tm W2 O8 und beta-Cu Lu 
+W2 O8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Alloys and Compounds' 1993 201 * 267 270 JALCEU
+_publ_author_name
+;
+Mueller Buschbaum, H.;Gressling, T.
+;
+_cell_length_a                     9.9095(28)
+_cell_length_b                     5.8214(13)
+_cell_length_c                     5.0075(13)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   92.955(19)
+_cell_angle_gamma                  90.
+_cell_volume                       288.48
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 2/n 1'
+_symmetry_Int_Tables_number        13
+_refine_ls_R_factor_all            0.038
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z+1/2'
+  2	'-x+1/2, y, -z+1/2'
+  3	'-x, -y, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Lu3+	3
+O2-	-2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu1+ 2 f 0.25 0.2781(7) 0.75 1. 0 
+W1 W6+ 4 g 0.0136(1) 0.1798(1) 0.2506(1) 1. 0 
+Lu1 Lu3+ 2 e 0.25 0.6932(2) 0.25 1. 0 
+O1 O2- 4 g 0.889(1) 0.367(2) 0.101(2) 1. 0 
+O2 O2- 4 g 0.407(1) 0.891(2) 0.059(2) 1. 0 
+O3 O2- 4 g 0.889(1) 0.914(2) 0.031(2) 1. 0 
+O4 O2- 4 g 0.369(1) 0.379(2) 0.103(2) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu1+ 0.0234(15) 0.0346(21) 0.0248(15) 0 0.0017(12) 0
+W1 W6+ 0.0122(2) 0.0108(2) 0.0135(2) -.0007(2) 0.0019(2) -.0003(3)
+Lu1 Lu3+ 0.0130(4) 0.0139(4) 0.0200(4) 0 0.0035(3) 0
+O1 O2- 0.0214(51) 0.0204(59) 0.0178(52) 0.0028(46) -.0021(40) 0.0038(47)
+O2 O2- 0.0164(43) 0.0091(43) 0.0129(44) -.0011(36) 0.0042(34) 0.0004(36)
+O3 O2- 0.0187(47) 0.0192(55) 0.0162(50) -.0065(43) 0.0037(37) -.0064(44)
+O4 O2- 0.0163(45) 0.0152(50) 0.0155(48) 0.0000(39) 0.0036(35) -.0011(41)
+#End of data_73561-ICSD
+
+

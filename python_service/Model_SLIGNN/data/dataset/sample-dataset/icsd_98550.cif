@@ -1,0 +1,103 @@
+data_98550-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                98550
+_audit_creation_date               2005/04/01
+_audit_update_record               2010/08/01
+_chemical_name_systematic
+;
+Disilver Bis(tungstato)dioxouranate - Beta
+;
+_chemical_formula_structural       'Ag2 ((U O2) (W O4)2)'
+_chemical_formula_sum              'Ag2 O10 U1 W2'
+_publ_section_title
+;
+A novel rigid uranyl tungstate sheet in the structures of Na2 ((U O2) 
+W2 O8) and alpha- and beta-(Ag2 ((U O2) W2 O8))
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Solid State Sciences' 2003 5 * 373 381 SSSCFJ
+_publ_author_name                  'Krivovichev, S.V.;Burns, P.C.'
+_cell_length_a                     8.6415(6)
+_cell_length_b                     7.5610(6)
+_cell_length_c                     12.4513(9)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       813.55
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.059
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ag1+	1
+O2-	-2
+U6+	6
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+U1 U6+ 4 c 0.02842(7) 0.750 0.00012(3) 1. 0 0.0103(2) 
+W1 W6+ 8 d 0.35040(5) 0.49956(4) 0.08025(3) 1. 0 0.0101(2) 
+Ag1 Ag1+ 4 c 0.65925(16) 0.250 0.1996(1) 1. 0 0.0246(3) 
+Ag2 Ag1+ 4 c 0.69495(17) 0.750 0.1821(1) 1. 0 0.0211(3) 
+O1 O2- 8 d 0.1521(8) 0.4717(9) 0.0079(6) 1. 0 0.0101(12) 
+O2 O2- 8 d 0.5626(11) 0.5245(8) 0.0909(6) 1. 0 0.0155(14) 
+O3 O2- 8 d 0.2895(10) 0.5151(8) 0.2134(7) 1. 0 0.0177(15) 
+O4 O2- 4 c 0.3625(13) 0.250 0.0765(9) 1. 0 0.017(2) 
+O5 O2- 4 c 0.4508(16) 0.250 0.3544(9) 1. 0 0.022(3) 
+O6 O2- 4 c 0.3172(13) 0.750 0.0441(9) 1. 0 0.0164(19) 
+O7 O2- 4 c 0.0030(17) 0.750 0.1434(9) 1. 0 0.0177(19) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+U1 U6+ .0097(3) .0072(2) .0140(3) 0. -.0004(1) 0.
+W1 W6+ .0090(3) .0094(2) .0120(2) -.0001(1) .0002(1) -.0004(1)
+Ag1 Ag1+ .0250(7) .0235(5) .0253(6) 0. -.0054(5) 0.
+Ag2 Ag1+ .0283(6) .0132(4) .0219(5) 0. -.0104(4) 0.
+O1 O2- .005(3) .009(2) .016(3) .001(2) -.003(2) -.004(2)
+O2 O2- .021(4) .010(2) .015(3) -.004(3) -.003(3) .000(2)
+O3 O2- .023(5) .014(3) .016(3) .003(2) -.003(3) .001(2)
+O4 O2- .010(5) .012(4) .028(6) 0. -.004(4) 0.
+O5 O2- .036(8) .016(4) .016(5) 0. -.006(4) 0.
+O6 O2- .019(5) .008(3) .022(5) 0. .005(4) 0.
+O7 O2- .019(5) .019(4) .015(4) 0. -.003(4) 0.
+#End of data_98550-ICSD
+
+

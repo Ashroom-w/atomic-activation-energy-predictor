@@ -1,0 +1,81 @@
+data_9155-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                9155
+_audit_creation_date               1980/01/01
+_audit_update_record               2009/08/01
+_chemical_name_systematic          'Tricopper Dimolybdenum Oxide'
+_chemical_formula_structural       'Cu3 Mo2 O9'
+_chemical_formula_sum              'Cu3 Mo2 O9'
+_publ_section_title
+;
+The crystal structure of Cu3 Mo2 O9
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1971 27 * 2066 2070 ACBCAR
+2 'Acta Crystallographica B (24,1968-38,1982)' 1972 28 * 3067 3070 ACBCAR
+_publ_author_name
+;
+Kihlborg, L.;Norrestam, R.;Olivecrona, B.
+;
+_cell_length_a                     7.659(10)
+_cell_length_b                     14.613(15)
+_cell_length_c                     6.875(10)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       769.46
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n a 21'
+_symmetry_Int_Tables_number        33
+_refine_ls_R_factor_all            0.07
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Cu1 Cu2+ 4 a 0.9944(12) 0.9949(5) 0.243(2) 1. 0 0.35 
+Cu2 Cu2+ 4 a 0.1611(4) 0.1402(2) 0.994(2) 1. 0 0.63 
+Cu3 Cu2+ 4 a 0.2049(4) 0.4361(2) 0.491(2) 1. 0 0.66 
+Mo1 Mo6+ 4 a 0.2625(3) 0.16606(15) 0.5 1. 0 0.47 
+Mo2 Mo6+ 4 a 0.1513(3) 0.38533(15) 0.000(2) 1. 0 0.48 
+O1 O2- 4 a 0.0892(26) 0.0147(13) 0.985(14) 1. 0 0.7 
+O2 O2- 4 a 0.1945(27) 0.2685(14) 0.010(8) 1. 0 1.4 
+O3 O2- 4 a 0.4306(35) 0.0937(16) 0.977(8) 1. 0 2. 
+O4 O2- 4 a 0.2417(40) 0.4294(22) 0.210(4) 1. 0 -.1 
+O5 O2- 4 a 0.1195(39) 0.1288(19) 0.297(4) 1. 0 0.4 
+O6 O2- 4 a 0.2988(27) 0.2804(14) 0.485(10) 1. 0 1.2 
+O7 O2- 4 a 0.4695(29) 0.1090(14) 0.494(10) 1. 0 1.6 
+O8 O2- 4 a 0.1590(39) 0.1375(21) 0.718(5) 1. 0 0.6 
+O9 O2- 4 a 0.252(7) 0.4429(30) 0.792(7) 1. 0 2.4 
+
+#End of data_9155-ICSD
+
+

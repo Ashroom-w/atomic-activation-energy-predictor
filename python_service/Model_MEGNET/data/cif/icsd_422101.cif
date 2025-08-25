@@ -1,0 +1,116 @@
+data_422101-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                422101
+_audit_creation_date               2011/08/01
+_audit_update_record               2012/08/01
+_chemical_name_systematic
+;
+Dicerium Tetramolybdenum(VI) Diantimony(III) Oxide
+;
+_chemical_formula_structural       'Ce2 Mo4 Sb2 O18'
+_chemical_formula_sum              'Ce2 Mo4 O18 Sb2'
+_publ_section_title
+;
+Syntheses, structure and rare earth metal photoluminescence of new 
+and known isostructural A2 Mo4 Sb2 O18 (A = Ce, Pr, Sm, Eu, Gd, Tb, 
+Dy, Ho, Er, Tm, Yb, Lu) compounds
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2011 184 4 735 740 JSSCBI
+_publ_author_name
+;
+Mohitkar, S.A.;Kalpana, G.;Vidyasagar, K.
+;
+_cell_length_a                     13.1279(4)
+_cell_length_b                     14.4996(4)
+_cell_length_c                     10.9059(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   123.5150(10)
+_cell_angle_gamma                  90.00
+_cell_volume                       1730.79
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0178
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ce3+	3
+Mo6+	6
+O2-	-2
+Sb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sb1 Sb3+ 8 f 0.36604(2) 0.014421(16) 0.46192(3) 1 0 0.01002(8) 
+Mo1 Mo6+ 8 f 0.34542(3) 0.39501(2) -0.02801(3) 1 0 0.00759(8) 
+Mo2 Mo6+ 8 f 0.25062(3) 0.31477(2) 0.30195(3) 1 0 0.00865(8) 
+Ce1 Ce3+ 4 e 0.5000 0.174856(18) 0.2500 1 0 0.00715(8) 
+Ce2 Ce3+ 4 e 0.0000 0.124350(19) 0.2500 1 0 0.00755(8) 
+O1 O2- 8 f 0.4217(3) 0.4819(2) 0.0978(3) 1 0 0.0230(7) 
+O2 O2- 8 f 0.4126(3) 0.2898(2) 0.0562(3) 1 0 0.0195(6) 
+O3 O2- 8 f 0.3570(2) 0.41328(18) -0.1795(3) 1 0 0.0140(6) 
+O4 O2- 8 f 0.3092(2) 0.09204(18) 0.0733(3) 1 0 0.0137(6) 
+O5 O2- 8 f 0.3534(3) 0.3403(2) 0.4861(3) 1 0 0.0280(8) 
+O6 O2- 8 f 0.1210(3) 0.2642(2) 0.2775(4) 1 0 0.0227(7) 
+O7 O2- 8 f 0.3190(3) 0.2373(2) 0.2463(3) 1 0 0.0208(6) 
+O8 O2- 8 f 0.2054(3) 0.4207(2) 0.1958(3) 1 0 0.0223(7) 
+O9 O2- 8 f 0.4823(2) 0.05648(19) 0.4009(3) 1 0 0.0150(6) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sb1 Sb3+ 0.01042(12) 0.01026(12) 0.01041(12) -0.00010(8) 0.00640(10) 
+0.00043(8)
+Mo1 Mo6+ 0.00776(14) 0.00886(14) 0.00746(15) 0.00057(10) 0.00502(11) 
+0.00054(10)
+Mo2 Mo6+ 0.00934(15) 0.01017(15) 0.00704(15) -0.00059(10) 0.00490(12) 
+-0.00055(10)
+Ce1 Ce3+ 0.00687(13) 0.00794(13) 0.00688(13) 0.000 0.00394(11) 0.000
+Ce2 Ce3+ 0.00750(13) 0.01023(14) 0.00593(13) 0.000 0.00435(10) 0.000
+O1 O2- 0.0221(15) 0.0257(16) 0.0205(15) -0.0093(12) 0.0112(13) -0.0120(12)
+O2 O2- 0.0215(14) 0.0185(14) 0.0204(14) 0.0078(11) 0.0128(12) 0.0095(12)
+O3 O2- 0.0163(13) 0.0146(13) 0.0158(13) 0.0012(10) 0.0117(11) 0.0020(10)
+O4 O2- 0.0100(12) 0.0160(13) 0.0156(13) -0.0029(9) 0.0075(11) -0.0062(10)
+O5 O2- 0.0333(18) 0.0293(17) 0.0094(13) 0.0000(13) 0.0041(13) -0.0023(12)
+O6 O2- 0.0256(16) 0.0195(15) 0.0361(18) -0.0064(11) 0.0252(15) -0.0067(13)
+O7 O2- 0.0173(14) 0.0239(15) 0.0266(15) 0.0031(11) 0.0155(13) -0.0045(12)
+O8 O2- 0.0308(16) 0.0151(14) 0.0187(14) 0.0018(12) 0.0122(13) 0.0057(11)
+O9 O2- 0.0110(12) 0.0205(14) 0.0168(13) 0.0010(10) 0.0097(11) 0.0089(11)
+#End of data_422101-ICSD
+
+

@@ -1,0 +1,107 @@
+data_428636-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                428636
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Dysprosium Bromide Tetraoxotungstate
+;
+_chemical_formula_structural       'Dy Br (W O4)'
+_chemical_formula_sum              'Br1 Dy1 O4 W1'
+_publ_section_title
+;
+Syntheses and crystal structures of the rare-earth metal(III) bromide 
+ortho-oxidotungstates(VI) with the formula RE Br (W O4) (RE=Y, Gd-Yb)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Solid State Sciences' 2015 48 * 218 224 SSSCFJ
+_publ_author_name
+;
+Schustereit, Tanja;Schleid, Thomas;Hartenbach, Ingo
+;
+_cell_length_a                     6.8970(4)
+_cell_length_b                     7.2193(4)
+_cell_length_c                     10.9266(6)
+_cell_angle_alpha                  104.366(4)
+_cell_angle_beta                   107.811(4)
+_cell_angle_gamma                  93.460(4)
+_cell_volume                       496.27
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0324
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Br1-	-1
+Dy3+	3
+O2-	-2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Dy1 Dy3+ 2 i 0.34763(6) 0.88349(5) 0.26911(4) 1 0 0.01446(12) 
+Dy2 Dy3+ 2 i 0.61645(6) 0.34290(5) 0.23219(3) 1 0 0.01395(12) 
+Br1 Br1- 2 i 0.74044(14) -0.00005(14) 0.48091(8) 1 0 0.0249(2) 
+Br2 Br1- 2 i 0.81090(15) 0.28204(16) 0.01987(9) 1 0 0.0301(2) 
+W1 W6+ 2 i 0.26942(5) 0.18674(4) 0.86711(3) 1 0 0.01340(11) 
+W2 W6+ 2 i 0.22978(5) 0.40944(4) 0.37366(3) 1 0 0.01361(12) 
+O1 O2- 2 i 0.3369(9) 0.2699(8) 0.0434(6) 1 0 0.0201(12) 
+O2 O2- 2 i 0.0005(10) 0.1230(9) 0.7941(6) 1 0 0.0242(14) 
+O3 O2- 2 i 0.3716(10) 0.3581(8) 0.7999(6) 1 0 0.0223(13) 
+O4 O2- 2 i 0.6023(8) 0.0153(8) 0.1818(5) 1 0 0.0159(11) 
+O5 O2- 2 i 0.9648(10) 0.3495(9) 0.3312(6) 1 0 0.0252(14) 
+O6 O2- 2 i 0.2810(11) 0.5906(9) 0.2991(6) 1 0 0.0264(15) 
+O7 O2- 2 i 0.3348(9) 0.4971(8) 0.5506(5) 1 0 0.0186(12) 
+O8 O2- 2 i 0.3432(8) 0.2083(7) 0.2965(5) 1 0 0.0142(11) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Dy1 Dy3+ 0.0148(2) 0.0122(2) 0.0127(2) 0.00073(15) 0.00041(15) 0.00248(15)
+Dy2 Dy3+ 0.0153(2) 0.0115(2) 0.0112(2) 0.00052(15) 0.00034(15) 0.00178(15)
+Br1 Br1- 0.0167(4) 0.0373(5) 0.0145(4) 0.0022(4) 0.0013(3) 0.0012(4)
+Br2 Br1- 0.0206(5) 0.0473(6) 0.0151(4) -0.0008(4) 0.0035(3) 0.0001(4)
+W1 W6+ 0.01353(19) 0.01176(19) 0.01125(18) 0.00208(13) -0.00004(13) 
+0.00192(13)
+W2 W6+ 0.01461(19) 0.01173(19) 0.01112(18) 0.00211(13) 0.00072(13) 
+0.00167(13)
+O1 O2- 0.020(3) 0.024(3) 0.017(3) 0.003(3) 0.004(2) 0.009(3)
+O2 O2- 0.026(4) 0.023(3) 0.015(3) 0.003(3) -0.001(2) -0.001(2)
+O3 O2- 0.025(3) 0.022(3) 0.022(3) -0.002(3) 0.009(3) 0.008(3)
+O4 O2- 0.011(3) 0.015(3) 0.015(3) 0.001(2) -0.002(2) 0.000(2)
+O5 O2- 0.024(3) 0.026(3) 0.017(3) 0.007(3) 0.000(2) -0.001(3)
+O6 O2- 0.042(4) 0.014(3) 0.020(3) 0.008(3) 0.001(3) 0.008(2)
+O7 O2- 0.022(3) 0.017(3) 0.016(3) 0.006(2) 0.007(2) 0.000(2)
+O8 O2- 0.012(3) 0.013(3) 0.015(3) 0.000(2) 0.001(2) 0.005(2)
+#End of data_428636-ICSD
+
+

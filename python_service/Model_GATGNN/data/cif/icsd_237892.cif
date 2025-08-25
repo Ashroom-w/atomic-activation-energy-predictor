@@ -1,0 +1,105 @@
+data_237892-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                237892
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Tetracalcium Sulfohexaaluminate - Cement Csa
+;
+_chemical_formula_structural       'Ca8 (Al12 O24) (S O4)2'
+_chemical_formula_sum              'Al12 Ca8 O32 S2'
+_chemical_name_mineral
+;
+Ye'elimite
+;
+_publ_section_title
+;
+Structure, atomistic simulations, and phase transition of 
+stoichiometric yeelimite
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2013 25 9 1680 1687 CMATEX
+_publ_author_name
+;
+Cuesta, Ana;De la Torre, Angeles G.;Losilla, Enrique R.;Peterson, 
+Vanessa K.;Rejmak, Pawel;Ayuela, Andres;Frontera, Carlos;Aranda, 
+Miguel A.G.
+;
+_cell_length_a                     13.0357(7)
+_cell_length_b                     13.0350(7)
+_cell_length_c                     9.16771(19)
+_cell_angle_alpha                  90.0
+_cell_angle_beta                   90.0
+_cell_angle_gamma                  90.0
+_cell_volume                       1557.77
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P c c 2'
+_symmetry_Int_Tables_number        27
+_refine_ls_R_factor_all            0.048
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, z+1/2'
+  2	'x, -y, z+1/2'
+  3	'-x, -y, z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+Ca2+	2
+O2-	-2
+S6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+S1 S6+ 4 e 0.2691(7) 0.2693(7) 0.9654(10) 1.0 0 0.0279(30) 
+O1 O2- 4 e 0.6790(12) 0.2645(16) 0.6111(12) 1.0 0 0.098(8) 
+O2 O2- 4 e 0.8260(8) 0.2042(9) 0.4666(15) 1.0 0 0.033(4) 
+O3 O2- 4 e 0.7590(15) 0.3781(7) 0.4296(22) 1.0 0 0.103(8) 
+O4 O2- 4 e 0.6598(10) 0.2280(14) 0.3507(17) 1.0 0 0.073(7) 
+Ca1 Ca2+ 4 e 0.0627(11) 0.2495(14) 0.1554(17) 1.0 0 0.012(4) 
+Ca2 Ca2+ 4 e 0.2549(14) 0.9417(12) 0.2945(16) 1.0 0 0.011(4) 
+Ca3 Ca2+ 4 e 0.2591(16) 0.5301(11) 0.2494(15) 1.0 0 0.035(4) 
+Ca4 Ca2+ 4 e 0.4910(9) 0.2548(13) 0.2196(13) 1.0 0 0.0126(26) 
+Al1 Al3+ 2 d 0.5 0.5 0.2242(15) 1.0 0 0.005(4) 
+Al2 Al3+ 2 c 0.5 0.0 0.2466(12) 1.0 0 0.016(8) 
+Al3 Al3+ 2 a 0.0 0.0 0.2292(15) 1.0 0 0.021(5) 
+Al4 Al3+ 2 b 0.0 0.5 0.2011(11) 1.0 0 0.026(8) 
+Al5 Al3+ 4 e 0.6269(7) 0.1202(7) -0.0036(10) 1.0 0 0.005(5) 
+Al6 Al3+ 4 e 0.1238(6) 0.6282(7) 0.9519(8) 1.0 0 0.007(6) 
+Al7 Al3+ 4 e 0.3708(6) 0.6293(7) 0.9760(13) 1.0 0 0.0119(33) 
+Al8 Al3+ 4 e 0.1233(7) 0.8793(7) 0.9787(13) 1.0 0 -0.0006(26) 
+O5 O2- 4 e 0.3983(10) 0.2439(6) 0.4338(11) 1.0 0 0.027(6) 
+O6 O2- 4 e 0.5628(6) 0.4028(5) 0.1320(13) 1.0 0 0.013(5) 
+O7 O2- 4 e 0.5457(8) 0.1035(5) 0.1446(11) 1.0 0 0.032(5) 
+O8 O2- 4 e 0.7546(5) 0.5910(9) 0.5102(9) 1.0 0 -0.0035(28) 
+O9 O2- 4 e 0.5957(5) 0.4375(6) 0.8201(13) 1.0 0 0.011(4) 
+O10 O2- 4 e 0.8984(5) 0.4459(7) 0.7976(8) 1.0 0 0.0075(35) 
+O11 O2- 4 e 0.7539(6) 0.9027(10) 0.5520(10) 1.0 0 0.018(4) 
+O12 O2- 4 e 0.8916(5) 0.0345(7) 0.8323(14) 1.0 0 0.013(4) 
+O13 O2- 4 e 0.6069(5) 0.0378(8) 0.8490(11) 1.0 0 0.024(5) 
+O14 O2- 4 e 0.1050(11) 0.2433(6) 0.4026(11) 1.0 0 0.027(6) 
+O15 O2- 4 e 0.9646(7) 0.1066(5) 0.1224(14) 1.0 0 0.014(4) 
+O16 O2- 4 e 0.9571(7) 0.3947(5) 0.0996(8) 1.0 0 -0.0013(31) 
+
+#End of data_237892-ICSD
+
+

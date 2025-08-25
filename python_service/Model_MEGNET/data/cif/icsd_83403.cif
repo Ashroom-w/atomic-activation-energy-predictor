@@ -1,0 +1,87 @@
+data_83403-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                83403
+_audit_creation_date               1998/06/26
+_audit_update_record               2010/02/01
+_chemical_name_systematic          'Copper Dinitrate(V) - Beta'
+_chemical_formula_structural       'Cu (N O3)2'
+_chemical_formula_sum              'Cu1 N2 O6'
+_publ_section_title
+;
+Synthesis and X-ray diffraction study of the new copper(II) nitrates 
+Cu (N O3)2 * (H2 O) and beta-(Cu (N O3)2)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zhurnal Neorganicheskoi Khimii' 1996 41 9 1476 1483 ZNOKAQ
+2 'Golden Book of Phase Transitions, Wroclaw' 2002 1 * 1 123 GBOPT5
+3 'Russian Journal of Inorganic Chemistry' 1996 41 * 1411 1418 RJICAQ
+_publ_author_name
+;
+Troyanov, S.I.;Morozov, I.V.;Znamenkov, K.O.;Korenev, Yu.M.
+;
+_cell_length_a                     14.161(5)
+_cell_length_b                     7.516(3)
+_cell_length_c                     12.886(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1371.51
+_cell_formula_units_Z              12
+_symmetry_space_group_name_H-M     'P b c n'
+_symmetry_Int_Tables_number        60
+_refine_ls_R_factor_all            0.062
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x+1/2, y+1/2, z'
+  3	'x+1/2, y+1/2, -z+1/2'
+  4	'-x, -y, -z'
+  5	'-x, y, -z+1/2'
+  6	'x+1/2, -y+1/2, -z'
+  7	'-x+1/2, -y+1/2, z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+N5+	5
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cu1 Cu2+ 4 b 0.5 0 0.5 1. 0 0.025(1) 
+Cu2 Cu2+ 8 d 0.3145(1) 0.3233(3) 0.2023(2) 1. 0 0.025(1) 
+O1 O2- 8 d 0.4113(7) 0.5143(17) 0.1897(9) 1. 0 0.032(4) 
+O2 O2- 8 d 0.2706(7) 0.6247(16) 0.2087(9) 1. 0 0.026(4) 
+O3 O2- 8 d 0.3917(10) 0.8031(18) 0.1879(10) 1. 0 0.040(5) 
+O4 O2- 8 d 0.3305(8) 0.3293(18) 0.3562(9) 1. 0 0.036(4) 
+O5 O2- 8 d 0.4075(8) 0.1918(18) 0.4750(9) 1. 0 0.036(4) 
+O6 O2- 8 d 0.4215(9) 0.1082(20) 0.3170(9) 1. 0 0.044(5) 
+O7 O2- 8 d 0.2973(8) 0.6556(17) 0.5488(8) 1. 0 0.029(4) 
+O8 O2- 8 d 0.3744(10) 0.7589(18) 0.4163(10) 1. 0 0.050(5) 
+O9 O2- 8 d 0.4052(8) 0.8537(17) 0.5700(8) 1. 0 0.034(4) 
+N1 N5+ 8 d 0.3598(10) 0.6588(25) 0.1959(11) 1. 0 0.035(5) 
+N2 N5+ 8 d 0.3868(11) 0.2116(20) 0.3826(11) 1. 0 0.030(5) 
+N3 N5+ 8 d 0.3582(10) 0.7542(20) 0.5079(12) 1. 0 0.027(4) 
+
+#End of data_83403-ICSD
+
+

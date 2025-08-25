@@ -1,0 +1,106 @@
+data_423381-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                423381
+_audit_creation_date               2012/02/01
+_chemical_name_systematic          'Manganese Diborate - Alpha'
+_chemical_formula_structural       'Mn B2 O4'
+_chemical_formula_sum              'B2 Mn1 O4'
+_publ_section_title
+;
+Synthesis and characterization of the manganese borate alpha - Mn B2 
+O4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 2011 66 9 882 888 ZNBSEN
+_publ_author_name
+;
+Neumair, S.C.;Perfler, L.;Huppertz, H.
+;
+_cell_length_a                     7.1210(14)
+_cell_length_b                     7.4705(15)
+_cell_length_c                     8.7880(18)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   94.11(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       466.3
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0326
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Mn2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Mn1 Mn2+ 4 e -0.00080(3) 0.21473(3) 0.12491(2) 1 0 0.00927(6) 
+Mn2 Mn2+ 4 e 0.47006(3) 0.25663(3) 0.14327(2) 1 0 0.00843(6) 
+O1 O2- 4 e 0.22229(14) 0.24824(12) 0.30579(11) 1 0 0.00669(15) 
+O2 O2- 4 e 0.23085(12) 0.05907(12) 0.03185(10) 1 0 0.00638(15) 
+O3 O2- 4 e 0.51090(12) 0.15774(13) 0.92130(10) 1 0 0.00661(15) 
+O4 O2- 4 e 0.00973(12) 0.00450(13) 0.32727(11) 1 0 0.00728(15) 
+O5 O2- 4 e 0.83222(13) 0.24844(12) 0.91879(11) 1 0 0.00684(15) 
+O6 O2- 4 e 0.67679(13) 0.44190(12) 0.21604(10) 1 0 0.00676(15) 
+O7 O2- 4 e 0.70200(13) 0.06218(12) 0.21414(10) 1 0 0.00702(15) 
+O8 O2- 4 e 0.25955(13) 0.43999(13) 0.03115(10) 1 0 0.00724(15) 
+B1 B3+ 4 e 0.69826(19) 0.10110(19) 0.88023(14) 1 0 0.0061(2) 
+B2 B3+ 4 e 0.68805(18) 0.90229(18) 0.11617(15) 1 0 0.0058(2) 
+B3 B3+ 4 e 0.20561(19) 0.43618(18) 0.86813(14) 1 0 0.0057(2) 
+B4 B3+ 4 e 0.81749(19) 0.43242(18) 0.86214(14) 1 0 0.0059(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Mn1 Mn2+ 0.01019(10) 0.00889(10) 0.00838(9) 0.00121(6) -0.00179(7) 
+0.00014(6)
+Mn2 Mn2+ 0.00763(9) 0.00921(10) 0.00841(9) 0.00026(6) 0.00018(7) 
+-0.00250(6)
+O1 O2- 0.0094(4) 0.0047(4) 0.0058(3) -0.0011(3) -0.0001(3) 0.0000(3)
+O2 O2- 0.0071(4) 0.0064(4) 0.0059(3) 0.0013(3) 0.0024(3) 0.0014(3)
+O3 O2- 0.0052(3) 0.0075(4) 0.0072(3) 0.0003(3) 0.0013(3) -0.0017(3)
+O4 O2- 0.0047(3) 0.0073(4) 0.0100(4) -0.0002(3) 0.0013(3) -0.0019(3)
+O5 O2- 0.0070(4) 0.0054(4) 0.0080(4) -0.0009(3) -0.0003(3) 0.0012(3)
+O6 O2- 0.0072(4) 0.0078(4) 0.0053(3) -0.0022(3) 0.0009(3) 0.0010(3)
+O7 O2- 0.0094(4) 0.0054(4) 0.0060(3) 0.0011(3) -0.0011(3) -0.0011(3)
+O8 O2- 0.0099(4) 0.0071(4) 0.0047(3) 0.0024(3) 0.0005(3) -0.0006(3)
+B1 B3+ 0.0063(5) 0.0062(5) 0.0057(5) -0.0003(4) 0.0003(4) -0.0003(4)
+B2 B3+ 0.0065(5) 0.0055(5) 0.0055(5) 0.0003(4) 0.0009(4) 0.0001(4)
+B3 B3+ 0.0068(5) 0.0048(5) 0.0055(5) 0.0001(4) 0.0011(4) 0.0001(4)
+B4 B3+ 0.0071(5) 0.0055(5) 0.0052(5) 0.0000(4) 0.0005(4) 0.0003(4)
+#End of data_423381-ICSD
+
+

@@ -1,0 +1,96 @@
+data_73487-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                73487
+_audit_creation_date               1994/06/30
+_audit_update_record               2008/02/01
+_chemical_name_systematic
+;
+Potassium Tetranitrato(III)platinate(II) Dihydrate
+;
+_chemical_formula_structural       'K2 (Pt (N O2)4) (H2 O)2'
+_chemical_formula_sum              'H4 K2 N4 O10 Pt1'
+_publ_section_title
+;
+Formation of Pt(III) complexes in irradiated potassium 
+tetranitroplatinate(II): a single crystal ESR study
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganica Chimica Acta' 1993 201 7 81 88 ICHAA3
+_publ_author_name
+;
+Wermeille, M.;Geoffroy, M.;Arrizabalaga, P.;Bernardinelli, G.
+;
+_cell_length_a                     6.5710(9)
+_cell_length_b                     7.010(1)
+_cell_length_c                     7.2915(9)
+_cell_angle_alpha                  117.62(1)
+_cell_angle_beta                   102.867(11)
+_cell_angle_gamma                  97.835(12)
+_cell_volume                       278.74
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.05
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+N3+	3
+O2-	-2
+Pt2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Pt1 Pt2+ 1 h 0.5 0.5 0.5 1. 0 
+K1 K1+ 2 i 0.1757(3) 0.2315(4) 0.8585(4) 1. 0 
+N1 N3+ 2 i 0.705(1) 0.793(1) 0.621(1) 1. 0 
+O1 O2- 2 i 0.802(1) 0.926(2) 0.844(1) 1. 0 
+O2 O2- 2 i 0.719(1) 0.893(2) 0.525(2) 1. 0 
+N2 N3+ 2 i 0.241(1) 0.622(2) 0.457(1) 1. 0 
+O3 O2- 2 i 0.194(1) 0.751(2) 0.608(2) 1. 0 
+O4 O2- 2 i 0.139(1) 0.566(2) 0.267(2) 1. 0 
+O5 O2- 2 i 0.383(1) 0.686(2) -.006(2) 1. 2 
+#Position of 4 Elements of H Are Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pt1 Pt2+ 0.0180(2) 0.0209(3) 0.0258(3) 0.0023(2) 0.0039(2) 0.0131(2)
+K1 K1+ 0.0312(9) 0.038(2) 0.043(1) 0.004(1) 0.005(1) 0.023(1)
+N1 N3+ 0.032(3) 0.031(5) 0.013(4) -.003(3) 0.004(3) 0.008(4)
+O1 O2- 0.043(4) 0.030(5) 0.022(4) -.007(4) -.007(3) 0.003(5)
+O2 O2- 0.067(5) 0.039(6) 0.073(7) 0.005(5) 0.021(5) 0.039(7)
+N2 N3+ 0.022(3) 0.024(5) 0.038(5) 0.002(3) 0.006(3) 0.014(5)
+O3 O2- 0.053(5) 0.059(8) 0.053(7) 0.031(6) 0.028(5) 0.035(8)
+O4 O2- 0.049(5) 0.053(8) 0.035(6) 0.020(5) -.004(4) 0.022(7)
+O5 O2- 0.050(4) 0.044(7) 0.057(7) 0.012(5) 0.014(5) 0.028(7)
+#End of data_73487-ICSD
+
+

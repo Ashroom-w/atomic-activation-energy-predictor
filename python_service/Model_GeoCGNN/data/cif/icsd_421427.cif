@@ -1,0 +1,94 @@
+data_421427-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                421427
+_audit_creation_date               2011/02/01
+_chemical_name_systematic          'Trineodymium Iron(III) Oxide'
+_chemical_formula_structural       'Nd3 Fe O6'
+_chemical_formula_sum              'Fe1 Nd3 O6'
+_publ_section_title
+;
+Crystal growth of a new series of non-centrosymmetric oxides, Ln3 Fe 
+O6 (Ln = La, Nd, Sm, Eu and Gd)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Solid State Sciences' 2010 12 7 1211 1214 SSSCFJ
+_publ_author_name
+;
+Roof, I.P.;Smith, M.D.;zur Loye, H.C.
+;
+_cell_length_a                     9.1827(4)
+_cell_length_b                     11.5377(5)
+_cell_length_c                     5.6001(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       593.32
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C m c 21'
+_symmetry_Int_Tables_number        36
+_refine_ls_R_factor_all            0.0206
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, z+1/2'
+  3	'-x, y, z'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, z+1/2'
+  7	'-x+1/2, y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Fe3+	3
+Nd3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Nd1 Nd3+ 8 b 0.30656(2) 0.106314(15) 0.03467(4) 1 0 0.00780(5) 
+Nd2 Nd3+ 4 a 0.0000 0.10451(2) 0.57409(4) 1 0 0.00714(7) 
+Fe1 Fe3+ 4 a 0.0000 0.30823(6) 0.00037(15) 1 0 0.00765(13) 
+O1 O2- 8 b 0.1594(3) 0.0136(2) 0.3009(7) 1 0 0.0086(5) 
+O2 O2- 8 b 0.3460(4) 0.2613(2) 0.3289(7) 1 0 0.0110(5) 
+O3 O2- 4 a 0.0000 0.5422(4) 0.3625(8) 1 0 0.0129(8) 
+O4 O2- 4 a 0.0000 0.2845(4) 0.3346(8) 1 0 0.0105(8) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Nd1 Nd3+ 0.00729(8) 0.00867(8) 0.00744(10) -0.00127(7) -0.00015(6) 
+0.00034(10)
+Nd2 Nd3+ 0.00733(12) 0.00704(10) 0.00704(15) 0.000 0.000 -0.00030(13)
+Fe1 Fe3+ 0.0089(3) 0.0082(3) 0.0058(3) 0.000 0.000 0.0003(3)
+O1 O2- 0.0085(12) 0.0093(13) 0.0082(11) 0.0009(11) -0.0005(9) 0.0010(12)
+O2 O2- 0.0117(14) 0.0108(12) 0.0104(14) 0.0021(12) -0.0018(10) -0.0002(11)
+O3 O2- 0.012(2) 0.0082(18) 0.018(2) 0.000 0.000 -0.0031(16)
+O4 O2- 0.010(2) 0.0139(19) 0.0072(17) 0.000 0.000 0.0009(14)
+#End of data_421427-ICSD
+
+

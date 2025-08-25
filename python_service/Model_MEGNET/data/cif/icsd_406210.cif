@@ -1,0 +1,76 @@
+data_406210-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                406210
+_audit_creation_date               1997/11/10
+_chemical_name_systematic
+;
+Trithallium Tricopper Ditantalum Octasulfide
+;
+_chemical_formula_structural       'Tl3 Cu3 Ta2 S8'
+_chemical_formula_sum              'Cu3 S8 Ta2 Tl3'
+_publ_section_title
+;
+Crystal structure of Tl3 Cu3 Ta2 S8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie (1979-2010)' 1997 212 * 450 452 ZEKRDZ
+_publ_author_name                  'Kutoglu, A.;Wacker, K.;Buck, P.'
+_cell_length_a                     19.3980(20)
+_cell_length_b                     5.545(1)
+_cell_length_c                     7.224(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   96.03(1)
+_cell_angle_gamma                  90.
+_cell_volume                       772.73
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'C 1 2 1'
+_symmetry_Int_Tables_number        5
+_refine_ls_R_factor_all            0.0533
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'x, y, z'
+  3	'-x+1/2, y+1/2, -z'
+  4	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Cu2+	2
+S2-	-2
+Ta4+	4
+Tl1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Ta1 Ta4+ 4 c 0.36800(3) 0.7625(4) 0.80964(9) 1. 0 0.92(1) 
+Cu1 Cu1+ 2 a 0 0.2673(10) 0 1. 0 2.82(5) 
+Cu2 Cu2+ 4 c 0.3752(1) 0.2731 0.8194(4) 1. 0 3.07(4) 
+S1 S2- 4 c 0.3330(3) 0.5198(14) 0.5689(8) 1. 0 3.11(9) 
+S2 S2- 4 c 0.4611(3) 0.0081(11) 0.7400(7) 1. 0 2.68(8) 
+S3 S2- 4 c 0.2813(4) 0.0204(20) 0.8673(10) 1. 0 4.28(12) 
+S4 S2- 4 c 0.4030(3) 0.5424(11) 0.0669(7) 1. 0 2.37(7) 
+Tl1 Tl1+ 2 b 0 0 0.5 1. 0 3.83(3) 
+Tl2 Tl1+ 4 c 0.17904(6) 0.4979(4) 0.70788(15) 1. 0 4.34(2) 
+
+#End of data_406210-ICSD
+
+

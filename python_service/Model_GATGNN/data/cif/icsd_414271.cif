@@ -1,0 +1,111 @@
+data_414271-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                414271
+_audit_creation_date               2005/10/01
+_chemical_name_systematic          'Dirubidium Tetrathiocuprotantalate'
+_chemical_formula_structural       'Rb2 (Cu Ta S4)'
+_chemical_formula_sum              'Cu1 Rb2 S4 Ta1'
+_publ_section_title
+;
+Low dimensional materials: syntheses structures, and optical 
+properties of Rb2 Cu Ta S4, Rb2 Cu Ta Se4, Rb Cu2 Ta Se4, K3 Ag3 Ta2 
+Se8, and Rb3 Ag Ta2 Se12
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 2004 59 * 1006 1014 ZNBSEN
+_publ_author_name                  'Wu, Y.;Naether, C.;Bensch, W.'
+_cell_length_a                     5.5980(10)
+_cell_length_b                     13.512(4)
+_cell_length_c                     23.854(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1804.32
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'F d d d Z'
+_symmetry_Int_Tables_number        70
+_refine_ls_R_factor_all            0.0271
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+3/4, y+3/4, -z'
+  2	'x+3/4, -y, z+3/4'
+  3	'-x, y+3/4, z+3/4'
+  4	'-x, -y, -z'
+  5	'-x+1/4, -y+1/4, z'
+  6	'-x+1/4, y, -z+1/4'
+  7	'x, -y+1/4, -z+1/4'
+  8	'x, y, z'
+  9	'x+3/4, y+1/4, -z+1/2'
+ 10	'x+1/4, y+3/4, -z+1/2'
+ 11	'x+1/4, y+1/4, -z'
+ 12	'x+3/4, -y+1/2, z+1/4'
+ 13	'x+1/4, -y, z+1/4'
+ 14	'x+1/4, -y+1/2, z+3/4'
+ 15	'-x, y+1/4, z+1/4'
+ 16	'-x+1/2, y+3/4, z+1/4'
+ 17	'-x+1/2, y+1/4, z+3/4'
+ 18	'-x, -y+1/2, -z+1/2'
+ 19	'-x+1/2, -y, -z+1/2'
+ 20	'-x+1/2, -y+1/2, -z'
+ 21	'-x+1/4, -y+3/4, z+1/2'
+ 22	'-x+3/4, -y+1/4, z+1/2'
+ 23	'-x+3/4, -y+3/4, z'
+ 24	'-x+1/4, y+1/2, -z+3/4'
+ 25	'-x+3/4, y, -z+3/4'
+ 26	'-x+3/4, y+1/2, -z+1/4'
+ 27	'x, -y+3/4, -z+3/4'
+ 28	'x+1/2, -y+1/4, -z+3/4'
+ 29	'x+1/2, -y+3/4, -z+1/4'
+ 30	'x, y+1/2, z+1/2'
+ 31	'x+1/2, y, z+1/2'
+ 32	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Rb1+	1
+S2-	-2
+Ta5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ta1 Ta5+ 8 b 0.1250 0.1250 0.6250 1 0 0.01261(15) 
+Rb1 Rb1+ 16 g 0.1250 0.1250 0.44720(3) 1 0 0.0277(2) 
+S1 S2- 32 h 0.3629(3) 0.72243(9) 0.17936(5) 1 0 0.0227(3) 
+Cu1 Cu1+ 8 a 0.1250 0.1250 0.1250 1 0 0.0233(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ta1 Ta5+ 0.0084(3) 0.01441(18) 0.01500(18) 0.000 0.000 0.000
+Rb1 Rb1+ 0.0305(5) 0.0269(3) 0.0257(4) -0.0063(3) 0.000 0.000
+S1 S2- 0.0168(7) 0.0255(6) 0.0257(6) -0.0020(6) -0.0011(6) -0.0091(4)
+Cu1 Cu1+ 0.0115(8) 0.0271(6) 0.0313(7) 0.000 0.000 0.000
+#End of data_414271-ICSD
+
+

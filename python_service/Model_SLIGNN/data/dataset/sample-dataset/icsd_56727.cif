@@ -1,0 +1,112 @@
+data_56727-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                56727
+_audit_creation_date               2003/04/01
+_chemical_name_systematic
+;
+Strontium Bis(tetrachloroaluminate) - Ht
+;
+_chemical_formula_structural       'Sr (Al Cl4)2'
+_chemical_formula_sum              'Al2 Cl8 Sr1'
+_publ_section_title
+;
+Strukturelle Untersuchungen an Verbindungen Ybm Cl2m+1 (m=6,8) und 
+Chloroaluminaten von Sr und Ba sowie Yb, Sm und Eu
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dissertation Universitaet Karlsruhe' 1997 1997 * 1 193 DIKARM
+_publ_author_name                  'Stegmueller, P.'
+_cell_length_a                     11.455(1)
+_cell_length_b                     11.455
+_cell_length_c                     20.672(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       2712.52
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'I 41/a c d Z'
+_symmetry_Int_Tables_number        142
+_refine_ls_R_factor_all            0.0359
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'y+1/4, x+3/4, -z+3/4'
+  2	'-y+3/4, x+3/4, -z+1/4'
+  3	'x, y+1/2, -z'
+  4	'-x, y+1/2, -z+1/2'
+  5	'-y+3/4, -x+1/4, z+1/4'
+  6	'y+1/4, -x+1/4, z+3/4'
+  7	'-x, -y+1/2, z'
+  8	'x, -y+1/2, z+1/2'
+  9	'y+1/4, -x+3/4, -z+1/4'
+ 10	'-y+3/4, -x+3/4, -z+3/4'
+ 11	'x, -y, -z+1/2'
+ 12	'-x, -y, -z'
+ 13	'-y+3/4, x+1/4, z+3/4'
+ 14	'y+1/4, x+1/4, z+1/4'
+ 15	'-x, y, z+1/2'
+ 16	'x, y, z'
+ 17	'y+3/4, x+1/4, -z+1/4'
+ 18	'-y+1/4, x+1/4, -z+3/4'
+ 19	'x+1/2, y, -z+1/2'
+ 20	'-x+1/2, y, -z'
+ 21	'-y+1/4, -x+3/4, z+3/4'
+ 22	'y+3/4, -x+3/4, z+1/4'
+ 23	'-x+1/2, -y, z+1/2'
+ 24	'x+1/2, -y, z'
+ 25	'y+3/4, -x+1/4, -z+3/4'
+ 26	'-y+1/4, -x+1/4, -z+1/4'
+ 27	'x+1/2, -y+1/2, -z'
+ 28	'-x+1/2, -y+1/2, -z+1/2'
+ 29	'-y+1/4, x+3/4, z+1/4'
+ 30	'y+3/4, x+3/4, z+3/4'
+ 31	'-x+1/2, y+1/2, z'
+ 32	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+Cl1-	-1
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Sr1 Sr2+ 8 b 0 0.25 0.125 1. 0 5.24(6) 
+Al1 Al3+ 16 e 0.0375 0 0.25 1. 0 6.21(9) 
+Cl1 Cl1- 32 g -.0661 0.0006 0.3341 1. 0 10.0(1) 
+Cl2 Cl1- 32 g 0.1383 0.1537 0.2382 1. 0 11.2(1) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sr1 Sr2+ 0.0712(8) 0.0717 0.0559(9) -0.0009(7) 0 0
+Al1 Al3+ 0.0750(22) 0.0810(22) 0.0780(20) 0 0 0.0258(18)
+Cl1 Cl1- 0.1710(26) 0.1081(18) 0.1026(17) 0.0410(17) 0.0503(17) 0.0269(15)
+Cl2 Cl1- 0.1242(21) 0.1392(23) 0.1623(25) -0.0594(18) -0.0621(18) 
+0.0715(19)
+#End of data_56727-ICSD
+
+

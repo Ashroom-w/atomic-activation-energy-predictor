@@ -1,0 +1,85 @@
+data_251703-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                251703
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Digadolinium Tris(molybdate) - Alpha
+;
+_chemical_formula_structural       'Gd2 (Mo O4)3'
+_chemical_formula_sum              'Gd2 Mo3 O12'
+_publ_section_title
+;
+Crystal structure and luminescent properties of R2-x Eux (Mo O4)3 (R 
+= Gd, Sm) red phosphors
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2014 26 24 7124 7136 CMATEX
+_publ_author_name
+;
+Morozov, Vladimir A.;Raskina, Maria V.;Lazoryak, Bogdan I.;Meert, 
+Katrien W.;Korthout, Katleen;Smet, Philippe F.;Poelman, 
+Dirk;Gauquelin, Nicolas;Verbeeck, Johan;Abakumov, Artem M.;Hadermann, 
+Joke
+;
+_cell_length_a                     7.54873(4)
+_cell_length_b                     11.43897(5)
+_cell_length_c                     11.46800(6)
+_cell_angle_alpha                  90
+_cell_angle_beta                   109.3176(3)
+_cell_angle_gamma                  90
+_cell_volume                       934.5
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0267
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Gd3+	3
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Gd1 Gd3+ 8 f 0.33198(19) 0.37667(11) 0.40925(9) 1 0 0.0051(3) 
+Mo1 Mo6+ 4 e 0 0.1276(2) 0.25 1 0 0.0047(5) 
+Mo2 Mo6+ 8 f 0.1493(3) 0.38842(13) 0.05994(12) 1 0 0.0054(5) 
+O1 O2- 8 f 0.1681(16) 0.0415(8) 0.2188(11) 1 0 0.009(3) 
+O2 O2- 8 f 0.1370(18) 0.2072(10) 0.3918(11) 1 0 0.012(4) 
+O3 O2- 8 f 0.2438(16) 0.3140(8) 0.2017(9) 1 0 0.0010(15) 
+O4 O2- 8 f 0.3602(16) 0.4564(8) 0.0394(10) 1 0 0.0010(15) 
+O5 O2- 8 f 0.0450(16) 0.4604(8) 0.4042(10) 1 0 0.0010(15) 
+O6 O2- 8 f 0.4557(15) 0.2156(8) 0.0585(11) 1 0 0.0010(15) 
+
+#End of data_251703-ICSD
+
+

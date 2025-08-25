@@ -1,0 +1,87 @@
+data_67984-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                67984
+_audit_creation_date               1995/01/10
+_chemical_name_systematic
+;
+Rubidium Tecto-trithiopentaargentate
+;
+_chemical_formula_structural       'Rb (Ag5 S3)'
+_chemical_formula_sum              'Ag5 Rb1 S3'
+_publ_section_title
+;
+Synthesis of new channeled structures in supercritical amines: 
+Preparation and structure of RbAg5S3 and CsAg7S4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 1994 33 * 1556 1558 INOCAJ
+_publ_author_name
+;
+Wood, P.T.;Pennington, W.T.;Kolis, J.W.
+;
+_cell_length_a                     13.389(2)
+_cell_length_b                     13.389(2)
+_cell_length_c                     8.040(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       1248.2
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'P -6'
+_symmetry_Int_Tables_number        174
+_refine_ls_R_factor_all            0.0306
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, -x, -z'
+  2	'-y, x-y, -z'
+  3	'x, y, -z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ag1+	1
+Rb1+	1
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ag1 Ag1+ 3 k 0.3375(3) 0.3758(5) 0.5 1. 0 0.05(2) 
+Ag2 Ag1+ 3 j 0.3291(3) 0.3731(5) 0 1. 0 0.036(2) 
+Ag3 Ag1+ 6 l 0.1492(2) 0.3337(2) 0.2469(7) 1. 0 0.034(1) 
+Ag4 Ag1+ 6 l 0.5176(2) 0.5174(2) 0.2489(7) 1. 0 0.034(1) 
+Ag5 Ag1+ 6 l 0.3333(2) 0.2033(2) 0.2477(6) 1. 0 0.032(1) 
+Ag6 Ag1+ 3 k -.0371(4) 0.2999(4) 0.5 1. 0 0.040(2) 
+Ag7 Ag1+ 3 j -.0336(4) 0.2961(5) 0 1. 0 0.040(2) 
+Rb1 Rb1+ 2 g 0 0 0.2505(15) 1. 0 0.024(1) 
+Rb2 Rb1+ 2 h 0.3333 0.6667 0.2513(12) 1. 0 0.023(1) 
+Rb3 Rb1+ 2 i 0.6667 0.3333 0.2518(14) 1. 0 0.023(1) 
+S1 S2- 3 k 0.2226(9) 0.1381(9) 0.5 1. 0 0.024(4) 
+S2 S2- 3 k 0.5518(10) 0.4421(9) 0.5 1. 0 0.025(4) 
+S3 S2- 3 k 0.1942(8) 0.4455(9) 0.5 1. 0 0.018(4) 
+S4 S2- 3 j 0.1136(10) 0.2232(10) 0 1. 0 0.022(4) 
+S5 S2- 3 j 0.4444(9) 0.2489(9) 0 1. 0 0.023(4) 
+S6 S2- 3 j 0.4728(9) 0.5855(8) 0 1. 0 0.017(4) 
+
+#End of data_67984-ICSD
+
+

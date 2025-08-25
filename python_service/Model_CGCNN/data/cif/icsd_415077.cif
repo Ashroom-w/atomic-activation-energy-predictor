@@ -1,0 +1,85 @@
+data_415077-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                415077
+_audit_creation_date               2005/10/01
+_chemical_name_systematic          'Copper(I) Gadolinium Sulfide'
+_chemical_formula_structural       'Cu Gd S2'
+_chemical_formula_sum              'Cu1 Gd1 S2'
+_publ_section_title
+;
+Muenzmetall-Lanthanid-Chalkogenide:I. Kupfer(I)-Lanthanid(III)-
+Sulfide der Zusammensetzung Cu M S2(M = La - Nd, Sm, Gd, Tb) im 
+monoklinen A-Typ
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 2005 60 * 917 923 ZNBSEN
+_publ_author_name
+;
+Strobel, S.;Lauxmann, P.;Schleid, T.
+;
+_cell_length_a                     6.4170(6)
+_cell_length_b                     7.0351(6)
+_cell_length_c                     6.7295(6)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   98.279(7)
+_cell_angle_gamma                  90.00
+_cell_volume                       300.63
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0412
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Gd3+	3
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cu1 Cu1+ 4 e 0.40991(14) 0.15557(13) 0.43840(15) 1 0 0.0135(2) 
+Gd1 Gd3+ 4 e 0.80621(4) 0.05042(4) 0.19696(4) 1 0 0.00348(16) 
+S1 S2- 4 e 0.4096(2) 0.6154(2) 0.7161(2) 1 0 0.0050(3) 
+S2 S2- 4 e 0.0748(2) 0.2283(2) 0.4999(2) 1 0 0.0035(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu1+ 0.0100(4) 0.0115(4) 0.0200(5) 0.0028(3) 0.0051(4) 0.0042(3)
+Gd1 Gd3+ 0.0020(2) 0.0026(2) 0.0055(2) -0.00050(8) -0.00063(13) -0.00034(8)
+S1 S2- 0.0038(6) 0.0044(6) 0.0060(7) 0.0001(5) -0.0017(5) -0.0002(5)
+S2 S2- 0.0018(6) 0.0029(5) 0.0055(6) 0.0002(4) -0.0010(5) -0.0001(5)
+#End of data_415077-ICSD
+
+

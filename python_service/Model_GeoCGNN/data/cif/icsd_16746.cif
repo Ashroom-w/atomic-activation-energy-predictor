@@ -1,0 +1,82 @@
+data_16746-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                16746
+_audit_creation_date               1984/09/04
+_audit_update_record               2006/04/01
+_chemical_name_systematic          'Potassium Hydrogensulfate(VI)'
+_chemical_formula_structural       'K (H S O4)'
+_chemical_formula_sum              'H1 K1 O4 S1'
+_chemical_name_mineral             Mercallite
+_publ_section_title
+;
+The crystal structure of K H S O4 (mercallite)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica (1,1948-23,1967)' 1958 11 * 349 354 ACCRA9
+2 'Golden Book of Phase Transitions, Wroclaw' 2002 1 * 1 123 GBOPT5
+_publ_author_name                  'Loopstra, L.H.;MacGillavry, V.H.'
+_cell_length_a                     8.40(4)
+_cell_length_b                     9.79(5)
+_cell_length_c                     18.930(90)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1556.73
+_cell_formula_units_Z              16
+_symmetry_space_group_name_H-M     'P b c a'
+_symmetry_Int_Tables_number        61
+_refine_ls_R_factor_all            0.151
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z+1/2'
+  3	'-x+1/2, y+1/2, z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'x+1/2, -y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+O2-	-2
+S6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+K1 K1+ 8 c 0.383 0.18 0.125 1. 0 0.86 
+K2 K1+ 8 c 0.877 0.322 0.119 1. 0 0.86 
+S1 S6+ 8 c 0.25 0.423 0.004 1. 0 0.86 
+S2 S6+ 8 c 0.98 0.018 0.207 1. 0 0.86 
+O1 O2- 8 c 0.283 0.576 0.005 1. 0 0.86 
+O2 O2- 8 c 0.06 0.983 0.277 1. 0 0.86 
+O3 O2- 8 c 0.41 0.352 0.998 1. 0 0.86 
+O4 O2- 8 c 0.84 0.112 0.224 1. 0 0.86 
+O5 O2- 8 c 0.156 0.396 0.937 1. 0 0.86 
+O6 O2- 8 c 0.914 0.89 0.172 1. 0 0.86 
+O7 O2- 8 c 0.16 0.392 0.071 1. 0 0.86 
+O8 O2- 8 c 0.086 0.096 0.156 1. 0 0.86 
+#Position of 16 Elements of H Are Undetermined.
+#End of data_16746-ICSD
+
+

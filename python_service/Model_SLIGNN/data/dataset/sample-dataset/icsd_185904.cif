@@ -1,0 +1,91 @@
+data_185904-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                185904
+_audit_creation_date               2013/02/01
+_audit_update_record               2013/08/01
+_chemical_name_systematic          'Tribismuth Rhenium Octaoxide'
+_chemical_formula_structural       'Bi3 Re O8'
+_chemical_formula_sum              'Bi3 O8 Re1'
+_publ_section_title
+;
+Variable temperature neutron diffraction study of Bi3 Re O8 oxide ion 
+conductor
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Solid State Ionics' 2012 217 * 46 53 SSIOD3
+_publ_author_name                  'Hervoches, C.H.;Greaves, C.'
+_cell_length_a                     11.6263(1)
+_cell_length_b                     11.6263(1)
+_cell_length_c                     11.6263(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1571.54
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'I 21 3'
+_symmetry_Int_Tables_number        199
+_refine_ls_R_factor_all            0.0299
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-z+1/2, -x, y+1/2'
+  2	'-y+1/2, -z, x+1/2'
+  3	'-x+1/2, -y, z+1/2'
+  4	'-z, x+1/2, -y+1/2'
+  5	'-y, z+1/2, -x+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'z+1/2, -x+1/2, -y'
+  8	'y+1/2, -z+1/2, -x'
+  9	'x+1/2, -y+1/2, -z'
+ 10	'z, x, y'
+ 11	'y, z, x'
+ 12	'x, y, z'
+ 13	'-z, -x+1/2, y'
+ 14	'-y, -z+1/2, x'
+ 15	'-x, -y+1/2, z'
+ 16	'-z+1/2, x, -y'
+ 17	'-y+1/2, z, -x'
+ 18	'-x+1/2, y, -z'
+ 19	'z, -x, -y+1/2'
+ 20	'y, -z, -x+1/2'
+ 21	'x, -y, -z+1/2'
+ 22	'z+1/2, x+1/2, y+1/2'
+ 23	'y+1/2, z+1/2, x+1/2'
+ 24	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+O2-	-2
+Re7+	7
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Re1 Re7+ 8 a 0.6185(1) 0.6185(1) 0.6185(1) 1. 0 0.0242(7) 
+Bi1 Bi3+ 24 c 0.1176(1) 0.1505(1) 0.6368(2) 1. 0 0.0237(5) 
+O1 O2- 8 a 0.0346(3) 0.0346(3) 0.0346(3) 1. 0 0.060(2) 
+O2 O2- 24 c 0.1298(3) 0.2550(2) 0.0645(3) 1. 0 0.0521(9) 
+O3 O2- 8 a 0.2863(2) 0.2863(2) 0.2863(2) 1. 0 0.028(1) 
+O4 O2- 12 b 0.250 0.2157(4) 0.5 1. 0 0.049(1) 
+O5 O2- 12 b 0.250 0.5380(4) 0 1. 0 0.026(1) 
+
+#End of data_185904-ICSD
+
+

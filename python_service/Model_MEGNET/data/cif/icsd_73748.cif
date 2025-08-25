@@ -1,0 +1,86 @@
+data_73748-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                73748
+_audit_creation_date               1995/01/10
+_chemical_name_systematic          'Copper(I) Erbium Tungstate'
+_chemical_formula_structural       'Cu Er (W O4)2'
+_chemical_formula_sum              'Cu1 Er1 O8 W2'
+_publ_section_title
+;
+Zur Dimorphie von Kupfer-Lanthanoid-Oxowolframaten am Beispiel von 
+CuErW2O8 mit einem Beitrag ueber CuDyW2O8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Alloys and Compounds' 1993 202 * 63 67 JALCEU
+_publ_author_name
+;
+Mueller Buschbaum, H.;Gressling, T.
+;
+_cell_length_a                     10.0187(48)
+_cell_length_b                     5.8146(11)
+_cell_length_c                     5.0156(12)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   94.092(22)
+_cell_angle_gamma                  90.
+_cell_volume                       291.44
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 2/n 1'
+_symmetry_Int_Tables_number        13
+_refine_ls_R_factor_all            0.072
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z+1/2'
+  2	'-x+1/2, y, -z+1/2'
+  3	'-x, -y, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Er3+	3
+O2-	-2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Cu1 Cu1+ 2 f 0.25 0.2712(17) 0.75 1. 0 0 
+W1 W6+ 4 g 0.0157(1) 0.1803(2) 0.2515(3) 1. 0 0 
+Er1 Er3+ 2 e 0.25 0.7013(4) 0.25 1. 0 0 
+O1 O2- 4 g 0.894(2) 0.369(4) 0.104(5) 1. 0 0.22(30) 
+O2 O2- 4 g 0.405(3) 0.886(4) 0.053(5) 1. 0 0.35(31) 
+O3 O2- 4 g 0.885(3) 0.920(5) 0.029(6) 1. 0 0.82(37) 
+O4 O2- 4 g 0.364(3) 0.375(4) 0.094(5) 1. 0 0.46(32) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu1+ 0.0326(50) 0.0240(41) 0.0108(32) 0 -.0119(33) 0
+W1 W6+ 0.0030(5) 0.0019(5) 0.0017(4) 0.0000(4) -.0007(3) -.0005(4)
+Er1 Er3+ 0.0055(8) 0.0037(8) 0.0073(8) 0 -.0007(6) 0
+#End of data_73748-ICSD
+
+

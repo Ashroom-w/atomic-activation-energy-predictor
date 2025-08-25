@@ -1,0 +1,81 @@
+data_88046-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                88046
+_audit_creation_date               2001/07/16
+_chemical_name_systematic          'Tetralanthanum Tricupromolybdate'
+_chemical_formula_structural       'La4 (Cu3 Mo O12)'
+_chemical_formula_sum              'Cu3 La4 Mo1 O12'
+_publ_section_title
+;
+La4 Cu3 Mo O12: a novel cuprate with unusual magnetism
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of the American Chemical Society' 1999 121 * 4787 4792 JACSAT
+_publ_author_name
+;
+Vander Griend, D.A.;Boudin, S.;Caignaert, V.;Poeppelmeier, K.R.;Wang, 
+Y.;Dravid, V.P.;Azuma, M.;Takano, M.;Hu, Z.-B.;Jorgensen, J.D.
+;
+_cell_length_a                     7.9126(4)
+_cell_length_b                     6.85034(33)
+_cell_length_c                     11.01145(13)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.027(6)
+_cell_volume                       596.86
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 1 21/m'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.048
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, y, -z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+La3+	3
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+La1 La3+ 4 f 0.1227(12) 0.2465(7) -.0025(5) 1. 0 0.0041(11) 
+La2 La3+ 4 f 0.6265(13) 0.2422(7) 0.0019(6) 1. 0 0.0062(11) 
+Mo1 Mo6+ 2 e 0.3785(29) 0.4223(20) 0.25 1. 0 0.0030(13) 
+Cu1 Cu2+ 2 e 0.8782(22) 0.4623(13) 0.25 1. 0 0.0065(20) 
+Cu2 Cu2+ 2 e 0.0893(18) 0.8926(16) 0.25 1. 0 0.0073(25) 
+Cu3 Cu2+ 2 e 0.6465(18) 0.8816(15) 0.25 1. 0 0.0095(26) 
+O1 O2- 4 f 0.3787(28) 0.4177(29) 0.0789(8) 1. 0 0.0063(16) 
+O2 O2- 4 f 0.8763(28) 0.4173(31) 0.0835(8) 1. 0 0.0075(17) 
+O3 O2- 4 f 0.1295(21) 0.9196(29) 0.0888(15) 1. 0 0.0063(28) 
+O4 O2- 4 f 0.6291(20) 0.9159(27) 0.0837(15) 1. 0 0.0034(24) 
+O5 O2- 2 e 0.3932(18) 0.6891(20) 0.25 1. 0 0.0191(36) 
+O6 O2- 2 e 0.8843(19) 0.7435(23) 0.25 1. 0 0.0096(17) 
+O7 O2- 2 e 0.1765(15) 0.2888(23) 0.25 1. 0 0.0079(35) 
+O8 O2- 2 e 0.5755(17) 0.2882(22) 0.25 1. 0 0.0120(34) 
+
+#End of data_88046-ICSD
+
+

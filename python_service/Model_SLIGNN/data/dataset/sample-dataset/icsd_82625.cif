@@ -1,0 +1,74 @@
+data_82625-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                82625
+_audit_creation_date               1997/11/10
+_chemical_name_systematic          'Barium Copper Diarsenate(V)'
+_chemical_formula_structural       'Ba Cu (As2 O7)'
+_chemical_formula_sum              'As2 Ba1 Cu1 O7'
+_publ_section_title
+;
+Synthesis and structural study of copper(II) diarsenates
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 1996 121 * 350 355 JSSCBI
+_publ_author_name                  'Chen, T.-C.;Wang, S.-L.'
+_cell_length_a                     5.736(1)
+_cell_length_b                     8.458(2)
+_cell_length_c                     13.044(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   91.16(3)
+_cell_angle_gamma                  90.
+_cell_volume                       632.7
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.037
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As5+	5
+Ba2+	2
+Cu2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 4 e 0.21598(14) 0.1518(1) 0.71374(6) 1. 0 0.0108(4) 
+Cu1 Cu2+ 4 e 0.20968(31) 0.14114(20) 0.38030(14) 1. 0 0.0107(6) 
+As1 As5+ 4 e 0.24650(24) 0.53402(16) 0.34476(11) 1. 0 0.0084(5) 
+As2 As5+ 4 e 0.32829(24) 0.81689(17) 0.49216(10) 1. 0 0.0082(5) 
+O1 O2- 4 e 0.4249(17) 0.6230(12) 0.2624(8) 1. 0 0.014(3) 
+O2 O2- 4 e 0.0314(18) 0.4383(13) 0.6887(9) 1. 0 0.021(3) 
+O3 O2- 4 e 0.3362(19) 0.3487(11) 0.3610(8) 1. 0 0.016(3) 
+O4 O2- 4 e 0.2996(17) 0.6158(13) 0.4670(8) 1. 0 0.014(3) 
+O5 O2- 4 e 0.1978(17) 0.8400(11) 0.6046(7) 1. 0 0.011(2) 
+O6 O2- 4 e 0.6188(17) 0.8498(11) 0.4876(8) 1. 0 0.012(3) 
+O7 O2- 4 e 0.1982(17) 0.9068(12) 0.3916(8) 1. 0 0.014(3) 
+
+#End of data_82625-ICSD
+
+

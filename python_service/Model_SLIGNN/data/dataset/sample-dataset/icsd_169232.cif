@@ -1,0 +1,94 @@
+data_169232-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                169232
+_audit_creation_date               2011/02/01
+_chemical_name_systematic
+;
+Dirubidium Distrontium Tricarbonate
+;
+_chemical_formula_structural       'Rb2 Sr2 (C O3)3'
+_chemical_formula_sum              'C3 O9 Rb2 Sr2'
+_publ_section_title
+;
+Crystal structures of carbonates Cs2 Sr2 (C O3)3 and Rb2 Sr2 (C O3)3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Powder Diffraction' 2010 25 * S2 S6 PODIE2
+_publ_author_name
+;
+Jin, S.-F.;Li, M.;Guo, J.-G.;Wang, W.-Y.;Xu, Y.-P.;Chen, X.-L.
+;
+_cell_length_a                     9.85556(7)
+_cell_length_b                     9.85556(7)
+_cell_length_c                     9.85556(7)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       957.29
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'I 21 3'
+_symmetry_Int_Tables_number        199
+_refine_ls_R_factor_all            0.0451
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-z+1/2, -x, y+1/2'
+  2	'-y+1/2, -z, x+1/2'
+  3	'-x+1/2, -y, z+1/2'
+  4	'-z, x+1/2, -y+1/2'
+  5	'-y, z+1/2, -x+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'z+1/2, -x+1/2, -y'
+  8	'y+1/2, -z+1/2, -x'
+  9	'x+1/2, -y+1/2, -z'
+ 10	'z, x, y'
+ 11	'y, z, x'
+ 12	'x, y, z'
+ 13	'-z, -x+1/2, y'
+ 14	'-y, -z+1/2, x'
+ 15	'-x, -y+1/2, z'
+ 16	'-z+1/2, x, -y'
+ 17	'-y+1/2, z, -x'
+ 18	'-x+1/2, y, -z'
+ 19	'z, -x, -y+1/2'
+ 20	'y, -z, -x+1/2'
+ 21	'x, -y, -z+1/2'
+ 22	'z+1/2, x+1/2, y+1/2'
+ 23	'y+1/2, z+1/2, x+1/2'
+ 24	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C4+	4
+O2-	-2
+Rb1+	1
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 8 a 0.43891(10) 0.43891(10) 0.43891(10) 1. 0 0.0098(7) 
+Sr1 Sr2+ 8 a 0.20735(10) 0.20735(10) 0.20735(10) 1. 0 0.0063(6) 
+C1 C4+ 12 b 0.25 0.09109(9) 0.5 1. 0 0.009(5) 
+O1 O2- 12 b 0.25 0.22158(10) 0.5 1. 0 0.018(3) 
+O2 O2- 24 c 0.2661(7) 0.0241(7) 0.3891(4) 1. 0 0.018(3) 
+
+#End of data_169232-ICSD
+
+

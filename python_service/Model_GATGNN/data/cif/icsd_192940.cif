@@ -1,0 +1,92 @@
+data_192940-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                192940
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Barium Chromate(IV)'
+_chemical_formula_structural       'Ba (Cr O3)'
+_chemical_formula_sum              'Ba1 Cr1 O3'
+_publ_section_title
+;
+Ferrimagnetism in the high pressure 6H-perovskite Ba Cr O3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2014 640 14 2727 2729 ZAACAB
+_publ_author_name
+;
+Arevalo-Lopez, Angel M.;Reeves, Simon J.;Attfield, J. Paul
+;
+_cell_length_a                     5.3417(7)
+_cell_length_b                     5.3417(7)
+_cell_length_c                     12.999(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       321.22
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'P 63/m m c'
+_symmetry_Int_Tables_number        194
+_refine_ls_R_factor_all            0.0279
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, x-y, -z+1/2'
+  2	'-x+y, y, -z+1/2'
+  3	'-y, -x, -z+1/2'
+  4	'-x+y, -x, -z+1/2'
+  5	'-y, x-y, -z+1/2'
+  6	'x, y, -z+1/2'
+  7	'-x, -x+y, z+1/2'
+  8	'x-y, -y, z+1/2'
+  9	'y, x, z+1/2'
+ 10	'x-y, x, z+1/2'
+ 11	'y, -x+y, z+1/2'
+ 12	'-x, -y, z+1/2'
+ 13	'-x, -x+y, -z'
+ 14	'x-y, -y, -z'
+ 15	'y, x, -z'
+ 16	'x-y, x, -z'
+ 17	'y, -x+y, -z'
+ 18	'-x, -y, -z'
+ 19	'x, x-y, z'
+ 20	'-x+y, y, z'
+ 21	'-y, -x, z'
+ 22	'-x+y, -x, z'
+ 23	'-y, x-y, z'
+ 24	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cr4+	4
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 2 b 0 0 0.250 1. 0 0.002(2) 
+Ba2 Ba2+ 4 f 0.3333 0.6667 0.1001(4) 1. 0 0.003(1) 
+Cr1 Cr4+ 2 a 0 0 0 1. 0 0.007(3) 
+Cr2 Cr4+ 4 f 0.3333 0.6667 0.8408(6) 1. 0 0.005(2) 
+O1 O2- 6 h 0.5173(8) 0.4827(8) 0.250 1. 0 0.010(2) 
+O2 O2- 12 k 0.8333(6) 0.1667(6) 0.0802(2) 1. 0 0.0009(6) 
+
+#End of data_192940-ICSD
+
+

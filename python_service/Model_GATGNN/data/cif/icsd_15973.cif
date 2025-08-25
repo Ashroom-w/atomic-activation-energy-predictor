@@ -1,0 +1,81 @@
+data_15973-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                15973
+_audit_creation_date               1980/01/01
+_audit_update_record               2007/08/01
+_chemical_name_systematic
+;
+Dicopper(I) Heptathiotetraferrate(III)
+;
+_chemical_formula_structural       'Cu2 (Fe4 S7)'
+_chemical_formula_sum              'Cu2 Fe4 S7'
+_chemical_name_mineral             Valleriite
+_publ_section_title
+;
+Zur Kristallstruktur des Valleriits
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary
+;
+Zeitschrift fuer Kristallographie, Kristallgeometrie, Kristallphysik, 
+Kristallchemie (-144,1977)
+;
+ 1939 101 * 425 434 ZEKGAX
+_publ_author_name                  'Hiller, J.E.'
+_cell_length_a                     6.13
+_cell_length_b                     9.81
+_cell_length_c                     11.4
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       685.54
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P m m a'
+_symmetry_Int_Tables_number        51
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, -y, z'
+  2	'x+1/2, -y, -z'
+  3	'x, -y, z'
+  4	'-x, -y, -z'
+  5	'x+1/2, y, -z'
+  6	'-x+1/2, y, z'
+  7	'-x, y, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Fe3+	3
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+S1 S2- 4 k 0.25 0.25 0.1 1. 0 
+S2 S2- 2 f 0.25 0.5 -.1 1. 0 
+S3 S2- 2 e 0.25 0 -.1 1. 0 
+S4 S2- 4 k 0.25 0.1667 -.4167 1. 0 
+S5 S2- 2 f 0.25 0.5 0.4167 1. 0 
+Fe1 Fe3+ 8 l 0.0625 0.375 0.2222 1. 0 
+Cu1 Cu1+ 4 i 0.0278 0 0.25 1. 0 
+
+#End of data_15973-ICSD
+
+

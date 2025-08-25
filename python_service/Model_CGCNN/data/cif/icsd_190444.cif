@@ -1,0 +1,75 @@
+data_190444-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                190444
+_audit_creation_date               2014/08/01
+_chemical_name_systematic          'Tricopper(II) Dimolybdate'
+_chemical_formula_structural       'Cu3 (Mo2 O9)'
+_chemical_formula_sum              'Cu3 Mo2 O9'
+_publ_section_title
+;
+Structure and magnetism of novel copper molybdenum oxides eta - Cu Mo 
+O4 and beta - Cu3 Mo2 O9
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of the Physical Society of Japan' 2013 82 5 054802-1 054802-5 JUPSAU
+_publ_author_name                  'Hara, Shigeo;Sato, Hirohiko'
+_cell_length_a                     7.3913(2)
+_cell_length_b                     7.5870(2)
+_cell_length_c                     7.9705(2)
+_cell_angle_alpha                  67.1335(18)
+_cell_angle_beta                   89.6664(15)
+_cell_angle_gamma                  66.1974(18)
+_cell_volume                       370.72
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0231
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Cu1 Cu2+ 2 i 0.87499(5) 0.70281(6) 0.09066(5) 1. 0 0.747(7) 
+Cu2 Cu2+ 2 i 0.92123(5) 0.35236(6) 0.52821(5) 1. 0 0.827(7) 
+Cu3 Cu2+ 2 i 0.28887(5) 0.39008(6) 0.26051(5) 1. 0 0.774(7) 
+Mo1 Mo6+ 2 i 0.79237(3) 0.21589(4) 0.18580(3) 1. 0 0.549(5) 
+Mo2 Mo6+ 2 i 0.43416(3) 0.83425(4) 0.29051(3) 1. 0 0.556(5) 
+O1 O2- 2 i 0.0333(2) 0.5040(3) 0.3350(2) 1. 0 0.67(3) 
+O2 O2- 2 i 0.8630(3) 0.3899(3) 0.99040(2) 1. 0 0.97(3) 
+O3 O2- 2 i 0.8877(3) 0.95980(3) 0.1999(3) 1. 0 1.35(4) 
+O4 O2- 2 i 0.8806(3) 0.2094(3) 0.3918(2) 1. 0 1.30(4) 
+O5 O2- 2 i 0.5627(3) 0.8042(3) 0.4902(3) 1. 0 1.25(4) 
+O6 O2- 2 i 0.6130(3) 0.7499(3) 0.1597(3) 1. 0 1.33(4) 
+O7 O2- 2 i 0.3097(3) 0.6694(3) 0.3425(3) 1. 0 1.26(4) 
+O8 O2- 2 i 0.5332(3) 0.3107(3) 0.1611(3) 1. 0 1.36(4) 
+O9 O2- 2 i 0.2536(3) 0.1054(3) 0.1678(2) 1. 0 1.20(4) 
+
+#End of data_190444-ICSD
+
+

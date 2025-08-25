@@ -1,0 +1,88 @@
+data_62965-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                62965
+_audit_creation_date               1988/12/19
+_audit_update_record               2008/02/01
+_chemical_name_systematic
+;
+Dibarium Copper Platinum(IV) Diyttrium Oxide
+;
+_chemical_formula_structural       'Ba2 Cu Pt Y2 O8'
+_chemical_formula_sum              'Ba2 Cu1 O8 Pt1 Y2'
+_publ_section_title
+;
+Die Struktur des Dibariumkupferplatindiyttriumoktaoxids, Ba2 Cu Pt Y2 
+O8.
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section C: Crystal Structure Communications'
+ 1988 44 * 794 796 ACSCEE
+_publ_author_name
+;
+Kato, K.;Kosuda, K.;Uchida, Y.;Takayama Muromachi, E.;Fukunaga, O.
+;
+_cell_length_a                     13.1977(2)
+_cell_length_b                     5.6780(2)
+_cell_length_c                     10.3126(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       772.79
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.033
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cu2+	2
+O2-	-2
+Pt4+	4
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 4 c 0.42203(6) 0.25 0.40781(8) 1. 0 0.00823(14) 
+Ba2 Ba2+ 4 c 0.20696(6) 0.25 0.68573(8) 1. 0 0.00773(14) 
+Cu1 Cu2+ 4 c 0.46082(13) 0.25 0.73092(16) 1. 0 0.0086(3) 
+Pt1 Pt4+ 4 c 0.19362(4) 0.25 0.03271(4) 1. 0 0.00391(10) 
+Y1 Y3+ 4 c 0.41755(9) 0.25 0.01541(11) 1. 0 0.0048(2) 
+Y2 Y3+ 4 c 0.14211(9) 0.25 0.31213(11) 1. 0 0.0052(2) 
+O1 O2- 4 c 0.2968(7) 0.25 0.1856(9) 1. 0 0.0068(15) 
+O2 O2- 4 c 0.0896(8) 0.25 0.8907(10) 1. 0 0.0094(17) 
+O3 O2- 8 d 0.1137(5) 0.0069(13) 0.1361(7) 1. 0 0.0091(11) 
+O4 O2- 8 d 0.0078(5) -.0071(13) 0.3628(7) 1. 0 0.0077(10) 
+O5 O2- 8 d 0.2828(5) 0.0085(13) 0.9431(7) 1. 0 0.0091(11) 
+
+#End of data_62965-ICSD
+
+

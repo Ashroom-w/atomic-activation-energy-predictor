@@ -1,0 +1,106 @@
+data_404375-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                404375
+_audit_creation_date               1996/10/14
+_audit_update_record               2007/08/01
+_chemical_name_systematic
+;
+Dicopper(I) Octa-mue-chloro-hexachloro-octahedro-hexamolybdate(II)
+;
+_chemical_formula_structural       'Cu2 ((Mo6 Cl6) Cl8)'
+_chemical_formula_sum              'Cl14 Cu2 Mo6'
+_publ_section_title
+;
+Trigonal-planare Cu X3-Gruppen in Cu2 Mo6 X14, X=Cl, Br, I
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1996 622 * 663 669 ZAACAB
+2 'Materials Research Bulletin' 1986 21 * 1239 1245 MRBUAC
+_publ_author_name                  'Peppenhorst, A.;Keller, H.L.'
+_cell_length_a                     12.772(3)
+_cell_length_b                     12.772(3)
+_cell_length_c                     12.772(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       2083.42
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n -3 Z'
+_symmetry_Int_Tables_number        201
+_refine_ls_R_factor_all            0.0228
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-z, x+1/2, y+1/2'
+  2	'z+1/2, x+1/2, -y'
+  3	'z+1/2, -x, y+1/2'
+  4	'-z, -x, -y'
+  5	'y+1/2, -z, x+1/2'
+  6	'-y, z+1/2, x+1/2'
+  7	'y+1/2, z+1/2, -x'
+  8	'-y, -z, -x'
+  9	'x+1/2, y+1/2, -z'
+ 10	'x+1/2, -y, z+1/2'
+ 11	'-x, y+1/2, z+1/2'
+ 12	'-x, -y, -z'
+ 13	'z, -x+1/2, -y+1/2'
+ 14	'-z+1/2, -x+1/2, y'
+ 15	'-z+1/2, x, -y+1/2'
+ 16	'z, x, y'
+ 17	'-y+1/2, z, -x+1/2'
+ 18	'y, -z+1/2, -x+1/2'
+ 19	'-y+1/2, -z+1/2, x'
+ 20	'y, z, x'
+ 21	'-x+1/2, -y+1/2, z'
+ 22	'-x+1/2, y, -z+1/2'
+ 23	'x, -y+1/2, -z+1/2'
+ 24	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Cu1+	1
+Mo2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu1+ 8 e 0.56474(11) 0.56474(11) 0.56474(11) 1. 0 
+Mo1 Mo2+ 24 h 0.53388(7) 0.63761(6) 0.02691(7) 1. 0 
+Cl1 Cl1- 8 e 0.1377(2) 0.1377(2) 0.1377(2) 1. 0 
+Cl2 Cl1- 24 h 0.3751(2) 0.6861(2) 0.9281(2) 1. 0 
+Cl3 Cl1- 24 h 0.5831(2) 0.8187(2) 0.0672(2) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu1+ 0.0390(7) 0.0390(7) 0.0390(7) 0.0009(8) 0.0009(8) 0.0009(8)
+Mo1 Mo2+ 0.0169(5) 0.0149(5) 0.0170(5) -.0019(4) 0.0010(5) -.0004(4)
+Cl1 Cl1- 0.0267(12) 0.0267(12) 0.0267(12) -.0029(13) -.0029(13) -.0029(13)
+Cl2 Cl1- 0.0207(13) 0.0202(14) 0.0250(13) 0.0030(12) -.0020(13) 0.0055(12)
+Cl3 Cl1- 0.036(2) 0.0213(15) 0.034(2) -.006(2) -.0066(14) -.0016(13)
+#End of data_404375-ICSD
+
+

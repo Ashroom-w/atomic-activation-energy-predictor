@@ -1,0 +1,97 @@
+data_291496-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                291496
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Tetracalcium Bis(phosphate(V)) Oxide
+;
+_chemical_formula_structural       'Ca4 (P O4)2 O'
+_chemical_formula_sum              'Ca4 O9 P2'
+_publ_section_title
+;
+Structure-property correlations in Eu-doped tetra calcium phosphate 
+phosphor: A key to solid-state lighting application
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Luminescence' 2015 162 * 25 30 JLUMA8
+_publ_author_name
+;
+Komuro, Naoyuki;Mikami, Masayoshi;Saines, Paul J.;Cheetham, Anthony 
+K.
+;
+_cell_length_a                     7.01444(5)
+_cell_length_b                     11.9792(1)
+_cell_length_c                     9.46490(7)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90.8915(4)
+_cell_angle_gamma                  90
+_cell_volume                       795.21
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21 1'
+_symmetry_Int_Tables_number        4
+_refine_ls_R_factor_all            0.03
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ca2+	2
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ca1 Ca2+ 2 a 0.0284(4) 0.34615(28) 0.89136(36) 1. 0 
+Ca2 Ca2+ 2 a 0.5330(4) 0.30061(26) 0.89780(35) 1. 0 
+Ca3 Ca2+ 2 a 0.7641(5) 0.30377(26) 0.52772(32) 1. 0 
+Ca4 Ca2+ 2 a 0.2672(5) 0.29716(26) 0.25170(37) 1. 0 
+Ca5 Ca2+ 2 a 0.7429(5) 0.10839(29) 0.25671(32) 1. 0 
+Ca6 Ca2+ 2 a 0.2503(6) 0.07927(27) 0.01167(36) 1. 0 
+Ca7 Ca2+ 2 a -0.0118(5) 0.06895(26) 0.63326(36) 1. 0 
+Ca8 Ca2+ 2 a 0.5123(5) 0.05127(27) 0.59247(35) 1. 0 
+O1 O2- 2 a 0.7321(4) 0.51763(21) 0.22907(29) 1. 0 
+O2 O2- 2 a 0.6151(4) 0.32498(25) 0.28698(31) 1. 0 
+O3 O2- 2 a 0.9544(4) 0.36425(23) 0.29451(29) 1. 0 
+O4 O2- 2 a 0.7707(4) 0.36601(20) 0.05393(29) 1. 0 
+O5 O2- 2 a 0.2853(4) 0.40968(23) 0.74661(30) 1. 0 
+O6 O2- 2 a 0.0945(5) 0.26408(25) 0.62265(30) 1. 0 
+O7 O2- 2 a 0.4541(4) 0.24313(24) 0.66132(29) 1. 0 
+O8 O2- 2 a 0.2217(4) 0.38090(24) 0.48253(28) 1. 0 
+O9 O2- 2 a 0.2181(4) 0.00388(23) 0.47359(28) 1. 0 
+O10 O2- 2 a 0.07451(4) 0.11368(26) 0.26259(28) 1. 0 
+O11 O2- 2 a 0.4171(4) 0.10949(27) 0.30343(29) 1. 0 
+O12 O2- 2 a 0.2469(4) -0.06924(23) 0.22820(30) 1. 0 
+O13 O2- 2 a 0.5874(4) 0.10649(24) 0.9957(29) 1. 0 
+O14 O2- 2 a 0.8375(4) 0.18523(22) 0.84083(30) 1. 0 
+O15 O2- 2 a 0.7161(4) -0.00175(22) 0.78653(31) 1. 0 
+O16 O2- 2 a 0.9198(4) 0.02781(23) 1.00808(31) 1. 0 
+O17 O2- 2 a 0.2629(4) 0.26301(23) 0.01466(29) 1. 0 
+O18 O2- 2 a 0.7637(4) 0.12852(22) 0.49039(28) 1. 0 
+P1 P5+ 2 a 0.7684(5) 0.39105(26) 0.21379(34) 1. 0 
+P2 P5+ 2 a 0.2891(4) 0.32527(27) 0.62543(33) 1. 0 
+P3 P5+ 2 a 0.2380(5) 0.03977(25) 0.31618(32) 1. 0 
+P4 P5+ 2 a 0.7638(5) 0.07878(27) 0.90817(34) 1. 0 
+
+#End of data_291496-ICSD
+
+

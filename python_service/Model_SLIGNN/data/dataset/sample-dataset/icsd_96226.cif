@@ -1,0 +1,85 @@
+data_96226-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                96226
+_audit_creation_date               2004/04/01
+_chemical_name_systematic
+;
+Cesium Tectopentaselenidoditerbiotricuprate
+;
+_chemical_formula_structural       'Cs (Tb2 Cu3 Se5)'
+_chemical_formula_sum              'Cs1 Cu3 Se5 Tb2'
+_publ_section_title
+;
+Preparation and structures of Cs Gd2 Cu3 Se5 and Cs Tb2 Cu3 Se5
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Alloys and Compounds' 2003 353 * 124 127 JALCEU
+_publ_author_name                  'Ijjaali, I.;Ibers, J.A.'
+_cell_length_a                     4.1268(4)
+_cell_length_b                     14.6204(14)
+_cell_length_c                     17.3390(16)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       1046.16
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C m c m'
+_symmetry_Int_Tables_number        63
+_refine_ls_R_factor_all            0.0209
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z+1/2'
+  2	'-x, -y, z+1/2'
+  3	'-x, y, z'
+  4	'-x, -y, -z'
+  5	'x, -y, z+1/2'
+  6	'x, y, -z+1/2'
+  7	'x, -y, -z'
+  8	'x, y, z'
+  9	'-x+1/2, y+1/2, -z+1/2'
+ 10	'-x+1/2, -y+1/2, z+1/2'
+ 11	'-x+1/2, y+1/2, z'
+ 12	'-x+1/2, -y+1/2, -z'
+ 13	'x+1/2, -y+1/2, z+1/2'
+ 14	'x+1/2, y+1/2, -z+1/2'
+ 15	'x+1/2, -y+1/2, -z'
+ 16	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cs1+	1
+Cu1+	1
+Se2-	-2
+Tb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cs1 Cs1+ 4 c 0 0.43863(4) 0.250 1. 0 0.00926(15) 
+Tb1 Tb3+ 8 f 0 0.30771(2) 0.591921(17) 1. 0 0.00631(12) 
+Cu1 Cu1+ 4 c 0 0.15630(9) 0.250 1. 0 0.0245(3) 
+Cu2 Cu1+ 8 f 0 0.08327(6) 0.53250(5) 1. 0 0.01035(19) 
+Se1 Se2- 8 f 0 0.06066(4) 0.11209(4) 1. 0 0.00661(16) 
+Se2 Se2- 4 c 0 0.73808(6) 0.250 1. 0 0.00693(19) 
+Se3 Se2- 8 f 0 0.33125(4) 0.07032(4) 1. 0 0.00611(16) 
+
+#End of data_96226-ICSD
+
+

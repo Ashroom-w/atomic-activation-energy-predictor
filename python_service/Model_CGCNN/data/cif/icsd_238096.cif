@@ -1,0 +1,87 @@
+data_238096-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238096
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Dilanthanum Barium Platinum Pentaoxide
+;
+_chemical_formula_structural       'La2 Ba Pt O5'
+_chemical_formula_sum              'Ba1 La2 O5 Pt1'
+_publ_section_title
+;
+Rapid microwave preparation and ab initio studies of the stability of 
+the complex noble metal oxides La2 Ba Pd O5 and La2 Ba Pt O5
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2014 53 5 2628 2634 INOCAJ
+_publ_author_name
+;
+Misch, Lauren M.;Brgoch, Jakoah;Birkel, Alexander;Mates, Thomas 
+E.;Stucky, Galen D.;Seshadri, Ram
+;
+_cell_length_a                     6.9353(3)
+_cell_length_b                     6.9353(3)
+_cell_length_c                     5.9444(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       285.92
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 4/m b m'
+_symmetry_Int_Tables_number        127
+_refine_ls_R_factor_all            0.11
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'y+1/2, x+1/2, -z'
+  2	'-y+1/2, -x+1/2, -z'
+  3	'-y, x, -z'
+  4	'y, -x, -z'
+  5	'x+1/2, -y+1/2, -z'
+  6	'-x+1/2, y+1/2, -z'
+  7	'x, y, -z'
+  8	'-x, -y, -z'
+  9	'-y+1/2, -x+1/2, z'
+ 10	'y+1/2, x+1/2, z'
+ 11	'y, -x, z'
+ 12	'-y, x, z'
+ 13	'-x+1/2, y+1/2, z'
+ 14	'x+1/2, -y+1/2, z'
+ 15	'-x, -y, z'
+ 16	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+La3+	3
+O2-	-2
+Pd2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+La1 La3+ 4 h 0.177 0.677 0.5 1. 0 
+Ba1 Ba2+ 2 a 0 0 0 1. 0 
+Pd1 Pd2+ 2 d 0 0.5 0 1. 0 
+O1 O2- 8 k 0.359 0.859 0.752 1. 0 
+O2 O2- 2 b 0 0 0.5 1. 0 
+
+#End of data_238096-ICSD
+
+

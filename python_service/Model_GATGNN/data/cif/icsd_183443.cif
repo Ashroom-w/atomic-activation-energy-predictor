@@ -1,0 +1,103 @@
+data_183443-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                183443
+_audit_creation_date               2012/08/01
+_audit_update_record               2013/08/01
+_chemical_name_systematic          'Erbium Bismuth Ditungstate'
+_chemical_formula_structural       'Er Bi (W2 O9)'
+_chemical_formula_sum              'Bi1 Er1 O9 W2'
+_publ_section_title
+;
+A series of novel rare-earth bismuth tungstate compounds Ln Bi W2 O9 
+(Ln = Ce, Sm, Eu, Er): synthesis, crystal structure, optical and 
+electronic properties
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2011 40 * 7357 7364 DTARAF
+_publ_author_name
+;
+Li, Ye Yu;Cheng, Wen Dan;Zhang, Hao;Lin, Chen Sheng;Zhang, Wei 
+Long;Geng, Lei;Chai, Guo Liang;Luo, Zhong Zhen;He, Zhang Zhen
+;
+_cell_length_a                     32.112(2)
+_cell_length_b                     5.6402(2)
+_cell_length_c                     3.9579(2)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       716.85
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0354
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Er3+	3
+O2-	-2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Er1 Er3+ 4 c 0.16670(2) -0.2500 0.73853(16) 1 0 0.0048(2) 
+Bi1 Bi3+ 4 c -0.027803(19 0.2500 0.71176(16) 1 0 0.0081(2) 
+W1 W6+ 4 c 0.29397(2) -0.2500 0.79683(16) 1 0 0.0043(2) 
+W2 W6+ 4 c 0.07864(2) 0.2500 0.79528(17) 1 0 0.0049(2) 
+O1 O2- 4 c -0.2591(4) -0.2500 -0.227(3) 1 0 0.013(3) 
+O2 O2- 8 d 0.0280(3) 0.0214(15) 0.7400(17) 1 0 0.0084(19) 
+O3 O2- 4 c -0.0733(4) -0.2500 0.749(3) 1 0 0.015(3) 
+O4 O2- 4 c -0.2005(4) -0.2500 0.259(3) 1 0 0.020(3) 
+O5 O2- 8 d -0.1119(3) -0.0020(14) 0.265(2) 1 0 0.020(2) 
+O6 O2- 8 d -0.3214(3) -0.0232(15) -0.7315(19) 1 0 0.014(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Er1 Er3+ 0.0028(4) 0.0064(4) 0.0052(4) 0.000 -0.0004(2) 0.000
+Bi1 Bi3+ 0.0057(4) 0.0064(3) 0.0120(4) 0.000 0.0011(2) 0.000
+W1 W6+ 0.0060(4) 0.0015(3) 0.0053(4) 0.000 0.0001(2) 0.000
+W2 W6+ 0.0040(4) 0.0045(3) 0.0063(4) 0.000 -0.0001(2) 0.000
+O1 O2- 0.012(3) 0.013(3) 0.013(3) 0.000 -0.0016(19) 0.000
+O2 O2- 0.008(2) 0.008(2) 0.009(2) 0.0009(17) 0.0000(17) -0.0003(16)
+O3 O2- 0.014(3) 0.016(3) 0.014(3) 0.000 0.0006(19) 0.000
+O4 O2- 0.020(4) 0.022(4) 0.019(4) 0.000 -0.0004(19) 0.000
+O5 O2- 0.019(3) 0.021(3) 0.021(3) 0.0024(18) -0.0005(17) 0.0004(18)
+O6 O2- 0.014(3) 0.013(2) 0.014(3) -0.0001(18) 0.0007(17) 0.0002(17)
+#End of data_183443-ICSD
+
+

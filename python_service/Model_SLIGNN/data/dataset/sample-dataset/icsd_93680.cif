@@ -1,0 +1,87 @@
+data_93680-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                93680
+_audit_creation_date               2003/04/01
+_chemical_name_systematic
+;
+Cesium Dilanthanum Copper(I) Selenide
+;
+_chemical_formula_structural       'Cs La2 Cu Se4'
+_chemical_formula_sum              'Cs1 Cu1 La2 Se4'
+_publ_section_title
+;
+Syntheses, structures and physical properties of the new 
+quaternaryrare-earth chalcogenides Rb Nd2 Cu S4, Rb Sm2 Cu S4, Cs La2 
+Cu Se4,Cs Sm2 Cu Se4, Rb Er2 Cu3 S5, Cs Gd2 Ag3 Se5, Cs Tb2 Ag3Se5 
+and Rb2 Gd4 Cu4 S9
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2001 158 * 299 306 JSSCBI
+_publ_author_name                  'Huang, F.-Q.;Ibers, J.A.'
+_cell_length_a                     4.3129(6)
+_cell_length_b                     14.959(2)
+_cell_length_c                     14.798(2)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       954.72
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C m c m'
+_symmetry_Int_Tables_number        63
+_refine_ls_R_factor_all            0.026
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z+1/2'
+  2	'-x, -y, z+1/2'
+  3	'-x, y, z'
+  4	'-x, -y, -z'
+  5	'x, -y, z+1/2'
+  6	'x, y, -z+1/2'
+  7	'x, -y, -z'
+  8	'x, y, z'
+  9	'-x+1/2, y+1/2, -z+1/2'
+ 10	'-x+1/2, -y+1/2, z+1/2'
+ 11	'-x+1/2, y+1/2, z'
+ 12	'-x+1/2, -y+1/2, -z'
+ 13	'x+1/2, -y+1/2, z+1/2'
+ 14	'x+1/2, y+1/2, -z+1/2'
+ 15	'x+1/2, -y+1/2, -z'
+ 16	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cs1+	1
+Cu1+	1
+La3+	3
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cs1 Cs1+ 4 c 0 0.10560(4) 0.250 1. 0 0.0100(2) 
+La1 La3+ 8 f 0 0.36548(3) 0.06068(2) 1. 0 0.0065(2) 
+Cu1 Cu1+ 4 c 0 0.83478(8) 0.250 1. 0 0.0110(3) 
+Se1 Se2- 8 f 0 0.26027(4) 0.61220(5) 1. 0 0.0069(2) 
+Se2 Se2- 4 c 0 0.42193(6) 0.250 1. 0 0.0072(2) 
+Se3 Se2- 4 a 0 0 0 1. 0 0.0092(2) 
+
+#End of data_93680-ICSD
+
+

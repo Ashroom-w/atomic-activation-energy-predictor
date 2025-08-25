@@ -1,0 +1,93 @@
+data_54013-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                54013
+_audit_creation_date               1999/01/19
+_chemical_name_systematic
+;
+Aluminium Barium Neodymium Boron Oxide (3/2/2/12/27.5)
+;
+_chemical_formula_structural
+;
+(Al2 O3)1.5 (Ba O)2 (Nd2 O3) (B2 O3)6
+;
+_chemical_formula_sum              'Al3 B12 Ba2 Nd2 O27.5'
+_publ_section_title
+;
+Crystal structure of neodymium oxide . barium oxide . aluminium 
+oxide. 6 boron oxide
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Wuji Huaxue' 1988 4 * 23 29 WUHUE7
+_publ_author_name
+;
+Li, D.;Tu, H.;Xu, Y.;Kong, H.;He, C.
+;
+_cell_length_a                     4.566(2)
+_cell_length_b                     4.566(2)
+_cell_length_c                     24.92(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       449.94
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -6 2 m'
+_symmetry_Int_Tables_number        189
+_refine_ls_R_factor_all            0.088
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -x+y, -z'
+  2	'x-y, -y, -z'
+  3	'y, x, -z'
+  4	'-x, -x+y, z'
+  5	'x-y, -y, z'
+  6	'y, x, z'
+  7	'-x+y, -x, -z'
+  8	'-y, x-y, -z'
+  9	'x, y, -z'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+B3+	3
+Ba2+	2
+Nd3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Nd1 Nd3+ 2 e 0 0 0.6853(1) 1. 0 
+Ba1 Ba2+ 2 e 0 0 0.8622(2) 1. 0 
+Al1 Al3+ 3 g 0.6126(24) 0 0.5 1. 0 
+B1 B3+ 4 h 0.3333 0.6667 0.2392(8) 1. 0 
+B2 B3+ 4 h 0.3333 0.6667 0.3944(10) 1. 0 
+B3 B3+ 4 h 0.3333 0.6667 0.0458(40) 1. 0 
+O1 O2- 4 h 0.3333 0.6667 0.1718(5) 1. 0 
+O2 O2- 6 i 0.4039(32) 0 0.2497(7) 1. 0 
+O3 O2- 4 h 0.3333 0.6667 0.4528(5) 1. 0 
+O4 O2- 6 i 0.3706(69) 0 0.0424(33) 1. 0 
+O5 O2- 6 i 0.4200(25) 0 0.3718(4) 1. 0 
+O6 O2- 1 b 0 0 0.5 1. 0 
+#Position of 1 Element of O Is Undetermined.
+#End of data_54013-ICSD
+
+

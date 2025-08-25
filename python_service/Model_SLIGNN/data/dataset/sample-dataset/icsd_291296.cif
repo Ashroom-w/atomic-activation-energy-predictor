@@ -1,0 +1,100 @@
+data_291296-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                291296
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Rubidium Yttrium Hexaoxoditellurate(IV)
+;
+_chemical_formula_structural       'Rb Y Te2 O6'
+_chemical_formula_sum              'O6 Rb1 Te2 Y1'
+_publ_section_title
+;
+Rich structural chemistry in new alkali metal yttrium tellurites: 
+three-dimensional frameworks of Na Y Te4 O10, K Y (Te O3)2, Rb Y (Te 
+O3)2, and a novel variant of hexagonal tungsten bronze, Cs Y Te3 O8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2015 54 1 389 395 INOCAJ
+_publ_author_name
+;
+Kim, Youngkwon;Lee, Dong Woo;Ok, Kang Min
+;
+_cell_length_a                     13.7281(3)
+_cell_length_b                     6.0414(2)
+_cell_length_c                     8.6320(2)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       715.91
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0184
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Rb1+	1
+Te4+	4
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 4 c 0.13489(3) 0.25 0.49349(5) 1 0 0.01829(12) 
+Te1 Te4+ 4 c 0.30477(2) -0.25 0.49517(3) 1 0 0.01389(9) 
+Te2 Te4+ 4 c 0.07759(2) -0.25 0.78232(3) 1 0 0.01261(10) 
+Y1 Y3+ 4 c 0.40785(3) 0.25 0.71241(5) 1 0 0.01104(11) 
+O1 O2- 8 d 0.30189(15) -0.0138(3) 0.6318(2) 1 0 0.0221(5) 
+O2 O2- 4 c 0.1725(2) -0.25 0.4426(3) 1 0 0.0163(6) 
+O3 O2- 8 d 0.00919(14) -0.0141(3) 0.6987(3) 1 0 0.0153(5) 
+O4 O2- 4 c 0.0221(3) -0.25 0.9785(3) 1 0 0.0221(7) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Rb1 Rb1+ 0.0177(2) 0.0159(2) 0.0213(3) 0 -0.00269(17) 0
+Te1 Te4+ 0.01185(16) 0.01325(15) 0.01655(17) 0 -0.00024(11) 0
+Te2 Te4+ 0.01165(15) 0.01083(15) 0.01536(17) 0 -0.00204(11) 0
+Y1 Y3+ 0.0119(2) 0.0098(2) 0.0115(2) 0 0.00018(16) 0
+O1 O2- 0.0186(12) 0.0159(12) 0.0318(13) -0.0017(9) -0.0054(11) -0.0090(10)
+O2 O2- 0.0143(16) 0.0179(15) 0.0167(15) 0 -0.0067(12) 0
+O3 O2- 0.0188(11) 0.0128(11) 0.0144(11) 0.0045(8) 0.0008(9) 0.0014(8)
+O4 O2- 0.032(2) 0.0219(18) 0.0123(17) 0 -0.0017(14) 0
+#End of data_291296-ICSD
+
+

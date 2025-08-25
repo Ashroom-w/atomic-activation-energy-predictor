@@ -1,0 +1,93 @@
+data_159258-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                159258
+_audit_creation_date               2008/08/01
+_chemical_name_systematic          'Europium Copper(I) Oxide Selenide'
+_chemical_formula_structural       'Eu Cu O Se'
+_chemical_formula_sum              'Cu1 Eu1 O1 Se1'
+_publ_section_title
+;
+Eu Cu O Se: crystal structure refinement, electrical and magnetic 
+properties
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Research Bulletin' 2008 43 * 320 325 MRBUAC
+_publ_author_name                  'Llanos, J.;Cortes, R.;Sanchez, V.'
+_cell_length_a                     3.9365(8)
+_cell_length_b                     3.9365(8)
+_cell_length_c                     8.7180(17)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       135.09
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 4/n m m Z'
+_symmetry_Int_Tables_number        129
+_refine_ls_R_factor_all            0.025
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'y+1/2, x+1/2, -z'
+  2	'-y, x+1/2, -z'
+  3	'y+1/2, -x, -z'
+  4	'-y, -x, -z'
+  5	'x+1/2, y+1/2, -z'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y, -z'
+  8	'-x, -y, -z'
+  9	'-y+1/2, -x+1/2, z'
+ 10	'y, -x+1/2, z'
+ 11	'-y+1/2, x, z'
+ 12	'y, x, z'
+ 13	'-x+1/2, -y+1/2, z'
+ 14	'x, -y+1/2, z'
+ 15	'-x+1/2, y, z'
+ 16	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Eu3+	3
+O2-	-2
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Eu1 Eu3+ 2 c 0.250 0.250 0.63263(8) 1. 0 0.0088(3) 
+Cu1 Cu1+ 2 a 0.750 0.250 0 1. 0 0.0202(4) 
+Se1 Se2- 2 c 0.250 0.250 0.18015(16) 1. 0 0.0106(3) 
+O1 O2- 2 b 0.750 0.250 0.5 1. 0 0.0109(19) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Eu1 Eu3+ 0.0087(3) 0.0087(3) 0.0091(4) 0. 0. 0.
+Cu1 Cu1+ 0.0205(7) 0.0205(7) 0.0196(10) 0. 0. 0.
+Se1 Se2- 0.0111(4) 0.0096(7) 0.0106(3) 0. 0. 0.
+O1 O2- 0.0115(29) 0.0115(29) 0.0098(49) 0. 0. 0.
+#End of data_159258-ICSD
+
+

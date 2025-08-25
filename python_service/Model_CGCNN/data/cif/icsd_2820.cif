@@ -1,0 +1,96 @@
+data_2820-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                2820
+_audit_creation_date               1980/01/01
+_audit_update_record               2014/08/01
+_chemical_name_systematic
+;
+Dipotassium Cadmium Sulfate 1.5-hydrate
+;
+_chemical_formula_structural       'K2 Cd (S O4)2 (H2 O)1.5'
+_chemical_formula_sum              'H3 Cd1 K2 O9.5 S2'
+_publ_section_title
+;
+Structure cristalline de sulfates doubles hydrates de Wyrouboff
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1972 28 * 2687 2694 ACBCAR
+_publ_author_name                  'Borene, J.;Solery, J.P.'
+_cell_length_a                     19.662(3)
+_cell_length_b                     9.755(5)
+_cell_length_c                     9.693(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   104.22(5)
+_cell_angle_gamma                  90.
+_cell_volume                       1802.18
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.04
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cd2+	2
+H1+	1
+K1+	1
+O2-	-2
+S6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cd1 Cd2+ 4 e 0.7308 0.0064 0.2839 1. 0 
+Cd2 Cd2+ 4 e 0.603 0.4377 0.3798 1. 0 
+K1 K1+ 4 e 0.0547 0.7003 0.6554 1. 0 
+K2 K1+ 4 e 0.2664 0.5353 0.2134 1. 0 
+K3 K1+ 4 e 0.422 0.2323 0.3812 1. 0 
+K4 K1+ 4 e 0.1266 0.4164 0.3826 1. 0 
+S1 S6+ 4 e 0.4442 0.6135 0.3061 1. 0 
+S2 S6+ 4 e 0.2865 0.289 0.5457 1. 0 
+S3 S6+ 4 e 0.2249 0.7094 0.4996 1. 0 
+S4 S6+ 4 e 0.5559 0.1408 0.2042 1. 0 
+O1 O2- 4 e 0.355 0.344 0.617 1. 0 
+O2 O2- 4 e 0.651 0.431 0.172 1. 2 
+O3 O2- 4 e 0.449 0.758 0.686 1. 0 
+O4 O2- 4 e 0.267 0.327 0.396 1. 0 
+O5 O2- 4 e 0.417 0.527 0.404 1. 0 
+O6 O2- 4 e 0.474 0.739 0.376 1. 0 
+O7 O2- 4 e 0.231 0.856 0.523 1. 0 
+O8 O2- 4 e 0.5 0.537 0.255 1. 0 
+O9 O2- 4 e 0.387 0.644 0.185 1. 0 
+O10 O2- 4 e 0.294 0.648 0.503 1. 0 
+O11 O2- 4 e 0.492 0.063 0.164 1. 0 
+O12 O2- 4 e 0.114 0.459 0.082 1. 2 
+O13 O2- 4 e 0.306 0.148 0.89 1. 0 
+O14 O2- 4 e 0.291 0.138 0.555 1. 0 
+O15 O2- 4 e 0.322 0.186 0.14 1. 0 
+O16 O2- 4 e 0.07 0.293 0.579 1. 0 
+O17 O2- 4 e 0.232 0.337 0.62 1. 0 
+O18 O2- 4 e 0.422 0.394 0.018 1. 2 
+O19 O2- 4 e 0.114 0.45 0.767 1. 0 
+#Position of 24 Elements of H Are Undetermined.
+#End of data_2820-ICSD
+
+

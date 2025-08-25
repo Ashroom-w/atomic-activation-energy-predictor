@@ -1,0 +1,102 @@
+data_425114-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                425114
+_audit_creation_date               2016/08/01
+_chemical_name_systematic          'Dirubidium Cadmium Diphosphate'
+_chemical_formula_structural       'Rb2 Cd P2 O7'
+_chemical_formula_sum              'Cd1 O7 P2 Rb2'
+_publ_section_title
+;
+The flexibility of P2 O7 dimers in soft structures: M2 Cd P2 O7 (M = 
+Rb, Cs)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'European Journal of Inorganic Chemistry  (online)'
+ 2016 2016 17 2704 2708 EJICFO
+_publ_author_name
+;
+Dong, Xiaoyu;Shi, Yunjing;Zhang, Mingjie;Chen, Zhaohui;Jing, 
+Qun;Yang, Yun;Pan, Shilie;Yang, Zhihua;Li, Hongyi
+;
+_cell_length_a                     5.3818(6)
+_cell_length_b                     9.8723(11)
+_cell_length_c                     15.6308(15)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   92.140(7)
+_cell_angle_gamma                  90.00
+_cell_volume                       829.89
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0585
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cd2+	2
+O2-	-2
+P5+	5
+Rb1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 4 e 0.7770(2) 0.65492(15) 0.42434(9) 1 0 0.0225(5) 
+Rb2 Rb1+ 4 e 0.7602(3) 0.52216(15) 0.11060(9) 1 0 0.0247(5) 
+Cd1 Cd2+ 4 e -0.24265(17) 0.88805(10) 0.18679(6) 1 0 0.0143(4) 
+P1 P5+ 4 e 0.2570(6) 0.7271(4) 0.2712(2) 1 0 0.0121(8) 
+P2 P5+ 4 e 0.2544(6) 0.7569(4) 0.0860(2) 1 0 0.0136(9) 
+O1 O2- 4 e 0.5250(16) 0.7987(12) 0.0818(6) 1 0 0.027(3) 
+O2 O2- 4 e 0.0850(18) 0.8754(11) 0.0974(7) 1 0 0.028(3) 
+O3 O2- 4 e 0.0081(16) 0.7957(12) 0.2833(6) 1 0 0.027(3) 
+O4 O2- 4 e 0.2418(16) 0.6674(11) 0.1749(6) 1 0 0.021(2) 
+O5 O2- 4 e 0.4740(16) 0.8223(10) 0.2795(6) 1 0 0.022(2) 
+O6 O2- 4 e 0.2858(18) 0.6021(11) 0.3277(6) 1 0 0.027(3) 
+O7 O2- 4 e 0.175(2) 0.6586(11) 0.0174(7) 1 0 0.030(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Rb1 Rb1+ 0.0267(8) 0.0217(9) 0.0196(9) 0.0003(6) 0.0071(6) -0.0005(6)
+Rb2 Rb1+ 0.0360(9) 0.0122(8) 0.0267(10) -0.0004(6) 0.0098(6) 0.0019(6)
+Cd1 Cd2+ 0.0174(6) 0.0091(6) 0.0169(7) 0.0000(4) 0.0063(4) 0.0010(4)
+P1 P5+ 0.0185(18) 0.0067(19) 0.011(2) -0.0006(14) 0.0058(13) 0.0022(15)
+P2 P5+ 0.0170(19) 0.010(2) 0.0139(19) -0.0011(14) 0.0055(14) -0.0012(15)
+O1 O2- 0.012(5) 0.051(7) 0.020(6) 0.005(5) 0.005(4) 0.008(5)
+O2 O2- 0.030(6) 0.032(7) 0.021(6) 0.016(5) 0.011(4) 0.006(5)
+O3 O2- 0.027(6) 0.042(7) 0.012(5) 0.004(5) 0.001(4) -0.004(5)
+O4 O2- 0.026(5) 0.021(6) 0.015(6) 0.000(4) 0.001(4) 0.002(4)
+O5 O2- 0.022(5) 0.024(6) 0.019(6) -0.005(4) 0.005(4) -0.005(5)
+O6 O2- 0.039(6) 0.019(7) 0.024(6) 0.004(5) 0.005(5) 0.001(5)
+O7 O2- 0.043(6) 0.033(7) 0.016(6) -0.010(5) 0.006(5) -0.008(5)
+#End of data_425114-ICSD
+
+

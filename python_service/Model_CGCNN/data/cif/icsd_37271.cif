@@ -1,0 +1,90 @@
+data_37271-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                37271
+_audit_creation_date               1983/12/31
+_audit_update_record               1999/11/30
+_chemical_name_systematic          'Potassium Germanate'
+_chemical_formula_structural       'K4 Ge O4'
+_chemical_formula_sum              'Ge1 K4 O4'
+_publ_section_title
+;
+Neues Ueber Oxogermanate 1. Zur Kenntnis von K4 Ge O4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1983 505 * 105 110 ZAACAB
+2 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1983 505 * 111 120 ZAACAB
+_publ_author_name                  'Nowitzki, B.;Hoppe, R.'
+_cell_length_a                     9.3368(45)
+_cell_length_b                     6.975(3)
+_cell_length_c                     6.3387(34)
+_cell_angle_alpha                  122.72(5)
+_cell_angle_beta                   99.74(5)
+_cell_angle_gamma                  97.09(5)
+_cell_volume                       330.6
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0826
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ge4+	4
+K1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ge1 Ge4+ 2 i 0.2512(1) 0.6567(2) 0.4191(2) 1. 0 
+K1 K1+ 2 i 0.9414(3) 0.9938(4) 0.2159(4) 1. 0 
+K2 K1+ 2 i 0.8740(3) 0.4633(4) 0.1810(5) 1. 0 
+K3 K1+ 2 i 0.4646(3) 0.2678(4) 0.0149(5) 1. 0 
+K4 K1+ 2 i 0.6521(3) 0.9137(4) 0.6636(5) 1. 0 
+O1 O2- 2 i 0.8764(8) 0.2098(12) 0.6635(14) 1. 0 
+O2 O2- 2 i 0.6829(9) 0.1757(13) 0.2372(13) 1. 0 
+O3 O2- 2 i 0.8389(9) 0.6379(12) 0.7034(15) 1. 0 
+O4 O2- 2 i 0.3952(8) 0.6654(14) 0.2752(16) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ge1 Ge4+ 0.0126(4) 0.0110(4) 0.0121(5) 0.0040(3) 0.0026(3) 0.0071(4)
+K1 K1+ 0.0231(10) 0.0243(11) 0.0185(10) 0.0117(9) 0.0075(8) 0.0118(9)
+K2 K1+ 0.0227(11) 0.0239(11) 0.0227(11) 0.0017(9) 0.0058(9) 0.0141(10)
+K3 K1+ 0.0275(12) 0.0195(10) 0.0321(13) 0.0090(9) 0.0123(10) 0.0154(10)
+K4 K1+ 0.0289(12) 0.0238(11) 0.0303(12) 0.0050(9) 0.0073(10) 0.018(1)
+O1 O2- 0.0163(31) 0.0181(31) 0.0214(35) 0.0099(26) 0.0024(27) 0.0106(29)
+O2 O2- 0.032(4) 0.0180(32) 0.0110(31) 0.0003(29) 0.0002(29) 0.0073(28)
+O3 O2- 0.0321(40) 0.0145(31) 0.0235(37) 0.0082(29) 0.0049(31) 0.0106(30)
+O4 O2- 0.0240(36) 0.0266(37) 0.0329(42) 0.0098(30) 0.0144(32) 0.0233(35)
+#End of data_37271-ICSD
+
+

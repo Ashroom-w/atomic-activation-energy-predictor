@@ -1,0 +1,107 @@
+data_710052-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                710052
+_audit_creation_date               2011/08/01
+_chemical_name_systematic
+;
+Trisilver Dithallium Tris(phosphate(V))
+;
+_chemical_formula_structural       'Ag3 Tl2 (P O4)3'
+_chemical_formula_sum              'Ag3 O12 P3 Tl2'
+_publ_section_title
+;
+Crystal structure of silver thallium phosphate, Ag3 Tl2 (P O4)3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie - New Crystal Structures'
+ 2011 226 1 7 8 ZKNSFT
+_publ_author_name
+;
+Dietrich, V.;Pitzschke, D.;Jansen, M.
+;
+_cell_length_a                     13.138(3)
+_cell_length_b                     13.111(3)
+_cell_length_c                     6.7254(13)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   114.62(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       1053.15
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0449
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ag1+	1
+O2-	-2
+P5+	5
+Tl3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ag1 Ag1+ 4 e 0.5000 0.2242(2) 1.2500 1 0 0.0356(7) 
+Ag2 Ag1+ 4 b 0.5000 0.0000 1.0000 1 0 0.0344(7) 
+Ag3 Ag1+ 4 e 0.5000 0.5112(3) 0.7500 1 0 0.0549(9) 
+Tl1 Tl3+ 8 f 0.23879(5) 0.15586(5) 0.66989(11) 1 0 0.0172(4) 
+P1 P5+ 4 e 0.5000 0.2379(5) 0.7500 1 0 0.0163(14) 
+O1 O2- 8 f 0.4179(12) 0.1659(10) 0.796(2) 1 0 0.024(3) 
+O2 O2- 8 f 0.6329(11) 0.0793(11) 1.326(2) 1 0 0.026(3) 
+O3 O2- 8 f 0.4442(11) 0.3059(10) 0.548(2) 1 0 0.020(3) 
+P2 P5+ 8 f 0.7506(4) 0.1021(4) 1.3524(7) 1 0 0.0158(10) 
+O4 O2- 8 f 0.1800(12) 0.1594(9) 0.932(2) 1 0 0.019(3) 
+O5 O2- 8 f 0.1859(11) -0.0031(10) 0.650(2) 1 0 0.021(3) 
+O6 O2- 8 f 0.7499(12) 0.1699(11) 1.162(2) 1 0 0.021(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ag1 Ag1+ 0.0323(13) 0.0358(14) 0.0397(15) 0.000 0.0161(11) 0.000
+Ag2 Ag1+ 0.0323(13) 0.0275(12) 0.0321(14) 0.0051(10) 0.0024(10) -0.0032(9)
+Ag3 Ag1+ 0.0429(17) 0.066(2) 0.053(2) 0.000 0.0167(14) 0.000
+Tl1 Tl3+ 0.0153(6) 0.0166(6) 0.0195(6) -0.0006(2) 0.0071(4) 0.0011(2)
+P1 P5+ 0.012(3) 0.017(3) 0.019(3) 0.000 0.005(2) 0.000
+O1 O2- 0.023(7) 0.016(7) 0.031(8) 0.000(5) 0.008(6) 0.003(5)
+O2 O2- 0.020(7) 0.031(8) 0.028(7) -0.005(6) 0.009(6) -0.001(6)
+O3 O2- 0.019(6) 0.019(7) 0.020(7) -0.001(5) 0.005(5) 0.004(5)
+P2 P5+ 0.017(2) 0.015(2) 0.018(2) -0.0009(17) 0.0088(18) 0.0003(17)
+O4 O2- 0.022(7) 0.016(7) 0.024(7) 0.003(5) 0.015(6) 0.002(5)
+O5 O2- 0.018(6) 0.020(7) 0.021(7) 0.000(5) 0.006(5) -0.001(5)
+O6 O2- 0.028(8) 0.015(7) 0.020(7) 0.000(5) 0.010(6) -0.002(5)
+#End of data_710052-ICSD
+
+

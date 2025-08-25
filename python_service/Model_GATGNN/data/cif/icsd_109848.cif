@@ -1,0 +1,105 @@
+data_109848-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                109848
+_audit_creation_date               2008/02/01
+_chemical_name_systematic
+;
+Hexapootassium Pentaoxalatobis(dioxouranate) Decahydrate
+;
+_chemical_formula_structural       'K6 ((U O2)2 (C2 O4)5) (H2 O)10'
+_chemical_formula_sum              'C10 H20 K6 O34 U2'
+_publ_section_title
+;
+Structure de l'ion mue-oxalato-bis(dioxalatodioxouranium(VI)), ((U 
+O2)2 (C2 O4)5)(6-)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1976 32 * 2497 2503 ACBCAR
+_publ_author_name                  'Legros, J.P.;Jeannin, Y.'
+_cell_length_a                     10.103(8)
+_cell_length_b                     10.944(8)
+_cell_length_c                     10.021(8)
+_cell_angle_alpha                  121.4(2)
+_cell_angle_beta                   104.7(1)
+_cell_angle_gamma                  68.3(2)
+_cell_volume                       876.09
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.063
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C3+	3
+H1+	1
+K1+	1
+O2-	-2
+U6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+U1 U6+ 2 i 0.2403(1) 0.1301(1) 0.6627(1) 1. 0 0 
+K1 K1+ 2 i 0.5120(7) 0.3412(7) 0.5670(8) 1. 0 0 
+K2 K1+ 2 i 0.1416(6) 0.0596(6) 0.9812(6) 1. 0 0 
+K3 K1+ 2 i 0.9107(7) 0.4632(6) 0.2897(7) 1. 0 0 
+O1 O2- 2 i 0.141(2) 0.035(2) 0.688(2) 1. 0 2.8(3) 
+O2 O2- 2 i 0.388(2) 0.231(2) 0.646(2) 1. 0 3.5(4) 
+C1 C3+ 2 i 0.501(3) 0.094(3) 0.921(3) 1. 0 2.6(5) 
+C2 C3+ 2 i 0.543(3) -.044(3) 0.766(3) 1. 0 2.5(5) 
+O3 O2- 2 i 0.371(2) 0.179(2) 0.908(2) 1. 0 3.2(3) 
+O4 O2- 2 i 0.453(2) -.064(2) 0.651(2) 1. 0 2.6(3) 
+O5 O2- 2 i 0.581(2) 0.126(2) 0.039(2) 1. 0 3.4(4) 
+O6 O2- 2 i 0.665(2) -.135(2) 0.766(2) 1. 0 3.7(4) 
+C3 C3+ 2 i 0.161(3) -.015(3) 0.286(3) 1. 0 2.6(5) 
+C4 C3+ 2 i 0.056(2) 0.136(2) 0.350(3) 1. 0 2.0(5) 
+O7 O2- 2 i 0.249(2) -.045(2) 0.392(2) 1. 0 3.3(4) 
+O8 O2- 2 i 0.054(2) 0.214(2) 0.495(2) 1. 0 3.2(4) 
+O9 O2- 2 i 0.158(2) -.105(2) 0.143(2) 1. 0 3.4(4) 
+O10 O2- 2 i -.027(2) 0.182(2) 0.261(2) 1. 0 3.5(4) 
+C5 C3+ 2 i 0.042(3) 0.409(3) 0.959(3) 1. 0 2.8(5) 
+O11 O2- 2 i 0.099(2) 0.362(2) 0.838(2) 1. 0 2.9(3) 
+O12 O2- 2 i 0.050(2) 0.346(2) 0.035(2) 1. 0 4.2(4) 
+O13 O2- 2 i 0.782(2) 0.366(2) 0.619(2) 1. 0 6.6(5) 
+O14 O2- 2 i 0.202(2) 0.419(2) 0.437(2) 1. 0 4.7(4) 
+O15 O2- 2 i 0.690(2) 0.380(2) 0.065(2) 1. 0 5.5(5) 
+O16 O2- 2 i 0.364(2) 0.479(2) 0.111(3) 1. 0 6.6(5) 
+O17 O2- 2 i 0.588(2) 0.359(2) 0.344(2) 1. 0 6.1(5) 
+#Position of  Element of H Is Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+U1 U6+ .02057(5) .02385(5) .02138(5) .01098(2) .01162(2) .01535(3)
+K1 K1+ .0619(2) .0533(2) .0601(2) -.0157(1) .0293(1) .0085(1)
+K2 K1+ .0335(1) .0371(1) .0334(1) .0059(1) .0081(1) .0222(1)
+K3 K1+ .0582(2) .0432(1) .0474(2) .0113(1) .0248(1) .0296(1)
+#End of data_109848-ICSD
+
+

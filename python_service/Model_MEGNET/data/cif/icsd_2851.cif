@@ -1,0 +1,90 @@
+data_2851-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                2851
+_audit_creation_date               1980/01/01
+_audit_update_record               1985/04/16
+_chemical_name_systematic
+;
+Hydrogen Octapotassium Trirhodium(III) 18-bromide Decahydrate
+;
+_chemical_formula_structural       'H K8 Rh3 Br18 (H2 O)10'
+_chemical_formula_sum              'H21 Br18 K8 O10 Rh3'
+_publ_section_title
+;
+The crystal and molecular structure of H K8 Rh3 Br18 (H2 O)10
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1972 28 * 3587 3591 ACBCAR
+_publ_author_name
+;
+Coetzer, J.;Robb, W.;Bekker, P.;Bekker, Z.
+;
+_cell_length_a                     15.32(2)
+_cell_length_b                     16.63(2)
+_cell_length_c                     9.30(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       2369.38
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P b a m'
+_symmetry_Int_Tables_number        55
+_refine_ls_R_factor_all            0.09
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z'
+  3	'x, y, -z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'x+1/2, -y+1/2, -z'
+  7	'-x, -y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Br1-	-1
+H1+	1
+K1+	1
+O2-	-2
+Rh3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Rh1 Rh3+ 2 a 0 0 0 1. 0 3.7 
+Rh2 Rh3+ 4 h 0.1808(7) 0.3068(7) 0.5 1. 0 4.2 
+Br1 Br1- 4 g 0.1550(8) -.0484(7) 0 1. 0 4.4 
+Br2 Br1- 4 e 0 0 0.2682(14) 1. 0 4.8 
+Br3 Br1- 4 g 0.0521(8) 0.1438(7) 0 1. 0 4.1 
+Br4 Br1- 4 h 0.3060(9) 0.2069(8) 0.5 1. 0 5. 
+Br5 Br1- 8 i 0.1841(6) 0.3046(6) 0.2322(15) 1. 0 5.5 
+Br6 Br1- 4 h 0.0755(8) 0.1923(8) 0.5 1. 0 4.5 
+Br7 Br1- 4 h 0.2856(9) 0.4220(8) 0.5 1. 0 4.4 
+Br8 Br1- 4 h 0.0571(10) 0.4021(9) 0.5 1. 0 6.2 
+K1 K1+ 8 i 0.4032(12) 0.3240(11) 0.2592(22) 1. 0 4.7 
+K2 K1+ 8 i 0.1964(14) 0.0918(12) 0.2570(26) 1. 0 6.4 
+O1 O2- 4 g 0.2924(77) 0.1682(70) 0 1. 0 11.6 
+O2 O2- 8 i 0.3674(40) 0.0252(34) 0.2340(77) 1. 0 8.3 
+O3 O2- 8 i 0.4643(41) 0.1715(37) 0.1556(78) 1. 0 9.7 
+#Position of 42 Elements of H Are Undetermined.
+#End of data_2851-ICSD
+
+

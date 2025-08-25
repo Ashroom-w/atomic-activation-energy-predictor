@@ -1,0 +1,103 @@
+data_424895-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                424895
+_audit_creation_date               2013/02/01
+_chemical_name_systematic
+;
+Barium Diiron(II) Bis(orthophosphate)
+;
+_chemical_formula_structural       'Ba Fe2 (P O4)2'
+_chemical_formula_sum              'Ba1 Fe2 O8 P2'
+_publ_section_title
+;
+Genuine two-dimensional Ising ferromagnet Ba Fe2 (P O4)2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Angewandte Chemie. International Edition' 2012 51 47 11745 11749 ACIEF5
+_publ_author_name
+;
+Kabbour, H.;David, R.;Pautrat, A.;Koo Hyun-Joo;Whangbo 
+Myunghwan;Andre, G.;Mentre, O
+;
+_cell_length_a                     4.8730(2)
+_cell_length_b                     4.8730(2)
+_cell_length_c                     23.368(2)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  120
+_cell_volume                       480.56
+_cell_formula_units_Z              3
+_symmetry_space_group_name_H-M     'R -3 H'
+_symmetry_Int_Tables_number        148
+_refine_ls_R_factor_all            0.0403
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, x, -z'
+  2	'y, -x+y, -z'
+  3	'-x, -y, -z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+  7	'x-y+2/3, x+1/3, -z+1/3'
+  8	'x-y+1/3, x+2/3, -z+2/3'
+  9	'y+2/3, -x+y+1/3, -z+1/3'
+ 10	'y+1/3, -x+y+2/3, -z+2/3'
+ 11	'-x+2/3, -y+1/3, -z+1/3'
+ 12	'-x+1/3, -y+2/3, -z+2/3'
+ 13	'-x+y+2/3, -x+1/3, z+1/3'
+ 14	'-x+y+1/3, -x+2/3, z+2/3'
+ 15	'-y+2/3, x-y+1/3, z+1/3'
+ 16	'-y+1/3, x-y+2/3, z+2/3'
+ 17	'x+2/3, y+1/3, z+1/3'
+ 18	'x+1/3, y+2/3, z+2/3'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Fe2+	2
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 3 a 0 0 0 1 0 0.0088(2) 
+Fe1 Fe2+ 6 c 0 0 0.17012(6) 1 0 0.0065(3) 
+P1 P5+ 6 c 0.333333 -0.333333 0.24242(10) 1 0 0.0048(4) 
+O1 O2- 6 c -0.333333 0.333333 -0.0251(3) 1 0 0.0110(16) 
+O2 O2- 18 f 0.0258(11) -0.6284(10) 0.22077(18) 1 0 0.0081(14) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.0080(3) 0.0080(3) 0.0104(4) 0.00400(14) 0 0
+Fe1 Fe2+ 0.0055(3) 0.0055(3) 0.0083(5) 0.00277(17) 0 0
+P1 P5+ 0.0040(5) 0.0040(5) 0.0064(8) 0.0020(3) 0 0
+O1 O2- 0.0097(19) 0.0097(19) 0.014(3) 0.0049(9) 0 0
+O2 O2- 0.0075(17) 0.0073(17) 0.0096(16) 0.0036(15) -0.0023(13) -0.0021(14)
+#End of data_424895-ICSD
+
+

@@ -1,0 +1,107 @@
+data_426226-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                426226
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Lead Iodate'
+_chemical_formula_structural       'Pb (I O3)2'
+_chemical_formula_sum              'I2 O6 Pb1'
+_publ_section_title
+;
+New triclinic modification of lead iodate Pb(IO3)2: Synthesis and 
+crystal structure
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Crystallography Reports' 2014 59 2 174 178 CYSTE3
+_publ_author_name                  'Belokoneva, E.L.;Dimitrova, O.V.'
+_cell_length_a                     11.9540(6)
+_cell_length_b                     7.3831(4)
+_cell_length_c                     13.1967(7)
+_cell_angle_alpha                  89.163(4)
+_cell_angle_beta                   94.944(4)
+_cell_angle_gamma                  91.055(4)
+_cell_volume                       1160.07
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'C -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0657
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+  3	'-x+1/2, -y+1/2, -z'
+  4	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+I5+	5
+O2-	-2
+Pb2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 4 i 0.08639(5) 0.93537(9) 0.86875(5) 1 0 0.01286(17) 
+Pb2 Pb2+ 4 i 0.35585(5) 0.68004(9) 0.62992(5) 1 0 0.01389(17) 
+I1 I5+ 4 i 0.19220(8) 0.14928(13) 0.61643(7) 1 0 0.0090(2) 
+I2 I5+ 4 i 0.03076(8) 0.63784(13) 0.61642(7) 1 0 0.0086(2) 
+I3 I5+ 4 i 0.26290(9) 0.40819(14) 0.87338(8) 1 0 0.0113(2) 
+I4 I5+ 4 i 0.41496(8) 0.91051(14) 0.88281(8) 1 0 0.0092(2) 
+O1 O2- 4 i 0.0832(10) 0.0127(17) 0.6690(9) 1 0 0.018(3) 
+O2 O2- 4 i 0.1616(10) 0.1045(15) 0.4829(9) 1 0 0.015(2) 
+O3 O2- 4 i 0.3147(9) 0.0101(16) 0.6477(10) 1 0 0.015(2) 
+O4 O2- 4 i 0.0270(9) 0.3971(15) 0.5901(8) 1 0 0.011(2) 
+O5 O2- 4 i 0.0737(10) 0.6279(17) 0.7502(9) 1 0 0.019(3) 
+O6 O2- 4 i 0.1627(9) 0.6937(16) 0.5607(8) 1 0 0.014(2) 
+O7 O2- 4 i 0.2556(11) 0.1654(16) 0.8908(11) 1 0 0.024(3) 
+O8 O2- 4 i 0.3173(12) 0.4089(18) 0.7511(9) 1 0 0.023(3) 
+O9 O2- 4 i 0.3944(10) 0.4475(16) 0.9508(8) 1 0 0.015(2) 
+O10 O2- 4 i 0.2872(10) 0.7857(17) 0.8368(10) 1 0 0.021(3) 
+O11 O2- 4 i 0.4127(11) 0.8671(16) 0.0183(9) 1 0 0.018(3) 
+O12 O2- 4 i 0.5176(13) 0.7581(17) 0.8411(10) 1 0 0.027(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.0134(3) 0.0149(3) 0.0104(3) -0.0010(2) 0.0018(2) 0.0001(2)
+Pb2 Pb2+ 0.0148(3) 0.0125(3) 0.0140(3) -0.0011(2) 0.0002(3) 0.0003(2)
+I1 I5+ 0.0096(5) 0.0094(5) 0.0083(5) 0.0007(4) 0.0018(4) -0.0007(3)
+I2 I5+ 0.0091(5) 0.0085(5) 0.0081(5) 0.0004(4) 0.0018(4) 0.0009(3)
+I3 I5+ 0.0078(5) 0.0132(5) 0.0129(5) -0.0002(4) 0.0008(4) -0.0041(4)
+I4 I5+ 0.0095(5) 0.0108(5) 0.0074(4) 0.0001(4) 0.0024(4) -0.0004(3)
+O1 O2- 0.020(6) 0.022(7) 0.011(6) 0.003(5) 0.001(5) 0.007(5)
+O2 O2- 0.020(6) 0.010(6) 0.014(6) 0.003(5) -0.003(5) -0.002(4)
+O3 O2- 0.004(5) 0.013(6) 0.026(7) 0.001(4) -0.004(5) -0.003(5)
+O4 O2- 0.013(6) 0.009(5) 0.013(6) 0.007(4) 0.002(5) -0.002(4)
+O6 O2- 0.009(5) 0.026(7) 0.008(5) 0.004(5) 0.005(5) 0.008(5)
+O7 O2- 0.018(7) 0.008(6) 0.049(10) 0.006(5) 0.008(7) 0.004(6)
+O8 O2- 0.035(8) 0.024(7) 0.011(6) 0.004(6) 0.002(6) -0.001(5)
+O9 O2- 0.017(6) 0.019(6) 0.007(5) -0.005(5) -0.002(5) 0.000(4)
+O10 O2- 0.011(6) 0.022(7) 0.030(8) -0.006(5) -0.004(6) -0.004(5)
+O11 O2- 0.028(7) 0.017(6) 0.008(6) 0.010(5) 0.001(5) 0.002(4)
+O12 O2- 0.051(10) 0.011(6) 0.024(7) 0.006(6) 0.026(7) -0.002(5)
+#End of data_426226-ICSD
+
+

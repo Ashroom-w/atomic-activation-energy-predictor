@@ -1,0 +1,82 @@
+data_16760-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                16760
+_audit_creation_date               1986/10/15
+_audit_update_record               2010/08/01
+_chemical_name_systematic
+;
+Tripotassium Tri-mue-chloro-bis(trichlorotungstate)
+;
+_chemical_formula_structural       'K3 (Cl3 (W Cl3)2)'
+_chemical_formula_sum              'Cl9 K3 W2'
+_publ_section_title
+;
+Refinement of the structure of tripotassium-ditungsten-enneachloride 
+K3 W2 Cl9
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica (1,1948-23,1967)' 1958 11 * 689 692 ACCRA9
+2 'Nature (London)' 1935 135 * 874 874 NATUAS
+3 'Arkiv foer Kemi, Mineralogi och Geologi, A' 1935 12 4 1 8 ARKGAJ
+_publ_author_name                  'Watson, W.H.;Waser, J.'
+_cell_length_a                     7.171
+_cell_length_b                     7.171
+_cell_length_c                     16.258
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       724.03
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 63/m'
+_symmetry_Int_Tables_number        176
+_refine_ls_R_factor_all            0.131
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, -x, -z+1/2'
+  2	'-y, x-y, -z+1/2'
+  3	'x, y, -z+1/2'
+  4	'x-y, x, -z'
+  5	'y, -x+y, -z'
+  6	'-x, -y, -z'
+  7	'x-y, x, z+1/2'
+  8	'y, -x+y, z+1/2'
+  9	'-x, -y, z+1/2'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+K1+	1
+W3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+K1 K1+ 2 a 0 0 0.25 1. 0 5. 
+K2 K1+ 4 f 0.3333 0.6667 0.5718(11) 1. 0 5. 
+W1 W3+ 4 f 0.3333 0.6667 0.3241(2) 1. 0 2.6 
+Cl1 Cl1- 6 h 0.4588(56) 0.4472(56) 0.25 1. 0 3.6 
+Cl2 Cl1- 12 i 0.1348(38) 0.3506(38) 0.4074(12) 1. 0 5.2 
+
+#End of data_16760-ICSD
+
+

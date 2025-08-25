@@ -1,0 +1,102 @@
+data_422701-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                422701
+_audit_creation_date               2012/02/01
+_chemical_name_systematic
+;
+Diindium(III) Diarsenate Dichloride
+;
+_chemical_formula_structural       'In2 (As2 O5) Cl2'
+_chemical_formula_sum              'As2 Cl2 In2 O5'
+_publ_section_title
+;
+Syntheses, crystal structures, and optical properties of indium 
+arsenic(III) oxide halides: In2 (As2 O5) Cl2 and In4 (As2 O5) (As3 
+O7) Br3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'European Journal of Inorganic Chemistry  (online)'
+ 2011 2011 26 4069 4076 EJICFO
+_publ_author_name
+;
+Jiang Xiaoming;Xu Zhongning;Zhao Zhongyan;Guo Shengping;Guo 
+Guocong;Huang Jinshun
+;
+_cell_length_a                     6.6957(12)
+_cell_length_b                     7.4580(18)
+_cell_length_c                     8.9568(19)
+_cell_angle_alpha                  108.434(9)
+_cell_angle_beta                   104.983(2)
+_cell_angle_gamma                  102.045(4)
+_cell_volume                       388.77
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.063
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As3+	3
+Cl1-	-1
+In3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+In1 In3+ 2 i 0.59956(10) 0.30445(8) 0.47609(9) 1 0 0.0128(2) 
+In2 In3+ 2 i 0.14796(10) 0.22570(9) 0.66220(9) 1 0 0.01236(19) 
+As1 As3+ 2 i 0.10931(15) 0.15471(12) 0.24572(12) 1 0 0.0120(3) 
+As2 As3+ 2 i 0.29837(15) 0.77117(12) 0.20106(12) 1 0 0.0121(3) 
+Cl1 Cl1- 2 i 0.7642(4) 0.3881(3) 0.2806(3) 1 0 0.0189(7) 
+Cl2 Cl1- 2 i 0.2485(4) 0.2895(3) 0.9576(3) 1 0 0.0255(8) 
+O1 O2- 2 i 0.1648(9) 0.7318(8) 0.3421(8) 1 0 0.0120(17) 
+O2 O2- 2 i 0.4638(9) 0.2121(8) 0.6506(7) 1 0 0.0129(19) 
+O3 O2- 2 i 0.3385(10) 0.0381(9) 0.2656(8) 1 0 0.0192(18) 
+O4 O2- 2 i 0.3145(10) 0.3794(9) 0.3850(8) 1 0 0.0177(19) 
+O5 O2- 2 i 0.0045(10) 0.0941(8) 0.3961(8) 1 0 0.0130(18) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+In1 In3+ 0.0072(3) 0.0073(2) 0.0256(3) 0.0024(2) 0.0055(2) 0.0085(2)
+In2 In3+ 0.0053(3) 0.0072(2) 0.0239(3) 0.0003(2) 0.0052(2) 0.0064(2)
+As1 As3+ 0.0079(4) 0.0058(3) 0.0221(5) 0.0001(3) 0.0039(4) 0.0075(3)
+As2 As3+ 0.0073(4) 0.0060(4) 0.0217(5) 0.0011(3) 0.0042(4) 0.0050(3)
+Cl1 Cl1- 0.0204(11) 0.0065(9) 0.0305(12) 0.0019(8) 0.0140(9) 0.0057(8)
+Cl2 Cl1- 0.0212(13) 0.0188(10) 0.0298(13) -0.0020(9) 0.0008(11) 0.0130(9)
+O1 O2- 0.005(2) 0.013(2) 0.019(3) 0.0027(19) 0.008(2) 0.0046(19)
+O2 O2- 0.010(3) 0.014(3) 0.010(3) -0.003(2) 0.006(2) 0.002(2)
+O3 O2- 0.016(3) 0.020(2) 0.029(3) 0.011(2) 0.007(2) 0.016(2)
+O4 O2- 0.017(3) 0.013(2) 0.015(3) -0.001(2) -0.003(2) 0.0055(19)
+O5 O2- 0.008(3) 0.011(2) 0.014(3) 0.0014(19) -0.005(2) 0.0045(19)
+#End of data_422701-ICSD
+
+

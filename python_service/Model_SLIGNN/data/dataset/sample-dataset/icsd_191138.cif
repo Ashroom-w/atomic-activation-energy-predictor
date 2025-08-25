@@ -1,0 +1,106 @@
+data_191138-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                191138
+_audit_creation_date               2014/08/01
+_chemical_name_systematic
+;
+Dimanganese Tripraseodymium Triantimonate
+;
+_chemical_formula_structural       'Mn2 Pr3 (Sb3 O14)'
+_chemical_formula_sum              'Mn2 O14 Pr3 Sb3'
+_publ_section_title
+;
+Crystal structure of Mn2 Ln3 Sb3 O14 (Ln=La, Pr and Nd): A new 
+ordered rhombohedral pyrochlore
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2014 213 * 165 168 JSSCBI
+_publ_author_name                  'Fu, W.T.;Ijdo, D.J.W.'
+_cell_length_a                     7.48392(8)
+_cell_length_b                     7.48392(8)
+_cell_length_c                     17.6571(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       856.46
+_cell_formula_units_Z              3
+_symmetry_space_group_name_H-M     'R -3 m H'
+_symmetry_Int_Tables_number        166
+_refine_ls_R_factor_all            0.0524
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, -y, -z'
+  2	'-x, -x+y, -z'
+  3	'y, x, -z'
+  4	'x-y, x, -z'
+  5	'y, -x+y, -z'
+  6	'-x, -y, -z'
+  7	'-x+y, y, z'
+  8	'x, x-y, z'
+  9	'-y, -x, z'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+ 13	'x-y+2/3, -y+1/3, -z+1/3'
+ 14	'x-y+1/3, -y+2/3, -z+2/3'
+ 15	'-x+2/3, -x+y+1/3, -z+1/3'
+ 16	'-x+1/3, -x+y+2/3, -z+2/3'
+ 17	'y+2/3, x+1/3, -z+1/3'
+ 18	'y+1/3, x+2/3, -z+2/3'
+ 19	'x-y+2/3, x+1/3, -z+1/3'
+ 20	'x-y+1/3, x+2/3, -z+2/3'
+ 21	'y+2/3, -x+y+1/3, -z+1/3'
+ 22	'y+1/3, -x+y+2/3, -z+2/3'
+ 23	'-x+2/3, -y+1/3, -z+1/3'
+ 24	'-x+1/3, -y+2/3, -z+2/3'
+ 25	'-x+y+2/3, y+1/3, z+1/3'
+ 26	'-x+y+1/3, y+2/3, z+2/3'
+ 27	'x+2/3, x-y+1/3, z+1/3'
+ 28	'x+1/3, x-y+2/3, z+2/3'
+ 29	'-y+2/3, -x+1/3, z+1/3'
+ 30	'-y+1/3, -x+2/3, z+2/3'
+ 31	'-x+y+2/3, -x+1/3, z+1/3'
+ 32	'-x+y+1/3, -x+2/3, z+2/3'
+ 33	'-y+2/3, x-y+1/3, z+1/3'
+ 34	'-y+1/3, x-y+2/3, z+2/3'
+ 35	'x+2/3, y+1/3, z+1/3'
+ 36	'x+1/3, y+2/3, z+2/3'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mn2+	2
+O2-	-2
+Pr3+	3
+Sb5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Mn1 Mn2+ 3 a 0 0 0 1. 0 0.30(1) 
+Mn2 Mn2+ 3 b 0 0 0.5 1. 0 0.30(1) 
+Sb1 Sb5+ 9 d 0.5 0 0.5 1. 0 0.30(1) 
+Pr1 Pr3+ 9 e 0.5 0 0 1. 0 0.30(1) 
+O1 O2- 6 c 0 0 0.3870(10) 1. 0 0.30(1) 
+O2 O2- 18 h 0.5312(6) 0.4688(6) 0.1489(4) 1. 0 0.30(1) 
+O3 O2- 18 h 0.1437(6) 0.8563(6) -0.0570(5) 1. 0 0.30(1) 
+
+#End of data_191138-ICSD
+
+

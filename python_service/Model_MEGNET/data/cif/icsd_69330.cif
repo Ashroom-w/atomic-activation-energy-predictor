@@ -1,0 +1,76 @@
+data_69330-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                69330
+_audit_creation_date               1992/08/20
+_audit_update_record               2012/08/01
+_chemical_name_systematic          'Diholmium Dicopper Oxide'
+_chemical_formula_structural       'Ho2 Cu2 O5'
+_chemical_formula_sum              'Cu2 Ho2 O5'
+_publ_section_title
+;
+Crystal structure refinement and magnetic ordering in R2Cu2O5(R=Ho, 
+Tm, Yb) compounds
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Solid State Communications' 1990 75 10 785 788 SSCOA4
+_publ_author_name
+;
+Murasik, A.;Fischer, P.;Troc, R.;Bukowski, Z.
+;
+_cell_length_a                     10.8126(5)
+_cell_length_b                     12.4485(6)
+_cell_length_c                     3.4969(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       470.69
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n 21 a'
+_symmetry_Int_Tables_number        33
+_refine_ls_R_factor_all            0.035
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'-x+1/2, y+1/2, z+1/2'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Ho3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Ho1 Ho3+ 4 a 0.2061(13) 0 0.2202(17) 1. 0 0.1 
+Ho2 Ho3+ 4 a 0.0399(13) 0.3301(4) 0.2267(16) 1. 0 0.1 
+Cu1 Cu2+ 4 a 0.9893(9) 0.1153(15) 0.6561(24) 1. 0 0.58(8) 
+Cu2 Cu2+ 4 a 0.2600(9) 0.2180(14) 0.6666(24) 1. 0 0.58(8) 
+O1 O2- 4 a 0.1704(14) 0.3577(15) 0.7286(29) 1. 0 0.30(7) 
+O2 O2- 4 a 0.3227(16) 0.0614(16) 0.7142(30) 1. 0 0.30(7) 
+O3 O2- 4 a 0.1240(16) 0.1680(17) 0.3344(19) 1. 0 0.30(7) 
+O4 O2- 4 a 0.4277(18) 0.2582(16) 0.7494(26) 1. 0 0.30(7) 
+O5 O2- 4 a 0.4312(14) 0.4785(15) 0.2316(30) 1. 0 0.30(7) 
+
+#End of data_69330-ICSD
+
+

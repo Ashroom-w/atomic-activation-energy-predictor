@@ -1,0 +1,101 @@
+data_183990-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                183990
+_audit_creation_date               2012/08/01
+_chemical_name_systematic          'Lead Manganese Oxide (3/7/15)'
+_chemical_formula_structural       'Pb3 Mn7 O15'
+_chemical_formula_sum              'Mn7 O15 Pb3'
+_publ_section_title
+;
+Temperature-dependent features of Pb3 Mn7 O15 crystal structure
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physica B, Condensed Matter' 2012 407 * 689 693 PHYBE3
+_publ_author_name
+;
+Volkov, N.V.;Solovyov, L.A.;Eremin, A. V.;Sablina, K.A.;Misjul, 
+S.V.;Molokeev, M.S.;Zaitsev, A.I.;Gorev, M.V.;Bovina, 
+A.F.;Mihashenok, N.V.
+;
+_cell_length_a                     13.5939(1)
+_cell_length_b                     17.3027(5)
+_cell_length_c                     10.0305(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       2359.29
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0283
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mn3.43+	3.43
+O2-	-2
+Pb2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 4 c 0.2415(2) 0.25 0.8559(2) 1. 0 0.026(1) 
+Pb2 Pb2+ 8 d 0.2508(1) 0.0561(1) 0.4399(2) 1. 0 0.023(1) 
+Pb3 Pb2+ 4 c 0.2294(1) 0.25 0.5099(2) 1. 0 0.026(1) 
+Pb4 Pb2+ 8 d 0.2426(1) 0.11865(8) 0.114(1) 1. 0 0.023(1) 
+Mn1 Mn3.43+ 8 d -0.0022(5) 0.0818(3) 0.257(1) 1. 0 0.022(1) 
+Mn2 Mn3.43+ 8 d 0.4901(4) 0.3355(4) 0.9906(8) 1. 0 0.019(2) 
+Mn3 Mn3.43+ 8 d -0.0090(3) 0.1659(4) 0.0021(8) 1. 0 0.017(2) 
+Mn4 Mn3.43+ 8 d 0.6420(3) 0.4159(4) 0.7517(7) 1. 0 0.012(2) 
+Mn5 Mn3.43+ 8 d 0.8488(3) 0.0831(4) 0.7585(8) 1. 0 0.012(2) 
+Mn6 Mn3.43+ 4 c -0.0129(6) 0.250 0.759(1) 1. 0 0.012(2) 
+Mn7 Mn3.43+ 4 a 0 0 0 1. 0 0.017(2) 
+Mn8 Mn3.43+ 4 b 0 0 0.5 1. 0 0.018(2) 
+Mn9 Mn3.43+ 4 c -0.0086(6) 0.250 0.254(1) 1. 0 0.016(2) 
+O1 O2- 8 d 0.582(1) 0.508(1) 0.686(3) 1. 0 0.026(2) 
+O2 O2- 8 d 0.916(1) 0.993(1) 0.645(2) 1. 0 0.026(2) 
+O3 O2- 8 d 0.579(2) 0.414(1) 0.910(2) 1. 0 0.026(2) 
+O4 O2- 8 d 0.918(2) 0.084(1) 0.923(3) 1. 0 0.026(2) 
+O5 O2- 8 d 0.564(2) 0.325(1) 0.656(2) 1. 0 0.026(2) 
+O6 O2- 8 d 0.907(1) 0.166(1) 0.674(2) 1. 0 0.026(2) 
+O7 O2- 8 d 0.257(1) 0.013(1) 0.657(2) 1. 0 0.011(2) 
+O8 O2- 8 d 0.232(1) 0.160(1) 0.682(2) 1. 0 0.011(2) 
+O9 O2- 8 d 0.253(1) 0.072(1) 0.892(2) 1. 0 0.011(2) 
+O10 O2- 4 c 0.076(2) 0.250 0.110(3) 1. 0 0.043(3) 
+O11 O2- 4 c 0.408(2) 0.250 0.089(4) 1. 0 0.043(3) 
+O12 O2- 8 d 0.580(2) 0.667(1) 0.676(3) 1. 0 0.043(3) 
+O13 O2- 8 d 0.933(2) 0.833(1) 0.665(3) 1. 0 0.043(3) 
+O14 O2- 4 c 0.415(2) 0.250 0.575(3) 1. 0 0.021(3) 
+O15 O2- 4 c 0.064(2) 0.250 0.585(3) 1. 0 0.021(3) 
+O16 O2- 8 d 0.931(1) 0.585(1) 0.911(2) 1. 0 0.021(3) 
+O17 O2- 8 d 0.581(1) 0.918(1) 0.935(2) 1. 0 0.021(3) 
+
+#End of data_183990-ICSD
+
+

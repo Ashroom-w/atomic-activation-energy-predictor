@@ -1,0 +1,120 @@
+data_238666-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238666
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Barium Tellurium Molybdate(VI) - Gamma Hp
+;
+_chemical_formula_structural       'Ba Te Mo2 O9'
+_chemical_formula_sum              'Ba1 Mo2 O9 Te1'
+_publ_section_title
+;
+New high-pressure polymorph of the nonlinear optical crystal Ba Te 
+Mo2 O9
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Crystal Growth and Design' 2015 15 7 3110 3113 CGDEFU
+_publ_author_name
+;
+Yu, Dehong;Sun, Dehui;Avdeev, Maxim;Wu, Qian;Tian, Xiangxin;Gu, 
+Qinfen;Tao, Xutang
+;
+_cell_length_a                     14.5492(18)
+_cell_length_b                     5.4707(8)
+_cell_length_c                     17.3999(22)
+_cell_angle_alpha                  90.0
+_cell_angle_beta                   90.0
+_cell_angle_gamma                  88.969(6)
+_cell_volume                       1384.7
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P 1 1 21'
+_symmetry_Int_Tables_number        4
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, z+1/2'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Mo6+	6
+O2-	-2
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 2 a 0.8463(27) 0.058(5) 0.706(4) 1.0 0 0.006(6) 
+Ba2 Ba2+ 2 a 0.6131(25) 0.451(5) 0.7526(35) 1.0 0 0.006(6) 
+Ba3 Ba2+ 2 a -0.3340(25) 0.027(5) 1.199(4) 1.0 0 0.006(6) 
+Ba4 Ba2+ 2 a -0.0866(27) 0.516(6) 1.2637(34) 1.0 0 0.006(6) 
+Mo1 Mo6+ 2 a 0.74289 0.51943 0.57244 1.0 0 0.112(8) 
+Mo2 Mo6+ 2 a 0.6627 0.52207 0.35036 1.0 0 0.112(8) 
+Mo3 Mo6+ 2 a 0.50978 1.01397 0.39096 1.0 0 0.112(8) 
+Mo4 Mo6+ 2 a 0.58844 1.02435 0.6131 1.0 0 0.112(8) 
+Mo5 Mo6+ 2 a -0.24289 0.51943 1.07244 1.0 0 0.112(8) 
+Mo6 Mo6+ 2 a -0.1627 0.52207 0.85036 1.0 0 0.112(8) 
+Mo7 Mo6+ 2 a -0.00978 1.01397 0.89096 1.0 0 0.112(8) 
+Mo8 Mo6+ 2 a -0.08844 1.02435 1.1131 1.0 0 0.112(8) 
+O1 O2- 2 a 0.66938 0.172 0.5575 1.0 0 0.070(15) 
+O2 O2- 2 a 0.84435 0.2578 0.5535 1.0 0 0.070(15) 
+O3 O2- 2 a 0.739 0.4405 0.6684 1.0 0 0.070(15) 
+O4 O2- 2 a 0.8244 0.7365 0.5713 1.0 0 0.070(15) 
+O5 O2- 2 a 0.6485 0.9531 0.6946 1.0 0 0.067(15) 
+O6 O2- 2 a 0.5171 1.2499 0.6424 1.0 0 0.067(15) 
+O7 O2- 2 a 0.4948 0.7537 0.6379 1.0 0 0.067(15) 
+O8 O2- 2 a 0.6413 0.6795 0.56148 1.0 0 0.067(15) 
+O9 O2- 2 a 0.7431 0.453 0.4532 1.0 0 0.067(15) 
+O10 O2- 2 a 0.90867 0.2537 0.4101 1.0 0 0.067(15) 
+O11 O2- 2 a 0.7571 0.2552 0.3261 1.0 0 0.067(15) 
+O12 O2- 2 a 0.5989 0.4497 0.2709 1.0 0 0.067(15) 
+O13 O2- 2 a 0.58481 0.679 0.40732 1.0 0 0.067(15) 
+O14 O2- 2 a 0.734 0.7422 0.3174 1.0 0 0.067(15) 
+O15 O2- 2 a 0.5129 0.9439 0.2949 1.0 0 0.067(15) 
+O16 O2- 2 a 0.4242 1.2227 0.3934 1.0 0 0.067(15) 
+O17 O2- 2 a 0.60892 1.1834 0.40212 1.0 0 0.067(15) 
+O18 O2- 2 a 0.5089 0.9499 0.5116 1.0 0 0.067(15) 
+O19 O2- 2 a -0.16938 0.172 1.0575 1.0 0 0.067(15) 
+O20 O2- 2 a -0.34435 0.2578 1.0535 1.0 0 0.067(15) 
+O21 O2- 2 a -0.239 0.4405 1.1684 1.0 0 0.067(15) 
+O22 O2- 2 a -0.3244 0.7365 1.0713 1.0 0 0.067(15) 
+O23 O2- 2 a -0.1485 0.9531 1.1946 1.0 0 0.067(15) 
+O24 O2- 2 a -0.0171 1.2499 1.1424 1.0 0 0.067(15) 
+O25 O2- 2 a 0.0052 0.7537 1.1379 1.0 0 0.067(15) 
+O26 O2- 2 a -0.1413 0.6795 1.06148 1.0 0 0.067(15) 
+O27 O2- 2 a -0.2431 0.453 0.9532 1.0 0 0.067(15) 
+O28 O2- 2 a -0.40867 0.2537 0.9101 1.0 0 0.067(15) 
+O29 O2- 2 a -0.2571 0.2552 0.8261 1.0 0 0.067(15) 
+O30 O2- 2 a -0.0989 0.4497 0.7709 1.0 0 0.067(15) 
+O31 O2- 2 a -0.08481 0.679 0.90732 1.0 0 0.067(15) 
+O32 O2- 2 a -0.234 0.7422 0.8174 1.0 0 0.067(15) 
+O33 O2- 2 a -0.0129 0.9439 0.7949 1.0 0 0.067(15) 
+O34 O2- 2 a 0.0758 1.2227 0.8934 1.0 0 0.067(15) 
+O35 O2- 2 a -0.10892 1.1834 0.90212 1.0 0 0.067(15) 
+O36 O2- 2 a -0.0089 0.9499 1.0116 1.0 0 0.067(15) 
+Te1 Te4+ 2 a 0.7938(21) 0.143(5) 0.4286(31) 1.0 0 0.001(8) 
+Te2 Te4+ 2 a 0.4616(20) 0.605(5) 0.5404(29) 1.0 0 0.001(8) 
+Te3 Te4+ 2 a -0.2672(23) 0.142(5) 0.9456(33) 1.0 0 0.001(8) 
+Te4 Te4+ 2 a 0.0044(20) 0.668(5) 1.0372(30) 1.0 0 0.001(8) 
+
+#End of data_238666-ICSD
+
+

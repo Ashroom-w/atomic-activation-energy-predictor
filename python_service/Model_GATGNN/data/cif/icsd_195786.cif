@@ -1,0 +1,84 @@
+data_195786-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                195786
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Potassium Niobium Octaoxodivanadate
+;
+_chemical_formula_structural       'K Nb (V2 O8)'
+_chemical_formula_sum              'K1 Nb1 O8 V2'
+_publ_section_title
+;
+Synthesis and structural characterization of A M V2 O8 (A = K, Rb, 
+Tl, Cs; M = Nb, Ta) vanadates: a structural comparison of A(+) M(5+) 
+V2 O8 vanadates and A(+) M(5+) P2 O8 phosphates
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2015 44 39 17399 17408 DTARAF
+_publ_author_name
+;
+Paidi, Anil Kumar;Devi, R. Nandini;Vidyasagar, Kanamaluru
+;
+_cell_length_a                     14.8400(6)
+_cell_length_b                     5.6037(2)
+_cell_length_c                     8.5472(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       710.78
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0754
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+Nb5+	5
+O2-	-2
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Nb1 Nb5+ 4 c 0.1158(4) 0.250 0.6914(6) 1. 0 
+K1 K1+ 4 c 0.3754(11) 0.250 0.5467(13) 1. 0 
+V1 V5+ 4 c 0.2885(7) 0.250 0.9930(11) 1. 0 
+V2 V5+ 4 c 0.0310(6) 0.250 0.2845(10) 1. 0 
+O1 O2- 8 d 0.2024(11) 0.0139(28) 0.5996(21) 1. 0 
+O2 O2- 8 d 0.0364(13) -0.0047(25) 0.7768(20) 1. 0 
+O3 O2- 4 c 0.1863(15) 0.250 0.8888(26) 1. 0 
+O4 O2- 4 c 0.0530(19) 0.250 0.4861(20) 1. 0 
+O5 O2- 4 c 0.3655(17) 0.250 0.8546(28) 1. 0 
+O6 O2- 4 c 0.3749(17) -0.250 0.6948(31) 1. 0 
+
+#End of data_195786-ICSD
+
+

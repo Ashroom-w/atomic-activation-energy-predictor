@@ -1,0 +1,105 @@
+data_411986-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                411986
+_audit_creation_date               2002/10/01
+_chemical_name_systematic          'Heptacesium Hexacopper Fluoride'
+_chemical_formula_structural       'Cs7 Cu6 F19'
+_chemical_formula_sum              'Cs7 Cu6 F19'
+_publ_section_title
+;
+Ueber Cs2 Zn Cu3 F10 und die Kristallstruktur von Cs7 Cu6 F19
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2002 628 * 222 228 ZAACAB
+_publ_author_name                  'Kaiser, V.;Babel, D.'
+_cell_length_a                     15.593(3)
+_cell_length_b                     6.229(1)
+_cell_length_c                     11.760(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   99.05(3)
+_cell_angle_gamma                  90.
+_cell_volume                       1128.02
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/a 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0456
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x+1/2, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cs1+	1
+Cu2+	2
+F1-	-1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cs1 Cs1+ 4 e 0.29106(5) 0.51054(17) 0.40688(6) 1. 0 
+Cs2 Cs1+ 4 e 0.06968(5) 0.5004(2) 0.15619(6) 1. 0 
+Cs3 Cs1+ 4 e 0.34608(5) 0.51112(19) 0.05240(6) 1. 0 
+Cs4 Cs1+ 2 b 0 0.5 0.5 1. 0 
+Cu1 Cu2+ 4 e 0.01242(8) -.0083(4) 0.32901(11) 1. 0 
+Cu2 Cu2+ 4 e 0.34697(8) 0.0116(3) 0.22768(11) 1. 0 
+Cu3 Cu2+ 4 e 0.17728(8) 0.0025(3) 0.26988(11) 1. 0 
+F1 F1- 4 e 0.1227(9) 0.2140(16) 0.3590(12) 1. 0 
+F2 F1- 4 e 0.1161(7) -.2067(15) 0.3627(10) 1. 0 
+F3 F1- 4 e 0.2405(9) 0.2241(19) 0.1840(13) 1. 0 
+F4 F1- 4 e 0.2311(7) -.2070(14) 0.1864(10) 1. 0 
+F5 F1- 4 e 0.4317(9) 0.270(2) 0.2841(15) 1. 0 
+F6 F1- 4 e 0.4282(7) -.247(2) 0.2821(14) 1. 0 
+F7 F1- 4 e 0.3755(5) 0.0082(19) 0.0791(6) 1. 0 
+F8 F1- 4 e 0.0519(5) 0.0024(19) 0.1678(7) 1. 0 
+F9 F1- 4 e 0.3036(5) 0.0049(19) 0.3739(6) 1. 0 
+F10 F1- 2 d 0 0 0.5 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cs1 Cs1+ 0.0226(4) 0.0134(4) 0.0195(3) -.0010(4) 0.0026(2) -.0060(5)
+Cs2 Cs1+ 0.0216(3) 0.0241(4) 0.0209(3) -.0018(5) 0.0025(2) 0.0024(6)
+Cs3 Cs1+ 0.0351(4) 0.0172(4) 0.0200(3) 0.0089(5) 0.0028(3) -.0018(5)
+Cs4 Cs1+ 0.0276(5) 0.0252(6) 0.0202(5) -.0046(7) -.0012(4) -.0011(9)
+Cu1 Cu2+ 0.0132(6) 0.0221(8) 0.0188(6) 0.0083(9) 0.0044(5) 0.0021(10)
+Cu2 Cu2+ 0.0149(6) 0.0113(7) 0.0177(6) -.0034(7) 0.0045(5) -.0047(9)
+Cu3 Cu2+ 0.0127(5) 0.0191(6) 0.0189(6) 0.0023(9) 0.0043(4) 0.0058(11)
+F1 F1- 0.046(8) 0.026(5) 0.033(8) 0.015(5) 0.017(6) 0.007(5)
+F2 F1- 0.035(6) 0.021(5) 0.016(6) 0.018(4) -.010(5) 0.003(4)
+F3 F1- 0.047(7) 0.034(6) 0.036(8) -.020(5) 0.005(6) 0.004(5)
+F4 F1- 0.030(5) 0.010(4) 0.022(6) 0.006(3) -.001(4) -.003(4)
+F5 F1- 0.040(8) 0.040(6) 0.032(8) 0.010(5) 0.006(6) -.006(5)
+F6 F1- 0.006(5) 0.069(7) 0.034(8) 0.008(4) 0.004(5) -.027(5)
+F7 F1- 0.034(4) 0.027(4) 0.021(3) -.006(5) 0.008(3) -.007(5)
+F8 F1- 0.047(5) 0.026(4) 0.028(4) -.014(6) -.003(3) 0.005(6)
+F9 F1- 0.038(4) 0.028(4) 0.025(4) -.014(5) 0.010(3) 0.012(5)
+F10 F1- 0.034(6) 0.024(6) 0.048(7) 0.014(8) 0.015(5) 0.003(9)
+#End of data_411986-ICSD
+
+

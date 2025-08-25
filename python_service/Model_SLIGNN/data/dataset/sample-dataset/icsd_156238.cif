@@ -1,0 +1,106 @@
+data_156238-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                156238
+_audit_creation_date               2007/08/01
+_audit_update_record               2008/08/01
+_chemical_name_systematic
+;
+Hexacopper(I) Germanium Tungsten Sulfide
+;
+_chemical_formula_structural       'Cu6 Ge W S8'
+_chemical_formula_sum              'Cu6 Ge1 S8 W1'
+_chemical_name_mineral             Catamarcaite
+_publ_section_title
+;
+Catamarcaite, Cu6 Ge W S8, a new germanium sulfide mineral species 
+from Capillitas, Catamarca, Argentina: description, paragenesis and 
+crystal structure
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Canadian Mineralogist' 2006 44 * 1481 1497 CAMIA6
+_publ_author_name
+;
+Putz, H.;Paar, W.H.;Topa, D.;Makovicky, E.;Roberts, A.C.
+;
+_cell_length_a                     7.5238(8)
+_cell_length_b                     7.5238(8)
+_cell_length_c                     12.390(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       607.4
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 63 m c'
+_symmetry_Int_Tables_number        186
+_refine_ls_R_factor_all            0.0486
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -x+y, z+1/2'
+  2	'x-y, -y, z+1/2'
+  3	'y, x, z+1/2'
+  4	'x-y, x, z+1/2'
+  5	'y, -x+y, z+1/2'
+  6	'-x, -y, z+1/2'
+  7	'x, x-y, z'
+  8	'-x+y, y, z'
+  9	'-y, -x, z'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Ge4+	4
+S2-	-2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+W1 W6+ 2 b 0.3333 0.6667 0.4810(2) 1. 0 0.0085(3) 
+Cu1 Cu1+ 6 c 0.8402(2) 0.1598(2) 0.1049(2) 1. 0 0.0177(6) 
+Cu2 Cu1+ 6 c 0.5044(2) 0.4956(2) 0.3536(2) 1. 0 0.0189(6) 
+Ge1 Ge4+ 2 a 0 0 0.3513(2) 1. 0 0.0085(6) 
+S1 S2- 2 b 0.3333 0.6667 0.3002(6) 1. 0 0.016(2) 
+S2 S2- 6 c 0.5032(3) 0.4968(3) 0.0419(4) 1. 0 0.0142(1) 
+S3 S2- 6 c 0.8381(3) 0.6762(6) 0.2904(4) 1. 0 0.011(1) 
+S4 S2- 2 a 0 0 0.5311(7) 1. 0 0.011(1) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+W1 W6+ 0.0103(3) 0.0103(3) 0.0051(4) 0.0051(2) 0. 0.
+Cu1 Cu1+ 0.022(1) 0.022(1) 0.013(1) 0.0137(9) -0.0016(5) 0.0016(5)
+Cu2 Cu1+ 0.0197(9) 0.0197(9) 0.0166(9) 0.0094(9) 0.0015(5) -0.0015(5)
+Ge1 Ge4+ 0.0100(9) 0.0100(9) 0.006(1) 0.0050(4) 0. 0.
+S1 S2- 0.020(3) 0.020(3) 0.009(3) 0.010(1) 0. 0.
+S2 S2- 0.016(2) 0.016(2) 0.009(3) 0.006(2) -0.0016(9) 0.0016(9)
+S3 S2- 0.012(2) 0.010(2) 0.010(2) 0.005(1) -0.0002(8) -0.001(2)
+S4 S2- 0.015(2) 0.015(2) 0.004(3) 0.007(1) 0. 0.
+#End of data_156238-ICSD
+
+

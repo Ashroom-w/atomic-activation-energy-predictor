@@ -1,0 +1,101 @@
+data_55701-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                55701
+_audit_creation_date               2005/10/01
+_chemical_name_systematic
+;
+Hexapotassium Mue-oxalato-bis(dioxalatooxovanadate(IV)) Tetrahydrate
+;
+_chemical_formula_structural
+;
+K6 (((V O) (C2 O4)2)2 (C2 O4)) (H2 O)4
+;
+_chemical_formula_sum              'C10 H8 K6 O26 V2'
+_publ_section_title
+;
+Crystal and molecular structure of potassium mue-oxalato-
+bis(dioxalatooxovanadium(IV)) tetrahydrate, K6 ((V O)2 (C2 O4)5) * 
+4(H2 O)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Jiegon Huaxue' 1983 2 4 269 272 JHUADF
+_publ_author_name
+;
+Zhou Kangjing;Huang Jin Ling;Lu Jiaxi
+;
+_cell_length_a                     16.149(5)
+_cell_length_b                     7.304(2)
+_cell_length_c                     23.591(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   94.62(2)
+_cell_angle_gamma                  90.
+_cell_volume                       2773.57
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.085
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C3+	3
+H1+	1
+K1+	1
+O2-	-2
+V4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+V1 V4+ 8 f 0.3378(1) 0.0175(4) 0.1218(1) 1. 0 1.20 
+K1 K1+ 8 f 0.2772(2) 0.9673(8) 0.8683(1) 1. 0 1.86 
+K2 K1+ 8 f 0.3866(3) 0.5022(7) 0.8102(2) 1. 0 4.62 
+K3 K1+ 8 f 0.3618(2) 0.2842(5) 0.9849(1) 1. 0 1.83 
+O1 O2- 8 f 0.2266(7) 0.3240(10) 0.8986(1) 1. 0 2.26 
+O2 O2- 8 f 0.2382(6) 0.5160(10) 0.0140(4) 1. 0 1.72 
+O3 O2- 8 f 0.2959(7) 0.1760(10) 0.5661(4) 1. 0 2.03 
+O4 O2- 8 f 0.2887(8) 0.1870(20) 0.7715(5) 1. 0 3.09 
+O5 O2- 8 f 0.3877(7) 0.1280(20) 0.2872(4) 1. 0 2.15 
+O6 O2- 8 f 0.2822(6) 0.1260(10) 0.6785(4) 1. 0 1.77 
+O7 O2- 8 f 0.1094(6) 0.3680(20) 0.8070(4) 1. 0 1.79 
+O8 O2- 8 f 0.0695(6) 0.3860(20) 0.9218(4) 1. 0 2.59 
+O9 O2- 8 f 0.4337(9) 0.2650(30) 0.8865(6) 1. 0 10.4 
+O10 O2- 8 f 0.0360(7) 0.1880(20) 0.6364(5) 1. 0 3.16 
+O11 O2- 8 f 0.4321(8) 0.0880(30) 0.4364(6) 1. 0 9.49 
+O12 O2- 8 f 0.0576(15) 0.1080(30) 0.4821(13) 1. 0 13.1 
+O13 O2- 8 f 0.0878(15) 0.0090(20) 0.3036(9) 1. 0 12.0 
+C1 C3+ 8 f 0.2666(9) 0.1560(20) 0.5137(6) 1. 0 1.40 
+C2 C3+ 8 f 0.3088(10) 0.1000(20) 0.7312(6) 1. 0 1.91 
+C3 C3+ 8 f 0.5005(12) 0.0290(40) 0.0827(7) 1. 0 5.17 
+C4 C3+ 8 f 0.4981(13) 0.1520(30) 0.8860(7) 1. 0 5.45 
+C5 C3+ 8 f 0.1314(7) 0.4310(20) 0.7597(7) 1. 0 1.44 
+#Position of  Element of H Is Undetermined.
+#End of data_55701-ICSD
+
+

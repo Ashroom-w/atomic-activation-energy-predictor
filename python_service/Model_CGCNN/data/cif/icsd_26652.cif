@@ -1,0 +1,71 @@
+data_26652-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                26652
+_audit_creation_date               1986/10/16
+_audit_update_record               2005/10/01
+_chemical_name_systematic
+;
+Potassium Tetrabromoaurate Dihydrate
+;
+_chemical_formula_structural       'K (Au Br4) (H2 O)2'
+_chemical_formula_sum              'H4 Au1 Br4 K1 O2'
+_publ_section_title
+;
+The stereochemistry of quadricovalent atoms: Trivalent gold
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of the Chemical Society' 1936 1936 * 1635 1637 JCSOA9
+_publ_author_name                  'Cox, E.G.;Webster, K.C.'
+_cell_length_a                     9.53
+_cell_length_b                     11.95
+_cell_length_c                     4.24
+_cell_angle_alpha                  90.
+_cell_angle_beta                   94.40
+_cell_angle_gamma                  90.
+_cell_volume                       481.44
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/a 1'
+_symmetry_Int_Tables_number        14
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x+1/2, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Au3+	3
+Br1-	-1
+H1+	1
+K1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Au1 Au3+ 2 a 0 0 0 1. 0 
+K1 K1+ 2 b 0.5 0 0.5 1. 0 
+Br1 Br1- 4 e 0.189 -.104 0.355 1. 0 
+Br2 Br1- 4 e 0.142 0.168 -.13 1. 0 
+O1 O2- 4 e -.09 0.28 0.2 1. 2 
+#Position of 8 Elements of H Are Undetermined.
+#End of data_26652-ICSD
+
+

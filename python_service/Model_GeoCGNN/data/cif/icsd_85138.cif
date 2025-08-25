@@ -1,0 +1,74 @@
+data_85138-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                85138
+_audit_creation_date               1999/06/02
+_audit_update_record               2012/08/01
+_chemical_name_systematic          'Dicopper(I) Germanium Sulfide'
+_chemical_formula_structural       'Cu2 Ge S3'
+_chemical_formula_sum              'Cu2 Ge1 S3'
+_publ_section_title
+;
+Synthesis and single-crystal structural study of Cu2 Ge S3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Research Bulletin' 1997 32 10 1371 1376 MRBUAC
+2 'Phase Transition' 1992 38 * 127 220 PHTRDP
+_publ_author_name
+;
+de Chalbaud, L.M.;Diaz de Delgado, G.;Delgado, J.M.;Mora, 
+A.E.;Sagredo, V.
+;
+_cell_length_a                     6.449(2)
+_cell_length_b                     11.319(3)
+_cell_length_c                     6.428(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   108.37(2)
+_cell_angle_gamma                  90.
+_cell_volume                       445.31
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 c 1'
+_symmetry_Int_Tables_number        9
+_refine_ls_R_factor_all            0.047
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'x, y, z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Ge4+	4
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cu1 Cu1+ 4 a 0.3799(8) 0.2481(1) 0.6407(6) 1. 0 0.0210(8) 
+Cu2 Cu1+ 4 a 0.3869(8) 0.4130(1) 0.1398(7) 1. 0 0.0205(10) 
+Ge1 Ge4+ 4 a 0.3604(9) 0.0860(1) 0.1192(6) 1. 0 0.0121(4) 
+S1 S2- 4 a 0 0.4214(2) 0 1. 0 0.0111(5) 
+S2 S2- 4 a 0.0036(4) 0.0840(2) 0.0187(5) 1. 0 0.0125(7) 
+S3 S2- 4 a 0.5032(4) 0.2432(2) 0.0166(4) 1. 0 0.0133(7) 
+
+#End of data_85138-ICSD
+
+

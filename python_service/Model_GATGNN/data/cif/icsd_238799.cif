@@ -1,0 +1,77 @@
+data_238799-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238799
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Chromium Dimanganese Antimony Hexaoxide
+;
+_chemical_formula_structural       'Cr Mn2 Sb O6'
+_chemical_formula_sum              'Cr1 Mn2 O6 Sb1'
+_publ_section_title
+;
+Synthesis, structures and magnetic properties of the dimorphic Mn2 Cr 
+Sb O6 oxide
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2015 44 23 10665 10672 DTARAF
+_publ_author_name
+;
+Dos santos-Garcia, Antonio J.;Solana-Madruga, Elena;Ritter, 
+Clemens;Avila-Brande, David;Fabelo, Oscar;Saez-Puche, Regino
+;
+_cell_length_a                     5.2180(2)
+_cell_length_b                     5.37104(17)
+_cell_length_c                     7.5874(3)
+_cell_angle_alpha                  90.00000
+_cell_angle_beta                   90.364(3)
+_cell_angle_gamma                  90.00000
+_cell_volume                       212.63
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.023
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cr3+	3
+Mn3+	3
+O2-	-2
+Sb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Mn1 Mn3+ 4 e 0.0150(8) 0.0471(7) 0.7463(7) 1.00000 0 0.0058(9) 
+Cr1 Cr3+ 2 d 0.50000 0.00000 0.00000 1.00000 0 0.032(3) 
+Sb1 Sb3+ 2 c 0.00000 0.50000 0.00000 1.00000 0 0.0061(13) 
+O1 O2- 4 e 0.3116(7) 0.3072(9) 0.9386(5) 1.00000 0 0.0072(4) 
+O2 O2- 4 e 0.3143(6) 0.3073(9) 0.5640(4) 1.00000 0 0.0072(4) 
+O3 O2- 4 e 0.8788(5) 0.4454(5) 0.7540(4) 1.00000 0 0.0072(4) 
+
+#End of data_238799-ICSD
+
+

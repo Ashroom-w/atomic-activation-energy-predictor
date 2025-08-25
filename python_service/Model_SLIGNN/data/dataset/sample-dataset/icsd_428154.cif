@@ -1,0 +1,98 @@
+data_428154-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                428154
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Trigadolinium Oxide Nitride Ditelluride
+;
+_chemical_formula_structural       'Gd3 (O N Te2)'
+_chemical_formula_sum              'Gd3 N1 O1 Te2'
+_publ_section_title
+;
+Two non-isostructural gadolinium oxide nitride chalcogenides: Gd3 O N 
+Se2 and Gd3 O N Te2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2014 640 14 2823 2829 ZAACAB
+_publ_author_name
+;
+Foltin, Markus L.;Talmon-Gros, Pia;Schleid, Thomas
+;
+_cell_length_a                     13.3786(8)
+_cell_length_b                     4.0847(2)
+_cell_length_c                     12.1678(7)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       664.94
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0251
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Gd3+	3
+N3-	-3
+O2-	-2
+Te2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Gd1 Gd3+ 4 c 0.02343(3) 0.2500 0.87933(3) 1 0 0.01388(11) 
+Gd2 Gd3+ 4 c 0.19047(3) 0.2500 0.14813(3) 1 0 0.01444(11) 
+Gd3 Gd3+ 4 c 0.39479(3) 0.2500 0.88694(3) 1 0 0.01487(11) 
+O1 O2- 4 c 0.0399(4) 0.2500 0.0676(4) 1 0 0.0148(12) 
+N1 N3- 4 c 0.3689(5) 0.2500 0.7139(5) 1 0 0.0129(13) 
+Te1 Te2- 4 c 0.27263(4) 0.2500 0.42828(4) 1 0 0.01663(14) 
+Te2 Te2- 4 c 0.43352(4) 0.2500 0.15220(4) 1 0 0.01609(14) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Gd1 Gd3+ 0.0173(2) 0.0130(2) 0.0113(2) 0.000 -0.00047(17) 0.000
+Gd2 Gd3+ 0.0165(2) 0.0136(2) 0.0133(2) 0.000 0.00002(16) 0.000
+Gd3 Gd3+ 0.0193(2) 0.0144(2) 0.0109(2) 0.000 0.00049(17) 0.000
+O1 O2- 0.018(3) 0.012(3) 0.014(3) 0.000 0.000(2) 0.000
+N1 N3- 0.016(4) 0.012(3) 0.011(3) 0.000 0.000(3) 0.000
+Te1 Te2- 0.0186(3) 0.0146(3) 0.0167(3) 0.000 -0.0018(2) 0.000
+Te2 Te2- 0.0177(3) 0.0162(3) 0.0144(3) 0.000 -0.0002(2) 0.000
+#End of data_428154-ICSD
+
+

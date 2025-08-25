@@ -1,0 +1,97 @@
+data_88704-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                88704
+_audit_creation_date               2001/07/16
+_chemical_name_systematic
+;
+Copper Oxovanadium(IV) Diselenate(IV) - A
+;
+_chemical_formula_structural       'Cu (V O) (Se O3)2'
+_chemical_formula_sum              'Cu1 O7 Se2 V1'
+_publ_section_title
+;
+Cu (V O) (Se O3)2 (A) und (B) forms: synthesis and crystal structures 
+of new copper(II)-vanadyl(IV) diselenites
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 1999 147 * 296 303 JSSCBI
+_publ_author_name                  'Millet, P.;Enjalbert, R.;Galy, J.'
+_cell_length_a                     7.983(1)
+_cell_length_b                     8.877(2)
+_cell_length_c                     8.437(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   100.62(2)
+_cell_angle_gamma                  90.
+_cell_volume                       587.65
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.035
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+Se4+	4
+V4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Se1 Se4+ 4 e 0.12616(7) 0.23108(6) 0.25556(6) 1. 0 
+Se2 Se4+ 4 e 0.67396(7) 0.32848(6) 0.28339(6) 1. 0 
+Cu1 Cu2+ 4 e 0.37204(9) 0.37731(8) 0.51904(8) 1. 0 
+V1 V4+ 4 e 0.3036(1) 0.5073(1) 0.0567(1) 1. 0 
+O1 O2- 4 e 0.2727(5) 0.1832(4) 0.4257(4) 1. 0 
+O2 O2- 4 e 0.5800(5) 0.4086(4) 0.4300(5) 1. 0 
+O3 O2- 4 e 0.1755(5) 0.3914(4) 0.6210(5) 1. 0 
+O4 O2- 4 e 0.2283(5) 0.3953(4) 0.2345(4) 1. 0 
+O5 O2- 4 e 0.5845(5) 0.3443(4) 0.7734(4) 1. 0 
+O6 O2- 4 e 0.5582(5) 0.4047(4) 0.1109(4) 1. 0 
+O7 O2- 4 e 0.1397(5) 0.6062(5) -.0148(5) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Se1 Se4+ 0.0069(2) 0.0082(2) 0.0079(2) -.0003(2) 0.0025(2) -.0007(2)
+Se2 Se4+ 0.0068(2) 0.0066(2) 0.0059(2) 0.0004(2) 0.0016(2) 0.0006(2)
+Cu1 Cu2+ 0.0125(3) 0.0088(3) 0.0109(3) -.0032(2) 0.0056(2) -.0029(2)
+V1 V4+ 0.0080(4) 0.0064(3) 0.0062(3) 0.0000(3) 0.0015(3) 0.0000(3)
+O1 O2- 0.016(2) 0.007(2) 0.006(1) -.001(2) 0.002(1) 0.001(1)
+O2 O2- 0.016(2) 0.007(2) 0.011(2) -.002(1) 0.009(1) -.002(1)
+O3 O2- 0.011(2) 0.012(2) 0.012(2) 0.001(1) 0.003(1) 0.005(1)
+O4 O2- 0.016(2) 0.010(2) 0.005(2) -.004(2) 0.001(1) 0.004(1)
+O5 O2- 0.014(2) 0.005(2) 0.008(1) 0.002(1) -.001(1) -.002(1)
+O6 O2- 0.008(2) 0.010(2) 0.009(2) 0.001(1) 0.003(1) 0.003(1)
+O7 O2- 0.012(2) 0.015(2) 0.014(2) 0.004(2) 0.002(2) 0.004(2)
+#End of data_88704-ICSD
+
+

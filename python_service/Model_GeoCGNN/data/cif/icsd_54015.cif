@@ -1,0 +1,102 @@
+data_54015-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                54015
+_audit_creation_date               1999/01/19
+_chemical_name_systematic
+;
+Decapotassium Magnesium Heptamolybdate
+;
+_chemical_formula_structural       'K10 Mg (Mo7 O27)'
+_chemical_formula_sum              'K10 Mg1 Mo7 O27'
+_publ_section_title
+;
+Synthesis and crystal structure of new complex oxides K10 (M2+) Mo7 
+O27 (M2+= Mg, Mn, Co)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zhurnal Strukturnoi Khimii (Issue-No. from 1981)'
+ 1997 38 * 516 525 ZSTKAI
+2 'Journal of Structural Chemistry (USSR) (= Zhurnal Strukturnoi Khimii)'
+ 1997 38 * 426 433 JSTCAM
+_publ_author_name
+;
+Solodovnikov, S.F.;Klevtsova, R.F.;Glinskaya, L.A.;Solodovnikova, 
+Z.A.;Zolotova, E.S.;Klevtsov, P.V.
+;
+_cell_length_a                     18.3853(8)
+_cell_length_b                     7.889(2)
+_cell_length_c                     10.566(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1532.51
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P m n 21'
+_symmetry_Int_Tables_number        31
+_refine_ls_R_factor_all            0.0345
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z+1/2'
+  2	'-x+1/2, -y, z+1/2'
+  3	'-x, y, z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+Mg2+	2
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Mo1 Mo6+ 2 a 0.5 0.1259(9) 0.5 1. 0 0.0113(1) 
+Mo2 Mo6+ 2 a 0 0.09951(10) 0.32203(10) 1. 0 0.0132(1) 
+Mo3 Mo6+ 4 b 0.15416(3) 0.09220(7) 0.84746(10) 1. 0 0.0150(1) 
+Mo4 Mo6+ 2 a 0 0.44016(10) 0.68403(11) 1. 0 0.0137(1) 
+Mo5 Mo6+ 4 b 0.16659(3) 0.46243(7) 0.17784(9) 1. 0 0.0139(1) 
+Mg1 Mg2+ 2 a 0 0.2904(4) 0.0141(4) 1. 0 0.0116(5) 
+K1 K1+ 2 a 0.5 0.3760(3) 0.7736(3) 1. 0 0.0238(4) 
+K2 K1+ 2 a 0.5 0.0991(3) 0.1197(3) 1. 0 0.0236(4) 
+K3 K1+ 4 b 0.3577(1) 0.3794(2) 0.3636(2) 1. 0 0.0257(3) 
+K4 K1+ 4 b 0.3199(1) 0.0567(3) 0.6933(2) 1. 0 0.0282(4) 
+K5 K1+ 4 b 0.3170(1) 0.2578(2) 0.0211(2) 1. 0 0.0227(3) 
+K6 K1+ 4 b 0.1544(1) 0.2657(3) 0.5063(2) 1. 0 0.0289(4) 
+O1 O2- 2 a 0.5 0.1983(10) 0.3516(8) 1. 0 0.027(2) 
+O2 O2- 4 b 0.4253(3) 0.2082(7) 0.5735(7) 1. 0 0.022(1) 
+O3 O2- 2 a 0 0.3086(12) 0.3681(9) 1. 0 0.041(3) 
+O4 O2- 4 b 0.4229(3) 0.0026(10) 0.8863(7) 1. 0 0.029(1) 
+O5 O2- 2 a 0 0.0853(9) 0.1523(8) 1. 0 0.018(1) 
+O6 O2- 4 b 0.1816(5) 0.2941(9) 0.8087(11) 1. 0 0.049(2) 
+O7 O2- 4 b 0.3543(4) 0.0274(11) 0.2094(7) 1. 0 0.035(2) 
+O8 O2- 4 b 0.2231(3) 0.0024(11) 0.9403(7) 1. 0 0.031(1) 
+O9 O2- 4 b 0.0702(3) 0.0975(6) 0.9378(6) 1. 0 0.017(1) 
+O10 O2- 2 a 0 0.2358(12) 0.6271(9) 1. 0 0.034(2) 
+O11 O2- 4 b 0.4224(3) 0.4502(9) 0.1307(7) 1. 0 0.028(1) 
+O12 O2- 2 a 0 0.4321(11) 0.8536(9) 1. 0 0.020(1) 
+O13 O2- 4 b 0.2747(3) 0.4372(10) 0.5717(7) 1. 0 0.029(1) 
+O14 O2- 4 b 0.2106(4) 0.2806(9) 0.2360(9) 1. 0 0.036(2) 
+O15 O2- 4 b 0.3536(4) 0.4042(9) 0.8067(7) 1. 0 0.029(1) 
+O16 O2- 4 b 0.0844(3) 0.4076(7) 0.1015(7) 1. 0 0.022(1) 
+
+#End of data_54015-ICSD
+
+

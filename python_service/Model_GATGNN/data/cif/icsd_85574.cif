@@ -1,0 +1,93 @@
+data_85574-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                85574
+_audit_creation_date               1999/11/30
+_audit_update_record               2015/08/01
+_chemical_name_systematic
+;
+Trilead Trizinc Tellurium(VI) Diarsenic(V) Oxide
+;
+_chemical_formula_structural       'Pb3 Zn3 Te As2 O14'
+_chemical_formula_sum              'As2 O14 Pb3 Te1 Zn3'
+_chemical_name_mineral             Dugganite
+_publ_section_title
+;
+The crystal structure of dugganite, Pb3 Zn3 Te(6+) As2 O14
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Canadian Mineralogist' 1998 36 * 823 830 CAMIA6
+_publ_author_name                  'Lam, A.E.;Groat, L.A.;Ercit, T.S.'
+_cell_length_a                     8.460(2)
+_cell_length_b                     8.460(2)
+_cell_length_c                     5.206(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       322.68
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P 3 2 1'
+_symmetry_Int_Tables_number        150
+_refine_ls_R_factor_all            0.027
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, -y, -z'
+  2	'-x, -x+y, -z'
+  3	'y, x, -z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As5+	5
+O2-	-2
+Pb2+	2
+Te6+	6
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Te1 Te6+ 1 a 0 0 0 1. 0 
+As1 As5+ 2 d 0.3333 0.6667 0.5294(6) 1. 0 
+Pb1 Pb2+ 3 e 0.59472(9) 0 0 1. 0 
+Zn1 Zn2+ 3 f 0.2466(2) 0 0.5 1. 0 
+O1 O2- 6 g 0.122(1) 0.212(1) 0.217(2) 1. 0 
+O2 O2- 6 g 0.467(2) 0.200(2) 0.339(2) 1. 0 
+O3 O2- 2 d 0.3333 0.6667 0.239(4) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Te1 Te6+ 0.0305(6) 0.0305(6) 0.0158(7) 0.0153(3) 0 0
+As1 As5+ 0.0237(11) 0.0237(11) 0.0369(18) 0.0119(5) 0 0
+Pb1 Pb2+ 0.0359(3) 0.0380(4) 0.0303(3) 0.0190(2) 0.0010(1) 0.0020(3)
+Zn1 Zn2+ 0.0343(8) 0.0286(9) 0.0248(9) 0.0143(5) -.0007(4) -.0014(8)
+O1 O2- 0.0325(43) 0.0363(48) 0.0247(35) 0.0109(38) 0.0043(32) -.0050(31)
+O2 O2- 0.0502(64) 0.0671(77) 0.0398(59) 0.0048(62) 0.0178(49) -.0077(53)
+O3 O2- 0.0407(59) 0.0407(59) 0.067(12) 0.0203(30) 0 0
+#End of data_85574-ICSD
+
+

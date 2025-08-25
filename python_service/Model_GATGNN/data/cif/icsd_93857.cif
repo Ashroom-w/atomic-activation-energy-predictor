@@ -1,0 +1,90 @@
+data_93857-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                93857
+_audit_creation_date               2003/04/01
+_chemical_name_systematic
+;
+Potassium Indium Selenide (2/12/19)
+;
+_chemical_formula_structural       'K2 In12 Se19'
+_chemical_formula_sum              'In12 K2 Se19'
+_publ_section_title
+;
+Microdomains and diffuse scattering in K2 In12 Se19
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2001 161 * 385 395 JSSCBI
+_publ_author_name                  'Kienle, L.;Simon, A.'
+_cell_length_a                     13.852(2)
+_cell_length_b                     13.852(2)
+_cell_length_c                     35.190(8)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  120
+_cell_volume                       5847.56
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'R -3 H'
+_symmetry_Int_Tables_number        148
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, x, -z'
+  2	'y, -x+y, -z'
+  3	'-x, -y, -z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+  7	'x-y+2/3, x+1/3, -z+1/3'
+  8	'x-y+1/3, x+2/3, -z+2/3'
+  9	'y+2/3, -x+y+1/3, -z+1/3'
+ 10	'y+1/3, -x+y+2/3, -z+2/3'
+ 11	'-x+2/3, -y+1/3, -z+1/3'
+ 12	'-x+1/3, -y+2/3, -z+2/3'
+ 13	'-x+y+2/3, -x+1/3, z+1/3'
+ 14	'-x+y+1/3, -x+2/3, z+2/3'
+ 15	'-y+2/3, x-y+1/3, z+1/3'
+ 16	'-y+1/3, x-y+2/3, z+2/3'
+ 17	'x+2/3, y+1/3, z+1/3'
+ 18	'x+1/3, y+2/3, z+2/3'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+In3+	3
+K1+	1
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+K1 K1+ 6 c 0.3333 0.6667 0.08340 1. 0 
+K2 K1+ 6 c 0.3333 0.6667 0.58340 1. 0 
+Se1 Se2- 6 c 0.6667 0.3333 0.08333 1. 0 
+Se2 Se2- 18 f 0.14811 0.73188 0.62154 1. 0 
+Se3 Se2- 18 f 0.14811 0.73188 0.12154 1. 0 
+Se4 Se2- 18 f 0.47638 0.29736 0.67899 1. 0 
+Se5 Se2- 18 f 0.47638 0.29736 0.17899 1. 0 
+Se6 Se2- 18 f 0.43155 0.01447 0.60151 1. 0 
+Se7 Se2- 18 f 0.43155 0.01447 0.10151 1. 0 
+In1 In3+ 18 f 0.53954 0.98232 0.65838 1. 0 
+In2 In3+ 18 f 0.53954 0.98232 0.15838 1. 0 
+In3 In3+ 18 f 0.78274 0.25364 0.11779 1. 0 
+In4 In3+ 18 f 0.55533 0.04380 0.04601 1. 0 
+
+#End of data_93857-ICSD
+
+

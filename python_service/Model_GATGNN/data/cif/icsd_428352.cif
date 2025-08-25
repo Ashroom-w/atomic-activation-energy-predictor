@@ -1,0 +1,86 @@
+data_428352-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                428352
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Thorium Silicate'
+_chemical_formula_structural       'Th (Si O4)'
+_chemical_formula_sum              'O4 Si1 Th1'
+_chemical_name_mineral             Huttonite
+_publ_section_title
+;
+Solid-state syntheses and single-crystal characterizations of three 
+tetravalent thorium and uranium silicates
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2015 221 * 405 410 JSSCBI
+_publ_author_name                  'Jin, Geng Bang;Soderholm, L.'
+_cell_length_a                     6.4972(14)
+_cell_length_b                     6.9659(15)
+_cell_length_c                     6.7769(14)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   105.066(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       296.17
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0211
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Si4+	4
+Th4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Th1 Th4+ 4 e 0.09869(3) 0.34525(2) 0.78282(2) 1 0 0.00409(8) 
+Si1 Si4+ 4 e 0.6117(2) 0.33743(19) 0.8024(2) 1 0 0.0047(3) 
+O1 O2- 4 e 0.0052(6) 0.6625(5) 0.6118(6) 1 0 0.0065(7) 
+O2 O2- 4 e 0.2238(6) 0.2149(6) 0.1198(6) 1 0 0.0067(6) 
+O3 O2- 4 e 0.1740(6) 0.6074(5) 0.0200(6) 1 0 0.0068(7) 
+O4 O2- 4 e 0.0709(5) 0.0038(5) 0.7496(6) 1 0 0.0075(7) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Th1 Th4+ 0.00376(11) 0.00545(11) 0.00309(10) -0.00031(5) 0.00093(6) 
+0.00007(6)
+Si1 Si4+ 0.0038(6) 0.0069(7) 0.0034(6) -0.0001(4) 0.0010(5) 0.0000(4)
+O1 O2- 0.0086(17) 0.0054(17) 0.0064(16) 0.0004(11) 0.0036(13) -0.0026(12)
+O2 O2- 0.0079(16) 0.0066(16) 0.0063(16) 0.0010(12) 0.0030(12) 0.0027(13)
+O3 O2- 0.0069(16) 0.0083(16) 0.0060(16) -0.0013(12) 0.0033(13) -0.0031(13)
+O4 O2- 0.0044(16) 0.0089(18) 0.0086(17) 0.0026(12) 0.0003(12) 0.0021(13)
+#End of data_428352-ICSD
+
+

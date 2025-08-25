@@ -1,0 +1,102 @@
+data_236576-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                236576
+_audit_creation_date               2014/08/01
+_chemical_name_systematic
+;
+Tetraneodymium Tetraoxide Orthophosphate Chloride
+;
+_chemical_formula_structural       'Nd4 O4 ((P O4) Cl)'
+_chemical_formula_sum              'Cl1 Nd4 O8 P1'
+_publ_section_title
+;
+X- Raydiffraction and SAED characterisations of R E4 O4 [P O4] Cl (R 
+E = La, Pr, and Nd) and photoluminescence properties of Eu3+ - doped 
+La4 O4 [P O4] Cl
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary
+;
+Journal of Materials Chemistry C: Materials for Optical and 
+Electronic Devices
+;
+ 2014 2 6 1131 1140 JMCCCX
+_publ_author_name
+;
+Yahia, Hamdi Ben;Rodewald, Ute Ch.;Feldmann, Claus;Roming, 
+Marcus;Weill, Francois;Poettgen, Rainer
+;
+_cell_length_a                     13.0685(12)
+_cell_length_b                     5.7875(4)
+_cell_length_c                     5.7875(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       437.73
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P m n 21'
+_symmetry_Int_Tables_number        31
+_refine_ls_R_factor_all            0.021
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z+1/2'
+  2	'-x+1/2, -y, z+1/2'
+  3	'-x, y, z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Nd3+	3
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Nd1 Nd3+ 4 b 0.16499(14) 0.98729(19) 0.94114(9) 1. 0 0.0096(5) 
+Nd2 Nd3+ 4 b 0.33511(14) 0.48736(18) 0.96647(11) 1. 0 0.0081(5) 
+O1 O2- 4 b 0.2498(5) 0.250(5) 0.704(4) 1. 0 0.0080(13) 
+O2 O2- 4 b 0.2698(6) 0.751(4) 0.702(5) 1. 0 0.0111(13) 
+P1 P5+ 2 a 0 0.4570(5) 0.9968(6) 1. 0 0.0095(9) 
+O3 O2- 2 a 0 0.1964(14) 0.953(3) 1. 0 0.018(2) 
+O4 O2- 4 b 0.9054(7) 0.5637(12) 0.8875(12) 1. 0 0.022(2) 
+O5 O2- 2 a 0 0.499(2) 0.2569(13) 1. 0 0.014(2) 
+Cl1 Cl1- 2 a 0.5 0.053(2) 0.0078(19) 1. 0 0.090(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Nd1 Nd3+ 0.0100(8) 0.0082(7) 0.0105(12) -0.0012(6) -0.0013(7) -0.0006(4)
+Nd2 Nd3+ 0.0098(8) 0.0080(7) 0.0064(9) 0.0000(7) -0.0002(6) 0.0008(4)
+P1 P5+ 0.0135(19) 0.0107(15) 0.0043(14) -0.0019(11) 0.0000 0.0000
+O3 O2- 0.007(4) 0.019(4) 0.027(5) -0.009(5) 0.000 0.000
+O4 O2- 0.028(4) 0.020(3) 0.019(3) -0.003(2) -0.005(3) 0.008(3)
+O5 O2- 0.001(3) 0.027(4) 0.016(3) -0.004(5) 0.000 0.000
+Cl1 Cl1- 0.020(3) 0.140(9) 0.111(8) -0.063(8) 0.000 0.000
+#End of data_236576-ICSD
+
+

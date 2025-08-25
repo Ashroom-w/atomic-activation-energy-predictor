@@ -1,0 +1,97 @@
+data_160419-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                160419
+_audit_creation_date               2008/08/01
+_audit_update_record               2013/08/01
+_chemical_name_systematic
+;
+Dicopper(I) Dilead Hexabismuth Sulfide
+;
+_chemical_formula_structural       'Cu2 Pb2 Bi6 S12'
+_chemical_formula_sum              'Bi6 Cu2 Pb2 S12'
+_chemical_name_mineral             Krupkaite
+_publ_section_title
+;
+Simultaneous refinement of two components of an exsolution 
+intergrowth: crystal structures of the lindstroemite - krupkaite pair
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Canadian Mineralogist' 2008 46 * 525 539 CAMIA6
+_publ_author_name
+;
+Topa, D.;Petricek, V.;Dusek, M.;Makovicky, E.;Balic Zunic, T.
+;
+_cell_length_a                     4.0206(4)
+_cell_length_b                     11.229(1)
+_cell_length_c                     11.586(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       523.08
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P m c 21'
+_symmetry_Int_Tables_number        26
+_refine_ls_R_factor_all            0.0856
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, z+1/2'
+  3	'-x, y, z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Cu1+	1
+Pb2+	2
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 2 a 0 0.4279(4) 0.0844 1. 0 0.0273(15) 
+Bi2 Bi3+ 2 b 0.5 0.0688(4) 0.1208(4) 1. 0 0.0271(15) 
+Bi3 Bi3+ 2 b 0.5 -0.2750(7) -0.0593(7) 1. 0 0.054(2) 
+Pb1 Pb2+ 2 a 0 0.2416(7) -0.2278(7) 1. 0 0.056(2) 
+Cu1 Cu1+ 2 a 0 -0.049(3) -0.127(2) 1. 0 0.080(10) 
+S1 S2- 2 a 0 0.191(3) 0.222(3) 1. 0 0.033(7) 
+S2 S2- 2 b 0.5 0.309(3) -0.017(3) 1. 0 0.031(6) 
+S3 S2- 2 b 0.5 -0.055(2) 0.320(2) 1. 0 0.019(5) 
+S4 S2- 2 a 0 -0.120(2) 0.050(2) 1. 0 0.026(6) 
+S5 S2- 2 b 0.5 0.6059(18) 0.1500(18) 1. 0 0.017(4) 
+S6 S2- 2 a 0 0.552(3) -0.110(2) 1. 0 0.027(6) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Bi1 Bi3+ 0.022(4) 0.035(2) 0.0246(18) 0. 0. -0.0039(17)
+Bi2 Bi3+ 0.021(3) 0.039(2) 0.0214(17) 0. 0. -0.0011(16)
+Bi3 Bi3+ 0.029(4) 0.087(4) 0.045(3) 0. 0. -0.020(3)
+Pb1 Pb2+ 0.046(5) 0.068(4) 0.055(3) 0. 0. 0.032(3)
+Cu1 Cu1+ 0.080(19) 0.115(19) 0.046(9) 0. 0. 0.002(10)
+#End of data_160419-ICSD
+
+

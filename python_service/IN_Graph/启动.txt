@@ -1,0 +1,3 @@
+D:
+cd "D:\结构分而治之平台开发\IN_Graph"
+conda activate in_graph_env

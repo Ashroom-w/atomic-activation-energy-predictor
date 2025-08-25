@@ -1,0 +1,105 @@
+data_425091-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                425091
+_audit_creation_date               2013/08/01
+_chemical_name_systematic          'Pentalead Octaoxotellurate'
+_chemical_formula_structural       'Pb5 Te O8'
+_chemical_formula_sum              'O8 Pb5 Te1'
+_publ_section_title
+;
+Re-examination of Pb3 Te O6: Determination of its correct composition 
+as Pb5 Te O8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2013 199 * 240 247 JSSCBI
+_publ_author_name                  'Artner, Christine;Weil, Matthias'
+_cell_length_a                     7.4426(2)
+_cell_length_b                     12.0107(3)
+_cell_length_c                     10.6567(2)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   91.040(1)
+_cell_angle_gamma                  90.00
+_cell_volume                       952.45
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0318
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Pb2+	2
+Te6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 4 e 0.61455(2) 0.108596(15) 0.400167(15) 1 0 0.01067(3) 
+Pb2 Pb2+ 4 e 0.86785(2) 0.121497(16) 0.043764(16) 1 0 0.01280(4) 
+Pb3 Pb2+ 4 e 1.10405(2) 0.120317(17) 0.378860(17) 1 0 0.01598(4) 
+Pb4 Pb2+ 4 e 1.36641(2) 0.154089(16) 0.080554(16) 1 0 0.01248(4) 
+Pb5 Pb2+ 4 e 0.83160(2) -0.129158(15 0.244849(16) 1 0 0.01315(4) 
+Te1 Te6+ 4 e 0.64659(3) 0.11351(2) 0.71833(2) 1 0 0.00786(5) 
+O1 O2- 4 e 0.6111(4) 0.2680(3) 0.6744(3) 1 0 0.0142(6) 
+O2 O2- 4 e 0.4471(4) 0.0750(3) 0.6015(3) 1 0 0.0111(6) 
+O3 O2- 4 e 0.6851(4) -0.0453(3) 0.7472(3) 1 0 0.0173(7) 
+O4 O2- 4 e 1.1432(4) 0.0755(3) -0.0288(3) 1 0 0.0114(6) 
+O5 O2- 4 e 0.8656(4) 0.0498(3) 0.2837(3) 1 0 0.0155(7) 
+O6 O2- 4 e 0.8056(4) 0.0922(3) 0.5744(3) 1 0 0.0154(7) 
+O7 O2- 4 e 0.8451(4) 0.1524(3) 0.8219(3) 1 0 0.0192(8) 
+O8 O2- 4 e 0.4784(5) 0.1185(3) 0.8491(3) 1 0 0.0199(8) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.01243(7) 0.00860(7) 0.01093(7) -0.00058(5) -0.00070(5) 
+0.00097(5)
+Pb2 Pb2+ 0.00972(7) 0.01392(9) 0.01481(7) 0.00136(5) 0.00153(5) -0.00054(6)
+Pb3 Pb2+ 0.01242(7) 0.02148(10) 0.01404(8) -0.00222(6) 0.00033(5) 
+-0.00581(7)
+Pb4 Pb2+ 0.00898(6) 0.01630(9) 0.01216(7) -0.00214(5) -0.00013(5) 
+-0.00051(6)
+Pb5 Pb2+ 0.01654(7) 0.01036(8) 0.01259(7) -0.00005(6) 0.00089(5) 
+-0.00028(6)
+Te1 Te6+ 0.00719(10) 0.00884(13) 0.00754(10) 0.00042(8) 0.00017(7) 
+0.00013(9)
+O1 O2- 0.0156(15) 0.0091(16) 0.0180(16) -0.0001(11) -0.0005(11) 0.0020(13)
+O2 O2- 0.0138(14) 0.0081(15) 0.0113(14) -0.0023(11) -0.0017(10) -0.0016(11)
+O3 O2- 0.0212(17) 0.0124(18) 0.0185(16) 0.0062(13) 0.0020(13) 0.0048(13)
+O4 O2- 0.0105(13) 0.0145(17) 0.0092(13) -0.0011(11) 0.0004(10) -0.0010(12)
+O5 O2- 0.0132(14) 0.019(2) 0.0139(15) -0.0015(12) 0.0001(11) -0.0019(13)
+O6 O2- 0.0098(14) 0.025(2) 0.0115(14) 0.0005(12) 0.0008(10) -0.0021(13)
+O7 O2- 0.0093(14) 0.036(2) 0.0123(15) -0.0025(13) -0.0041(10) 0.0013(15)
+O8 O2- 0.0175(16) 0.034(2) 0.0084(14) -0.0027(14) 0.0055(11) -0.0016(14)
+#End of data_425091-ICSD
+
+

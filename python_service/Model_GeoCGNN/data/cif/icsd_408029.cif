@@ -1,0 +1,90 @@
+data_408029-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                408029
+_audit_creation_date               1999/06/02
+_chemical_name_systematic          'Copper Diholmium Bis(diborate)'
+_chemical_formula_structural       'Cu Ho2 (B2 O5)2'
+_chemical_formula_sum              'B4 Cu1 Ho2 O10'
+_publ_section_title
+;
+Cu Ho2 (B2 O5)2: Ein unerwarteter Strukturtyp in der Reihe der 
+Kupferlanthanoidborate
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 1998 53 * 5 8 ZNBSEN
+_publ_author_name                  'Wiesch, A.;Bluhm, K.'
+_cell_length_a                     4.543(2)
+_cell_length_b                     7.260(4)
+_cell_length_c                     9.360(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.771(2)
+_cell_angle_gamma                  90.
+_cell_volume                       308.69
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0447
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Cu2+	2
+Ho3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cu1 Cu2+ 2 a 0 0 0 1. 0 0 
+Ho1 Ho3+ 4 e 0.003220(9) 0.103000(6) 0.665850(5) 1. 0 0 
+O1 O2- 4 e 0.7816(2) 0.09148(10) 0.16463(8) 1. 0 0 
+O2 O2- 4 e 0.3225(2) 0.91087(10) 0.13928(9) 1. 0 0 
+O3 O2- 4 e 0.3461(2) 0.21478(11) 0.04133(8) 1. 0 0 
+O4 O2- 4 e 0.3358(2) 0.16760(11) 0.29759(8) 1. 0 0 
+O5 O2- 4 e 0.2385(2) 0.88868(10) 0.54203(9) 1. 0 0 
+B1 B3+ 4 e 0.4715(2) 0.09776(14) 0.15788(11) 1. 0 0.0066(2) 
+B2 B3+ 4 e 0.4650(2) 0.76426(14) 0.58398(11) 1. 0 0.0055(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu2+ 0.00463(5) 0.00980(6) 0.00911(6) 0.00071(6) -.00264(5) -.00165(6)
+Ho1 Ho3+ 0.00511(1) 0.00533(2) 0.00762(2) 0.00028(1) -.00167(1) 0.00036(1)
+O1 O2- 0.0193(3) 0.0205(3) 0.0204(3) -.0012(2) 0.0012(2) 0.0001(2)
+O2 O2- 0.0194(3) 0.0155(2) 0.0264(3) 0.0002(2) -.0025(2) -.0011(2)
+O3 O2- 0.0177(3) 0.0215(3) 0.0239(3) 0.0029(2) 0.0000(2) 0.0022(3)
+O4 O2- 0.0168(2) 0.0200(3) 0.0242(3) -.0007(2) -.0004(2) -.0015(3)
+O5 O2- 0.0213(3) 0.0195(3) 0.0256(3) 0.0015(2) -.0024(3) 0.0004(2)
+#End of data_408029-ICSD
+
+

@@ -1,0 +1,82 @@
+data_190738-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                190738
+_audit_creation_date               2014/08/01
+_chemical_name_systematic          'Cesium Tetraberyllium Triborate'
+_chemical_formula_structural       'Cs Be4 (B O3)3'
+_chemical_formula_sum              'B3 Be4 Cs1 O9'
+_publ_section_title
+;
+Synthesis, crystal structure and optical properties of a new 
+beryllium borate, Cs Be4 (B O3)3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Solid State Sciences' 2013 18 * 105 109 SSSCFJ
+_publ_author_name
+;
+Huang, Hongwei;Yao, Wenjiao;He, Ran;Chen, Chuangtian;Wang, 
+Xiaoyang;Zhang, Yihe
+;
+_cell_length_a                     8.3914(5)
+_cell_length_b                     13.3674(7)
+_cell_length_c                     6.4391(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       722.28
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0281
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Be2+	2
+Cs1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cs1 Cs1+ 4 c 0.41646(2) 0.750 0.15858(2) 1. 0 0.01443(12) 
+Be1 Be2+ 8 d 0.5635(3) 0.55869(16) 0.5880(3) 1. 0 0.0071(7) 
+Be2 Be2+ 8 d 0.7749(3) 0.64269(18) -0.1434(3) 1. 0 0.0097(3) 
+B1 B3+ 4 c 0.5473(3) 0.750 0.6855(4) 1. 0 0.0050(4) 
+B2 B3+ 8 d 0.6725(2) 0.53138(13) 0.1900(3) 1. 0 0.0065(3) 
+O1 O2- 8 d 0.47195(15) 0.66198(10) 0.64189(17) 1. 0 0.0071(2) 
+O2 O2- 8 d 0.74113(15) 0.55785(11) 0.67681(18) 1. 0 0.0081(2) 
+O3 O2- 8 d 0.55163(19) 0.53360(11) 0.33841(16) 1. 0 0.0070(2) 
+O4 O2- 8 d 0.70343(14) 0.61192(9) 0.07337(18) 1. 0 0.0090(2) 
+O5 O2- 4 c 0.6969(2) 0.750 -0.2288(2) 1. 0 0.0065(3) 
+
+#End of data_190738-ICSD
+
+

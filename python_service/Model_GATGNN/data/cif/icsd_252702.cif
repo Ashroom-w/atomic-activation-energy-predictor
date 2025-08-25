@@ -1,0 +1,89 @@
+data_252702-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                252702
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Bis(dioxo-tribismuthate(III) Bis(selenate(IV))) Nitrate
+;
+_chemical_formula_structural       '((Bi3 O2) (Se O3)2) (N O3)'
+_chemical_formula_sum              'Bi3 N1 O11 Se2'
+_publ_section_title
+;
+Synthesis, structure, and characterization of two new bismuth(III) 
+selenite/tellurite nitrates: [(Bi3O2)(SeO3)2](NO3) and 
+[Bi(TeO3)](NO3)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2016 239 * 46 52 JSSCBI
+_publ_author_name
+;
+Meng, Chang-Yu;Wei, Ming-Fang;Geng, Lei;Hu, Pei-Qing;Yu, Meng-
+Xia;Cheng, Wen-Dan
+;
+_cell_length_a                     9.9403(4)
+_cell_length_b                     9.6857(4)
+_cell_length_c                     10.6864(5)
+_cell_angle_alpha                  90
+_cell_angle_beta                   93.1150(10)
+_cell_angle_gamma                  90
+_cell_volume                       1027.35
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0269
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+N5+	5
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Bi1 Bi3+ 4 e 0.3034(1) 0.0174(1) 0.0760(1) 1. 0 0.010(1) 
+Bi2 Bi3+ 4 e 0.2759(1) -0.0243(1) 0.4022(1) 1. 0 0.010(1) 
+Bi3 Bi3+ 4 e 0.4889(1) -0.2964(1) 0.2564(1) 1. 0 0.010(1) 
+Se1 Se4+ 4 e 0.5138(1) -0.3083(1) 0.5859(1) 1. 0 0.011(1) 
+Se2 Se4+ 4 e 0.5523(1) 0.2882(1) 0.0887(1) 1. 0 0.011(1) 
+N1 N5+ 4 e 0.7991(7) 0.4563(9) 0.2236(7) 1. 0 0.018(2) 
+O1 O2- 4 e 0.1748(6) 0.0589(6) 0.2378(5) 1. 0 0.014(1) 
+O2 O2- 4 e 0.3633(6) -0.1204(6) 0.2323(5) 1. 0 0.011(1) 
+O3 O2- 4 e 0.4064(6) -0.2751(7) 0.4582(5) 1. 0 0.017(1) 
+O4 O2- 4 e 0.6421(6) -0.3738(7) 0.5016(5) 1. 0 0.019(1) 
+O5 O2- 4 e 0.5657(7) -0.1535(7) 0.6360(6) 1. 0 0.027(2) 
+O6 O2- 4 e 0.3833(7) 0.3033(7) 0.0947(7) 1. 0 0.24(2) 
+O7 O2- 4 e 0.5847(7) 0.3682(6) -0.0486(5) 1. 0 0.19(1) 
+O8 O2- 4 e 0.5538(7) 0.1208(7) 0.0461(6) 1. 0 0.25(2) 
+O9 O2- 4 e 0.6394(7) -0.0985(7) 0.3650(6) 1. 0 0.26(2) 
+O10 O2- 4 e 0.2992(8) 0.1073(8) -0.1737(6) 1. 0 0.35(2) 
+O11 O2- 4 e 0.7340(10) -0.4378(10) 0.2038(9) 1. 0 0.53(3) 
+
+#End of data_252702-ICSD
+
+

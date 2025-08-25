@@ -1,0 +1,87 @@
+data_193765-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                193765
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Dititanium Trisulfate'
+_chemical_formula_structural       'Ti2 (S O4)3'
+_chemical_formula_sum              'O12 S3 Ti2'
+_publ_section_title
+;
+Titanium(III) sulfate as new negative electrode for sodium-ion 
+batteries
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2013 25 12 2391 2393 CMATEX
+_publ_author_name
+;
+Senguttuvan, P.;Rousse, G.;Vezin, H.;Tarascon J.-M.;Palacin, M.R.
+;
+_cell_length_a                     8.4723(1)
+_cell_length_b                     8.4723(1)
+_cell_length_c                     22.2302(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       1381.9
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'R -3 H'
+_symmetry_Int_Tables_number        148
+_refine_ls_R_factor_all            0.0322
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, x, -z'
+  2	'y, -x+y, -z'
+  3	'-x, -y, -z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+  7	'x-y+2/3, x+1/3, -z+1/3'
+  8	'x-y+1/3, x+2/3, -z+2/3'
+  9	'y+2/3, -x+y+1/3, -z+1/3'
+ 10	'y+1/3, -x+y+2/3, -z+2/3'
+ 11	'-x+2/3, -y+1/3, -z+1/3'
+ 12	'-x+1/3, -y+2/3, -z+2/3'
+ 13	'-x+y+2/3, -x+1/3, z+1/3'
+ 14	'-x+y+1/3, -x+2/3, z+2/3'
+ 15	'-y+2/3, x-y+1/3, z+1/3'
+ 16	'-y+1/3, x-y+2/3, z+2/3'
+ 17	'x+2/3, y+1/3, z+1/3'
+ 18	'x+1/3, y+2/3, z+2/3'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+S6+	6
+Ti3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Ti1 Ti3+ 6 c 0 0 0.1441(2) 1. 0 0.78(6) 
+Ti2 Ti3+ 6 c 0 0 0.3528(2) 1. 0 1.40(6) 
+S1 S6+ 18 f 0.2889(3) 0.2883(3) 0.2501(2) 1. 0 1.21(3) 
+O1 O2- 18 f 0.1896(6) 0.2044(6) 0.1943(2) 1. 0 1.68(12) 
+O2 O2- 18 f 0.2164(6) 0.1566(7) 0.2989(2) 1. 0 1.67(12) 
+O3 O2- 18 f 0.4804(5) 0.3441(5) 0.2440(2) 1. 0 1.34(11) 
+O4 O2- 18 f 0.2672(5) 0.4449(5) 0.2635(2) 1. 0 0.98(8) 
+
+#End of data_193765-ICSD
+
+

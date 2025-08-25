@@ -1,0 +1,111 @@
+data_427074-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                427074
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Calcium Tetranitrido-trimagnesosilicate
+;
+_chemical_formula_structural       'Ca (Mg3 Si N4)'
+_chemical_formula_sum              'Ca1 Mg3 N4 Si1'
+_publ_section_title
+;
+Toward new phosphors for application in illumination-grade white pc-
+LEDs: the nitridomagnesosilicates Ca (Mg3 Si N4):Ce(3+), Sr (Mg3 Si 
+N4):Eu(2+), and Eu (Mg3 Si N4)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2014 26 8 2712 2719 CMATEX
+_publ_author_name
+;
+Schmiechen, Sebastian;Schneider, Hajnalka;Wagatha, Peter;Hecht, 
+Cora;Schmidt, Peter J.;Schnick, Wolfgang
+;
+_cell_length_a                     11.4235(16)
+_cell_length_b                     11.4235(16)
+_cell_length_c                     13.445(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1754.52
+_cell_formula_units_Z              16
+_symmetry_space_group_name_H-M     'I 41/a Z'
+_symmetry_Int_Tables_number        88
+_refine_ls_R_factor_all            0.0403
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y+3/4, x+3/4, -z+3/4'
+  2	'y+1/4, -x+3/4, -z+3/4'
+  3	'x, y+1/2, -z'
+  4	'-x, -y, -z'
+  5	'y+1/4, -x+1/4, z+1/4'
+  6	'-y+3/4, x+1/4, z+1/4'
+  7	'-x, -y+1/2, z'
+  8	'x, y, z'
+  9	'-y+1/4, x+1/4, -z+1/4'
+ 10	'y+3/4, -x+1/4, -z+1/4'
+ 11	'x+1/2, y, -z+1/2'
+ 12	'-x+1/2, -y+1/2, -z+1/2'
+ 13	'y+3/4, -x+3/4, z+3/4'
+ 14	'-y+1/4, x+3/4, z+3/4'
+ 15	'-x+1/2, -y, z+1/2'
+ 16	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ca2+	2
+Mg2+	2
+N3-	-3
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ca1 Ca2+ 16 f 0.22958(6) 0.51407(6) 0.08868(6) 1 0 0.0105(2) 
+Si1 Si4+ 16 f 0.17966(8) 0.28802(8) -0.05436(7) 1 0 0.0103(3) 
+Mg1 Mg2+ 16 f 0.36451(12) 0.75380(12) -0.07146(10) 1 0 0.0180(3) 
+Mg2 Mg2+ 16 f 0.51721(11) 0.58887(12) 0.06042(11) 1 0 0.0173(3) 
+Mg3 Mg2+ 16 f -0.02841(12) 0.40559(11) 0.06156(10) 1 0 0.0165(3) 
+N1 N3- 16 f 0.4588(3) 0.5995(3) -0.0850(3) 1 0 0.0182(7) 
+N2 N3- 16 f 0.0980(3) 0.4192(3) -0.0478(3) 1 0 0.0174(7) 
+N3 N3- 16 f 0.3266(3) 0.3362(3) -0.0655(3) 1 0 0.0174(7) 
+N4 N3- 16 f 0.1776(3) 0.6957(3) -0.0507(3) 1 0 0.0172(7) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ca1 Ca2+ 0.0086(4) 0.0090(3) 0.0139(4) -0.0005(2) -0.0029(2) -0.0006(2)
+Si1 Si4+ 0.0094(4) 0.0103(4) 0.0111(5) 0.0004(3) 0.0001(3) 0.0007(3)
+Mg1 Mg2+ 0.0191(7) 0.0172(6) 0.0176(8) 0.0034(5) -0.0003(5) -0.0001(5)
+Mg2 Mg2+ 0.0159(6) 0.0187(6) 0.0173(7) -0.0022(4) 0.0008(5) 0.0002(5)
+Mg3 Mg2+ 0.0161(6) 0.0166(6) 0.0168(7) -0.0016(4) -0.0001(5) 0.0008(5)
+N1 N3- 0.0198(15) 0.0171(14) 0.0176(17) 0.0017(12) 0.0010(12) -0.0015(12)
+N2 N3- 0.0175(15) 0.0158(15) 0.0188(18) 0.0016(12) -0.0009(12) 0.0005(12)
+N3 N3- 0.0152(15) 0.0191(15) 0.0181(19) -0.0015(12) 0.0008(11) 0.0004(12)
+N4 N3- 0.0164(14) 0.0165(14) 0.0188(17) -0.0012(11) 0.0009(12) 0.0019(12)
+#End of data_427074-ICSD
+
+

@@ -1,0 +1,140 @@
+data_39390-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                39390
+_audit_creation_date               1992/01/20
+_audit_update_record               1999/11/30
+_chemical_name_systematic
+;
+Octapotassium Bis(tri-mue-oxo-hexanitritotriplatinum(II)) 
+Platinate(IV)
+;
+_chemical_formula_structural
+;
+K8 ((O2 N)6 Pt3 O3 Pt O3 Pt3 (N O2)6) (H2 O)7
+;
+_chemical_formula_sum              'H14 K8 N12 O37 Pt7'
+_publ_section_title
+;
+Synthesis and structure of new seven-nuclear platinum oxonitrocomplex 
+of mixed valency K8((O2N)6Pt3(mue-O)3 PtIV(mue-O)3Pt3(NO2)6) 7H2O
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zhurnal Neorganicheskoi Khimii' 1991 36 * 609 615 ZNOKAQ
+_publ_author_name
+;
+Lapkin, V.V.;Surazhskaya, M.D.;Shubochkin, L.K.;Larina, T.B.;Koz'min, 
+P.A.
+;
+_cell_length_a                     13.250(12)
+_cell_length_b                     10.426(8)
+_cell_length_c                     16.596(12)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   107.23(6)
+_cell_angle_gamma                  90.
+_cell_volume                       2189.76
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21 1'
+_symmetry_Int_Tables_number        4
+_refine_ls_R_factor_all            0.087
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+N3+	3
+O2-	-2
+Pt2+	2
+Pt4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Pt1 Pt2+ 2 a 0.2311(4) 0.029 0.0663(3) 1. 0 0.90(1) 
+Pt2 Pt2+ 2 a 0.4579(4) 0.0497(7) 0.2137(3) 1. 0 0.50(1) 
+Pt3 Pt2+ 2 a 0.3118(4) 0.3037(7) 0.1481(3) 1. 0 0.70(3) 
+Pt4 Pt4+ 2 a 0.2498(6) 0.0993(8) 0.2502(4) 1. 0 0.47(1) 
+Pt5 Pt2+ 2 a 0.0432(4) 0.1496(7) 0.2859(3) 1. 0 0.60(1) 
+Pt6 Pt2+ 2 a 0.1877(4) -.1063(7) 0.3541(3) 1. 0 0.50(1) 
+Pt7 Pt2+ 2 a 0.2719(3) 0.1666(3) 0.4344(3) 1. 0 0.40(1) 
+K1 K1+ 2 a 0.674(2) 0.076(3) 0.061(2) 1. 0 2.0(7) 
+K2 K1+ 2 a 0.002(3) -.123(3) 0.102(2) 1. 0 2.0(7) 
+K3 K1+ 2 a 0.408(3) -.309(3) 0.309(2) 1. 0 2.0(7) 
+K4 K1+ 2 a -.085(3) 0.036(3) -.189(2) 1. 0 3.0(8) 
+K5 K1+ 2 a 0.836(3) 0.112(4) 0.440(2) 1. 0 1.7(6) 
+K6 K1+ 2 a 0.497(2) 0.294(2) 0.404(2) 1. 0 1.7(6) 
+K7 K1+ 2 a -.151(3) 0.572(4) 0.376(3) 1. 0 4.0(9) 
+K8 K1+ 2 a 0.367(2) 0.129(2) -.135(2) 1. 0 2.8(7) 
+O1 O2- 2 a 0.205(4) 0.171(5) 0.150(3) 1. 0 0.01(70) 
+O2 O2- 2 a 0.319(6) 0.030(8) 0.193(5) 1. 0 0.1(9) 
+O3 O2- 2 a 0.372(4) 0.208(5) 0.240(3) 1. 0 0.01(70) 
+O4 O2- 2 a 0.114(4) 0.009(5) 0.242(3) 1. 0 0.01(70) 
+O5 O2- 2 a 0.196(4) 0.232(6) 0.317(3) 1. 0 1.(1) 
+O6 O2- 2 a 0.306(4) 0.017(4) 0.370(3) 1. 0 0.01(70) 
+O7 O2- 2 a 0.256(5) 0.779(6) 0.014(4) 1. 0 2.(1) 
+O8 O2- 2 a 0.354(6) -.089(6) -.018(4) 1. 0 4.(2) 
+O9 O2- 2 a -.035(6) -.366(8) 0.035(5) 1. 0 4.(2) 
+O10 O2- 2 a -.142(6) -.436(8) 0.100(5) 1. 0 4.(2) 
+O11 O2- 2 a 0.574(4) 0.901(5) 0.128(3) 1. 0 0.4(7) 
+O12 O2- 2 a 0.498(4) 0.794(5) 0.197(3) 1. 0 0.9(8) 
+O13 O2- 2 a 0.371(5) 0.690(5) -.198(4) 1. 0 0.8(9) 
+O14 O2- 2 a 0.623(6) 0.186(8) 0.316(5) 1. 0 4.(2) 
+O15 O2- 2 a 0.470(6) 0.448(8) 0.253(8) 1. 0 4.(2) 
+O16 O2- 2 a 0.452(4) 0.487(5) 0.108(3) 1. 0 0.01(60) 
+O17 O2- 2 a 0.183(7) 0.505(8) 0.042(6) 1. 0 1.(1) 
+O18 O2- 2 a 0.233(6) 0.357(7) -.025(4) 1. 0 3.(1) 
+O19 O2- 2 a -.092(9) 0.289(9) 0.351(8) 1. 0 3.(1) 
+O20 O2- 2 a 0.024(8) 0.417(9) 0.328(6) 1. 0 3.(2) 
+O21 O2- 2 a -.158(6) 0.038(7) 0.282(5) 1. 0 3.(2) 
+O22 O2- 2 a 0.130(5) 0.537(6) -.170(4) 1. 0 0.2(6) 
+O23 O2- 2 a 0.683(9) 0.205(9) 0.553(8) 1. 0 4.(2) 
+O24 O2- 2 a 0.708(8) 0.372(9) 0.469(6) 1. 0 1.(1) 
+O25 O2- 2 a 0.014(4) -.251(5) 0.261(3) 1. 0 0.01(60) 
+O26 O2- 2 a 0.081(9) -.265(9) 0.397(7) 1. 0 4.(2) 
+O27 O2- 2 a 0.279(6) 0.423(7) 0.508(4) 1. 0 2.(1) 
+O28 O2- 2 a 0.148(4) 0.299(5) 0.526(3) 1. 0 1.0(8) 
+O29 O2- 2 a 0.354(4) 0.133(5) 0.614(3) 1. 0 0.3(6) 
+O30 O2- 2 a 0.559(5) -.441(6) 0.454(4) 1. 0 1.1(9) 
+O31 O2- 2 a 0.195(6) -.270(7) 0.167(4) 1. 0 3.(1) 
+O32 O2- 2 a 0.265(4) 0.448(5) 0.324(3) 1. 0 0.6(7) 
+O33 O2- 2 a 0.017(4) 0.005(5) 0.474(3) 1. 0 0.6(7) 
+O34 O2- 2 a 0.501(7) 0.372(9) 0.578(5) 1. 0 0.4(6) 
+O35 O2- 2 a 0.796(6) 0.757(7) 0.246(4) 1. 0 1.4(8) 
+O36 O2- 2 a -.01(1) 0.31(1) 0.071(8) 1. 0 7.(3) 
+O37 O2- 2 a 0.51(1) 0.74(1) -.012(9) 1. 0 7.(3) 
+N1 N3+ 2 a 0.279(5) -.113(7) 0.007(4) 1. 0 0.01(80) 
+N2 N3+ 2 a 0.133(4) 0.094(5) -.042(3) 1. 0 0.01(70) 
+N3 N3+ 2 a 0.525(9) -.090(9) 0.178(6) 1. 0 2.(1) 
+N4 N3+ 2 a 0.600(7) 0.160(9) 0.247(5) 1. 0 2.(2) 
+N5 N3+ 2 a 0.419(5) 0.436(5) 0.168(3) 1. 0 0.01(80) 
+N6 N3+ 2 a 0.262(6) 0.399(7) 0.047(4) 1. 0 2.(1) 
+N7 N3+ 2 a -.011(5) 0.303(6) 0.324(3) 1. 0 0.01(90) 
+N8 N3+ 2 a -.097(5) 0.078(6) 0.246(4) 1. 0 0.01(80) 
+N9 N3+ 2 a 0.275(5) -.200(5) 0.451(3) 1. 0 0.01(70) 
+N10 N3+ 2 a 0.058(6) -.211(8) 0.334(5) 1. 0 2.(2) 
+N11 N3+ 2 a 0.228(8) 0.302(9) 0.486(6) 1. 0 2.(2) 
+N12 N3+ 2 a 0.372(4) 0.093(5) 0.528(3) 1. 0 2.(1) 
+#Position of 28 Elements of H Are Undetermined.
+#End of data_39390-ICSD
+
+

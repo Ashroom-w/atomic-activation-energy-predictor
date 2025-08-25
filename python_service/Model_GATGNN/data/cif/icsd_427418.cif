@@ -1,0 +1,95 @@
+data_427418-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                427418
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Mercury Arsenic Oxide (6/2/10)'
+_chemical_formula_structural       'Hg6 As2 O10'
+_chemical_formula_sum              'As2 Hg6 O10'
+_publ_section_title
+;
+The mixed-valent mercury(I/II) compounds Hg3 (H As O4)2 and Hg6 As2 
+O10
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 2014 69 6 665 673 ZNBSEN
+_publ_author_name                  'Weil, Matthias'
+_cell_length_a                     6.94750(10)
+_cell_length_b                     8.9837(2)
+_cell_length_c                     8.9966(2)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   98.1630(10)
+_cell_angle_gamma                  90.00
+_cell_volume                       555.82
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0269
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As5+	5
+Hg1.666+	1.666
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Hg1 Hg1.666+ 4 e 0.49400(3) 0.636934(18) 0.154187(17) 1 0 0.01384(3) 
+Hg2 Hg1.666+ 4 e 0.74063(2) 0.504937(17) 0.515284(18) 1 0 0.01242(3) 
+Hg3 Hg1.666+ 4 e 0.48846(3) 0.870118(17) 0.444602(19) 1 0 0.01522(4) 
+As1 As5+ 4 e 0.48479(6) 0.74075(4) 0.78844(4) 1 0 0.00910(6) 
+O1 O2- 4 e 0.5214(5) 0.6374(3) 0.3838(3) 1 0 0.0109(5) 
+O2 O2- 4 e 0.3044(5) 0.7299(4) 0.6428(4) 1 0 0.0135(5) 
+O3 O2- 4 e 0.6962(5) 0.6789(4) 0.7415(4) 1 0 0.0180(6) 
+O4 O2- 4 e 0.4093(6) 0.6288(4) 0.9240(4) 1 0 0.0184(6) 
+O5 O2- 4 e 0.5003(5) 0.9187(4) 0.8543(4) 1 0 0.0173(6) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Hg1 Hg1.666+ 0.02011(8) 0.01376(6) 0.00756(5) -0.00103(5) 0.00169(4) 
+-0.00028(4)
+Hg2 Hg1.666+ 0.01127(6) 0.01200(5) 0.01361(6) 0.00131(4) 0.00045(4) 
+0.00196(4)
+Hg3 Hg1.666+ 0.02374(8) 0.00862(5) 0.01350(6) -0.00101(5) 0.00334(5) 
+-0.00231(4)
+As1 As5+ 0.01179(16) 0.00858(13) 0.00647(13) 0.00024(12) -0.00026(11) 
+-0.00150(11)
+O1 O2- 0.0160(13) 0.0102(10) 0.0059(9) 0.0018(9) -0.0004(9) -0.0010(8)
+O2 O2- 0.0135(13) 0.0160(12) 0.0101(11) 0.0004(10) -0.0014(9) -0.0042(9)
+O3 O2- 0.0120(14) 0.0222(15) 0.0193(15) 0.0038(11) 0.0005(11) -0.0087(12)
+O4 O2- 0.0290(19) 0.0166(13) 0.0088(11) -0.0033(13) -0.0002(11) 0.0025(10)
+O5 O2- 0.0162(15) 0.0117(11) 0.0231(15) 0.0012(10) 0.0000(12) -0.0097(11)
+#End of data_427418-ICSD
+
+

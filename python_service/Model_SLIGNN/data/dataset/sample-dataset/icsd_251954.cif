@@ -1,0 +1,101 @@
+data_251954-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                251954
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Cobalt(II) Iron(III) Borate Oxide (1/1/1/4)
+;
+_chemical_formula_structural       'Co Fe (B O3) O'
+_chemical_formula_sum              'B1 Co1 Fe1 O4'
+_chemical_name_mineral             Warwickite
+_publ_section_title
+;
+Crystal and local atomic structure of MgFeBO4, Mg0.5Co0.5FeBO4 and 
+CoFeBO4: Effects of Co substitution
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physica Status Solidi B - Basic Solid State Physics'
+ 2015 252 10 2245 2258 PSSBBD
+_publ_author_name
+;
+Kazak, N.V.;Platunov, M.S.;Knyazev, Yu.V.;Ivanova, N.B.;Zubavichus, 
+Y.V.;Veligzhanin, A.A.;Vasiliev, A.D.;Bezmaternykh, L.N.;Bayukov, 
+O.A.;Arauzo, A.;Bartolome, J.;Lamonova, K.V.;Ovchinnikov, S.G.
+;
+_cell_length_a                     9.2144(10)
+_cell_length_b                     9.3651(10)
+_cell_length_c                     3.1202(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       269.25
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n a m'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.029
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'x, y, -z+1/2'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x, -y, z+1/2'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Co2+	2
+Fe3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Fe1 Fe3+ 4 c 0.38328(6) 0.56877(6) 0.2500 1 0 0.0053(3) 
+Co1 Co2+ 4 c 0.39606(6) 0.19381(6) 0.2500 1 0 0.0074(3) 
+B1 B3+ 4 c 0.3349(6) 0.8769(4) 0.2500 1 0 0.0072(9) 
+O1 O2- 4 c 0.4820(4) 0.8700(3) 0.2500 1 0 0.0090(7) 
+O2 O2- 4 c 0.2545(3) 0.7516(3) 0.2500 1 0 0.0084(6) 
+O3 O2- 4 c 0.2659(3) 0.0080(3) 0.2500 1 0 0.0091(6) 
+O4 O2- 4 c 0.4881(4) 0.3820(3) 0.2500 1 0 0.0078(7) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Fe1 Fe3+ 0.0041(4) 0.0066(4) 0.0053(4) 0.00115(19) 0.000 0.000
+Co1 Co2+ 0.0052(4) 0.0091(4) 0.0078(4) -0.00054(19) 0.000 0.000
+B1 B3+ 0.008(2) 0.008(2) 0.006(2) -0.0008(16) 0.000 0.000
+O1 O2- 0.0056(15) 0.0091(15) 0.0123(16) 0.0016(10) 0.000 0.000
+O2 O2- 0.0039(13) 0.0065(13) 0.0147(15) 0.0005(10) 0.000 0.000
+O3 O2- 0.0045(13) 0.0073(14) 0.0155(15) 0.0004(10) 0.000 0.000
+O4 O2- 0.0096(16) 0.0065(14) 0.0073(15) -0.0013(10) 0.000 0.000
+#End of data_251954-ICSD
+
+

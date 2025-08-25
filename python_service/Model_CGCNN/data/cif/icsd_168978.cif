@@ -1,0 +1,102 @@
+data_168978-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                168978
+_audit_creation_date               2011/02/01
+_chemical_name_systematic
+;
+Tribismuth Tetratellurium(IV) Decaoxide Pentachloride
+;
+_chemical_formula_structural       'Bi3 Te4 O10 Cl5'
+_chemical_formula_sum              'Bi3 Cl5 O10 Te4'
+_publ_section_title
+;
+Anionic templating in a new layered bismuth tellurium oxychloride, 
+Bi3 Te4 O10 Cl5
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2010 39 * 6037 6042 DTARAF
+_publ_author_name
+;
+Kim Min Kyung;Jo Vinna;Lee Dong Woo;Ok Kang Min
+;
+_cell_length_a                     15.372(3)
+_cell_length_b                     4.1004(7)
+_cell_length_c                     13.301(2)
+_cell_angle_alpha                  90
+_cell_angle_beta                   98.336(5)
+_cell_angle_gamma                  90
+_cell_volume                       829.52
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.0752
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Cl1-	-1
+O2-	-2
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 2 a 0 0 0 1 0 0.0313(10) 
+Bi2 Bi3+ 4 i -0.21628(19) -1 0.19752(17) 1 0 0.0420(10) 
+Te1 Te4+ 4 i 0.1587(2) -1 0.5029(2) 1 0 0.0132(9) 
+Te2 Te4+ 4 i -0.02620(19) -0.5 0.2307(2) 1 0 0.0226(10) 
+Cl1 Cl1- 4 i 0.1491(8) -1 0.2711(10) 1 0 0.035(3) 
+Cl2 Cl1- 2 d 0 -0.5 0.5 1 0 0.035(5) 
+Cl3 Cl1- 4 i 0.1747(8) 0 0.0247(10) 1 0 0.034(3) 
+O1 O2- 4 i 0.2935(19) -1 0.499(2) 1 0 0.017(7) 
+O2 O2- 4 i 0.168(2) -1 0.646(2) 1 0 0.019(7) 
+O3 O2- 4 i -0.153(2) -0.5 0.204(2) 1 0 0.017(7) 
+O4 O2- 4 i 0.0044(18) -0.5 0.100(2) 1 0 0.013(7) 
+O5 O2- 4 i 0.062(3) 0 -0.202(3) 1 0 0.037(10) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Bi1 Bi3+ 0.0182(15) 0.0228(17) 0.053(2) 0 0.0060(13) 0
+Bi2 Bi3+ 0.077(2) 0.0207(13) 0.0282(14) 0 0.0086(11) 0
+Te1 Te4+ 0.0273(17) 0.0071(15) 0.0077(15) 0 0.0110(12) 0
+Te2 Te4+ 0.0143(17) 0.043(2) 0.0117(16) 0 0.0049(12) 0
+Cl1 Cl1- 0.023(6) 0.051(9) 0.032(7) 0 0.006(5) 0
+Cl2 Cl1- 0.040(11) 0.035(11) 0.029(10) 0 0.008(8) 0
+Cl3 Cl1- 0.026(7) 0.038(8) 0.034(7) 0 -0.010(5) 0
+#End of data_168978-ICSD
+
+

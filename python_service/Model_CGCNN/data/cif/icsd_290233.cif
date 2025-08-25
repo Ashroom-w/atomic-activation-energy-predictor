@@ -1,0 +1,87 @@
+data_290233-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                290233
+_audit_creation_date               2013/08/01
+_chemical_name_systematic          'Barium Titanium Cyclo-trisilicate'
+_chemical_formula_structural       'Ba Ti (Si3 O9)'
+_chemical_formula_sum              'Ba1 O9 Si3 Ti1'
+_chemical_name_mineral             Benitoite
+_publ_section_title
+;
+Second order P6-c2 - P3c1 transition and structural crystallography 
+of the cyclosilicate benitoite, Ba Ti Si3 O9, at high pressure
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'American Mineralogist' 2012 97 10 1749 1763 AMMIAY
+_publ_author_name
+;
+Hejny, C.;Miletich, R.;Jasser, A.;Schouwink, P.;Crichton, 
+W.;Kahlenberg, V.
+;
+_cell_length_a                     11.2984(10)
+_cell_length_b                     11.2984(10)
+_cell_length_c                     9.6051(12)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  120
+_cell_volume                       1061.86
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'P 3 1 c'
+_symmetry_Int_Tables_number        159
+_refine_ls_R_factor_all            0.047
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -x+y, z+1/2'
+  2	'x-y, -y, z+1/2'
+  3	'y, x, z+1/2'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+O2-	-2
+Si4+	4
+Ti4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 2 a 0 0 0 1 0 0.0081(7) 
+Ba2 Ba2+ 2 b 0.666667 0.333333 0.0460(4) 1 0 0.0147(7) 
+Ba3 Ba2+ 2 b 0.333333 0.666667 0.0463(3) 1 0 0.0141(7) 
+Ti1 Ti4+ 6 c 0.3326(3) 0.9989(3) 0.0321(6) 1 0 0.0068(11) 
+Si1 Si4+ 6 c 0.7166(6) 0.8799(6) 0.2702(8) 1 0 0.0075(13) 
+Si2 Si4+ 6 c 0.4969(6) 0.9508(6) 0.2862(9) 1 0 0.0084(12) 
+Si3 Si4+ 6 c 0.1718(5) 0.7883(6) 0.7845(8) 1 0 0.0065(11) 
+O1 O2- 6 c 0.0429(13) 0.8151(13) 0.7919(16) 1 0 0.004(3) 
+O2 O2- 6 c 0.6210(16) 0.1054(15) 0.2773(18) 1 0 0.018(4) 
+O3 O2- 6 c 0.5596(14) 0.8484(15) 0.2663(17) 1 0 0.013(4) 
+O4 O2- 6 c 0.3931(13) 0.9087(13) 0.1585(15) 1 0 0.009(3) 
+O5 O2- 6 c 0.4084(13) 0.1562(13) 0.1436(16) 1 0 0.006(3) 
+O6 O2- 6 c 0.7628(15) 0.8439(15) 0.1293(18) 1 0 0.017(3) 
+O7 O2- 6 c 0.8164(14) 0.7464(14) 0.9035(16) 1 0 0.009(3) 
+O8 O2- 6 c 0.5044(14) 0.0890(14) 0.9331(16) 1 0 0.008(3) 
+O9 O2- 6 c 0.2662(14) 0.8369(15) 0.9190(17) 1 0 0.012(3) 
+
+#End of data_290233-ICSD
+
+

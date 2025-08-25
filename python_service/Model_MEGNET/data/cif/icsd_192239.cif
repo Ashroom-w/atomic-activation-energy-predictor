@@ -1,0 +1,91 @@
+data_192239-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                192239
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Gadolinium Tungsten Oxide (10/2/21)
+;
+_chemical_formula_structural       'Gd10 W2 O21'
+_chemical_formula_sum              'Gd10 O21 W2'
+_publ_section_title
+;
+Structure and transport properties in un-doped and acceptor-doped 
+gadolinium tungstates
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Solid State Ionics' 2014 261 * 87 94 SSIOD3
+_publ_author_name
+;
+Xing, Wen;Rauwel, Protima;Hervoches, Charles H.;Li, Zuoan;Haugsrud, 
+Reidar
+;
+_cell_length_a                     16.136(1)
+_cell_length_b                     10.6948(4)
+_cell_length_c                     10.7453(7)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1854.33
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b c n'
+_symmetry_Int_Tables_number        60
+_refine_ls_R_factor_all            0.031
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x+1/2, y+1/2, z'
+  3	'x+1/2, y+1/2, -z+1/2'
+  4	'-x, -y, -z'
+  5	'-x, y, -z+1/2'
+  6	'x+1/2, -y+1/2, -z'
+  7	'-x+1/2, -y+1/2, z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Gd3+	3
+O2-	-2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+W1 W6+ 8 d 0.579(3) 0.251(6) 0.123(5) 1. 0 
+Gd1 Gd3+ 8 d 0.088(3) -0.001(5) 0.136(6) 1. 0 
+Gd2 Gd3+ 8 d 0.266(3) 0.253(8) 0.129(6) 1. 0 
+Gd3 Gd3+ 8 d 0.083(3) 0.494(5) 0.123(6) 1. 0 
+Gd4 Gd3+ 8 d 0.592(3) 0.744(9) 0.136(6) 1. 0 
+Gd5 Gd3+ 8 d 0.751(4) 0.001(8) 0.131(8) 1. 0 
+O1 O2- 8 d 0.326(10) 0.417(16) 0.020(14) 1. 0 
+O2 O2- 8 d 0.551(5) 0.399(9) 0.039(9) 1. 0 
+O3 O2- 8 d 0.332(6) 0.366(13) 0.273(12) 1. 0 
+O4 O2- 8 d 0.322(5) 0.606(13) 0.238(17) 1. 0 
+O5 O2- 8 d 0.513(9) 0.129(13) 0.028(7) 1. 0 
+O6 O2- 8 d 0.322(7) 0.195(11) 0.480(12) 1. 0 
+O7 O2- 8 d 0.667(10) 0.87(3) 0.000(14) 1. 0 
+O8 O2- 8 d 0.142(6) 0.619(13) 0.259(12) 1. 0 
+O9 O2- 8 d 0.173(5) 0.368(13) 0.235(13) 1. 0 
+O10 O2- 4 c 0.5 0.283(14) 0.250 1. 0 
+O11 O2- 4 c 0.5 0.61(4) 0.250 1. 0 
+O12 O2- 4 c 0 0.37(4) 0.250 1. 0 
+
+#End of data_192239-ICSD
+
+

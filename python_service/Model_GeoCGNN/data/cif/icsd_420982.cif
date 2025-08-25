@@ -1,0 +1,112 @@
+data_420982-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                420982
+_audit_creation_date               2011/02/01
+_chemical_name_systematic
+;
+Praseodymium Molybdate(VI) Chloride
+;
+_chemical_formula_structural       'Pr (Mo O4) Cl'
+_chemical_formula_sum              'Cl1 Mo1 O4 Pr1'
+_publ_section_title
+;
+Chloride derivatives of lanthanide ortho-oxomolybdates: 3. Crystal 
+structures, spectroscopic studies, and magnetic properties of the Ln 
+Cl [Mo O4] representatives with the large lanthanides (Ln = La, Ce, 
+Pr)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2010 636 7 1183 1189 ZAACAB
+_publ_author_name
+;
+Hartenbach, I.;Schleid, T.;Strobel, S.;Dorhout, P.K.
+;
+_cell_length_a                     19.0631(18)
+_cell_length_b                     5.7968(6)
+_cell_length_c                     7.8886(7)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.036(6)
+_cell_angle_gamma                  90.00
+_cell_volume                       871.73
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0272
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Mo6+	6
+O2-	-2
+Pr3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pr1 Pr3+ 4 e 0.103714(16) 0.19740(5) 0.12667(4) 1 0 0.00908(12) 
+Pr2 Pr3+ 4 e 0.603670(16) 0.19854(5) 0.12259(4) 1 0 0.00912(12) 
+Cl1 Cl1- 4 e 0.98861(7) 0.2628(3) 0.37471(19) 1 0 0.0148(3) 
+Cl2 Cl1- 4 e 0.48854(7) 0.2614(3) 0.37285(19) 1 0 0.0147(3) 
+Mo1 Mo6+ 4 e 0.82155(3) 0.24805(8) 0.08995(6) 1 0 0.00769(14) 
+Mo2 Mo6+ 4 e 0.32169(3) 0.25621(8) 0.15933(6) 1 0 0.00777(14) 
+O1 O2- 4 e 0.7318(2) 0.2656(8) 0.1239(6) 1 0 0.0155(9) 
+O2 O2- 4 e 0.8281(2) 0.3177(7) 0.3705(5) 1 0 0.0102(8) 
+O3 O2- 4 e 0.1353(2) 0.4874(7) 0.3429(5) 1 0 0.0129(9) 
+O4 O2- 4 e 0.1325(2) 0.0201(7) 0.4035(5) 1 0 0.0129(9) 
+O5 O2- 4 e 0.2320(2) 0.2594(8) 0.1210(5) 1 0 0.0144(8) 
+O6 O2- 4 e 0.3279(2) 0.3184(7) 0.3792(5) 1 0 0.0129(9) 
+O7 O2- 4 e 0.6347(2) 0.4782(7) 0.3459(5) 1 0 0.0118(9) 
+O8 O2- 4 e 0.6323(2) 0.0121(7) 0.4065(5) 1 0 0.0122(9) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pr1 Pr3+ 0.00935(19) 0.0091(2) 0.00878(19) -0.00085(11) -0.00024(12) 
+0.00014(10)
+Pr2 Pr3+ 0.00937(19) 0.0089(2) 0.00915(19) -0.00059(11) 0.00003(12) 
+-0.00014(10)
+Cl1 Cl1- 0.0101(7) 0.0174(7) 0.0167(7) 0.0006(6) -0.0005(5) -0.0019(6)
+Cl2 Cl1- 0.0111(7) 0.0163(7) 0.0166(7) 0.0014(6) -0.0008(5) -0.0001(6)
+Mo1 Mo6+ 0.0080(2) 0.0067(2) 0.0084(3) -0.00004(19) 0.00015(17) 0.00023(18)
+Mo2 Mo6+ 0.0081(2) 0.0068(2) 0.0084(3) -0.0002(2) -0.00012(17) -0.00006(18)
+O1 O2- 0.008(2) 0.021(2) 0.018(2) 0.0011(18) -0.0009(16) -0.0023(18)
+O2 O2- 0.013(2) 0.006(2) 0.012(2) 0.0021(15) -0.0004(16) 0.0025(14)
+O3 O2- 0.016(2) 0.007(2) 0.015(2) -0.0034(16) 0.0015(17) -0.0019(16)
+O4 O2- 0.013(2) 0.012(2) 0.014(2) -0.0001(17) 0.0005(17) -0.0008(16)
+O5 O2- 0.011(2) 0.018(2) 0.015(2) 0.0016(18) -0.0004(16) 0.0032(17)
+O6 O2- 0.018(2) 0.010(2) 0.010(2) 0.0033(16) 0.0002(17) -0.0007(15)
+O7 O2- 0.014(2) 0.010(2) 0.011(2) -0.0010(16) -0.0001(16) -0.0010(15)
+O8 O2- 0.016(2) 0.006(2) 0.014(2) 0.0013(16) 0.0001(17) 0.0000(15)
+#End of data_420982-ICSD
+
+

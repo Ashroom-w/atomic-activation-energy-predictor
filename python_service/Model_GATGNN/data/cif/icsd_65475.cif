@@ -1,0 +1,94 @@
+data_65475-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                65475
+_audit_creation_date               1989/12/04
+_audit_update_record               1999/11/30
+_chemical_name_systematic
+;
+Trilithium Tripotassium Cyclo-hexaphosphate Hydrate
+;
+_chemical_formula_structural       'Li3 K3 (P6 O18) (H2 O)'
+_chemical_formula_sum              'H2 K3 Li3 O19 P6'
+_publ_section_title
+;
+On the existence of two new mixed-alkali cyclohexaphosphates Li3 Na3 
+P6 O18 (H2 O)12 and Li3 K3 P6 O18 (H2 O)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1989 574 * 225 234 ZAACAB
+_publ_author_name                  'Averbuch-Pouchot, M.T.'
+_cell_length_a                     15.047(8)
+_cell_length_b                     15.047(8)
+_cell_length_c                     12.779(8)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       2505.69
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'R -3 H'
+_symmetry_Int_Tables_number        148
+_refine_ls_R_factor_all            0.038
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, x, -z'
+  2	'y, -x+y, -z'
+  3	'-x, -y, -z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+  7	'x-y+2/3, x+1/3, -z+1/3'
+  8	'x-y+1/3, x+2/3, -z+2/3'
+  9	'y+2/3, -x+y+1/3, -z+1/3'
+ 10	'y+1/3, -x+y+2/3, -z+2/3'
+ 11	'-x+2/3, -y+1/3, -z+1/3'
+ 12	'-x+1/3, -y+2/3, -z+2/3'
+ 13	'-x+y+2/3, -x+1/3, z+1/3'
+ 14	'-x+y+1/3, -x+2/3, z+2/3'
+ 15	'-y+2/3, x-y+1/3, z+1/3'
+ 16	'-y+1/3, x-y+2/3, z+2/3'
+ 17	'x+2/3, y+1/3, z+1/3'
+ 18	'x+1/3, y+2/3, z+2/3'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+Li1+	1
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+P1 P5+ 18 f 0.86931(4) 0.49543(4) 0.30009(4) 1. 0 
+P2 P5+ 18 f 0.96814(4) 0.79710(4) 0.52879(5) 1. 0 
+K1 K1+ 18 f 0.96712(6) 0.77689(7) 0.24785(6) 1. 0 
+Li1 Li1+ 18 f 0.0148(3) 0.2749(3) 0.2561(4) 1. 0 
+O1 O2- 18 f 0.1610(1) 0.0417(1) -.0469(1) 1. 0 
+O2 O2- 18 f 0.9693(1) 0.5453(1) 0.3475(2) 1. 0 
+O3 O2- 18 f 0.3417(1) 0.4763(1) 0.5300(1) 1. 0 
+O4 O2- 18 f 0.2373(1) 0.4988(1) 0.1241(2) 1. 0 
+O5 O2- 18 f 0.2566(1) 0.4336(2) 0.3015(2) 1. 0 
+O6 O2- 18 f 0.2591(1) -.0159(1) 0.5355(2) 1. 0 
+O7 O2- 6 c 0 0 0.2555(5) 1. 2 
+#Position of 12 Elements of H Are Undetermined.
+#End of data_65475-ICSD
+
+

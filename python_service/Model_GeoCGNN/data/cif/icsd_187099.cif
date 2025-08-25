@@ -1,0 +1,79 @@
+data_187099-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                187099
+_audit_creation_date               2013/08/01
+_chemical_name_systematic          'Palladium Diarsenate'
+_chemical_formula_structural       'Pd (As2 O6)'
+_chemical_formula_sum              'As2 O6 Pd1'
+_publ_section_title
+;
+Magnetic properties of Pd As2 O6: a dilute spin system with an 
+unusually high Neel temperature
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physical Review, Serie 3. B - Condensed Matter (18,1978-)'
+ 2012 85 11 115118-1 115118-8 PRBMDO
+_publ_author_name
+;
+Reehuis, M.;Saha-Dasgupta, T.;Orosel, D.;Nuss, J.;Rahaman, B.;Keimer, 
+B.;Andersen, O.K.;Jansen, M.
+;
+_cell_length_a                     4.81837(5)
+_cell_length_b                     4.81837(5)
+_cell_length_c                     4.66014(7)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       93.7
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -3 1 m'
+_symmetry_Int_Tables_number        162
+_refine_ls_R_factor_all            0.0298
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, y, -z'
+  2	'x, x-y, -z'
+  3	'-y, -x, -z'
+  4	'x-y, x, -z'
+  5	'y, -x+y, -z'
+  6	'-x, -y, -z'
+  7	'x-y, -y, z'
+  8	'-x, -x+y, z'
+  9	'y, x, z'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As5+	5
+O2-	-2
+Pd2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Pd1 Pd2+ 1 a 0 0 0 1. 0 0.62(3) 
+As1 As5+ 2 d 0.6667 0.3333 0.5 1. 0 0.54(2) 
+O1 O2- 6 k 0.37230(16) 0 0.28236(18) 1. 0 0.74(2) 
+
+#End of data_187099-ICSD
+
+

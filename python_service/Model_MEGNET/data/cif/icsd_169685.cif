@@ -1,0 +1,77 @@
+data_169685-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                169685
+_audit_creation_date               2011/08/01
+_audit_update_record               2013/08/01
+_chemical_name_systematic
+;
+Dibismuth Trioxide - Hp , Metastable
+;
+_chemical_formula_structural       'Bi2 O3'
+_chemical_formula_sum              'Bi2 O3'
+_publ_section_title
+;
+High-pressure and high-temperature multianvil synthesis of metastable 
+polymorphs of Bi2 O3: crystal structure and electronic properties
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physical Review, Serie 3. B - Condensed Matter (18,1978-)'
+ 2010 82 * 024106-1 024106-12 PRBMDO
+_publ_author_name
+;
+Ghedia, S.;Locherer, T.;Dinnebier, R.;Prasad, D.L.V.K.;Wedig, 
+U.;Jansen, M.;Senyshyn, A.
+;
+_cell_length_a                     7.749(1)
+_cell_length_b                     7.749(1)
+_cell_length_c                     6.302(1)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  120
+_cell_volume                       327.72
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 3 1 c'
+_symmetry_Int_Tables_number        159
+_refine_ls_R_factor_all            0.0063
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -x+y, z+1/2'
+  2	'x-y, -y, z+1/2'
+  3	'y, x, z+1/2'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Bi1 Bi3+ 6 c 0.1831(11) 0.3372(19) 0.2291(40) 1. 0 0 
+Bi2 Bi3+ 2 b 0.6667 0.3333 0.25 1. 0 0 
+O1 O2- 6 c 0.39(23) 0.451(25) 0.963(35) 1. 0 7.13(10) 
+O2 O2- 6 c 0.851(23) 0.718(24) 0.167(15) 1. 0 6.848(77) 
+
+#End of data_169685-ICSD
+
+

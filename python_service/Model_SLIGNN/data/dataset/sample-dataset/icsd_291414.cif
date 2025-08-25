@@ -1,0 +1,127 @@
+data_291414-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                291414
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Sodium Iron Tris(phosphate(V))'
+_chemical_formula_structural       'Na Fe (P O3)3'
+_chemical_formula_sum              'Fe1 Na1 O9 P3'
+_publ_section_title
+;
+Synthesis, structural, magnetic and sodium deinsertion/insertion 
+properties of a sodium ferrous metaphosphate, Na Fe (P O3)3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary
+;
+Materials Science and Engineering B: Solid-state Materials for 
+Advanced Technology
+;
+ 2015 197 * 58 66 MSBTEK
+_publ_author_name
+;
+Lin, Xinghao;Zhao, Yanming;Dong, Youzhong;Kuang, Quan;Liang, 
+Zhiyong;Yan, Danlin;Liu, Xudong
+;
+_cell_length_a                     14.3390(3)
+_cell_length_b                     14.3374(3)
+_cell_length_c                     14.3642(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       2953.05
+_cell_formula_units_Z              16
+_symmetry_space_group_name_H-M     'P 21 21 21'
+_symmetry_Int_Tables_number        19
+_refine_ls_R_factor_all            0.0353
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z+1/2'
+  2	'x+1/2, -y+1/2, -z'
+  3	'-x+1/2, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Fe2+	2
+Na1+	1
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Fe1 Fe2+ 4 a 0.889(4) 0.375(4) 0.121(5) 1. 0 
+Fe2 Fe2+ 4 a 0.376(5) 0.616(4) 0.129(5) 1. 0 
+Fe3 Fe2+ 4 a 0.375(5) 0.365(6) 0.379(5) 1. 0 
+Fe4 Fe2+ 4 a 0.135(5) 0.122(5) 0.130(6) 1. 0 
+Na1 Na1+ 4 a 0.005(4) -0.005(10) -0.006(11) 1. 0 
+Na2 Na1+ 4 a 0.505(15) -0.007(12) -0.001(11) 1. 0 
+Na3 Na1+ 4 a 0.750(12) 0.262(10) 0.247(11) 1. 0 
+Na4 Na1+ 4 a 0.244(13) 0.254(14) 0.242(10) 1. 0 
+P1 P5+ 4 a 0.518(8) 0.524(9) 0.265(8) 1. 0 
+P2 P5+ 4 a 0.722(11) 0.503(7) 0.237(6) 1. 0 
+P3 P5+ 4 a 0.747(8) 0.522(9) 0.031(7) 1. 0 
+P4 P5+ 4 a 0.739(9) 0.723(9) -0.007(7) 1. 0 
+P5 P5+ 4 a 0.527(7) 0.724(5) -0.033(6) 1. 0 
+P6 P5+ 4 a 0.503(7) 0.777(8) 0.793(7) 1. 0 
+P7 P5+ 4 a 0.526(11) 0.988(7) 0.757(7) 1. 0 
+P8 P5+ 4 a 0.729(8) 0.998(6) 0.721(7) 1. 0 
+P9 P5+ 4 a 0.755(7) 0.971(8) 0.509(8) 1. 0 
+P10 P5+ 4 a 0.779(9) 0.775(7) 0.511(8) 1. 0 
+P11 P5+ 4 a 0.983(9) 0.763(5) 0.529(8) 1. 0 
+P12 P5+ 4 a -0.004(6) 0.771(7) 0.727(8) 1. 0 
+O1 O2- 4 a 0.4946(18) 0.4488(17) 0.3276(17) 1. 0 
+O2 O2- 4 a 0.6297(18) 0.4587(17) 0.2621(17) 1. 0 
+O3 O2- 4 a 0.5516(16) 0.6252(17) 0.3027(17) 1. 0 
+O4 O2- 4 a 0.6936(18) 0.5228(17) 0.1257(15) 1. 0 
+O5 O2- 4 a 0.7736(18) 0.4127(16) 0.2106(17) 1. 0 
+O6 O2- 4 a 0.7426(17) 0.5747(17) 0.3076(17) 1. 0 
+O7 O2- 4 a 0.7799(18) 0.6341(17) 0.0156(18) 1. 0 
+O8 O2- 4 a 0.8476(18) 0.4797(17) 0.0146(17) 1. 0 
+O9 O2- 4 a 0.6666(18) 0.4887(18) -0.0224(17) 1. 0 
+O10 O2- 4 a 0.7936(18) 0.7857(17) -0.0514(17) 1. 0 
+O11 O2- 4 a 0.7296(17) 0.7857(17) 0.0736(17) 1. 0 
+O12 O2- 4 a 0.6406(18) 0.6937(17) -0.0513(18) 1. 0 
+O13 O2- 4 a 0.5346(18) 0.7249(17) 0.8607(17) 1. 0 
+O14 O2- 4 a 0.4686(18) 0.6827(18) 0.0216(19) 1. 0 
+O15 O2- 4 a 0.5295(17) 0.8277(17) 0.0326(17) 1. 0 
+O16 O2- 4 a 0.5516(18) 0.8948(17) 0.7897(17) 1. 0 
+O17 O2- 4 a 0.4055(18) 0.7689(17) 0.7256(19) 1. 0 
+O18 O2- 4 a 0.5756(18) 0.7518(17) 0.7176(17) 1. 0 
+O19 O2- 4 a 0.4845(19) 0.9978(17) 0.6766(17) 1. 0 
+O20 O2- 4 a 0.4836(17) 0.0318(17) 0.8596(17) 1. 0 
+O21 O2- 4 a 0.6262(18) 0.0459(17) 0.7687(17) 1. 0 
+O22 O2- 4 a 0.7747(18) 0.0977(19) 0.7276(17) 1. 0 
+O23 O2- 4 a 0.7807(18) 0.9177(17) 0.7856(17) 1. 0 
+O24 O2- 4 a 0.7136(17) 0.9567(17) 0.6258(17) 1. 0 
+O25 O2- 4 a 0.6625(18) 0.0258(16) 0.4696(18) 1. 0 
+O26 O2- 4 a 0.8365(18) 0.0128(17) 0.5256(17) 1. 0 
+O27 O2- 4 a 0.7287(18) 0.8690(17) 0.4956(17) 1. 0 
+O28 O2- 4 a 0.8809(18) 0.7918(19) 0.5506(18) 1. 0 
+O29 O2- 4 a 0.7706(17) 0.7287(17) 0.4166(17) 1. 0 
+O30 O2- 4 a 0.7065(18) 0.7418(17) 0.5786(17) 1. 0 
+O31 O2- 4 a 0.9806(18) 0.6608(19) 0.4826(16) 1. 0 
+O32 O2- 4 a 0.0226(18) 0.8348(17) 0.4847(17) 1. 0 
+O33 O2- 4 a 0.0136(17) 0.7298(17) 0.6117(16) 1. 0 
+O34 O2- 4 a 0.9275(18) 0.7837(18) 0.7786(17) 1. 0 
+O35 O2- 4 a 0.0976(18) 0.7247(17) 0.7626(17) 1. 0 
+#Position of  Element of O Is Undetermined.
+#End of data_291414-ICSD
+
+

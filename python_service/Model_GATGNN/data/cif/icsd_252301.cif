@@ -1,0 +1,112 @@
+data_252301-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                252301
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Dilithium Tecto-dialumotetrasilicate Dihydrate
+;
+_chemical_formula_structural       'Li2 Al2 Si4 O12 (H2 O)2'
+_chemical_formula_sum              'H4 Al2 Li2 O14 Si4'
+_chemical_name_mineral             Bikitaite
+_publ_section_title
+;
+Evolution of the bikitaite structure at high pressure: A single-
+crystal X-ray diffraction study
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Microporous and Mesoporous Materials' 2016 226 * 415 423 MIMMFJ
+_publ_author_name                  'Seryotkin, Yurii V.'
+_cell_length_a                     8.507(4)
+_cell_length_b                     4.8065(7)
+_cell_length_c                     7.241(5)
+_cell_angle_alpha                  90.62(3)
+_cell_angle_beta                   114.09(6)
+_cell_angle_gamma                  89.36(2)
+_cell_volume                       270.26
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P 1'
+_symmetry_Int_Tables_number        1
+_refine_ls_R_factor_all            0.0654
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+H1+	1
+Li1+	1
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Si1 Si4+ 1 a 0.4779(4) 0.6513(4) 0.9776(7) 1 0 0.056(3) 
+Si2 Si4+ 1 a 0.9918(4) 0.1047(4) 0.9542(6) 1 0 0.040(3) 
+Si3 Si4+ 1 a 0.2062(5) 0.5938(5) 0.5480(8) 1 0 0.066(3) 
+Si4 Si4+ 1 a 0.9875(4) 0.1000(5) 0.5419(8) 1 0 0.034(3) 
+Al1 Al3+ 1 a 0.2004(4) 0.6041(4) 0.1333(7) 1 0 0.017(3) 
+Al2 Al3+ 1 a 0.7148(5) 0.1535(5) 0.1088(8) 1 0 0.052(3) 
+O1 O2- 1 a 0.1704(11) 0.9644(12) 0.092(2) 1 0 0.031(7) 
+O2 O2- 1 a 0.3724(12) 0.4921(13) 0.076(2) 1 0 0.0190(14) 
+O3 O2- 1 a 0.2691(14) 0.5039(14) 0.378(2) 1 0 0.051(9) 
+O4 O2- 1 a 0.0093(11) 0.4393(12) 0.982(2) 1 0 0.021(7) 
+O5 O2- 1 a 0.6299(11) 0.4576(12) -0.021(2) 1 0 0.0194(15) 
+O6 O2- 1 a 0.9422(13) 0.0147(15) 0.718(2) 1 0 0.0262(17) 
+O7 O2- 1 a 0.3561(12) 0.7335(12) 0.745(2) 1 0 0.056(7) 
+O8 O2- 1 a 0.5471(11) 0.9381(12) 0.099(2) 1 0 0.0173(14) 
+O9 O2- 1 a 0.0466(13) 0.8199(13) 0.467(2) 1 0 0.059(8) 
+O10 O2- 1 a 0.8362(11) -0.0141(13) 0.998(2) 1 0 0.0184(14) 
+O11 O2- 1 a 0.8281(12) 0.2425(12) 0.368(2) 1 0 0.023(7) 
+O12 O2- 1 a 0.1505(12) 0.3158(13) 0.626(2) 1 0 0.087(8) 
+Li1 Li1+ 1 a 0.409(3) 0.122(3) 0.199(5) 1 0 0.020(3) 
+Li2 Li1+ 1 a 0.795(3) 0.625(3) 0.856(6) 1 0 0.023(4) 
+O13 O2- 1 a 0.5051(13) 0.0567(15) 0.495(2) 1 0 0.0283(18) 
+O14 O2- 1 a 0.6813(14) 0.5612(14) 0.575(2) 1 0 0.033(10) 
+H1 H1+ 1 a 0.62(3) 0.47(3) 0.59(5) 1 0 0.050 
+#Position of  Element of H Is Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Si1 Si4+ 0.042(2) 0.0049(8) 0.072(4) -0.0090(11) -0.028(3) -0.0011(14)
+Si2 Si4+ 0.030(2) 0.0054(8) 0.055(5) -0.0040(11) -0.013(3) -0.0015(15)
+Si3 Si4+ 0.039(2) 0.0109(9) 0.088(4) -0.0041(11) -0.034(3) -0.0039(15)
+Si4 Si4+ 0.029(2) 0.0113(9) 0.041(4) -0.0038(11) -0.006(3) -0.0090(15)
+Al1 Al3+ 0.023(2) 0.0076(9) 0.017(5) -0.0036(12) 0.006(3) -0.0021(17)
+Al2 Al3+ 0.035(2) 0.0090(10) 0.069(5) -0.0032(12) -0.022(3) -0.0077(17)
+O1 O2- 0.024(5) 0.013(2) 0.041(11) 0.000(3) -0.001(7) -0.010(4)
+O3 O2- 0.047(6) 0.014(3) 0.056(15) -0.008(4) -0.015(9) 0.005(5)
+O4 O2- 0.016(5) 0.012(2) 0.033(11) -0.001(3) 0.006(7) -0.009(4)
+O7 O2- 0.054(6) 0.010(2) 0.055(12) -0.007(3) -0.028(7) -0.004(4)
+O9 O2- 0.049(6) 0.020(3) 0.061(12) 0.014(4) -0.023(8) -0.011(5)
+O11 O2- 0.023(5) 0.010(2) 0.031(11) -0.001(3) 0.006(7) -0.006(4)
+O12 O2- 0.046(6) 0.019(3) 0.119(14) -0.015(3) -0.047(8) 0.013(5)
+O14 O2- 0.036(8) 0.019(3) 0.038(16) -0.002(4) 0.011(10) 0.000(5)
+#End of data_252301-ICSD
+
+

@@ -1,0 +1,99 @@
+data_421141-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                421141
+_audit_creation_date               2011/08/01
+_audit_update_record               2015/02/01
+_chemical_name_systematic          'Barium Aluminium Borate Difluoride'
+_chemical_formula_structural       'Ba Al (B O3) F2'
+_chemical_formula_sum              'Al1 B1 Ba1 F2 O3'
+_publ_section_title
+;
+Growth and structure redetermination of a nonlinear Ba Al B O3 F2 
+crystal
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Solid State Sciences' 2011 13 5 875 878 SSSCFJ
+2 'Zeitschrift fuer Kristallographie - New Crystal Structures'
+ 2003 218 * 1 2 ZKNSFT
+_publ_author_name
+;
+Hu Zhanggui;Yue Yinchao;Chen Xuean;Yao Jiyong;Wang Jianuo;Lin 
+Zheshuai
+;
+_cell_length_a                     4.8770(7)
+_cell_length_b                     4.8770(7)
+_cell_length_c                     9.3824(19)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  120.00
+_cell_volume                       193.26
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -6 2 c'
+_symmetry_Int_Tables_number        190
+_refine_ls_R_factor_all            0.0119
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -x+y, -z'
+  2	'x-y, -y, -z'
+  3	'y, x, -z'
+  4	'-x, -x+y, z+1/2'
+  5	'x-y, -y, z+1/2'
+  6	'y, x, z+1/2'
+  7	'-x+y, -x, -z+1/2'
+  8	'-y, x-y, -z+1/2'
+  9	'x, y, -z+1/2'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+B3+	3
+Ba2+	2
+F1-	-1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 2 a 0.0000 0.0000 0.0000 1 0 0.00449(10) 
+Al1 Al3+ 2 d 0.6667 0.3333 0.2500 1 0 0.0020(3) 
+F1 F1- 4 f 0.6667 0.3333 0.0547(2) 1 0 0.0081(4) 
+B1 B3+ 2 c 0.3333 0.6667 0.2500 1 0 0.0047(10) 
+O1 O2- 6 h 0.3261(8) 0.3826(8) 0.2500 1 0 0.0042(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.00473(11) 0.00473(11) 0.00400(12) 0.00237(6) 0.000 0.000
+Al1 Al3+ 0.0015(4) 0.0015(4) 0.0030(5) 0.0008(2) 0.000 0.000
+F1 F1- 0.0095(7) 0.0095(7) 0.0053(8) 0.0047(3) 0.000 0.000
+B1 B3+ 0.0028(15) 0.0028(15) 0.0086(19) 0.0014(7) 0.000 0.000
+O1 O2- 0.0027(11) 0.0029(13) 0.0086(8) 0.0025(11) 0.000 0.000
+#End of data_421141-ICSD
+
+

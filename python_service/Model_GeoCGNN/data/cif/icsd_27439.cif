@@ -1,0 +1,96 @@
+data_27439-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                27439
+_audit_creation_date               1980/01/01
+_audit_update_record               2007/08/01
+_chemical_name_systematic
+;
+Dipotassium Dizinc Decavanadium Oxide Hexadecahydrate
+;
+_chemical_formula_structural       'K2 Zn2 V10 O28 (H2 O)16'
+_chemical_formula_sum              'H32 K2 O44 V10 Zn2'
+_publ_section_title
+;
+The molecular structure of the isopoly complex ion, decavanadate (V10 
+O28)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 1966 5 * 967 977 INOCAJ
+_publ_author_name                  'Evans, H.T.jr.'
+_cell_length_a                     10.778(3)
+_cell_length_b                     11.146(3)
+_cell_length_c                     8.774(3)
+_cell_angle_alpha                  104.956(25)
+_cell_angle_beta                   109.536(31)
+_cell_angle_gamma                  65.000(39)
+_cell_volume                       891.84
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.094
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+O2-	-2
+V5+	5
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+V1 V5+ 2 i 0.2190(2) 0.5529(2) 0.3845(2) 1. 0 0.95(39) 
+V2 V5+ 2 i 0.4490(2) 0.2756(2) 0.3530(2) 1. 0 0.87(39) 
+V3 V5+ 2 i 0.2718(2) 0.8027(2) 0.3655(2) 1. 0 1.10(39) 
+V4 V5+ 2 i 0.5026(2) 0.5225(2) 0.3220(2) 1. 0 0.78(39) 
+V5 V5+ 2 i 0.7372(2) 0.2442(2) 0.3083(2) 1. 0 1.07(39) 
+O1 O2- 2 i 0.6439(7) 0.5898(6) 0.4769(8) 1. 0 0.93(39) 
+O2 O2- 2 i 0.4380(7) 0.8359(7) 0.4912(9) 1. 0 1.40(39) 
+O3 O2- 2 i 0.5984(7) 0.3797(6) 0.4854(8) 1. 0 1.02(39) 
+O4 O2- 2 i 0.8065(7) 0.1278(7) 0.4593(9) 1. 0 1.49(39) 
+O5 O2- 2 i 0.8437(7) 0.3443(7) 0.4369(8) 1. 0 1.28(39) 
+O6 O2- 2 i 0.1010(8) 0.4871(8) 0.2936(10) 1. 0 1.86(39) 
+O7 O2- 2 i 0.3271(8) 0.2163(8) 0.2595(10) 1. 0 2.00(39) 
+O8 O2- 2 i 0.1605(7) 0.6983(7) 0.2786(8) 1. 0 1.34(39) 
+O9 O2- 2 i 0.3596(7) 0.4469(6) 0.2579(8) 1. 0 1.03(39) 
+O10 O2- 2 i 0.5682(7) 0.2061(7) 0.2223(8) 1. 0 1.27(39) 
+O11 O2- 2 i 0.1903(9) 0.9231(9) 0.2568(11) 1. 0 2.41(39) 
+O12 O2- 2 i 0.4018(7) 0.6637(7) 0.2298(8) 1. 0 1.36(39) 
+O13 O2- 2 i 0.6082(7) 0.4171(7) 0.2020(8) 1. 0 1.26(39) 
+O14 O2- 2 i 0.8237(8) 0.1611(8) 0.1736(10) 1. 0 1.96(39) 
+K1 K1+ 2 i 0.0832(3) 0.2255(3) 0.3146(3) 1. 0 2.36(39) 
+Zn1 Zn2+ 2 i 0.7291(1) 0.7900(1) 0.2253(1) 1. 0 1.37(39) 
+O15 O2- 2 i 0.6273(10) 0.8990(9) 0.4087(11) 1. 2 2.61(39) 
+O16 O2- 2 i 0.8247(9) 0.6305(8) 0.3678(10) 1. 2 2.20(39) 
+O17 O2- 2 i 0.8953(8) 0.8569(8) 0.3755(10) 1. 2 1.82(39) 
+O18 O2- 2 i 0.5587(11) 0.7316(11) 0.0933(13) 1. 2 3.43(39) 
+O19 O2- 2 i 0.6564(9) 0.9406(8) 0.0828(11) 1. 2 2.27(39) 
+O20 O2- 2 i 0.8458(10) 0.6632(9) 0.0586(11) 1. 2 2.68(39) 
+O21 O2- 2 i 0.8461(12) 0.4081(11) 0.0694(14) 1. 2 3.55(39) 
+O22 O2- 2 i 0.9189(12) 0.8884(11) 0.0077(14) 1. 2 3.62(39) 
+#Position of 32 Elements of H Are Undetermined.
+#End of data_27439-ICSD
+
+

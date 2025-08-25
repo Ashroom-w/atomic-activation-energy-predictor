@@ -1,0 +1,115 @@
+data_186865-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                186865
+_audit_creation_date               2013/08/01
+_chemical_name_systematic
+;
+Pentalead Arsenate(III) Heptachloride
+;
+_chemical_formula_structural       'Pb5 (As O3) Cl7'
+_chemical_formula_sum              'As1 Cl7 O3 Pb5'
+_publ_section_title
+;
+The crystal structure of Pb5 (As(3+) O3) Cl7 from the historic slags 
+of Lavrion, Greece - a novel Pb(II) chloride arsenite
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Mineralogical Magazine (1969-)' 2011 75 2 337 345 MNLMBB
+_publ_author_name
+;
+Siidra, O.I.;Krivovichev, S.V.;Chukanov, N.V.;Pekov, I.V.;Magganas, 
+A.;Katerinopoulos, A.;Voudouris, P.
+;
+_cell_length_a                     16.894(2)
+_cell_length_b                     10.913(1)
+_cell_length_c                     16.760(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       3089.94
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P b c n'
+_symmetry_Int_Tables_number        60
+_refine_ls_R_factor_all            0.069
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x+1/2, y+1/2, z'
+  3	'x+1/2, y+1/2, -z+1/2'
+  4	'-x, -y, -z'
+  5	'-x, y, -z+1/2'
+  6	'x+1/2, -y+1/2, -z'
+  7	'-x+1/2, -y+1/2, z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As3+	3
+Cl1-	-1
+O2-	-2
+Pb2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 8 d 0.63854(3) 0.91802(5) 0.69732(3) 1. 0 0.0099(1) 
+Pb2 Pb2+ 8 d 0.63979(3) 0.30367(4) 0.69943(3) 1. 0 0.0095(1) 
+Pb3 Pb2+ 8 d 0.60787(3) 0.10384(5) 0.89609(3) 1. 0 0.0115(1) 
+Pb4 Pb2+ 8 d 0.78948(3) 0.11977(5) 0.55211(4) 1. 0 0.0130(1) 
+Pb5 Pb2+ 8 d 0.43385(3) 0.6260(5) 0.59510(4) 1. 0 0.0130(1) 
+As1 As3+ 8 d 0.78307(8) 0.1110(1) 0.75379(9) 1. 0 0.0042(2) 
+Cl1 Cl1- 4 c 0.5 0.1106(6) 0.25 1. 0 0.019(1) 
+Cl2 Cl1- 8 d 0.7502(2) 0.1254(3) 0.9840(3) 1. 0 0.0159(7) 
+Cl3 Cl1- 8 d 0.5668(2) 0.4631(3) 0.5714(2) 1. 0 0.0146(6) 
+Cl4 Cl1- 8 d 0.5560(2) 0.7859(4) 0.5571(2) 1. 0 0.0165(7) 
+Cl5 Cl1- 8 d 0.6199(3) 0.1211(4) 0.5688(3) 1. 0 0.0185(7) 
+Cl6 Cl1- 8 d 0.6523(3) 0.8569(4) 0.8591(3) 1. 0 0.0253(9) 
+Cl7 Cl1- 8 d 0.6275(3) 0.3676(3) 0.8712(3) 1. 0 0.0209(8) 
+Cl8 Cl1- 4 c 0.5 0.652(1) 0.25 1. 0 0.065(3) 
+O1 O2- 8 d 0.6810(6) 0.1187(8) 0.7789(6) 1. 0 0.008(1) 
+O2 O2- 8 d 0.7781(6) 0.2343(9) 0.6815(6) 1. 0 0.008(1) 
+O3 O2- 8 d 0.7730(6) 0.9908(9) 0.6832(6) 1. 0 0.010(1) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.0052(2) 0.0085(2) 0.0162(3) 0.0013(1) -0.0012(1) -0.0018(1)
+Pb2 Pb2+ 0.0058(2) 0.0064(2) 0.0163(3) 0.0011(1) -0.0021(1) 0.0012(1)
+Pb3 Pb2+ 0.0091(2) 0.0127(2) 0.0127(2) -0.0007(1) 0.0025(1) -0.0027(1)
+Pb4 Pb2+ 0.0138(3) 0.0091(2) 0.0162(3) 0.0003(1) 0.0039(2) -0.0024(1)
+Pb5 Pb2+ 0.0089(2) 0.0129(2) 0.0172(3) -0.0028(1) 0.0007(1) -0.0013(1)
+As1 As3+ 0.0013(5) 0.0009(5) 0.0103(6) 0.0002(3) -0.0022(4) -0.0002(4)
+Cl1 Cl1- 0.001(1) 0.035(3) 0.021(3) 0. -0.001(1) 0.
+Cl2 Cl1- 0.008(1) 0.009(1) 0.030(2) 0.004(1) -0.004(1) 0.002(1)
+Cl3 Cl1- 0.008(1) 0.016(1) 0.019(1) 0.005(1) -0.002(1) 0.004(1)
+Cl4 Cl1- 0.016(1) 0.017(1) 0.015(1) -0.012(1) 0.001(1) 0.002(1)
+Cl5 Cl1- 0.016(1) 0.019(1) 0.019(1) -0.001(1) -0.001(1) 0.001(1)
+Cl6 Cl1- 0.048(3) 0.006(1) 0.020(1) -0.000(1) 0.013(1) 0.001(1)
+Cl7 Cl1- 0.034(2) 0.008(1) 0.020(1) 0.005(1) 0.003(1) -0.003(1)
+Cl8 Cl1- 0.036(5) 0.143(1) 0.014(3) 0. -0.003(3) 0.
+#End of data_186865-ICSD
+
+

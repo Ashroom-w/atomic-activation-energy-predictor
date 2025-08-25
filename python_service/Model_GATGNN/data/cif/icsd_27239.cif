@@ -1,0 +1,122 @@
+data_27239-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                27239
+_audit_creation_date               1982/12/31
+_audit_update_record               2016/02/01
+_chemical_name_systematic
+;
+Heptapotassium Lead Undecatungstogallate 16-hydrate
+;
+_chemical_formula_structural       'K7 Ga Pb W11 O39 (H2 O)16'
+_chemical_formula_sum              'H32 Ga1 K7 O55 Pb1 W11'
+_publ_section_title
+;
+Plomb(II)undecatungstogallate(III)(7-) de Potassium Hexadecahydrate
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1982 38 * 1414 1418 ACBCAR
+_publ_author_name
+;
+Tourne, G.F.;Tourne, C.M.;Schouten, A.
+;
+_cell_length_a                     13.809(2)
+_cell_length_b                     15.087(2)
+_cell_length_c                     25.184(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       5246.74
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.06
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ga3+	3
+H1+	1
+K1+	1
+O2-	-2
+Pb2+	2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+W1 W6+ 8 d 0.3532(2) 0.3587(2) 0.2635(1) 1. 0 0 
+W2 W6+ 8 d 0.5377(2) 0.3598(2) 0.3769(1) 1. 0 0 
+W3 W6+ 8 d 0.3063(2) 0.4812(2) 0.3911(1) 1. 0 0 
+W4 W6+ 8 d 0.0998(2) 0.3712(2) 0.3995(1) 1. 0 0 
+W5 W6+ 4 c 0.4886(3) 0.25 0.4889(1) 1. 0 0 
+W6 W6+ 8 d 0.2552(2) 0.3734(2) 0.5029(1) 1. 0 0 
+Ga1 Ga3+ 4 c 0.3134(6) 0.25 0.3838(3) 1. 0 0 
+Pb1 Pb2+ 4 c 0.1064(3) 0.25 0.2555(1) 1. 0 0 
+K1 K1+ 4 a 0.5 0.5 0.5 1. 0 0 
+K2 K1+ 8 d 0.6063(20) 0.4988(27) 0.2373(16) 1. 0 0 
+K3 K1+ 4 c -.0919(20) 0.25 0.4704(11) 1. 0 0 
+K4 K1+ 8 d 0.317(1) 0.4588(13) 0.1318(6) 1. 0 0 
+K5 K1+ 4 c 0.7654(29) 0.75 0.0836(15) 1. 0 0 
+O1 O2- 8 d 0.4182(35) 0.4360(25) 0.2244(14) 1. 0 1.7 
+O2 O2- 8 d 0.2391(31) 0.3552(29) 0.2321(16) 1. 0 3.4 
+O3 O2- 4 c 0.3951(44) 0.25 0.2315(24) 1. 0 3.5 
+O4 O2- 4 c 0.3083(43) 0.25 0.3098(23) 1. 0 2.7 
+O5 O2- 8 d 0.4787(25) 0.3491(23) 0.3113(14) 1. 0 1.9 
+O6 O2- 8 d 0.3141(26) 0.4342(24) 0.3194(14) 1. 0 1.8 
+O7 O2- 8 d 0.1070(29) 0.3498(27) 0.3283(16) 1. 0 2.7 
+O8 O2- 8 d 0.6285(26) 0.4344(24) 0.3651(14) 1. 0 1.9 
+O9 O2- 4 c 0.6104(39) 0.25 0.3652(21) 1. 0 2.4 
+O10 O2- 8 d 0.4377(22) 0.4363(21) 0.4008(12) 1. 0 0.8 
+O11 O2- 8 d 0.1595(32) 0.4816(30) 0.3916(17) 1. 0 3.7 
+O12 O2- 4 c 0.0869(39) 0.25 0.4167(21) 1. 0 2. 
+O13 O2- 4 c 0.4393(39) 0.25 0.4025(21) 1. 0 2.1 
+O14 O2- 8 d 0.2595(33) 0.3446(31) 0.4121(18) 1. 0 4. 
+O15 O2- 8 d -.0177(33) 0.4148(31) 0.4121(18) 1. 0 4. 
+O16 O2- 8 d 0.5694(26) 0.3424(24) 0.4536(14) 1. 0 1.9 
+O17 O2- 8 d 0.2928(30) 0.4823(28) 0.4682(16) 1. 0 3. 
+O18 O2- 8 d 0.1333(32) 0.3965(30) 0.4793(17) 1. 0 3.9 
+O19 O2- 8 d 0.3952(29) 0.3358(28) 0.4991(16) 1. 0 3. 
+O20 O2- 4 c 0.2407(37) 0.25 0.5111(20) 1. 0 1.7 
+O21 O2- 8 d 0.3200(23) 0.5882(21) 0.3829(12) 1. 0 0.8 
+O22 O2- 4 c 0.5512(44) 0.25 0.5519(24) 1. 0 3.2 
+O23 O2- 8 d 0.2504(32) 0.4158(30) 0.5683(17) 1. 0 3.8 
+O24 O2- 8 d 0.7569(42) 0.1447(40) 0.4861(23) 1. 2 6.2 
+O25 O2- 4 c 0.8214(44) 0.25 0.3728(24) 1. 2 2.9 
+O26 O2- 8 d 0.5475(49) 0.6271(47) 0.0542(26) 1. 2 13. 
+O27 O2- 8 d 0.6245(49) 0.6159(46) 0.1714(27) 1. 2 14.6 
+O28 O2- 8 d 0.5722(46) 0.6551(44) 0.3679(25) 1. 2 12.2 
+O29 O2- 8 d 0.6172(49) 0.5971(47) 0.3140(27) 1. 2 14.9 
+O30 O2- 4 c 0.114(11) 0.75 0.3688(62) 1. 2 19.6 
+O31 O2- 4 c 0.4191(69) 0.75 0.3426(44) 1. 2 13.3 
+O32 O2- 8 d 0.2554(49) 0.5838(48) 0.2186(26) 1. 2 14.6 
+#Position of 4 Elements of O Are Undetermined.
+#Position of 128 Elements of H Are Undetermined.
+#End of data_27239-ICSD
+
+

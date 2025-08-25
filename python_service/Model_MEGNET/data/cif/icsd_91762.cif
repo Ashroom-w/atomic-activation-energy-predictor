@@ -1,0 +1,90 @@
+data_91762-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                91762
+_audit_creation_date               2002/10/01
+_audit_update_record               2014/02/01
+_chemical_name_systematic
+;
+Dicopper Tin Trisulfide - Monoclinic
+;
+_chemical_formula_structural       'Cu2 Sn S3'
+_chemical_formula_sum              'Cu2 S3 Sn1'
+_chemical_name_mineral             Mohite
+_publ_section_title
+;
+Crystal structure and twinning of monoclinic Cu2 Sn S3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Research Bulletin' 2000 35 * 1563 1570 MRBUAC
+_publ_author_name
+;
+Onoda, M.;Chen, X.-A.;Sato, A.;Wada, H.
+;
+_cell_length_a                     6.653(1)
+_cell_length_b                     11.537(2)
+_cell_length_c                     6.665(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   109.39(3)
+_cell_angle_gamma                  90.
+_cell_volume                       482.56
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 c 1'
+_symmetry_Int_Tables_number        9
+_refine_ls_R_factor_all            0.036
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'x, y, z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+S2-	-2
+Sn4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Sn1 Sn4+ 4 a 0 0.08980(5) 0 1. 0 
+Cu1 Cu1+ 4 a -.0253(5) 0.4125(1) -.0181(5) 1. 0 
+Cu2 Cu1+ 4 a -.0133(6) 0.2563(1) 0.4984(7) 1. 0 
+S1 S2- 4 a 0.3779(4) 0.0905(2) 0.1185(4) 1. 0 
+S2 S2- 4 a 0.3589(4) 0.2379(1) 0.6179(4) 1. 0 
+S3 S2- 4 a 0.3545(4) 0.4222(2) 0.1123(4) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sn1 Sn4+ 0.0105(2) 0.0153(2) 0.0095(2) -.0022(3) 0.0030(2) 0.0095(2)
+Cu1 Cu1+ 0.034(2) 0.0167(5) 0.020(1) -.0051(7) 0.013(1) -.0085(6)
+Cu2 Cu1+ 0.0227(7) 0.0172(5) 0.0361(6) 0.0051(6) 0.0130(5) -.0006(8)
+S1 S2- 0.0121(8) 0.0045(6) 0.0122(7) -.0065(8) -.0007(6) 0.0026(8)
+S2 S2- 0.0144(8) 0.0010(5) 0.0097(6) 0.0000(7) 0.0065(6) -.0011(6)
+S3 S2- 0.0147(9) 0.0080(7) 0.0146(8) -.0009(8) 0.0053(7) 0.0102(8)
+#End of data_91762-ICSD
+
+

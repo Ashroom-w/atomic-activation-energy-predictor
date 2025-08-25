@@ -1,0 +1,76 @@
+data_42672-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                42672
+_audit_creation_date               2002/04/01
+_audit_update_record               2009/02/01
+_chemical_name_systematic
+;
+Dicopper Copper(I) Antimony Sulfide
+;
+_chemical_formula_structural       'Cu3 Sb S4'
+_chemical_formula_sum              'Cu3 S4 Sb1'
+_publ_section_title
+;
+An electron diffraction study of some phases in the Cu-Sb-S system
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary Kristallografiya 1970 15 * 716 719 KRISAJ
+2 'Soviet Physics, Crystallography (= Kristallografiya)'
+ 1970 15 * 616 619 SPHCA6
+_publ_author_name
+;
+Avilov, A.S.;Imamov, R.M.;Muradyan, L.A.
+;
+_cell_length_a                     7.46
+_cell_length_b                     6.615
+_cell_length_c                     6.37
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       314.35
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P m n 21'
+_symmetry_Int_Tables_number        31
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z+1/2'
+  2	'-x+1/2, -y, z+1/2'
+  3	'-x, y, z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Cu2+	2
+S2-	-2
+Sb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu1+ 2 a 0 0.1514 0.4983 1. 0 
+Cu2 Cu2+ 4 b 0.2466 0.3255 0.9866 1. 0 
+Sb1 Sb3+ 2 a 0 0.8268 0 1. 0 
+S1 S2- 2 a 0 0.8226 0.6454 1. 0 
+S2 S2- 2 a 0 0.1436 0.1166 1. 0 
+S3 S2- 4 b 0.2598 0.3364 0.6188 1. 0 
+
+#End of data_42672-ICSD
+
+

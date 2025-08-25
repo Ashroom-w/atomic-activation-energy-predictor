@@ -1,0 +1,72 @@
+data_2607-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                2607
+_audit_creation_date               1980/01/01
+_audit_update_record               2012/08/01
+_chemical_name_systematic          'Potassium Tetrachloroaurate'
+_chemical_formula_structural       'K Au Cl4'
+_chemical_formula_sum              'Au1 Cl4 K1'
+_publ_section_title
+;
+The crystal structure of anhydrous potassium tetrachloroaurate(III)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1973 29 * 1735 1736 ACBCAR
+_publ_author_name                  'Bonamico, M.;Dessy, G.'
+_cell_length_a                     8.671(10)
+_cell_length_b                     6.386(5)
+_cell_length_c                     12.243(10)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   95.37(8)
+_cell_angle_gamma                  90.
+_cell_volume                       674.96
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 c 1'
+_symmetry_Int_Tables_number        7
+_refine_ls_R_factor_all            0.063
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Au3+	3
+Cl1-	-1
+K1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Au1 Au3+ 2 a 0.0000(13) 0.2480(5) 0.0000(4) 1. 0 
+Au2 Au3+ 2 a 0.4983(13) 0.2446(7) 0.0028(4) 1. 0 
+K1 K1+ 2 a 0.7985(27) 0.2042(29) 0.3204(18) 1. 0 
+K2 K1+ 2 a 0.2286(27) 0.7041(27) 0.1838(18) 1. 0 
+Cl1 Cl1- 2 a -.1068(27) 0.5406(27) 0.0517(18) 1. 0 
+Cl2 Cl1- 2 a 0.1453(29) -.0484(28) -.0466(19) 1. 0 
+Cl3 Cl1- 2 a 0.1105(33) 0.1950(31) 0.1788(18) 1. 0 
+Cl4 Cl1- 2 a -.0825(33) 0.2936(30) -.1784(21) 1. 0 
+Cl5 Cl1- 2 a 0.5197(35) 0.4023(38) 0.1777(19) 1. 0 
+Cl6 Cl1- 2 a 0.5101(35) 0.1017(40) -.1593(20) 1. 0 
+Cl7 Cl1- 2 a 0.6774(29) -.0104(28) 0.0762(18) 1. 0 
+Cl8 Cl1- 2 a 0.3516(36) 0.5059(34) -.0618(22) 1. 0 
+
+#End of data_2607-ICSD
+
+

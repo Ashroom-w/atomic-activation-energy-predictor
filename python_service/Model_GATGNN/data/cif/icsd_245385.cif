@@ -1,0 +1,83 @@
+data_245385-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                245385
+_audit_creation_date               2008/02/01
+_chemical_name_systematic
+;
+Potassium Nickel Phosphate(V) Hexahydrate
+;
+_chemical_formula_structural       'K Ni (P O4) (H2 O)6'
+_chemical_formula_sum              'H12 K1 Ni1 O10 P1'
+_publ_section_title
+;
+Synthesis, structure and magnetic characterization of two phosphate 
+compounds related with the mineral struvite: K Ni PO4 * 6H2O and Na 
+Ni PO4 * 7H2O
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2007 633 11-12 1932 1936 ZAACAB
+_publ_author_name
+;
+Trobajo, C.;Salvado, M.A.;Pertierra, P.;Alfonso, B.F.;Blanco, 
+J.A.;Khainakov, S.A.;Garcia, J.R.
+;
+_cell_length_a                     6.8309(3)
+_cell_length_b                     11.0610(4)
+_cell_length_c                     6.1165(2)
+_cell_angle_alpha                  90
+_cell_angle_beta                   91.045(2)
+_cell_angle_gamma                  90
+_cell_volume                       462.06
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21 1'
+_symmetry_Int_Tables_number        4
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+Ni2+	2
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ni1 Ni2+ 2 a 0.2692(11) 0.6278(1) 0.3839(9) 1. 0 
+P1 P5+ 2 a 0.2413(17) 0.9989(11) 0.9903(11) 1. 0 
+K1 K1+ 2 a 0.2618(18) 0.2800(8) 0.3614(13) 1. 0 
+O1 O2- 2 a 0.2394(28) 0.1349(21) 0.9726(24) 1. 0 
+O2 O2- 2 a 0.2407(26) 0.9589(24) 0.7487(21) 1. 0 
+O3 O2- 2 a 0.4312(27) 0.9654(26) 0.1106(22) 1. 0 
+O4 O2- 2 a 0.9484(28) 0.4589(27) 0.8839(21) 1. 0 
+O5 O2- 2 a 0.3011(30) 0.7176(20) 0.7128(27) 1. 2 
+O6 O2- 2 a 0.2740(31) 0.5436(17) 0.0617(25) 1. 2 
+O7 O2- 2 a 0.4846(30) 0.7472(32) 0.2715(26) 1. 2 
+O8 O2- 2 a 0.9723(27) 0.2413(21) 0.7184(25) 1. 2 
+O9 O2- 2 a 0.4968(32) 0.5108(19) 0.4981(27) 1. 2 
+O10 O2- 2 a 0.9559(31) 0.0061(20) 0.5176(26) 1. 2 
+#Position of  Element of H Is Undetermined.
+#End of data_245385-ICSD
+
+

@@ -1,0 +1,113 @@
+data_202828-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                202828
+_audit_creation_date               1989/06/19
+_chemical_name_systematic
+;
+Pentapotassium Triplatinum(II) Platinum(IV) Oxonitride Trihydrate
+;
+_chemical_formula_structural       'K5 (Pt4 O3 (N O2)9) (H2 O)3'
+_chemical_formula_sum              'H6 K5 N9 O24 Pt4'
+_publ_section_title
+;
+Structure of nonanitrotrioxotetraplatinate(5-) with platinum atoms in 
+various oxidation states
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zhurnal Neorganicheskoi Khimii' 1988 33 * 948 953 ZNOKAQ
+_publ_author_name
+;
+Koz'min, P.A.;Lapkin, V.V.;Shubochkin, L.K.;Surazhskaya, 
+M.D.;Shubochkina, E.F.;Larina, T.B.
+;
+_cell_length_a                     9.943(3)
+_cell_length_b                     10.053(4)
+_cell_length_c                     15.212(5)
+_cell_angle_alpha                  72.08
+_cell_angle_beta                   74.56(2)
+_cell_angle_gamma                  72.03(2)
+_cell_volume                       1351.33
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.076
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+N3+	3
+O2-	-2
+Pt2+	2
+Pt4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Pt1 Pt2+ 2 i 0.4407(1) 0.2995(1) 0.61946(7) 1. 0 0.97(4) 
+Pt2 Pt2+ 2 i 0.1530(1) 0.2346(1) 0.73682(7) 1. 0 1.04(4) 
+Pt3 Pt2+ 2 i 0.4434(1) 0.1104(1) 0.82968(7) 1. 0 1.11(4) 
+Pt4 Pt4+ 2 i 0.2855(1) 0.4287(1) 0.78934(7) 1. 0 0.95(4) 
+K1 K1+ 2 i 0.0729(8) 0.6418(8) 0.5723(5) 1. 0 3.4(3) 
+K2 K1+ 2 i 0.2769(8) 0.6170(9) 0.2891(5) 1. 0 2.4(3) 
+K3 K1+ 2 i 0.1074(9) 0.1638(8) 0.0359(5) 1. 0 2.6(3) 
+K4 K1+ 2 i 0.3598(9) 0.3804(9) 0.1334(5) 1. 0 2.9(3) 
+K5 K1+ 2 i 0.3669(9) 0.9554(8) 0.6301(6) 1. 0 2.9(3) 
+N1 N3+ 2 i 0.365(3) 0.813(3) 0.421(2) 1. 0 2.(1) 
+N2 N3+ 2 i 0.375(3) 0.322(4) 0.504(2) 1. 0 3.(1) 
+N3 N3+ 2 i 0.070(2) 0.264(3) 0.623(2) 1. 0 2.(1) 
+N4 N3+ 2 i 0.076(3) 0.073(3) 0.812(2) 1. 0 2.(1) 
+N5 N3+ 2 i 0.380(3) 0.933(3) 0.910(2) 1. 0 2.(1) 
+N6 N3+ 2 i 0.351(3) 0.986(3) 0.181(2) 1. 0 2.(1) 
+N7 N3+ 2 i 0.351(3) 0.620(3) 0.716(2) 1. 0 2.(1) 
+N8 N3+ 2 i 0.334(5) 0.418(3) 0.916(2) 1. 0 5.(2) 
+N9 N3+ 2 i 0.091(3) 0.544(3) 0.834(2) 1. 0 2.(1) 
+O1 O2- 2 i 0.237(2) 0.233(2) 0.845(1) 1. 0 1.3(7) 
+O2 O2- 2 i 0.480(2) 0.302(2) 0.745(1) 1. 0 1.1(7) 
+O3 O2- 2 i 0.241(2) 0.409(2) 0.672(1) 1. 0 1.2(7) 
+O4 O2- 2 i 0.245(3) 0.777(4) 0.427(2) 1. 0 4.(1) 
+O5 O2- 2 i 0.351(3) 0.935(3) 0.436(2) 1. 0 4.(1) 
+O6 O2- 2 i 0.393(3) 0.216(3) 0.471(2) 1. 0 3.(1) 
+O7 O2- 2 i 0.307(3) 0.437(3) 0.462(2) 1. 0 3.(1) 
+O8 O2- 2 i 0.005(2) 0.632(2) 0.405(2) 1. 0 2.(1) 
+O9 O2- 2 i 0.101(3) 0.163(3) 0.584(2) 1. 0 3.(1) 
+O10 O2- 2 i 0.022(3) 0.062(3) 0.894(2) 1. 0 3.(1) 
+O11 O2- 2 i 0.092(3) 0.968(3) 0.779(2) 1. 0 4.(1) 
+O12 O2- 2 i 0.324(4) 0.935(3) 0.990(2) 1. 0 5.(1) 
+O13 O2- 2 i 0.392(4) 0.841(3) 0.873(2) 1. 0 5.(2) 
+O14 O2- 2 i 0.302(3) 0.129(3) 0.153(2) 1. 0 3.(1) 
+O15 O2- 2 i 0.245(3) 0.909(3) 0.213(2) 1. 0 4.(1) 
+O16 O2- 2 i 0.447(3) 0.638(3) 0.728(2) 1. 0 3.(1) 
+O17 O2- 2 i 0.271(3) 0.710(3) 0.664(2) 1. 0 3.(1) 
+O18 O2- 2 i 0.442(3) 0.448(4) 0.914(2) 1. 0 5.(1) 
+O19 O2- 2 i 0.236(4) 0.380(4) 0.987(2) 1. 0 5.(2) 
+O20 O2- 2 i 0.007(5) 0.487(5) 0.174(4) 1. 0 3.(1) 
+O21 O2- 2 i 0.068(3) 0.632(4) 0.878(3) 1. 0 6.(2) 
+O22 O2- 2 i 0.055(3) 0.099(3) 0.369(2) 1. 2 5.(1) 
+O23 O2- 2 i 0.234(3) 0.313(3) 0.319(2) 1. 2 4.(1) 
+O24 O2- 2 i 0.229(3) 0.669(3) 0.111(2) 1. 2 4.(1) 
+#Position of 12 Elements of H Are Undetermined.
+#End of data_202828-ICSD
+
+

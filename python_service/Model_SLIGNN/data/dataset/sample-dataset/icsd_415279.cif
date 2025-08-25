@@ -1,0 +1,116 @@
+data_415279-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                415279
+_audit_creation_date               2007/04/01
+_chemical_name_systematic
+;
+Tetrapotassium Octa-mue3-seleno-octahedro-
+hexakis(hydroxorhenate(III)) Octahydrate
+;
+_chemical_formula_structural       'K4 ((Re (O H))6 Se8) (H2 O)8'
+_chemical_formula_sum              'H22 K4 O14 Re6 Se8'
+_publ_section_title
+;
+Octahedral hexahydroxo rhenium cluster complexes (Re6 Q8 (O H)6)(4-) 
+(Q= S, Se): synthesis, structure and properties
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'European Journal of Inorganic Chemistry  (online)'
+ 2005 2005 * 3945 3949 EJICFO
+_publ_author_name
+;
+Yarovoi, S.S.;Mironov, Yu.V.;Naumov, D.Yu.;Gatilov, Yu.V.;Kozlova, 
+S.G.;Kim Sung Jin;Fedorov, V.E.
+;
+_cell_length_a                     8.6130(11)
+_cell_length_b                     8.9959(12)
+_cell_length_c                     10.0567(13)
+_cell_angle_alpha                  78.587(2)
+_cell_angle_beta                   77.811(2)
+_cell_angle_gamma                  71.728(2)
+_cell_volume                       715.93
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0329
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+O2-	-2
+Re3+	3
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Re1 Re3+ 2 i 0.52902(4) 0.41821(4) 0.83896(4) 1 0 0.00832(12) 
+Re2 Re3+ 2 i 0.29362(4) 0.62895(4) 0.96713(4) 1 0 0.00852(12) 
+Re3 Re3+ 2 i 0.59484(4) 0.65582(4) 0.90467(3) 1 0 0.00817(12) 
+Se1 Se2- 2 i 0.42093(12) 0.69635(11) 0.71858(10) 1 0 0.0133(2) 
+Se2 Se2- 2 i 0.36390(12) 0.85571(11) 1.03222(10) 1 0 0.0120(2) 
+Se3 Se2- 2 i 0.23549(12) 0.39359(11) 0.90588(9) 1 0 0.0119(2) 
+Se4 Se2- 2 i 0.82027(12) 0.44544(11) 0.78401(10) 1 0 0.0122(2) 
+K1 K1+ 2 i 0.4048(3) 1.0880(3) 0.7084(2) 1 0 0.0246(5) 
+K2 K1+ 2 i 0.0342(3) 0.7266(3) 0.6647(3) 1 0 0.0275(6) 
+O1 O2- 2 i 0.5600(8) 0.3288(8) 0.6565(6) 1 1 0.0160(15) 
+O2 O2- 2 i 0.0643(8) 0.7773(8) 0.9250(7) 1 1 0.0162(15) 
+O3 O2- 2 i 0.6996(8) 0.8312(8) 0.7906(6) 1 1 0.0154(15) 
+O4 O2- 2 i 0.2630(9) 0.4740(9) 0.5480(7) 1 2 0.0241(17) 
+O5 O2- 2 i 0.0753(10) 1.0642(9) 0.7984(9) 1 2 0.033(2) 
+O6 O2- 2 i 0.1330(11) 0.8849(10) 0.4069(9) 1 2 0.044(3) 
+O7 O2- 2 i 0.7294(12) 0.8747(14) 0.5215(9) 1 2 0.053(3) 
+#Position of  Element of H Is Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Re1 Re3+ 0.0094(2) 0.0059(2) 0.0092(2) -0.00244(15) 0.00112(14) 
+-0.00208(14)
+Re2 Re3+ 0.0081(2) 0.0062(2) 0.0098(2) -0.00141(15) 0.00101(15) 
+-0.00153(15)
+Re3 Re3+ 0.0089(2) 0.0053(2) 0.0096(2) -0.00233(15) 0.00123(15) 
+-0.00171(14)
+Se1 Se2- 0.0156(5) 0.0099(5) 0.0130(5) -0.0033(4) -0.0015(4) 0.0003(4)
+Se2 Se2- 0.0145(5) 0.0067(5) 0.0135(5) -0.0025(4) 0.0017(4) -0.0030(4)
+Se3 Se2- 0.0119(5) 0.0119(5) 0.0130(5) -0.0054(4) -0.0002(4) -0.0030(4)
+Se4 Se2- 0.0117(5) 0.0103(5) 0.0134(5) -0.0037(4) 0.0019(4) -0.0022(4)
+K1 K1+ 0.0328(14) 0.0153(11) 0.0260(13) -0.0081(11) -0.0044(11) -0.0022(10)
+K2 K1+ 0.0180(12) 0.0365(15) 0.0256(13) -0.0058(11) -0.0002(10) -0.0054(11)
+O1 O2- 0.020(4) 0.015(4) 0.010(3) 0.001(3) 0.000(3) -0.006(3)
+O2 O2- 0.007(3) 0.016(4) 0.025(4) 0.001(3) -0.009(3) -0.003(3)
+O3 O2- 0.016(4) 0.018(4) 0.010(3) -0.010(3) 0.008(3) -0.001(3)
+O4 O2- 0.020(4) 0.029(4) 0.024(4) -0.010(4) -0.003(3) 0.000(3)
+O5 O2- 0.028(5) 0.017(4) 0.040(5) 0.002(4) 0.005(4) 0.004(4)
+O6 O2- 0.044(6) 0.028(5) 0.050(6) -0.009(5) 0.028(5) -0.018(4)
+O7 O2- 0.047(6) 0.097(8) 0.026(5) -0.048(6) -0.013(4) 0.017(5)
+#End of data_415279-ICSD
+
+

@@ -1,0 +1,97 @@
+data_188080-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                188080
+_audit_creation_date               2014/02/01
+_chemical_name_systematic          'Pentalead Tris(arsenate) Chloride'
+_chemical_formula_structural       'Pb5 (As O4)3 Cl'
+_chemical_formula_sum              'As3 Cl1 O12 Pb5'
+_chemical_name_mineral             Mimetite
+_publ_section_title
+;
+Relationships among channel topology and atomic displacements in the 
+structures of Pb5 (B O4)3 Cl with B = P (pyromorphite), V 
+(vanadinite), and As (mimetite)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'American Mineralogist' 2013 98 8-9 1573 1579 AMMIAY
+_publ_author_name                  'Okudera, H.'
+_cell_length_a                     10.2396(13)
+_cell_length_b                     10.2396(13)
+_cell_length_c                     7.4405(24)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  120
+_cell_volume                       675.61
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 63/m'
+_symmetry_Int_Tables_number        176
+_refine_ls_R_factor_all            0.0229
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, -x, -z+1/2'
+  2	'-y, x-y, -z+1/2'
+  3	'x, y, -z+1/2'
+  4	'x-y, x, -z'
+  5	'y, -x+y, -z'
+  6	'-x, -y, -z'
+  7	'x-y, x, z+1/2'
+  8	'y, -x+y, z+1/2'
+  9	'-x, -y, z+1/2'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As5+	5
+Cl1-	-1
+O2-	-2
+Pb2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 4 f 0.33333 0.66667 0.006758(94) 1.0 0 0.019 
+Pb2 Pb2+ 6 h 0.250781(55) 0.004019(56) 0.25000 1.0 0 0.022 
+As1 As5+ 6 h 0.40911(12) 0.38452(12) 0.25000 1.0 0 0.011 
+O1 O2- 6 h 0.3293(11) 0.494(1) 0.25000 1.0 0 0.020 
+O2 O2- 6 h 0.5986(11) 0.4866(15) 0.25000 1.0 0 0.042 
+O3 O2- 12 i 0.3617(16) 0.2721(15) 0.0698(18) 1.0 0 0.061 
+Cl1 Cl1- 2 b 0 0 0 1.0 0 0.024 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.02135 0.02135 0.01378 0.01067 0.00000 0.00000
+Pb2 Pb2+ 0.01208 0.01499 0.04020 0.00697 0.00000 0.00000
+As1 As5+ 0.00937 0.00836 0.01448 0.00456 0.00000 0.00000
+O1 O2- 0.02741 0.01786 0.02554 0.01946 0.00000 0.00000
+O2 O2- 0.01147 0.01104 0.09705 0.00104 0.00000 0.00000
+O3 O2- 0.08878 0.08173 0.05393 0.07466 -0.05603 -0.05587
+Cl1 Cl1- 0.02531 0.02531 0.02231 0.01266 0.00000 0.00000
+#End of data_188080-ICSD
+
+

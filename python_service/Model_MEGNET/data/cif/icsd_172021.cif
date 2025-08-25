@@ -1,0 +1,78 @@
+data_172021-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                172021
+_audit_creation_date               2007/04/01
+_chemical_name_systematic          'Sodium Dilithium Ruthenate'
+_chemical_formula_structural       'Na Li2 Ru6 O12'
+_chemical_formula_sum              'Li2 Na1 O12 Ru6'
+_chemical_name_mineral             Hollandite-(Ru)
+_publ_section_title
+;
+Synthesis and characterization of the pseudo-hexagonal hollandites A 
+Li2 Ru6 O12 (A = Na, K)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2006 179 3 941 948 JSSCBI
+_publ_author_name
+;
+Foo, M.L.;He, T.;Huang, Q.;Zandbergen, H.W.;Siegrist, T.;Lawes, 
+G.;Ramirez, A.P.;Cava, R.J.
+;
+_cell_length_a                     9.3692(6)
+_cell_length_b                     9.3747(3)
+_cell_length_c                     2.7757(1)
+_cell_angle_alpha                  90.448(2)
+_cell_angle_beta                   89.781(3)
+_cell_angle_gamma                  120.017(4)
+_cell_volume                       211.09
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0563
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Li1+	1
+Na1+	1
+O2-	-2
+Ru3.5+	3.5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Na1 Na1+ 1 a 0 0 0 1. 0 .087(6) 
+Li1 Li1+ 2 i 0.3333 0.6667 0.250 1. 0 .068(5) 
+Ru1 Ru3.5+ 2 i 0.6384(7) 0.9831(9) 0.270(2) 1. 0 .0103(4) 
+Ru2 Ru3.5+ 2 i -0.9820(8) -0.3402(8) 0.250(2) 1. 0 0.0103(4) 
+Ru3 Ru3.5+ 2 i 0.3410(8) -0.6423(9) 0.259(2) 1. 0 0.0103(4) 
+O1 O2- 2 i 0.4648(9) 0.8665(10) 0.754(2) 1. 0 0.0061(3) 
+O2 O2- 2 i 0.7026(10) 0.8113(9) 0.255(2) 1. 0 0.0061(3) 
+O3 O2- 2 i -0.8675(11) -0.4076(11) 0.754(2) 1. 0 0.0061(3) 
+O4 O2- 2 i 0.4071(8) -0.4563(10) 0.763(2) 1. 0 0.0061(3) 
+O5 O2- 2 i -0.8151(9) -0.1058(10) 0.255(2) 1. 0 0.0061(3) 
+O6 O2- 2 i 0.0988(8) -0.7018(9) 0.252(2) 1. 0 0.0061(3) 
+
+#End of data_172021-ICSD
+
+

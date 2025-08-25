@@ -1,0 +1,94 @@
+data_22225-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                22225
+_audit_creation_date               1980/01/01
+_audit_update_record               2007/08/01
+_chemical_name_systematic          'Dicalcium Diphosphate(V) - Alpha'
+_chemical_formula_structural       'Ca2 (P2 O7)'
+_chemical_formula_sum              'Ca2 O7 P2'
+_publ_section_title
+;
+The crystal structure of alpha-Ca2 P2 O7
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 1968 7 * 1345 1351 INOCAJ
+2 'Phase Transition' 1992 38 * 127 220 PHTRDP
+_publ_author_name                  'Calvo, C.'
+_cell_length_a                     12.66(1)
+_cell_length_b                     8.542(8)
+_cell_length_c                     5.315(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.3(1)
+_cell_angle_gamma                  90.
+_cell_volume                       574.77
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.098
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ca2+	2
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ca1 Ca2+ 4 e 0.7652(2) 0.8128(2) 0.7433(4) 1. 0 
+Ca2 Ca2+ 4 e 0.5902(2) 0.6142(2) 0.2395(4) 1. 0 
+P1 P5+ 4 e 0.0281(2) 0.2334(3) 0.7349(6) 1. 0 
+P2 P5+ 4 e 0.1798(2) 0.4863(3) 0.7699(6) 1. 0 
+O1 O2- 4 e 0.0637(6) 0.4106(9) 0.7352(17) 1. 0 
+O2 O2- 4 e 0.0559(7) 0.1566(10) -.0161(19) 1. 0 
+O3 O2- 4 e 0.0825(5) 0.1464(8) 0.5214(17) 1. 0 
+O4 O2- 4 e -.0887(6) 0.2362(10) 0.6805(20) 1. 0 
+O5 O2- 4 e 0.2411(7) 0.4611(10) 0.5241(19) 1. 0 
+O6 O2- 4 e 0.2360(6) 0.4046(9) 0.9828(16) 1. 0 
+O7 O2- 4 e 0.1631(6) 0.6537(9) 0.8403(17) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ca1 Ca2+ 0.0221(10) 0.0217(10) 0.0190(22) 0.0013(7) -0.0029(10) -0.0005(8)
+Ca2 Ca2+ 0.0232(9) 0.0184(9) 0.0200(21) 0.0018(7) 0.0017(9) -0.0008(8)
+P1 P5+ 0.0138(11) 0.0090(11) 0.0184(21) 0.0001(8) -0.0005(11) 0.001(1)
+P2 P5+ 0.0147(12) 0.0119(12) 0.0140(23) -0.0009(9) -0.0023(12) -0.0028(11)
+O1 O2- 0.0155(35) 0.0212(37) 0.0170(53) -0.0025(27) -0.0012(35) 0.0029(33)
+O2 O2- 0.0280(44) 0.0267(44) 0.0240(57) 0.0077(33) -0.0100(42) -0.0019(38)
+O3 O2- 0.0134(34) 0.0114(32) 0.0208(52) 0.0015(24) 0.0036(35) 0.0011(32)
+O4 O2- 0.0182(38) 0.0210(42) 0.0439(68) 0.0011(30) -0.0010(41) 0.015(4)
+O5 O2- 0.0268(45) 0.0198(39) 0.0295(62) -0.0053(32) 0.0027(42) -0.0026(39)
+O6 O2- 0.0184(37) 0.0209(36) 0.0123(51) -0.0034(27) 0.0000(35) -0.0056(32)
+O7 O2- 0.0153(35) 0.0164(34) 0.0234(55) -0.0062(26) -0.0033(36) -0.0026(33)
+#End of data_22225-ICSD
+
+

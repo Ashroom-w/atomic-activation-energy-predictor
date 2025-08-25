@@ -1,0 +1,84 @@
+data_30214-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                30214
+_audit_creation_date               1980/01/01
+_audit_update_record               2005/10/01
+_chemical_name_systematic
+;
+Dipotassium Manganese Bis(sulfate(VI)) Tetrahydrate
+;
+_chemical_formula_structural       'K2 Mn (S O4)2 (H2 O)4'
+_chemical_formula_sum              'H8 K2 Mn1 O12 S2'
+_chemical_name_mineral             'Leonite (Mn-containing)'
+_publ_section_title                'Die Struktur des Mn-Leonit'
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary
+;
+Zeitschrift fuer Kristallographie, Kristallgeometrie, Kristallphysik, 
+Kristallchemie (-144,1977)
+;
+ 1939 101 * 39 77 ZEKGAX
+_publ_author_name                  'Anspach, H.'
+_cell_length_a                     12.010
+_cell_length_b                     9.59
+_cell_length_c                     9.97
+_cell_angle_alpha                  90.
+_cell_angle_beta                   85.
+_cell_angle_gamma                  90.
+_cell_volume                       1143.93
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+Mn2+	2
+O2-	-2
+S6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Mn1 Mn2+ 2 a 0 0 0 1. 0 
+Mn2 Mn2+ 2 d 0 0.5 0.5 1. 0 
+K1 K1+ 4 i 0.306 0 0.075 1. 0 
+K2 K1+ 4 i 0.18 0 0.6 1. 0 
+S1 S6+ 8 j 0.166 0.25 0.25 1. 0 
+O1 O2- 8 j 0.166 0.34 0.125 1. 0 
+O2 O2- 8 j 0.166 0.34 0.375 1. 0 
+O3 O2- 8 j 0.063 0.16 0.27 1. 0 
+O4 O2- 8 j 0.284 0.16 0.25 1. 0 
+O5 O2- 8 j 0.104 0.2 -.028 1. 2 
+O6 O2- 8 j 0.415 0.2 0.445 1. 2 
+#Position of 32 Elements of H Are Undetermined.
+#End of data_30214-ICSD
+
+

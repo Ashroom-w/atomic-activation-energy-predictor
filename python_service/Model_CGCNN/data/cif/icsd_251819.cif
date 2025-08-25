@@ -1,0 +1,108 @@
+data_251819-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                251819
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Trimanganese(II) Octaoxo-ditantalate(V)
+;
+_chemical_formula_structural       'Mn3 Ta2 O8'
+_chemical_formula_sum              'Mn3 O8 Ta2'
+_publ_section_title
+;
+Selective crystal growth and structural, optical, and electronic 
+studies of Mn3Ta2O8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2015 54 13 6513 6519 INOCAJ
+_publ_author_name
+;
+Rickert, Karl;Pozzi, Eric A.;Khanal, Rabi;Onoue, Masatoshi;Trimarchi, 
+Giancarlo;Medvedeva, Julia E.;Hersam, Mark C.;Van Duyne, Richard 
+P.;Poeppelmeier, Kenneth R.
+;
+_cell_length_a                     11.2133(4)
+_cell_length_b                     11.2133(4)
+_cell_length_c                     9.7723(3)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       1228.75
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'I 41/a Z'
+_symmetry_Int_Tables_number        88
+_refine_ls_R_factor_all            0.0421
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y+3/4, x+3/4, -z+3/4'
+  2	'y+1/4, -x+3/4, -z+3/4'
+  3	'x, y+1/2, -z'
+  4	'-x, -y, -z'
+  5	'y+1/4, -x+1/4, z+1/4'
+  6	'-y+3/4, x+1/4, z+1/4'
+  7	'-x, -y+1/2, z'
+  8	'x, y, z'
+  9	'-y+1/4, x+1/4, -z+1/4'
+ 10	'y+3/4, -x+1/4, -z+1/4'
+ 11	'x+1/2, y, -z+1/2'
+ 12	'-x+1/2, -y+1/2, -z+1/2'
+ 13	'y+3/4, -x+3/4, z+3/4'
+ 14	'-y+1/4, x+3/4, z+3/4'
+ 15	'-x+1/2, -y, z+1/2'
+ 16	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mn2+	2
+O2-	-2
+Ta5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ta1 Ta5+ 16 f 0.07762(4) 0.55617(3) 0.12974(3) 1 0 0.0083(3) 
+Mn1 Mn2+ 4 a 0.0000 0.7500 -0.1250 1 0 0.0098(6) 
+Mn2 Mn2+ 16 f -0.20209(13) 0.62940(13) 0.1531(2) 1 0 0.0128(3) 
+Mn3 Mn2+ 4 b 0.0000 0.7500 0.3750 1 0 0.0115(6) 
+O1 O2- 16 f -0.0589(5) 0.5522(6) 0.2493(6) 1 0 0.0110(11) 
+O2 O2- 16 f 0.1828(5) 0.4632(5) 0.2421(6) 1 0 0.0097(10) 
+O3 O2- 16 f 0.1290(5) 0.7009(6) 0.2098(6) 1 0 0.0104(11) 
+O4 O2- 16 f -0.0371(6) 0.6029(5) -0.0187(7) 1 0 0.0111(11) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ta1 Ta5+ 0.0089(3) 0.0087(3) 0.0074(3) 0.00025(9) -0.00011(10) 0.00026(9)
+Mn1 Mn2+ 0.0103(8) 0.0103(8) 0.0086(13) 0.000 0.000 0.000
+Mn2 Mn2+ 0.0131(7) 0.0117(7) 0.0138(6) -0.0021(5) -0.0052(5) 0.0028(5)
+Mn3 Mn2+ 0.0123(8) 0.0123(8) 0.0097(13) 0.000 0.000 0.000
+O1 O2- 0.007(3) 0.011(3) 0.014(3) -0.0001(19) 0.001(2) 0.002(2)
+O2 O2- 0.007(2) 0.014(3) 0.008(3) -0.003(2) -0.002(2) 0.000(2)
+O3 O2- 0.008(2) 0.015(3) 0.009(3) 0.000(2) 0.001(2) 0.001(2)
+O4 O2- 0.013(3) 0.006(2) 0.014(3) -0.001(2) -0.002(2) 0.002(2)
+#End of data_251819-ICSD
+
+

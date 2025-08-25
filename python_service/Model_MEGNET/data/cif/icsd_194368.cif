@@ -1,0 +1,77 @@
+data_194368-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                194368
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Sodium-0.5 Dioxovanadate(III/IV)'
+_chemical_formula_structural       'Na0.5 (V O2)'
+_chemical_formula_sum              'Na0.5 O2 V1'
+_publ_section_title
+;
+Vanadium clustering/declustering in P2 - Na0.5 V O2 layered oxide
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2014 26 4 1538 1548 CMATEX
+_publ_author_name
+;
+Guignard, Marie;Carlier, Dany;Didier, Christophe;Suchomel, Matthew 
+R.;Elkaim, Erik;Bordet, Pierre;Decourt, Rodolphe;Darriet, 
+Jacques;Delmas, Claude
+;
+_cell_length_a                     5.74470
+_cell_length_b                     11.47650
+_cell_length_c                     4.98130
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       328.41
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P m m n Z'
+_symmetry_Int_Tables_number        59
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y+1/2, -z'
+  2	'-x, y+1/2, -z'
+  3	'x+1/2, -y, -z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y+1/2, z'
+  6	'x, -y+1/2, z'
+  7	'-x+1/2, y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Na1+	1
+O2-	-2
+V3.5+	3.5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+V1 V3.5+ 4 d 0.000000 0.000000 0.500000 1.0 0 0.74 
+V2 V3.5+ 4 e 0.250000 -0.007950 0.016950 1.0 0 0.53 
+Na1 Na1+ 2 b -0.250000 0.250000 0.348900 1.0 0 1.91 
+Na2 Na1+ 2 a -0.250000 -0.250000 0.049800 1.0 0 3.29 
+O1 O2- 8 g 0.001700 0.094500 0.162400 1.0 0 0.46 
+O2 O2- 4 e -0.250000 -0.087600 0.327000 1.0 0 0.36 
+O3 O2- 4 e 0.250000 -0.095100 0.336800 1.0 0 0.62 
+
+#End of data_194368-ICSD
+
+

@@ -1,0 +1,99 @@
+data_414411-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                414411
+_audit_creation_date               2005/10/01
+_chemical_name_systematic
+;
+Tricopper Bismuth Bis(tritellurate)dioxochloride
+;
+_chemical_formula_structural       'Cu3 Bi (Te O3)2 O2 Cl'
+_chemical_formula_sum              'Bi1 Cl1 Cu3 O8 Te2'
+_publ_section_title
+;
+Crystal structure of Cu3 Bi (Te O3)2 O2 Cl: a Kagome lattice type 
+compound
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Solid State Sciences' 2005 7 * 375 380 SSSCFJ
+_publ_author_name                  'Becker, R.;Mats, J.'
+_cell_length_a                     6.3719(8)
+_cell_length_b                     9.8524(12)
+_cell_length_c                     14.358(2)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       901.37
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P c m n'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0413
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y, z+1/2'
+  2	'x, -y+1/2, z'
+  3	'x+1/2, y+1/2, -z+1/2'
+  4	'-x, -y, -z'
+  5	'x+1/2, -y, -z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'-x+1/2, -y+1/2, z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Cl1-	-1
+Cu2+	2
+O2-	-2
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 4 c 0.73395(12) 0.2500 0.13764(6) 1 0 0.0092(2) 
+Te1 Te4+ 8 d 0.74225(15) -0.06337(10) -0.04326(6) 1 0 0.0102(3) 
+Cu1 Cu2+ 8 d 0.4849(3) 0.0128(2) 0.25905(13) 1 0 0.0131(4) 
+Cu2 Cu2+ 4 c 0.8042(5) 0.2500 0.3601(2) 1 0 0.0123(6) 
+Cl1 Cl1- 4 c 1.2217(11) 0.2500 0.3211(5) 1 0 0.0302(15) 
+O1 O2- 8 d 0.7483(19) 0.1148(11) 0.2614(7) 1 0 0.013(2) 
+O2 O2- 8 d 0.993(2) -0.0585(14) -0.1134(9) 1 0 0.020(3) 
+O3 O2- 8 d 0.678(2) 0.1218(13) -0.0367(9) 1 0 0.024(3) 
+O4 O2- 8 d 0.5489(18) -0.1031(13) -0.1405(9) 1 0 0.018(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Bi1 Bi3+ 0.0101(4) 0.0080(4) 0.0094(4) 0.000 0.0002(3) 0.000
+Te1 Te4+ 0.0107(5) 0.0099(5) 0.0100(5) 0.0008(3) -0.0001(4) 0.0010(3)
+Cu1 Cu2+ 0.0112(8) 0.0149(9) 0.0132(8) -0.0044(8) -0.0019(7) 0.0048(8)
+Cu2 Cu2+ 0.0196(13) 0.0093(12) 0.0080(12) 0.000 -0.0007(10) 0.000
+Cl1 Cl1- 0.022(3) 0.045(4) 0.024(3) 0.000 0.006(3) 0.000
+O1 O2- 0.017(5) 0.010(5) 0.010(5) 0.006(5) 0.002(4) 0.001(4)
+O2 O2- 0.019(6) 0.027(7) 0.014(5) 0.012(5) 0.003(4) 0.012(5)
+O3 O2- 0.045(8) 0.012(5) 0.015(6) 0.015(6) -0.004(5) 0.000(5)
+O4 O2- 0.014(5) 0.023(6) 0.016(6) -0.013(5) -0.007(5) 0.008(5)
+#End of data_414411-ICSD
+
+

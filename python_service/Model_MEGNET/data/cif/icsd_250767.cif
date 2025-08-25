@@ -1,0 +1,70 @@
+data_250767-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                250767
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Yttrium Vanadate(III) - Hp'
+_chemical_formula_structural       'Y V O3'
+_chemical_formula_sum              'O3 V1 Y1'
+_publ_section_title
+;
+Fresh look at the mystery of magnetization reversal in YVO3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2013 52 15 8529 8539 INOCAJ
+_publ_author_name                  'Belik, Alexei A.'
+_cell_length_a                     5.60429(4)
+_cell_length_b                     7.57220(5)
+_cell_length_c                     5.27761(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       223.96
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0218
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+V3+	3
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Y1 Y3+ 4 c 0.06948(9) 0.25 -0.01920(12) 1. 0 0.413(12) 
+V1 V3+ 4 b 0 0 0.5 1. 0 0.41(2) 
+O1 O2- 4 c 0.4583(7) 0.25 0.1073(7) 1. 0 0.12(7) 
+O2 O2- 8 d 0.3038(5) 0.0569(3) 0.6882(5) 1. 0 0.14(5) 
+
+#End of data_250767-ICSD
+
+

@@ -1,0 +1,87 @@
+data_190548-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                190548
+_audit_creation_date               2014/08/01
+_chemical_name_systematic
+;
+Distrontium Zirconium Titanium Hexaoxide
+;
+_chemical_formula_structural       'Sr2 Zr Ti O6'
+_chemical_formula_sum              'O6 Sr2 Ti1 Zr1'
+_publ_section_title
+;
+Crystallographic, ferroelectric and electronic properties of the Sr2 
+Zr Ti O6 double perovskite
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Modern Physics Letters B' 2013 27 20 1350141-1 1350141-10 MPLBET
+_publ_author_name
+;
+Landinez Tellez, D.A.;Carrero Bermudez, L.A.;Deluque Toro, 
+C.E.;Cardona, R.;Roa-Rojas, J.
+;
+_cell_length_a                     5.6633(3)
+_cell_length_b                     5.6633(3)
+_cell_length_c                     8.0249(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       257.38
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'I 4/m'
+_symmetry_Int_Tables_number        87
+_refine_ls_R_factor_all            0.0297
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y, x, -z'
+  2	'y, -x, -z'
+  3	'x, y, -z'
+  4	'-x, -y, -z'
+  5	'y, -x, z'
+  6	'-y, x, z'
+  7	'-x, -y, z'
+  8	'x, y, z'
+  9	'-y+1/2, x+1/2, -z+1/2'
+ 10	'y+1/2, -x+1/2, -z+1/2'
+ 11	'x+1/2, y+1/2, -z+1/2'
+ 12	'-x+1/2, -y+1/2, -z+1/2'
+ 13	'y+1/2, -x+1/2, z+1/2'
+ 14	'-y+1/2, x+1/2, z+1/2'
+ 15	'-x+1/2, -y+1/2, z+1/2'
+ 16	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Sr2+	2
+Ti4+	4
+Zr4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Sr1 Sr2+ 4 d 0 0.5 0.250 1. 0 
+Ti1 Ti4+ 2 a 0 0 0 1. 0 
+Zr1 Zr4+ 2 b 0 0 0.5 1. 0 
+O1 O2- 4 e 0 0 0.7626(3) 1. 0 
+O2 O2- 8 h 0.2781(3) 0.7898(7) 0 1. 0 
+
+#End of data_190548-ICSD
+
+

@@ -1,0 +1,106 @@
+data_425273-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                425273
+_audit_creation_date               2014/02/01
+_chemical_name_systematic          'Lutetium Bromide Orthomolybdate'
+_chemical_formula_structural       'Lu Br (Mo O4)'
+_chemical_formula_sum              'Br1 Lu1 Mo1 O4'
+_publ_section_title
+;
+Syntheses and crystal structures of the bromide-derivatized 
+lanthanoid(III) ortho-oxomolybdates(VI) Ln Br (Mo O4) (Ln = Pr, Nd, 
+Sm, Gd - Lu)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 2013 68 5-6 616 624 ZNBSEN
+_publ_author_name
+;
+Schustereit, Tanja;Henning, Harald;Schleid, Thomas;Hartenbach, Ingo
+;
+_cell_length_a                     6.8594(2)
+_cell_length_b                     7.1270(2)
+_cell_length_c                     10.6618(4)
+_cell_angle_alpha                  102.954(2)
+_cell_angle_beta                   107.688(2)
+_cell_angle_gamma                  95.034(2)
+_cell_volume                       477.08
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0268
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Br1-	-1
+Lu3+	3
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Lu1 Lu3+ 2 i 0.33900(4) 0.89928(4) 0.26980(3) 1 0 0.00711(9) 
+Lu2 Lu3+ 2 i 0.62051(4) 0.33490(4) 0.23219(3) 1 0 0.00631(9) 
+Br1 Br1- 2 i 0.73718(11) -0.00665(11) 0.47893(7) 1 0 0.01548(17) 
+Br2 Br1- 2 i 0.81200(12) 0.28010(12) 0.01635(7) 1 0 0.01911(18) 
+Mo1 Mo6+ 2 i 0.27118(8) 0.18440(8) 0.86610(5) 1 0 0.00538(12) 
+Mo2 Mo6+ 2 i 0.22800(9) 0.41455(8) 0.37319(5) 1 0 0.00582(13) 
+O1 O2- 2 i 0.3420(7) 0.2664(7) 0.0433(5) 1 0 0.0099(10) 
+O2 O2- 2 i 0.0038(7) 0.1122(7) 0.7950(5) 1 0 0.0131(10) 
+O3 O2- 2 i 0.3523(8) 0.3701(7) 0.8002(5) 1 0 0.0163(11) 
+O4 O2- 2 i 0.5931(7) 0.0112(7) 0.1842(5) 1 0 0.0092(10) 
+O5 O2- 2 i 0.9620(7) 0.3449(7) 0.3313(5) 1 0 0.0144(11) 
+O6 O2- 2 i 0.2711(8) 0.6052(7) 0.3007(5) 1 0 0.0145(11) 
+O7 O2- 2 i 0.3300(8) 0.4978(7) 0.5525(5) 1 0 0.0139(11) 
+O8 O2- 2 i 0.3443(7) 0.2195(7) 0.2964(5) 1 0 0.0097(10) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Lu1 Lu3+ 0.00719(15) 0.00645(15) 0.00681(15) -0.00029(10) 0.00161(11) 
+0.00155(11)
+Lu2 Lu3+ 0.00658(15) 0.00567(15) 0.00550(14) -0.00015(10) 0.00114(11) 
+0.00084(11)
+Br1 Br1- 0.0090(3) 0.0269(4) 0.0081(3) 0.0014(3) 0.0020(3) 0.0016(3)
+Br2 Br1- 0.0146(4) 0.0297(4) 0.0090(3) -0.0027(3) 0.0049(3) -0.0016(3)
+Mo1 Mo6+ 0.0056(3) 0.0051(3) 0.0044(3) 0.0011(2) 0.0007(2) 0.0006(2)
+Mo2 Mo6+ 0.0060(3) 0.0054(3) 0.0050(3) 0.0007(2) 0.0008(2) 0.0006(2)
+O1 O2- 0.007(2) 0.011(2) 0.008(2) 0.0004(19) 0.0002(18) -0.0023(19)
+O2 O2- 0.012(2) 0.017(3) 0.007(2) 0.004(2) 0.0002(19) 0.001(2)
+O3 O2- 0.029(3) 0.006(2) 0.012(2) -0.004(2) 0.007(2) 0.002(2)
+O4 O2- 0.008(2) 0.007(2) 0.012(2) -0.0014(18) 0.0030(19) 0.0027(19)
+O5 O2- 0.007(2) 0.019(3) 0.015(2) 0.003(2) 0.002(2) 0.002(2)
+O6 O2- 0.019(3) 0.011(2) 0.014(2) 0.004(2) 0.004(2) 0.007(2)
+O7 O2- 0.016(3) 0.012(2) 0.013(3) 0.001(2) 0.006(2) 0.003(2)
+O8 O2- 0.013(2) 0.008(2) 0.011(2) 0.0078(19) 0.0056(19) 0.0039(19)
+#End of data_425273-ICSD
+
+

@@ -1,0 +1,96 @@
+data_260602-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                260602
+_audit_creation_date               2010/02/01
+_chemical_name_systematic          'Potassium Nitrate - Phase Iii, Ht'
+_chemical_formula_structural       'K (N O3)'
+_chemical_formula_sum              'K1 N1 O3'
+_publ_section_title
+;
+Growth and single-crystal refinement of phase-III potassium nitrate, 
+K N O3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section B: Structural Science'
+ 2009 65 6 659 663 ASBSDK
+_publ_author_name
+;
+Freney, E.F.;Garvie, L.A.J.;Groy, T.L.;Buseck, P.R.
+;
+_cell_length_a                     5.4325(2)
+_cell_length_b                     5.4325(2)
+_cell_length_c                     8.8255(7)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  120.00
+_cell_volume                       225.56
+_cell_formula_units_Z              3
+_symmetry_space_group_name_H-M     'R 3 m H'
+_symmetry_Int_Tables_number        160
+_refine_ls_R_factor_all            0.0167
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, y, z'
+  2	'x, x-y, z'
+  3	'-y, -x, z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+  7	'-x+y+2/3, y+1/3, z+1/3'
+  8	'-x+y+1/3, y+2/3, z+2/3'
+  9	'x+2/3, x-y+1/3, z+1/3'
+ 10	'x+1/3, x-y+2/3, z+2/3'
+ 11	'-y+2/3, -x+1/3, z+1/3'
+ 12	'-y+1/3, -x+2/3, z+2/3'
+ 13	'-x+y+2/3, -x+1/3, z+1/3'
+ 14	'-x+y+1/3, -x+2/3, z+2/3'
+ 15	'-y+2/3, x-y+1/3, z+1/3'
+ 16	'-y+1/3, x-y+2/3, z+2/3'
+ 17	'x+2/3, y+1/3, z+1/3'
+ 18	'x+1/3, y+2/3, z+2/3'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+N5+	5
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+K1 K1+ 3 a 0.0000 0.0000 0.5000 1 0 0.0153(2) 
+N1 N5+ 3 a 0.6667 0.3333 0.3975(3) 1 0 0.0133(6) 
+O1 O2- 9 b 0.53347(16) 0.0669(3) 0.39836(16) 1 0 0.0185(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+K1 K1+ 0.0130(2) 0.0130(2) 0.0200(3) 0.00650(12) 0.000 0.000
+N1 N5+ 0.0128(9) 0.0128(9) 0.0142(11) 0.0064(4) 0.000 0.000
+O1 O2- 0.0163(7) 0.0101(7) 0.0271(8) 0.0051(3) -0.0001(3) -0.0003(5)
+#End of data_260602-ICSD
+
+

@@ -1,0 +1,92 @@
+data_423574-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                423574
+_audit_creation_date               2013/02/01
+_chemical_name_systematic
+;
+Dilead Palladium Ditellurate(IV) Dichloride
+;
+_chemical_formula_structural       'Pb2 Pd (Te O3)2 Cl2'
+_chemical_formula_sum              'Cl2 O6 Pb2 Pd1 Te2'
+_publ_section_title
+;
+New mixed metal selenites and tellurites containing Pd(2+) ions in a 
+square planar geometry
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2012 41 * 2011 2017 DTARAF
+_publ_author_name                  'Zhang Suyun;Hu Chunli;Mao Jianggao'
+_cell_length_a                     8.145(2)
+_cell_length_b                     5.4447(15)
+_cell_length_c                     13.140(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   124.444(11)
+_cell_angle_gamma                  90.00
+_cell_volume                       480.56
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0253
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+O2-	-2
+Pb2+	2
+Pd2+	2
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 4 e -0.15499(4) 0.04100(6) 0.30133(3) 1 0 0.01095(14) 
+Te1 Te4+ 4 e 0.22274(8) 0.51281(9) 0.49191(5) 1 0 0.00745(15) 
+Pd1 Pd2+ 2 d 0.5000 1.0000 0.5000 1 0 0.0072(2) 
+Cl1 Cl1- 4 e -0.4521(3) -0.4235(4) 0.18643(18) 1 0 0.0146(4) 
+O1 O2- 4 e 0.0680(8) 0.3528(11) 0.3391(5) 1 0 0.0133(13) 
+O2 O2- 4 e 0.3314(10) 0.7049(13) 0.4224(6) 1 0 0.0284(17) 
+O3 O2- 4 e 0.0452(9) 0.7456(12) 0.4795(6) 1 0 0.0198(14) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.01125(19) 0.0116(2) 0.0097(2) -0.00277(11) 0.00577(15) 
+-0.00118(12)
+Te1 Te4+ 0.0092(3) 0.0084(3) 0.0041(3) 0.00019(18) 0.0034(2) 0.00001(19)
+Pd1 Pd2+ 0.0091(4) 0.0085(5) 0.0039(4) -0.0029(3) 0.0036(4) -0.0013(3)
+Cl1 Cl1- 0.0191(10) 0.0183(12) 0.0079(10) -0.0013(8) 0.0085(8) -0.0010(8)
+O1 O2- 0.019(3) 0.014(4) 0.008(3) -0.009(2) 0.008(2) -0.006(2)
+O2 O2- 0.040(4) 0.033(4) 0.012(3) -0.030(3) 0.014(3) -0.010(3)
+O3 O2- 0.024(3) 0.013(4) 0.019(3) 0.010(2) 0.010(3) -0.001(3)
+#End of data_423574-ICSD
+
+

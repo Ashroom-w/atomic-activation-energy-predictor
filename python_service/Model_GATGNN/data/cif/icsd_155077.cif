@@ -1,0 +1,78 @@
+data_155077-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                155077
+_audit_creation_date               2007/04/01
+_chemical_name_systematic
+;
+Trigadolinium Copper(I) Germanium Sulfide
+;
+_chemical_formula_structural       'Gd3 Cu Ge S7'
+_chemical_formula_sum              'Cu1 Gd3 Ge1 S7'
+_publ_section_title
+;
+The crystal structures of R3 Cu Ge S7 (R = Ce-Nd, Sm, Gd-Dy and Er)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Alloys and Compounds' 2006 425 * 159 163 JALCEU
+_publ_author_name
+;
+Gulay, L.D.;Lychmanyuk, O.S.;Wolcyrz, M.;Pietraszko, A.;Olekseyuk, 
+I.D.
+;
+_cell_length_a                     9.9428(1)
+_cell_length_b                     9.9428(1)
+_cell_length_c                     5.7592(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       493.07
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 63'
+_symmetry_Int_Tables_number        173
+_refine_ls_R_factor_all            0.0863
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, x, z+1/2'
+  2	'y, -x+y, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Gd3+	3
+Ge4+	4
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Gd1 Gd3+ 6 c 0.2286(1) 0.3604(1) 0.7483(9) 1. 0 0.70(6) 
+Cu1 Cu1+ 2 a 0 0 0.710(2) 1. 0 1.1(4) 
+Ge1 Ge4+ 2 b 0.3333 0.6667 0.3333 1. 0 0.3(2) 
+S1 S2- 2 b 0.3333 0.6667 0.965(2) 1. 0 1.1(6) 
+S2 S2- 6 c 0.9061(7) 0.1636(6) 0.717(2) 1. 0 0.5(3) 
+S3 S2- 6 c 0.4183(8) 0.9026(8) 0.489(1) 1. 0 0.4(3) 
+
+#End of data_155077-ICSD
+
+

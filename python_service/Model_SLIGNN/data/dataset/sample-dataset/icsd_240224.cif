@@ -1,0 +1,122 @@
+data_240224-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                240224
+_audit_creation_date               2005/10/01
+_chemical_name_systematic
+;
+Tripotassium-cis-dichlorobis(oxalato)iridate(III)-monohydrate
+;
+_chemical_formula_structural       'K3 (Ir Cl2 (C2 O4)2) (H2 O)'
+_chemical_formula_sum              'C4 H2 Cl2 Ir1 K3 O9'
+_publ_section_title
+;
+Synthese und Kristallstrukturen der Bis(oxalato)metallate trans-K3 
+(Rh Cl2 (C2 O4)2) * 4 H2 O und cis-K3 (Ir Cl2 (C2 O4)2) * H2 O
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 2000 55 * 473 478 ZNBSEN
+_publ_author_name                  'Rohde, J.U.;Preetz, W.'
+_cell_length_a                     14.060(3)
+_cell_length_b                     7.586(2)
+_cell_length_c                     23.488(5)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.44(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       2505.14
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'I 1 2/a 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0524
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z'
+  2	'-x, -y, -z'
+  3	'-x+1/2, y, -z'
+  4	'x, y, z'
+  5	'x, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z+1/2'
+  7	'-x, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C3+	3
+Cl1-	-1
+H1+	1
+Ir3+	3
+K1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ir1 Ir3+ 8 f 0.91067(3) 0.17561(7) 0.88694(2) 1 0 0.0184(3) 
+K1 K1+ 8 f 1.1340(2) 0.6106(4) 0.86284(13) 1 0 0.0283(7) 
+K2 K1+ 8 f 1.1204(2) 0.1607(4) 0.97803(14) 1 0 0.0320(8) 
+K3 K1+ 8 f 1.3301(2) 0.2459(5) 0.82022(13) 1 0 0.0304(8) 
+Cl1 Cl1- 8 f 0.9864(2) -0.0951(4) 0.90151(15) 1 0 0.0254(8) 
+Cl2 Cl1- 8 f 0.7588(2) 0.0649(5) 0.90512(17) 1 0 0.0307(9) 
+O1 O2- 8 f 1.0401(6) 0.2782(13) 0.8654(4) 1 0 0.025(2) 
+C1 C3+ 8 f 1.0635(10) 0.2404(18) 0.8148(6) 1 0 0.024(3) 
+O2 O2- 8 f 1.1416(6) 0.2771(14) 0.7955(4) 1 0 0.031(2) 
+O3 O2- 8 f 0.9059(6) 0.1246(12) 0.8014(4) 1 0 0.022(2) 
+C2 C3+ 8 f 0.9860(9) 0.1594(18) 0.7761(6) 1 0 0.023(3) 
+O4 O2- 8 f 0.9994(7) 0.1346(14) 0.7262(4) 1 0 0.033(2) 
+O5 O2- 8 f 0.9225(7) 0.2462(13) 0.9705(4) 1 0 0.025(2) 
+C3 C3+ 8 f 0.8900(10) 0.396(2) 0.9807(6) 1 0 0.028(3) 
+O6 O2- 8 f 0.8936(7) 0.4708(15) 1.0273(4) 1 0 0.036(3) 
+O7 O2- 8 f 0.8506(7) 0.4225(11) 0.8799(4) 1 0 0.028(2) 
+C4 C3+ 8 f 0.8417(9) 0.4940(19) 0.9296(5) 1 0 0.022(3) 
+O8 O2- 8 f 0.8008(7) 0.6351(13) 0.9367(5) 1 0 0.031(2) 
+O9 O2- 8 f 1.2618(18) 0.595(3) 0.7679(11) 1 0 0.137(8) 
+#Position of  Element of H Is Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ir1 Ir3+ 0.0152(4) 0.0208(4) 0.0192(4) 0.0015(2) -0.0014(2) 0.0008(2)
+K1 K1+ 0.0238(16) 0.0313(17) 0.0298(18) -0.0004(14) -0.0053(13) -0.0041(14)
+K2 K1+ 0.0233(17) 0.0380(19) 0.0347(19) 0.0066(14) -0.0078(14) -0.0093(15)
+K3 K1+ 0.0202(16) 0.047(2) 0.0240(16) 0.0017(15) -0.0021(12) -0.0006(15)
+Cl1 Cl1- 0.0210(17) 0.0236(18) 0.0315(19) 0.0066(14) -0.0055(14) 
+-0.0019(15)
+Cl2 Cl1- 0.0187(16) 0.0257(19) 0.048(2) 0.0018(14) 0.0041(15) 0.0082(17)
+O1 O2- 0.023(5) 0.033(6) 0.018(5) -0.010(4) -0.003(4) -0.004(4)
+C1 C3+ 0.017(8) 0.020(7) 0.036(9) -0.002(6) -0.013(6) -0.005(6)
+O2 O2- 0.015(5) 0.047(7) 0.031(6) -0.005(5) 0.002(4) 0.000(5)
+O3 O2- 0.021(5) 0.027(5) 0.019(5) 0.003(4) -0.004(4) -0.010(4)
+C2 C3+ 0.015(7) 0.026(8) 0.029(9) 0.005(6) -0.005(6) -0.013(6)
+O4 O2- 0.028(6) 0.054(7) 0.016(6) -0.011(5) 0.005(4) -0.012(5)
+O5 O2- 0.034(6) 0.028(6) 0.013(5) 0.014(5) -0.002(4) -0.018(4)
+C3 C3+ 0.030(8) 0.037(9) 0.018(8) -0.004(7) -0.004(6) 0.010(7)
+O6 O2- 0.030(6) 0.050(7) 0.030(6) 0.012(5) -0.003(4) 0.011(6)
+O7 O2- 0.035(6) 0.014(5) 0.034(6) 0.009(4) 0.001(4) -0.014(4)
+C4 C3+ 0.022(7) 0.032(9) 0.012(7) -0.007(7) 0.002(5) 0.002(6)
+O8 O2- 0.026(5) 0.024(6) 0.043(6) 0.007(5) -0.002(5) -0.001(5)
+O9 O2- 0.118(17) 0.17(2) 0.128(19) -0.013(17) -0.036(15) -0.004(17)
+#End of data_240224-ICSD
+
+

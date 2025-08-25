@@ -1,0 +1,105 @@
+data_429803-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                429803
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Dipotassium Trizinc Tetrakis(trioxoselenate(IV))
+;
+_chemical_formula_structural       'K2 Zn3 (Se O3)4'
+_chemical_formula_sum              'K2 O12 Se4 Zn3'
+_publ_section_title
+;
+Hydrothermal synthesis, structures and optical properties of A2 Zn3 
+(Se O3)4 * X(H2 O) (A=Li, Na, K; X=2 or 0)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2015 232 * 193 199 JSSCBI
+_publ_author_name
+;
+Liu, Yunsheng;Mei, Dajiang;Xu, Jingli;Wu, Yuandong
+;
+_cell_length_a                     11.3584(12)
+_cell_length_b                     8.6091(9)
+_cell_length_c                     13.6816(14)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   93.456(2)
+_cell_angle_gamma                  90.
+_cell_volume                       1335.43
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.032
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+O2-	-2
+Se4+	4
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Se1 Se4+ 8 f 0.19907(5) 0.21887(7) 0.22223(4) 1. 0 0.01825(15) 
+Se2 Se4+ 8 f 0.52033(5) 0.19888(6) 0.12901(4) 1. 0 0.01558(14) 
+Zn1 Zn2+ 8 f 0.02520(6) 0.34830(8) 0.39828(5) 1. 0 0.01903(16) 
+Zn2 Zn2+ 4 e 0 -0.00465(10) 0.250 1. 0 0.0183(2) 
+K1 K1+ 8 f 0.20988(11) 0.00732(15) 0.48319(9) 1. 0 0.0237(3) 
+O1 O2- 8 f 0.1385(4) 0.0628(5) 0.1675(3) 1. 0 0.0296(10) 
+O2 O2- 8 f 0.1362(3) 0.3653(5) 0.1552(3) 1. 0 0.0274(9) 
+O3 O2- 8 f 0.1181(4) 0.2062(5) 0.3228(3) 1. 0 0.0267(10) 
+O4 O2- 8 f 0.4352(3) 0.3538(4) 0.1462(3) 1. 0 0.0206(8) 
+O5 O2- 8 f 0.5844(4) 0.2370(5) 0.0239(3) 1. 0 0.0284(10) 
+O6 O2- 8 f 0.4191(3) 0.0649(4) 0.0917(3) 1. 0 0.0206(8) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Se1 Se4+ 0.0179(3) 0.0204(3) 0.0164(3) -0.0012(2) 0.0005(2) 0.0025(2)
+Se2 Se4+ 0.0197(3) 0.0146(3) 0.0122(2) -0.0007(2) -0.0010(2) -0.0016(2)
+Zn1 Zn2+ 0.0240(3) 0.0142(3) 0.0186(3) 0.0023(3) -0.0016(3) -0.0002(3)
+Zn2 Zn2+ 0.0238(5) 0.0135(5) 0.0180(4) 0. 0.0037(4) 0.
+K1 K1+ 0.0273(6) 0.0226(7) 0.0209(6) 0.0033(5) -0.0008(5) -0.0009(5)
+O1 O2- 0.036(2) 0.028(2) 0.025(2) -0.007(2) 0.0081(19) -0.0041(19)
+O2 O2- 0.026(2) 0.027(2) 0.029(2) -0.0040(18) -0.0046(18) 0.0144(19)
+O3 O2- 0.040(2) 0.020(2) 0.021(2) 0.0077(19) 0.0119(19) 0.0040(17)
+O4 O2- 0.026(2) 0.014(2) 0.0202(19) 0.0046(16) -0.0029(16) -0.0025(16)
+O5 O2- 0.038(2) 0.029(3) 0.0193(19) -0.0149(19) 0.0093(18) -0.0063(18)
+O6 O2- 0.0233(19) 0.0098(18) 0.028(2) -0.0023(15) -0.0054(17) -0.0024(16)
+#End of data_429803-ICSD
+
+

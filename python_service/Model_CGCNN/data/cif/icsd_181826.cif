@@ -1,0 +1,72 @@
+data_181826-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                181826
+_audit_creation_date               2012/02/01
+_chemical_name_systematic          'Diyttrium Trioxide - B-type'
+_chemical_formula_structural       'Y2 O3'
+_chemical_formula_sum              'O3 Y2'
+_publ_section_title
+;
+Effect of the d electrons on phase transitions in transition-metal 
+sesquioxides
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physics and Chemistry of Minerals' 2011 38 5 387 395 PCMIDU
+_publ_author_name                  'Umemoto, K.;Wentzcovitch, R.M.'
+_cell_length_a                     13.651
+_cell_length_b                     3.447
+_cell_length_c                     8.477
+_cell_angle_alpha                  90.
+_cell_angle_beta                   99.91
+_cell_angle_gamma                  90.
+_cell_volume                       392.93
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Y1 Y3+ 4 i 0.6348 0 0.4889 1. 0 
+Y2 Y3+ 4 i 0.6897 0 0.1375 1. 0 
+Y3 Y3+ 4 i 0.9663 0 0.1886 1. 0 
+O1 O2- 4 i 0.1279 0 0.2826 1. 0 
+O2 O2- 4 i 0.8252 0 0.0300 1. 0 
+O3 O2- 4 i 0.7940 0 0.3760 1. 0 
+O4 O2- 4 i 0.4718 0 0.3437 1. 0 
+O5 O2- 2 b 0 0.5 0 1. 0 
+
+#End of data_181826-ICSD
+
+

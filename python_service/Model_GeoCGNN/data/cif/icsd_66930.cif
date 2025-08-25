@@ -1,0 +1,119 @@
+data_66930-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                66930
+_audit_creation_date               1997/11/10
+_audit_update_record               1999/01/19
+_chemical_name_systematic
+;
+Dibarium Heptacopper Hexakis(arsenate(V))
+;
+_chemical_formula_structural       'Ba2 Cu7 (As O4)6'
+_chemical_formula_sum              'As6 Ba2 Cu7 O24'
+_publ_section_title
+;
+The synthesis, crystal structure and magnetic properties of Cu4 (As 
+O4)2 (O) and Ba2 Cu7 (As O4)6
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chem. Ber./Recueil' 1997 130 * 63 67 CHBRFW
+_publ_author_name
+;
+Adams, R.D.;Layland, R.C.;Payen, C.
+;
+_cell_length_a                     8.4200(8)
+_cell_length_b                     11.420(2)
+_cell_length_c                     5.2097(8)
+_cell_angle_alpha                  90.28(2)
+_cell_angle_beta                   93.60(2)
+_cell_angle_gamma                  89.12(2)
+_cell_volume                       499.89
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.04
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As5+	5
+Ba2+	2
+Cu2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ba1 Ba2+ 2 i 0.44866(5) 0.17427(4) 0.99573(8) 1. 0 
+As1 As5+ 2 i 0.73783(8) 0.05670(7) 0.5342(1) 1. 0 
+As2 As5+ 2 i 0.65960(8) 0.61307(7) 0.5247(1) 1. 0 
+As3 As5+ 2 i 0.92419(8) 0.27989(7) 0.0237(1) 1. 0 
+Cu1 Cu2+ 2 i 0.7255(1) 0.33526(8) 0.5214(2) 1. 0 
+Cu2 Cu2+ 1 e 0.5 0.5 0 1. 0 
+Cu3 Cu2+ 2 i 0.0840(1) 0.17983(9) 0.5402(2) 1. 0 
+Cu4 Cu2+ 1 g 0 0.5 0.5 1. 0 
+Cu5 Cu2+ 1 a 0 0 0 1. 0 
+O1 O2- 2 i 0.9208(6) 0.0842(5) 0.6844(10) 1. 0 
+O2 O2- 2 i 0.6683(6) 0.1835(5) 0.398(1) 1. 0 
+O3 O2- 2 i 0.7383(6) 0.2809(5) 0.883(1) 1. 0 
+O4 O2- 2 i 0.7826(6) 0.4996(5) 0.615(1) 1. 0 
+O5 O2- 2 i 0.9122(6) 0.3722(5) 0.277(1) 1. 0 
+O6 O2- 2 i 0.0518(7) 0.3149(5) 0.802(1) 1. 0 
+O7 O2- 2 i 0.2583(6) 0.2593(5) 0.396(1) 1. 0 
+O8 O2- 2 i 0.6210(6) 0.0137(5) 0.760(1) 1. 0 
+O9 O2- 2 i 0.7610(6) -.0472(5) 0.308(1) 1. 0 
+O10 O2- 2 i 0.9869(6) 0.1516(5) 0.173(1) 1. 0 
+O11 O2- 2 i 0.6035(6) 0.6157(5) 0.210(1) 1. 0 
+O12 O2- 2 i 0.4957(6) 0.6037(5) 0.6979(10) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.0078(2) 0.0038(2) 0.0069(2) -.0004(2) 0.0002(2) 0.0006(2)
+As1 As5+ 0.0024(3) 0.0025(4) 0.0045(3) 0.0007(3) -.0002(2) 0.0009(3)
+As2 As5+ 0.0032(3) 0.0037(4) 0.0057(3) 0.0006(3) 0.0005(3) 0.0004(3)
+As3 As5+ 0.0038(3) 0.0041(4) 0.0033(3) 0.0011(3) 0.0008(2) 0.0001(3)
+Cu1 Cu2+ 0.0132(4) 0.0031(5) 0.0060(4) -.0007(3) 0.0001(3) 0.0004(3)
+Cu2 Cu2+ 0.0084(6) 0.0038(6) 0.0032(6) -.0016(5) -.0005(4) 0.0008(5)
+Cu3 Cu2+ 0.0052(4) 0.0062(5) 0.0073(4) -.0018(3) 0.0019(3) 0.0004(4)
+Cu4 Cu2+ 0.0033(6) 0.0127(7) 0.0194(7) -.0014(5) 0.0031(5) -.0104(6)
+Cu5 Cu2+ 0.0107(6) 0.0022(6) 0.0054(6) 0.0015(5) -.0035(5) -.0001(5)
+O1 O2- 0.004(2) 0.004(3) 0.004(2) 0.000(2) -.002(2) 0.003(2)
+O2 O2- 0.009(2) 0.002(3) 0.011(3) 0.004(2) 0.000(2) 0.001(2)
+O3 O2- 0.004(2) 0.010(3) 0.008(2) 0.001(2) 0.001(2) 0.001(2)
+O4 O2- 0.002(2) 0.008(3) 0.011(3) 0.001(2) -.001(2) -.003(2)
+O5 O2- 0.009(2) 0.009(3) 0.009(3) -.003(2) 0.003(2) -.007(2)
+O6 O2- 0.013(3) 0.011(3) 0.009(3) -.002(2) 0.008(2) 0.000(2)
+O7 O2- 0.008(2) 0.007(3) 0.014(3) -.006(2) 0.005(2) -.003(2)
+O8 O2- 0.010(3) 0.010(3) 0.013(3) -.001(2) 0.007(2) 0.006(2)
+O9 O2- 0.008(2) 0.005(3) 0.011(3) 0.004(2) -.004(2) -.006(2)
+O10 O2- 0.011(2) 0.005(3) 0.006(2) -.001(2) -.002(2) 0.002(2)
+O11 O2- 0.013(3) 0.004(3) 0.008(2) -.004(2) -.003(2) 0.002(2)
+O12 O2- 0.001(2) 0.006(3) 0.009(2) 0.000(2) 0.002(2) 0.005(2)
+#End of data_66930-ICSD
+
+

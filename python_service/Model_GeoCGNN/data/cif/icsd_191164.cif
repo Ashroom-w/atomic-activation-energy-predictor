@@ -1,0 +1,77 @@
+data_191164-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                191164
+_audit_creation_date               2014/08/01
+_chemical_name_systematic          'Barium Diiron Bis(pyrophosphate)'
+_chemical_formula_structural       'Ba Fe2 (P2 O7)2'
+_chemical_formula_sum              'Ba1 Fe2 O14 P4'
+_publ_section_title
+;
+Synthesis and characterization of novel barium iron phosphates: 
+Insight into new structure types tailored by hydrogen atoms
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2014 212 * 48 57 JSSCBI
+_publ_author_name
+;
+Sun, Li-Zhi;Sun, Wei;Ren, Wei-Jian;Zhang, Jia-Ying;Huang, Ya-Xi;Sun, 
+Zhi-Mei;Pan, Yuanming;Mi, Jin-Xiao
+;
+_cell_length_a                     6.2350(17)
+_cell_length_b                     7.8552(19)
+_cell_length_c                     6.160(16)
+_cell_angle_alpha                  101.164(4)
+_cell_angle_beta                   105.693(5)
+_cell_angle_gamma                  96.507(4)
+_cell_volume                       280.54
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0444
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Fe3+	3
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 1 a 0 0 0 1. 0 0.006(2) 
+Fe1 Fe3+ 2 i 0.3080(11) 0.7668(8) 0.6234(12) 1. 0 0.008(3) 
+P1 P5+ 2 i 0.2441(13) 0.3351(9) 0.4794(13) 1. 0 0.008(5) 
+P2 P5+ 2 i 0.4656(19) 0.8033(11) 0.1838(19) 1. 0 0.008(5) 
+O1 O2- 2 i 0.2282(16) 0.5220(9) 0.4694(18) 1. 0 0.012(7) 
+O2 O2- 2 i 0.0206(13) 0.2176(13) 0.4323(18) 1. 0 0.012(7) 
+O3 O2- 2 i 0.3593(18) 0.2424(16) 0.3135(15) 1. 0 0.012(7) 
+O4 O2- 2 i 0.3966(18) 0.3445(9) 0.7397(12) 1. 0 0.012(7) 
+O5 O2- 2 i 0.3264(19) 0.7298(19) 0.9363(19) 1. 0 0.012(7) 
+O6 O2- 2 i 0.3605(19) 0.0349(15) 0.7814(16) 1. 0 0.012(7) 
+O7 O2- 2 i 0.3070(19) 0.8366(11) 0.3314(17) 1. 0 0.012(7) 
+
+#End of data_191164-ICSD
+
+

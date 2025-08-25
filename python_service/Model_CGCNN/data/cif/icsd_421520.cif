@@ -1,0 +1,85 @@
+data_421520-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                421520
+_audit_creation_date               2010/08/01
+_chemical_name_systematic
+;
+Strontium Titanium Oxide (1/1.4/3.8)
+;
+_chemical_formula_structural       'Sr Ti1.4 O3.8'
+_chemical_formula_sum              'O3.8 Sr1 Ti1.4'
+_publ_section_title
+;
+A homologous series of structures on the surface of Sr Ti O3 (110)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Nature Materials' 2010 9 3 245 248 NMAACR
+_publ_author_name
+;
+Enterkin, J.A.;Subramanian, A.K.;Russell, B.C.;Castell, 
+M.R.;Poeppelmeier, K.R.;Marks, L.D.
+;
+_cell_length_a                     3.942998
+_cell_length_b                     5.575998
+_cell_length_c                     31.999987
+_cell_angle_alpha                  90.0
+_cell_angle_beta                   90.0
+_cell_angle_gamma                  90.0
+_cell_volume                       703.56
+_cell_formula_units_Z              5
+_symmetry_space_group_name_H-M     'P m m m'
+_symmetry_Int_Tables_number        47
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z'
+  2	'-x, y, z'
+  3	'x, y, -z'
+  4	'-x, -y, -z'
+  5	'-x, y, -z'
+  6	'x, -y, -z'
+  7	'-x, -y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Sr2+	2
+Ti4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ti1 Ti4+ 2 s 0.5 0.0 0.25406892 1. 0 
+Ti2 Ti4+ 2 t 0.5 0.5 0.17403745 1. 0 
+Ti3 Ti4+ 2 s 0.5 0.0 0.08685943 1. 0 
+Ti4 Ti4+ 1 f 0.5 0.5 0.0 1. 0 
+O1 O2- 2 q 0.0 0.0 0.26821875 1. 0 
+O2 O2- 4 v 0.5 0.76192819 0.21625846 1. 0 
+O3 O2- 2 r 0.0 0.5 0.17131976 1. 0 
+O4 O2- 4 v 0.5 0.24970224 0.13048312 1. 0 
+O5 O2- 2 q 0.0 0.0 0.08727830 1. 0 
+O6 O2- 4 v 0.5 0.24966670 0.04348745 1. 0 
+O7 O2- 1 e 0.0 0.5 0.00000000 1. 0 
+Sr1 Sr2+ 2 q 0.0 0.0 0.17230020 1. 0 
+Sr2 Sr2+ 2 r 0.0 0.5 0.08743482 1. 0 
+Sr3 Sr2+ 1 a 0.0 0.0 0.00000000 1. 0 
+
+#End of data_421520-ICSD
+
+

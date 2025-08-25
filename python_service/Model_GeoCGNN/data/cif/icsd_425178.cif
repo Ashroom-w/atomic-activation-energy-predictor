@@ -1,0 +1,111 @@
+data_425178-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                425178
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Trirubidium Tris(sulfato)borate'
+_chemical_formula_structural       'Rb3 (B (S O4)3)'
+_chemical_formula_sum              'B1 O12 Rb3 S3'
+_publ_section_title
+;
+Exploring a new structure family: Alkali borosulfates Na5[B(SO4)4], 
+A3[B(SO4)3] (A = K, Rb), Li[B(SO4)2], and Li[B(S2O7)2]
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2013 52 10 6011 6020 INOCAJ
+_publ_author_name
+;
+Daub, Michael;Kazmierczak, Karolina;Gross, Peter;Hoeppe, 
+Henning;Hillebrecht, Harald
+;
+_cell_length_a                     7.2759(15)
+_cell_length_b                     14.794(3)
+_cell_length_c                     22.637(5)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       2436.63
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'I b c a'
+_symmetry_Int_Tables_number        73
+_refine_ls_R_factor_all            0.0351
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, y+1/2, -z'
+  2	'x+1/2, -y, z'
+  3	'-x, y, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x, -y+1/2, z'
+  6	'-x+1/2, y, -z'
+  7	'x, -y, -z+1/2'
+  8	'x, y, z'
+  9	'x+1/2, y, -z+1/2'
+ 10	'x, -y+1/2, z+1/2'
+ 11	'-x+1/2, y+1/2, z'
+ 12	'-x+1/2, -y+1/2, -z+1/2'
+ 13	'-x+1/2, -y, z+1/2'
+ 14	'-x, y+1/2, -z+1/2'
+ 15	'x+1/2, -y+1/2, -z'
+ 16	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+O2-	-2
+Rb1+	1
+S6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 16 f 0.12791(13) 0.11736(6) 0.32288(4) 1 0 0.0438(2) 
+Rb2 Rb1+ 8 d 0.2500 0.05636(9) 0.0000 1 0 0.0437(3) 
+S1 S6+ 16 f 0.1343(3) 0.12517(15) 0.15675(9) 1 0 0.0360(5) 
+S2 S6+ 8 d 0.2500 0.3106(2) 0.0000 1 0 0.0328(6) 
+B1 B3+ 8 e 0.0000 0.2500 0.0812(6) 1 0 0.029(3) 
+O1 O2- 16 f 0.0159(7) 0.3336(4) 0.1134(2) 1 0 0.0327(13) 
+O2 O2- 16 f 0.0246(9) 0.0823(4) 0.2016(2) 1 0 0.0489(17) 
+O3 O2- 16 f 0.1063(9) 0.1365(4) 0.4719(2) 1 0 0.0430(16) 
+O4 O2- 16 f 0.1699(8) 0.2430(4) 0.0432(2) 1 0 0.0326(13) 
+O5 O2- 16 f 0.2375(10) 0.0605(5) 0.1220(2) 1 0 0.0500(14) 
+O6 O2- 16 f 0.2468(9) 0.1987(4) 0.1782(3) 1 0 0.0518(15) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Rb1 Rb1+ 0.0388(5) 0.0453(5) 0.0472(5) -0.0018(5) -0.0049(5) -0.0008(5)
+Rb2 Rb1+ 0.0456(7) 0.0414(7) 0.0441(6) 0.000 0.0020(7) 0.000
+S1 S6+ 0.0377(12) 0.0391(12) 0.0311(10) 0.0006(13) -0.0027(10) 0.0035(9)
+S2 S6+ 0.0341(16) 0.0345(15) 0.0298(13) 0.000 0.0046(16) 0.000
+B1 B3+ 0.023(7) 0.031(7) 0.034(8) -0.002(6) 0.000 0.000
+O1 O2- 0.027(3) 0.040(3) 0.030(3) 0.001(3) 0.005(2) -0.010(3)
+O2 O2- 0.058(4) 0.056(4) 0.033(3) 0.000(3) 0.003(3) 0.019(3)
+O3 O2- 0.038(4) 0.043(4) 0.048(3) -0.006(3) -0.004(3) -0.012(3)
+O4 O2- 0.035(3) 0.034(3) 0.028(3) 0.001(2) 0.006(3) 0.000(2)
+O5 O2- 0.051(4) 0.053(3) 0.047(3) 0.013(4) 0.011(3) 0.000(4)
+O6 O2- 0.051(3) 0.045(3) 0.060(3) -0.011(3) -0.028(4) 0.000(4)
+#End of data_425178-ICSD
+
+

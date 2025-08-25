@@ -1,0 +1,81 @@
+data_161722-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                161722
+_audit_creation_date               2009/02/01
+_chemical_name_systematic
+;
+Tricopper Neodymium Bis(selenate(IV)) Dioxide Chloride
+;
+_chemical_formula_structural       'Cu3 Nd (Se O3)2 O2 Cl'
+_chemical_formula_sum              'Cl1 Cu3 Nd1 O8 Se2'
+_publ_section_title
+;
+Copper lanthanide selenite oxohalides with francisite structure: 
+synthesis and structural characteristics
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zhurnal Neorganicheskoi Khimii' 2008 53 9 1451 1456 ZNOKAQ
+2 'Russian Journal of Inorganic Chemistry' 2008 53 9 1353 1358 RJICAQ
+_publ_author_name                  'Berdonosov, P.S.;Dolgikh, V.A.'
+_cell_length_a                     6.37775(10)
+_cell_length_b                     9.62685(16)
+_cell_length_c                     7.09341(11)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       435.52
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P m m n Z'
+_symmetry_Int_Tables_number        59
+_refine_ls_R_factor_all            0.0273
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y+1/2, -z'
+  2	'-x, y+1/2, -z'
+  3	'x+1/2, -y, -z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y+1/2, z'
+  6	'x, -y+1/2, z'
+  7	'-x+1/2, y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Cu2+	2
+Nd3+	3
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Nd1 Nd3+ 2 a 0.250 0.250 0.26709(21) 1. 0 0.0102(6) 
+Cu1 Cu2+ 4 c 0 0 0 1. 0 0.0479(10) 
+Cu2 Cu2+ 2 a 0.250 0.250 0.7890(6) 1. 0 0.0301(13) 
+Se1 Se4+ 4 e 0.250 0.55626(20) 0.59867(27) 1. 0 0.0202(7) 
+Cl1 Cl1- 2 b 0.250 0.750 0.1596(8) 1. 0 0.0427(23) 
+O1 O2- 4 e 0.250 0.1097(10) 0.9864(14) 1. 0 0.0328(17) 
+O2 O2- 8 g 0.0450(9) 0.5833(6) 0.7499(11) 1. 0 0.0328(17) 
+O3 O2- 4 e 0.250 0.1250(9) 0.5760(15) 1. 0 0.0328(17) 
+
+#End of data_161722-ICSD
+
+

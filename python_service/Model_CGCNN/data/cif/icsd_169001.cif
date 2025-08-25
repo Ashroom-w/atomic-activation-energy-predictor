@@ -1,0 +1,100 @@
+data_169001-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                169001
+_audit_creation_date               2011/02/01
+_chemical_name_systematic
+;
+Dicadmium Diniobate - Lt Orthorhombic
+;
+_chemical_formula_structural       'Cd2 (Nb2 O7)'
+_chemical_formula_sum              'Cd2 Nb2 O7'
+_publ_section_title
+;
+The crystal structure of Cd2 Nb2 O7: symmetry mode analysis of the 
+ferroelectric phase
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Physics: Condensed Matter' 2010 22 * 205401-1 205401-8 JCOMEL
+_publ_author_name
+;
+Malcherek, T.;Bismayer, U.;Paulmann, C.
+;
+_cell_length_a                     7.323(1)
+_cell_length_b                     10.358(1)
+_cell_length_c                     7.324(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       555.54
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'I m a 2'
+_symmetry_Int_Tables_number        46
+_refine_ls_R_factor_all            0.034
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z'
+  2	'-x+1/2, y, z'
+  3	'-x, -y, z'
+  4	'x, y, z'
+  5	'x, -y+1/2, z+1/2'
+  6	'-x, y+1/2, z+1/2'
+  7	'-x+1/2, -y+1/2, z+1/2'
+  8	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cd2+	2
+Nb5+	5
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cd1 Cd2+ 4 a 0 0 0.50777 1. 0 0.0131(1) 
+Cd2 Cd2+ 4 b 0.250 0.25502(3) 0.26444(8) 1. 0 0.0131(1) 
+Nb1 Nb5+ 4 a 0 0 0.0212(1) 1. 0 0.0123(2) 
+Nb2 Nb5+ 4 b 0.250 0.73915(5) 0.2553(1) 1. 0 0.0103(1) 
+O1 O2- 4 b 0.250 0.3749(2) 0.0122(7) 1. 0 0.0118(7) 
+O2 O2- 4 b 0.250 0.8183(3) 0.5090(6) 1. 0 0.0136(8) 
+O3 O2- 4 b 0.250 0.0681(3) 0.0105(6) 1. 0 0.0127(7) 
+O4 O2- 8 c 0.9455(4) 0.1240(2) 0.8193(5) 1. 0 0.0125(5) 
+O5 O2- 8 c 0.9424(5) 0.3739(2) 0.7066(5) 1. 0 0.0131(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cd1 Cd2+ 0.0118(2) 0.0133(3) 0.0141(2) -0.0017(1) 0. 0.
+Cd2 Cd2+ 0.0152(2) 0.0128(1) 0.0114(2) 0. 0. 0.0027(1)
+Nb1 Nb5+ 0.0123(3) 0.0109(3) 0.0136(3) 0.00077(8) 0. 0.
+Nb2 Nb5+ 0.0113(2) 0.0102(1) 0.0093(2) 0. 0. -0.0012(2)
+O1 O2- 0.014(1) 0.010(1) 0.011(1) 0. 0. 0.003(1)
+O2 O2- 0.015(2) 0.009(1) 0.016(2) 0. 0. 0.000(1)
+O3 O2- 0.010(1) 0.011(1) 0.018(2) 0. 0. -0.001(1)
+O4 O2- 0.013(1) 0.010(1) 0.015(1) 0.002(1) 0.000(1) 0.002(1)
+O5 O2- 0.014(1) 0.010(1) 0.015(1) -0.004(1) 0.000(1) 0.002(1)
+#End of data_169001-ICSD
+
+

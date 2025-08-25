@@ -1,0 +1,115 @@
+data_202480-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                202480
+_audit_creation_date               1988/05/17
+_audit_update_record               1999/01/19
+_chemical_name_systematic
+;
+Potassium Disodium Triborododecasilicate
+;
+_chemical_formula_structural       'K Na2 (B3 Si12 O30)'
+_chemical_formula_sum              'B3 K1 Na2 O30 Si12'
+_chemical_name_mineral             Poudretteite
+_publ_section_title
+;
+Poudretteite, K Na2 B3 Si12 O30, a new member of the osumilite group 
+from Mont Saint-Hilaire, Quebec, and its crystal structure
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Canadian Mineralogist' 1987 25 * 763 766 CAMIA6
+_publ_author_name
+;
+Grice, J.D.;Ercit, T.S.;van Velthuizen, J.;Dunn, P.J.
+;
+_cell_length_a                     10.253(1)
+_cell_length_b                     10.253(1)
+_cell_length_c                     13.503(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       1229.31
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 6/m c c'
+_symmetry_Int_Tables_number        192
+_refine_ls_R_factor_all            0.03
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, x-y, z+1/2'
+  2	'-x+y, y, z+1/2'
+  3	'-y, -x, z+1/2'
+  4	'x, x-y, -z+1/2'
+  5	'-x+y, y, -z+1/2'
+  6	'-y, -x, -z+1/2'
+  7	'x-y, x, z'
+  8	'y, -x+y, z'
+  9	'-x, -y, z'
+ 10	'x-y, x, -z'
+ 11	'y, -x+y, -z'
+ 12	'-x, -y, -z'
+ 13	'-x, -x+y, -z+1/2'
+ 14	'x-y, -y, -z+1/2'
+ 15	'y, x, -z+1/2'
+ 16	'-x, -x+y, z+1/2'
+ 17	'x-y, -y, z+1/2'
+ 18	'y, x, z+1/2'
+ 19	'-x+y, -x, -z'
+ 20	'-y, x-y, -z'
+ 21	'x, y, -z'
+ 22	'-x+y, -x, z'
+ 23	'-y, x-y, z'
+ 24	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+K1+	1
+Na1+	1
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+K1 K1+ 2 a 0 0 0.25 1. 0 
+Na1 Na1+ 4 c 0.3333 0.6667 0.25 1. 0 
+B1 B3+ 6 f 0 0.5 0.25 1. 0 
+Si1 Si4+ 24 m 0.06952(6) 0.33761(6) 0.11333(4) 1. 0 
+O1 O2- 12 l 0.0821(3) 0.3921(3) 0 1. 0 
+O2 O2- 24 m 0.1892(2) 0.2820(2) 0.1333(1) 1. 0 
+O3 O2- 24 m 0.1004(2) 0.4710(2) 0.1873(1) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+K1 K1+ 0.0164(5) 0.0164(5) 0.0205(8) 0.0082(2) 0 0
+Na1 Na1+ 0.0105(6) 0.0105(6) 0.0235(11) 0.0052(3) 0 0
+B1 B3+ 0.0093(18) 0.0081(13) 0.0070(16) 0.0047(9) 0 0
+Si1 Si4+ 0.0062(3) 0.0074(3) 0.0060(3) 0.0036(2) 0.0002(2) -.0006(2)
+O1 O2- 0.0225(12) 0.0156(11) 0.0054(9) 0.0103(10) 0 0
+O2 O2- 0.0110(7) 0.0156(8) 0.0165(8) 0.0091(6) -.0017(6) -.0033(7)
+O3 O2- 0.0097(6) 0.0104(7) 0.0077(7) 0.0051(6) 0.0012(5) -.0029(5)
+#End of data_202480-ICSD
+
+

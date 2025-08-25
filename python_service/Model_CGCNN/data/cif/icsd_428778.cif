@@ -1,0 +1,121 @@
+data_428778-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                428778
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Trieuropium(II) Hexaoxodialuminate'
+_chemical_formula_structural       'Eu3 (Al2 O6)'
+_chemical_formula_sum              'Al2 Eu3 O6'
+_publ_section_title
+;
+Crystal structure of the europium(II) aluminate Eu3 Al2 O6
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 2015 70 2 155 159 ZNBSEN
+_publ_author_name                  'Niehaus, Oliver;Poettgen, Rainer'
+_cell_length_a                     15.8482(2)
+_cell_length_b                     15.8482(2)
+_cell_length_c                     15.8482(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       3980.52
+_cell_formula_units_Z              24
+_symmetry_space_group_name_H-M     'P a -3'
+_symmetry_Int_Tables_number        205
+_refine_ls_R_factor_all            0.0121
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-z+1/2, x+1/2, y'
+  2	'z+1/2, x, -y+1/2'
+  3	'z, -x+1/2, y+1/2'
+  4	'-z, -x, -y'
+  5	'y, -z+1/2, x+1/2'
+  6	'-y+1/2, z+1/2, x'
+  7	'y+1/2, z, -x+1/2'
+  8	'-y, -z, -x'
+  9	'x+1/2, y, -z+1/2'
+ 10	'x, -y+1/2, z+1/2'
+ 11	'-x+1/2, y+1/2, z'
+ 12	'-x, -y, -z'
+ 13	'z+1/2, -x+1/2, -y'
+ 14	'-z+1/2, -x, y+1/2'
+ 15	'-z, x+1/2, -y+1/2'
+ 16	'z, x, y'
+ 17	'-y, z+1/2, -x+1/2'
+ 18	'y+1/2, -z+1/2, -x'
+ 19	'-y+1/2, -z, x+1/2'
+ 20	'y, z, x'
+ 21	'-x+1/2, -y, z+1/2'
+ 22	'-x, y+1/2, -z+1/2'
+ 23	'x+1/2, -y+1/2, -z'
+ 24	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+Eu2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Eu1 Eu2+ 4 a 0 0 0 1 0 0.0075(2) 
+Eu2 Eu2+ 4 b 0.5 0.5 0.5 1 0 0.0059(2) 
+Eu3 Eu2+ 8 c 0.25093(4) 0.25093(4) 0.25093(4) 1 0 0.0102(2) 
+Eu4 Eu2+ 8 c 0.37536(4) 0.37536(4) 0.37536(4) 1 0 0.00965(9) 
+Eu5 Eu2+ 24 d 0.13319(4) 0.13495(4) 0.37517(4) 1 0 0.01062(14) 
+Eu6 Eu2+ 24 d 0.12539(4) 0.38016(4) 0.38444(4) 1 0 0.00805(12) 
+Al1 Al3+ 24 d 0.01655(18) 0.0200(2) 0.25176(15) 1 0 0.0047(7) 
+Al2 Al3+ 24 d 0.0041(2) 0.23854(19) 0.2331(2) 1 0 0.0056(7) 
+O1 O2- 24 d 0.0015(3) 0.2621(4) 0.1247(5) 1 0 0.0112(16) 
+O2 O2- 24 d 0.1296(4) 0.2448(5) 0.4938(5) 1 0 0.0119(17) 
+O3 O2- 24 d 0.0987(4) 0.2720(4) 0.2761(4) 1 0 0.0106(16) 
+O4 O2- 24 d 0.2338(4) 0.4054(4) 0.2787(4) 1 0 0.0106(16) 
+O5 O2- 24 d 0.0272(5) 0.4809(5) 0.1535(4) 1 0 0.015(2) 
+O6 O2- 24 d 0.0181(4) 0.4823(4) 0.3452(4) 1 0 0.0115(19) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Eu1 Eu2+ 0.0075(4) 0.0075(4) 0.0075(4) 0.0023(4) 0.0023(4) 0.0023(4)
+Eu2 Eu2+ 0.0059(3) 0.0059(3) 0.0059(3) 0.0006(3) 0.0006(3) 0.0006(3)
+Eu3 Eu2+ 0.0102(4) 0.0102(4) 0.0102(4) 0.0016(3) 0.0016(3) 0.0016(3)
+Eu4 Eu2+ 0.00965(16) 0.00965(16) 0.00965(16) -0.0015(2) -0.0015(2) 
+-0.0015(2)
+Eu5 Eu2+ 0.0164(3) 0.0070(3) 0.0085(2) -0.0011(2) -0.0018(2) 0.0010(2)
+Eu6 Eu2+ 0.00774(18) 0.0085(2) 0.0079(2) 0.00106(18) -0.0009(2) 0.00027(19)
+Al1 Al3+ 0.0014(13) 0.0061(12) 0.0066(12) 0.0013(10) -0.0010(10) -0.0006(9)
+Al2 Al3+ 0.0080(12) 0.0066(12) 0.0024(14) 0.0008(11) 0.0027(9) -0.0002(11)
+O1 O2- 0.016(3) 0.011(3) 0.007(3) 0.001(3) -0.001(3) 0.002(2)
+O2 O2- 0.007(3) 0.013(3) 0.015(3) -0.001(3) 0.001(3) -0.004(2)
+O3 O2- 0.007(3) 0.010(3) 0.014(3) 0.002(2) -0.003(2) 0.004(3)
+O4 O2- 0.009(3) 0.006(3) 0.017(3) 0.000(2) 0.003(3) 0.001(2)
+O5 O2- 0.019(3) 0.020(4) 0.005(3) 0.011(3) 0.002(2) 0.002(3)
+O6 O2- 0.014(4) 0.010(4) 0.011(3) -0.001(2) -0.001(2) 0.000(2)
+#End of data_428778-ICSD
+
+

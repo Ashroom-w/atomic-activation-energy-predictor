@@ -1,0 +1,96 @@
+data_202723-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                202723
+_audit_creation_date               1989/12/04
+_audit_update_record               1996/04/22
+_chemical_name_systematic          'Dithallium Dibarium Cuprate'
+_chemical_formula_structural       'Tl2 Ba2 Cu O6'
+_chemical_formula_sum              'Ba2 Cu1 O6 Tl2'
+_publ_section_title
+;
+Superconducting Tl2 Ba2 Cu O6: The orthorhombic form
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 1988 76 * 432 436 JSSCBI
+_publ_author_name
+;
+Parise, J.B.;Gopalakrishnan, J.;Subramanian, M.A.;Sleight, A.W.
+;
+_cell_length_a                     5.4834(3)
+_cell_length_b                     5.4585(3)
+_cell_length_c                     23.1990(10)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       694.37
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'A b m a'
+_symmetry_Int_Tables_number        64
+_refine_ls_R_factor_all            0.061
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, -z+1/2'
+  2	'-x+1/2, -y, z+1/2'
+  3	'x, -y, z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, y, z+1/2'
+  6	'x+1/2, y, -z+1/2'
+  7	'-x, y, -z'
+  8	'x, y, z'
+  9	'x+1/2, -y+1/2, -z'
+ 10	'-x+1/2, -y+1/2, z'
+ 11	'x, -y+1/2, z+1/2'
+ 12	'-x, -y+1/2, -z+1/2'
+ 13	'-x+1/2, y+1/2, z'
+ 14	'x+1/2, y+1/2, -z'
+ 15	'-x, y+1/2, -z+1/2'
+ 16	'x, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cu2+	2
+O2-	-2
+Tl3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Tl1 Tl3+ 8 f 0 0 0.2023(1) 1. 0 0 
+Ba1 Ba2+ 8 f 0 0.5 0.0829(2) 1. 0 0.7(2) 
+Cu1 Cu2+ 4 a 0 0 0 1. 0 0.4(1) 
+O1 O2- 8 e 0.75 0.25 0 1. 0 0.2(1) 
+O2 O2- 8 f 0 0 0.1169(2) 1. 0 0.2(2) 
+O3 O2- 8 f 0.039(4) 0 0.2881(3) 1. 0 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_B_11
+_atom_site_aniso_B_22
+_atom_site_aniso_B_33
+_atom_site_aniso_B_12
+_atom_site_aniso_B_13
+_atom_site_aniso_B_23
+Tl1 Tl3+ 2.1(2) 0.9(2) 0.2 0 0 0
+O3 O2- 14.6(1) 7.5(6) 0.2 0 0 0
+#End of data_202723-ICSD
+
+

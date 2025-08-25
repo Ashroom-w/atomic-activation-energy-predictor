@@ -1,0 +1,94 @@
+data_202092-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                202092
+_audit_creation_date               1988/12/19
+_audit_update_record               2010/08/01
+_chemical_name_systematic
+;
+Triberyllium Dialuminium Cyclo-hexasilicate
+;
+_chemical_formula_structural       'Be3 Al2 (Si6 O18)'
+_chemical_formula_sum              'Al2 Be3 O18 Si6'
+_chemical_name_mineral             Beryl
+_publ_section_title
+;
+High-pressure crystal chemistry of beryl (Be3 Al2 Si6 O18) and 
+euclase (Be Al Si O4 O H)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'American Mineralogist' 1986 71 * 977 984 AMMIAY
+_publ_author_name                  'Hazen, R.M.;Au, A.Y.;Finger, L.W.'
+_cell_length_a                     9.153(3)
+_cell_length_b                     9.153(3)
+_cell_length_c                     9.119(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       661.61
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 6/m c c'
+_symmetry_Int_Tables_number        192
+_refine_ls_R_factor_all            0.038
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, x-y, z+1/2'
+  2	'-x+y, y, z+1/2'
+  3	'-y, -x, z+1/2'
+  4	'x, x-y, -z+1/2'
+  5	'-x+y, y, -z+1/2'
+  6	'-y, -x, -z+1/2'
+  7	'x-y, x, z'
+  8	'y, -x+y, z'
+  9	'-x, -y, z'
+ 10	'x-y, x, -z'
+ 11	'y, -x+y, -z'
+ 12	'-x, -y, -z'
+ 13	'-x, -x+y, -z+1/2'
+ 14	'x-y, -y, -z+1/2'
+ 15	'y, x, -z+1/2'
+ 16	'-x, -x+y, z+1/2'
+ 17	'x-y, -y, z+1/2'
+ 18	'y, x, z+1/2'
+ 19	'-x+y, -x, -z'
+ 20	'-y, x-y, -z'
+ 21	'x, y, -z'
+ 22	'-x+y, -x, z'
+ 23	'-y, x-y, z'
+ 24	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+Be2+	2
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Be1 Be2+ 6 f 0.5 0 0.25 1. 0 0.4(3) 
+Al1 Al3+ 4 c 0.3333 0.6667 0.25 1. 0 1.1(1) 
+Si1 Si4+ 12 l 0.3883(3) 0.1161(3) 0 1. 0 0.87(8) 
+O1 O2- 12 l 0.3111(6) 0.2371(6) 0 1. 0 1.06(14) 
+O2 O2- 24 m 0.4984(5) 0.1450(4) 0.1447(5) 1. 0 0.98(10) 
+
+#End of data_202092-ICSD
+
+

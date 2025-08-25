@@ -1,0 +1,92 @@
+data_59157-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                59157
+_audit_creation_date               1987/03/16
+_audit_update_record               2014/08/01
+_chemical_name_systematic
+;
+Europium(II) Europium Copper(I) Sulfide
+;
+_chemical_formula_structural       'Eu2 Cu S3'
+_chemical_formula_sum              'Cu1 Eu2 S3'
+_publ_section_title
+;
+Structure du sulfure d'europium et de cuivre Eu2 Cu S3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section C: Crystal Structure Communications'
+ 1986 42 * 390 391 ACSCEE
+_publ_author_name                  'Lemoine, P.;Carre, D.;Guittard, M.'
+_cell_length_a                     10.347(4)
+_cell_length_b                     12.863(3)
+_cell_length_c                     3.954(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       526.25
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n a m'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.057
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'x, y, -z+1/2'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x, -y, z+1/2'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Eu2+	2
+Eu3+	3
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Eu1 Eu3+ 4 c 0.0171(1) 0.7393(1) 0.25 1. 0 
+Eu2 Eu2+ 4 c 0.7807(1) 0.0019(1) 0.25 1. 0 
+Cu1 Cu1+ 4 c 0.2327(3) 0.2228(2) 0.25 1. 0 
+S1 S2- 4 c 0.0492(5) 0.1168(4) 0.25 1. 0 
+S2 S2- 4 c 0.4046(5) 0.1046(4) 0.25 1. 0 
+S3 S2- 4 c 0.2628(5) 0.8281(4) 0.25 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Eu1 Eu3+ 0.0112(4) 0.0155(5) 0.0106(4) 0.0006(4) 0 0
+Eu2 Eu2+ 0.0195(5) 0.0110(5) 0.0104(5) -.0011(3) 0 0
+Cu1 Cu1+ 0.0134(11) 0.0141(11) 0.0157(11) -.0017(9) 0 0
+S1 S2- 0.0105(18) 0.0109(18) 0.012(2) -.0023(15) 0 0
+S2 S2- 0.0121(19) 0.0109(18) 0.0114(21) -.0001(15) 0 0
+S3 S2- 0.0104(18) 0.0102(17) 0.0104(19) 0.0001(15) 0 0
+#End of data_59157-ICSD
+
+

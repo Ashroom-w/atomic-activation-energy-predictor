@@ -1,0 +1,83 @@
+data_38433-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                38433
+_audit_creation_date               1985/01/10
+_audit_update_record               2007/08/01
+_chemical_name_systematic
+;
+Tripotassium Hexachloroiridate(III) Hydrate
+;
+_chemical_formula_structural       'K3 (Ir Cl6) H2 O'
+_chemical_formula_sum              'H2 Cl6 Ir1 K3 O1'
+_publ_section_title
+;
+The chloro and bromo complexes of iridium(III) and iridium(IV). II. 
+Structural chemistry of Ir(III) complexes
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Australian Journal of Chemistry' 1983 36 * 771 883 AJCHAS
+_publ_author_name                  'Rankin, D.A.'
+_cell_length_a                     12.436(3)
+_cell_length_b                     15.682(3)
+_cell_length_c                     12.072(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       2354.3
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P b c n'
+_symmetry_Int_Tables_number        60
+_refine_ls_R_factor_all            0.035
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x+1/2, y+1/2, z'
+  3	'x+1/2, y+1/2, -z+1/2'
+  4	'-x, -y, -z'
+  5	'-x, y, -z+1/2'
+  6	'x+1/2, -y+1/2, -z'
+  7	'-x+1/2, -y+1/2, z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+H1+	1
+Ir3+	3
+K1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ir1 Ir3+ 8 d 0.21529(3) 0.37092(2) 0.0573(9) 1. 0 
+Cl1 Cl1- 8 d 0.3481(2) 0.3665(2) 0.1981(2) 1. 0 
+Cl2 Cl1- 8 d 0.1421(2) 0.4958(2) 0.1341(2) 1. 0 
+Cl3 Cl1- 8 d 0.0983(2) 0.2928(2) 0.1683(2) 1. 0 
+Cl4 Cl1- 8 d 0.3288(2) 0.4548(2) -.0577(2) 1. 0 
+Cl5 Cl1- 8 d 0.0780(2) 0.3718(2) -.0778(2) 1. 0 
+Cl6 Cl1- 8 d 0.2867(2) 0.2441(2) -.0201(2) 1. 0 
+K1 K1+ 8 d 0.1079(2) 0.4249(2) 0.3843(2) 1. 0 
+K2 K1+ 8 d 0.2688(3) 0.1673(2) 0.2331(2) 1. 0 
+K3 K1+ 8 d 0.4634(3) 0.3354(2) 0.4739(3) 1. 0 
+O1 O2- 8 d 0.0898(8) 0.0698(7) 0.1658(9) 1. 2 
+#Position of 16 Elements of H Are Undetermined.
+#End of data_38433-ICSD
+
+

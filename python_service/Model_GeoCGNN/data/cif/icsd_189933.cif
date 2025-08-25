@@ -1,0 +1,105 @@
+data_189933-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                189933
+_audit_creation_date               2014/08/01
+_chemical_name_systematic          'Silicon Oxide (76/152)'
+_chemical_formula_structural       'Si76 O152'
+_chemical_formula_sum              'O152 Si76'
+_chemical_name_mineral             'Zeolite IM-12'
+_publ_section_title
+;
+Post-synthesis treatment gives highly stable siliceous zeolites 
+through the isomorphous substitution of silicon for germanium in 
+germanosilicates
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Angewandte Chemie. International Edition' 2014 53 5 1355 1359 ACIEF5
+_publ_author_name
+;
+Xu, Hao;Jiang, Jin-gang;Yang, Boting;Zhang, Lin;He, Mingyuan;Wu, Peng
+;
+_cell_length_a                     29.3116(35)
+_cell_length_b                     13.9138(56)
+_cell_length_c                     12.3375(45)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   105.6129(55)
+_cell_angle_gamma                  90.
+_cell_volume                       4846.01
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.0559
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Si1 Si4+ 8 j 0.45170(115) 0.61313(112) 0.83185(276) 1. 0 
+Si2 Si4+ 8 j 0.44009(140) 0.61264(267) 0.07690(204) 1. 0 
+Si3 Si4+ 8 j 0.29278(128) 0.78860(132) 0.24479(130) 1. 0 
+Si4 Si4+ 8 j 0.30060(103) 0.79554(222) 0.50123(256) 1. 0 
+Si5 Si4+ 8 j 0.30463(200) 0.79663(310) 0.85647(301) 1. 0 
+Si6 Si4+ 8 j 0.34590(133) 0.69480(165) 0.08504(197) 1. 0 
+Si7 Si4+ 8 j 0.35936(324) 0.69465(147) 0.70582(105) 1. 0 
+Si8 Si4+ 4 i 0.26519(108) 0 0.78230(184) 1. 0 
+Si9 Si4+ 4 i 0.22355(256) 0.5 0.82890(339) 1. 0 
+Si10 Si4+ 4 i 0.30481(123) 0.5 0.69211(84) 1. 0 
+Si11 Si4+ 4 i 0.22984(142) 0.5 0.46116(148) 1. 0 
+Si12 Si4+ 4 i 0.29309(274) 0.5 0.05113(256) 1. 0 
+O1 O2- 8 j 0.41906(152) 0.67935(234) 0.74004(128) 1. 0 
+O2 O2- 8 j 0.50716(163) 0.62900(389) 0.84124(480) 1. 0 
+O3 O2- 4 i 0.43915(198) 0.5 0.80039(402) 1. 0 
+O4 O2- 8 j 0.44037(125) 0.63139(235) 0.95058(346) 1. 0 
+O5 O2- 8 j 0.40681(226) 0.68578(124) 0.10711(307) 1. 0 
+O6 O2- 4 i 0.42480(137) 0.5 0.09048(234) 1. 0 
+O7 O2- 4 i 0.21784(156) 0 0.82404(425) 1. 0 
+O8 O2- 8 j 0.29550(409) 0.90647(177) 0.83388(223) 1. 0 
+O9 O2- 4 i 0.25225(161) 0 0.64940(473) 1. 0 
+O10 O2- 8 j 0.19304(218) 0.40572(509) 0.78658(352) 1. 0 
+O11 O2- 4 i 0.26984(109) 0.5 0.77578(333) 1. 0 
+O12 O2- 4 i 0.24381(138) 0.5 0.96861(147) 1. 0 
+O13 O2- 4 i 0.27003(122) 0.5 0.56634(159) 1. 0 
+O14 O2- 8 j 0.33817(450) 0.40646(506) 0.71708(342) 1. 0 
+O15 O2- 8 j 0.19835(165) 0.40503(178) 0.46675(214) 1. 0 
+O16 O2- 8 j 0.32864(342) 0.72558(883) 0.19214(677) 1. 0 
+O17 O2- 8 j 0.24013(213) 0.76920(235) 0.19056(246) 1. 0 
+O18 O2- 8 j 0.30639(127) 0.78161(246) 0.37437(392) 1. 0 
+O19 O2- 8 j 0.33926(134) 0.74041(106) 0.58337(162) 1. 0 
+O20 O2- 4 f 0.250 0.750 0.5 1. 0 
+O21 O2- 8 j 0.34902(126) 0.76687(432) 0.79480(417) 1. 0 
+O22 O2- 8 j 0.32480(367) 0.77695(213) 0.98975(546) 1. 0 
+O23 O2- 8 j 0.32024(432) 0.59491(256) 0.03992(346) 1. 0 
+
+#End of data_189933-ICSD
+
+

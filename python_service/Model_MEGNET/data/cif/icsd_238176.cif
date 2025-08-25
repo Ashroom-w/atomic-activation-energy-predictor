@@ -1,0 +1,106 @@
+data_238176-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238176
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Dibismuth Cobalt(II) Trioxo Sulfate(VI)
+;
+_chemical_formula_structural       'Bi2 Co O3 (S O4)'
+_chemical_formula_sum              'Bi2 Co1 O7 S1'
+_publ_section_title
+;
+Revised Bi/M layered oxo-sulfate (M = Co, Cu): a structural and 
+magnetic study
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2014 53 13 6969 6978 INOCAJ
+_publ_author_name
+;
+Lue, Minfeng;Colmont, Marie;Kabbour, Houria;Colis, Silviu;Mentre, 
+Olivier
+;
+_cell_length_a                     5.4153(2)
+_cell_length_b                     14.2437(6)
+_cell_length_c                     15.7595(7)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       1215.59
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P b c a'
+_symmetry_Int_Tables_number        61
+_refine_ls_R_factor_all            0.022
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z+1/2'
+  3	'-x+1/2, y+1/2, z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'x+1/2, -y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Co2+	2
+O2-	-2
+S6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 8 c 0.22545(3) 0.881270(13) 0.342423(10) 1 0 0.00804(5) 
+Bi2 Bi3+ 8 c 0.25175(2) 1.084036(13) 0.480860(10) 1 0 0.00832(5) 
+Co1 Co2+ 8 c 0.22810(10) 1.01816(5) 0.17429(4) 1 0 0.00996(16) 
+S1 S6+ 8 c 0.29234(19) 1.20640(9) 0.11237(8) 1 0 0.0123(3) 
+O1 O2- 8 c -0.0160(5) 0.9802(2) 0.41725(17) 1 0 0.0101(8) 
+O2 O2- 8 c 0.4699(5) 0.9709(2) 0.42040(18) 1 0 0.0099(8) 
+O3 O2- 8 c 0.4742(5) 0.9536(3) 0.25093(17) 1 0 0.0095(8) 
+O4 O2- 8 c 0.2514(6) 1.3063(3) 0.1326(3) 1 0 0.0217(11) 
+O5 O2- 8 c 0.3010(7) 1.1927(3) 0.0199(2) 1 0 0.0236(12) 
+O6 O2- 8 c 0.0870(7) 1.1491(3) 0.1470(2) 1 0 0.0246(11) 
+O7 O2- 8 c 0.5249(7) 1.1743(3) 0.1504(2) 1 0 0.0318(13) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Bi1 Bi3+ 0.00899(7) 0.00674(9) 0.00839(8) 0.00056(5) 0.00000(5) -0.00003(6)
+Bi2 Bi3+ 0.00914(8) 0.00768(9) 0.00815(8) 0.00061(5) 0.00049(5) 0.00030(6)
+Co1 Co2+ 0.0086(2) 0.0129(3) 0.0084(2) 0.0015(2) 0.00040(17) 0.0015(2)
+S1 S6+ 0.0145(4) 0.0080(5) 0.0142(5) 0.0012(4) -0.0001(4) -0.0015(4)
+O1 O2- 0.0087(12) 0.0128(16) 0.0089(13) 0.0007(12) -0.0009(10) -0.0008(13)
+O2 O2- 0.0101(13) 0.0099(15) 0.0099(13) -0.0003(12) -0.0012(10) -0.0015(13)
+O3 O2- 0.0078(12) 0.0106(17) 0.0101(14) -0.0004(11) -0.0001(10) -0.0007(13)
+O4 O2- 0.0265(19) 0.0073(18) 0.031(2) 0.0010(13) 0.0066(14) -0.0036(17)
+O5 O2- 0.0293(18) 0.027(2) 0.0150(18) 0.0064(18) -0.0008(14) -0.0044(16)
+O6 O2- 0.032(2) 0.0129(19) 0.029(2) -0.0087(17) 0.0088(16) 0.0002(17)
+O7 O2- 0.026(2) 0.042(3) 0.028(2) 0.0183(19) -0.0097(16) -0.010(2)
+#End of data_238176-ICSD
+
+

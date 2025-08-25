@@ -1,0 +1,121 @@
+data_96615-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                96615
+_audit_creation_date               2004/04/01
+_audit_update_record               2008/08/01
+_chemical_name_systematic
+;
+Potassium Cadmium Heptacopper Dioxide Bis(selenate(IV)) Nonachloride
+;
+_chemical_formula_structural       'K Cd Cu7 O2 (Se O3)2 Cl9'
+_chemical_formula_sum              'Cd1 Cl9 Cu7 K1 O8 Se2'
+_chemical_name_mineral             Burnsite
+_publ_section_title
+;
+New Cu(2+) coordination polyhedra in the crystal structure of 
+burnsite, K Cd Cu7 O2 (Se O3)2 Cl9
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Canadian Mineralogist' 2002 40 * 1587 1595 CAMIA6
+_publ_author_name
+;
+Burns, P.C.;Krivovichev, S.V.;Filatov, S.K.
+;
+_cell_length_a                     8.7805(8)
+_cell_length_b                     8.7805(8)
+_cell_length_c                     15.521(2)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  120
+_cell_volume                       1036.31
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 63/m m c'
+_symmetry_Int_Tables_number        194
+_refine_ls_R_factor_all            0.019
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, x-y, -z+1/2'
+  2	'-x+y, y, -z+1/2'
+  3	'-y, -x, -z+1/2'
+  4	'-x+y, -x, -z+1/2'
+  5	'-y, x-y, -z+1/2'
+  6	'x, y, -z+1/2'
+  7	'-x, -x+y, z+1/2'
+  8	'x-y, -y, z+1/2'
+  9	'y, x, z+1/2'
+ 10	'x-y, x, z+1/2'
+ 11	'y, -x+y, z+1/2'
+ 12	'-x, -y, z+1/2'
+ 13	'-x, -x+y, -z'
+ 14	'x-y, -y, -z'
+ 15	'y, x, -z'
+ 16	'x-y, x, -z'
+ 17	'y, -x+y, -z'
+ 18	'-x, -y, -z'
+ 19	'x, x-y, z'
+ 20	'-x+y, y, z'
+ 21	'-y, -x, z'
+ 22	'-x+y, -x, z'
+ 23	'-y, x-y, z'
+ 24	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cd2+	2
+Cl1-	-1
+Cu2+	2
+K1+	1
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cd1 Cd2+ 2 a 0 0 0 1. 0 0.0205(2) 
+Se1 Se4+ 4 f 0.3333 0.6667 0.09730(4) 1. 0 0.0131(2) 
+Cu1 Cu2+ 12 k 0.54736(3) 0.45264(3) 0.09057(3) 1. 0 0.0157(2) 
+Cu2 Cu2+ 2 d 0.6667 0.3333 0.250 1. 0 0.0134(2) 
+K1 K1+ 2 b 0 0 0.250 1. 0 0.0609(9) 
+Cl1 Cl1- 12 k 0.86303(8) 0.72606(16) 0.10178(7) 1. 0 0.0402(3) 
+Cl2 Cl1- 6 h 0.5055(1) 0.4945(1) 0.250 1. 0 0.0352(4) 
+O1 O2- 4 f 0.6667 0.3333 0.1267(2) 1. 0 0.0112(8) 
+O2 O2- 12 k 0.4304(2) 0.8608(3) 0.0447(2) 1. 0 0.0210(6) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cd1 Cd2+ 0.0212(2) 0.0212(2) 0.0192(3) 0.0106(1) 0. 0.
+Se1 Se4+ 0.0147(2) 0.0147(2) 0.0099(3) 0.0073(1) 0. 0.
+Cu1 Cu2+ 0.0200(2) 0.0200(2) 0.0137(2) 0.0150(2) -0.0013(1) 0.0013(1)
+Cu2 Cu2+ 0.0169(3) 0.0169(3) 0.0063(5) 0.0085(2) 0. 0.
+K1 K1+ 0.080(1) 0.080(1) 0.023(1) 0.0398(7) 0. 0.
+Cl1 Cl1- 0.0571(6) 0.0221(5) 0.0299(6) 0.0110(3) 0.0020(2) 0.0041(5)
+Cl2 Cl1- 0.0433(7) 0.0433(7) 0.0370(8) 0.0350(8) 0. 0.
+O1 O2- 0.012(1) 0.012(1) 0.010(2) 0.0058(6) 0. 0.
+O2 O2- 0.026(1) 0.011(1) 0.021(1) 0.0053(6) -0.0005(6) -0.001(1)
+#End of data_96615-ICSD
+
+

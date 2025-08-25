@@ -1,0 +1,93 @@
+data_20468-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                20468
+_audit_creation_date               1980/01/01
+_audit_update_record               1989/03/06
+_chemical_name_systematic
+;
+Potassium Dihydroxohexakis(carbonato)dizirconate Hexahydrate
+;
+_chemical_formula_structural       'K6 (Zr2 (O H)2 (C O3)6) (H2 O)6'
+_chemical_formula_sum              'C6 H14 K6 O26 Zr2'
+_publ_section_title
+;
+The crystal structure of potassium dihydroxyhexacarbonate dizirconate 
+hexahydrate K6 (Zr2 (O H)2 (C O3)6) (H2 O)6
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zhurnal Strukturnoi Khimii (Issue-No. from 1981)'
+ 1968 9 * 918 919 ZSTKAI
+_publ_author_name
+;
+Gorbunova, Yu.E.;Kuznetsov, V.G.;Kovaleva, E.S.
+;
+_cell_length_a                     17.324(12)
+_cell_length_b                     11.016(8)
+_cell_length_c                     7.128(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   109.35(17)
+_cell_angle_gamma                  90.
+_cell_volume                       1283.47
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/a 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.109
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x+1/2, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C4+	4
+H1+	1
+K1+	1
+O2-	-2
+Zr4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Zr1 Zr4+ 4 e 0.062(2) 0.117 0.47 1. 0 1.1 
+K1 K1+ 4 e 0.402(7) 0.108 0.69 1. 0 1.98 
+K2 K1+ 4 e 0.135(7) 0.317 0.038 1. 0 2.18 
+K3 K1+ 4 e 0.304(7) 0.473 0.851 1. 0 3.05 
+O1 O2- 4 e 0.479(17) 0.436 0.606 1. 1 0.67 
+O2 O2- 4 e 0.279(17) 0.021 0.823 1. 0 1.6 
+O3 O2- 4 e 0.183(17) 0.044 0.521 1. 0 1.4 
+O4 O2- 4 e 0.152(17) 0.093 0.773 1. 0 1.29 
+O5 O2- 4 e 0.128(17) 0.287 0.43 1. 0 1.89 
+O6 O2- 4 e 0.045(17) 0.295 0.62 1. 0 1.39 
+O7 O2- 4 e 0.130(17) 0.45 0.638 1. 0 1.58 
+O8 O2- 4 e 0.459(17) 0.312 0.914 1. 0 2.48 
+O9 O2- 4 e 0.064(17) 0.111 0.16 1. 0 0.83 
+O10 O2- 4 e 0.458(17) 0.319 0.22 1. 0 2.42 
+O11 O2- 4 e 0.288(17) 0.25 0.06 1. 2 3.06 
+O12 O2- 4 e 0.296(17) 0.28 0.525 1. 2 3.1 
+O13 O2- 4 e 0.461 0.048 0.163 1. 2 2.63 
+C1 C4+ 4 e 0.209(60) 0.054 0.708 1. 0 1.37 
+C2 C4+ 4 e 0.101(60) 0.341 0.575 1. 0 1.28 
+C3 C4+ 4 e 0.492(60) 0.339 0.088 1. 0 1.19 
+#Position of 28 Elements of H Are Undetermined.
+#End of data_20468-ICSD
+
+

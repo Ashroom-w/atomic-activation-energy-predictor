@@ -1,0 +1,85 @@
+data_1693-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                1693
+_audit_creation_date               1980/01/01
+_audit_update_record               2010/02/01
+_chemical_name_systematic
+;
+Tripotassium Sodium Diphosphate(V) Tetrahydrate
+;
+_chemical_formula_structural       'K3 Na (P2 O7) (H2 O)4'
+_chemical_formula_sum              'H8 K3 Na1 O11 P2'
+_publ_section_title
+;
+Structure cristalline du pyrophosphate double de potassium et de 
+sodium tetrahydrate:  K3 Na P2 O7 (H2 O)4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1978 34 * 710 715 ACBCAR
+_publ_author_name                  'Dumas, Y.;Escande, A.;Gligne, J.L.'
+_cell_length_a                     5.681(4)
+_cell_length_b                     11.993(8)
+_cell_length_c                     17.509(10)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   92.54(5)
+_cell_angle_gamma                  90.
+_cell_volume                       1191.76
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.041
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+Na1+	1
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+K1 K1+ 4 e 0.7162(2) 0.57296(8) 0.07384(6) 1. 0 
+K2 K1+ 4 e 0.2348(2) 0.5443(1) 0.32260(8) 1. 0 
+K3 K1+ 4 e 0.2272(2) 0.15552(8) 0.02930(6) 1. 0 
+Na1 Na1+ 4 e 0.1998(3) 0.4149(2) 0.1404(1) 1. 0 
+P1 P5+ 4 e 0.7235(2) 0.29277(9) 0.07375(6) 1. 0 
+P2 P5+ 4 e 0.7317 0.36522(9) 0.23577(6) 1. 0 
+O1 O2- 4 e 0.7140(6) 0.1719(2) 0.0495(2) 1. 0 
+O2 O2- 4 e 0.4943(5) 0.3553(3) 0.0619(2) 1. 0 
+O3 O2- 4 e 0.9296(5) 0.3556(3) 0.0413(2) 1. 0 
+O4 O2- 4 e 0.7823(6) 0.2818(3) 0.1656(2) 1. 0 
+O5 O2- 4 e 0.8663(6) 0.4712(3) 0.2194(2) 1. 0 
+O6 O2- 4 e 0.4686(5) 0.3807(3) 0.2393(2) 1. 0 
+O7 O2- 4 e 0.8304(6) 0.3022(3) 0.3052(2) 1. 0 
+O8 O2- 4 e 0.2326(7) 0.6081(3) 0.1108(2) 1. 2 
+O9 O2- 4 e 0.6937(7) 0.6457(3) 0.3063(2) 1. 2 
+O10 O2- 4 e 0.8125(13) 0.4452(3) 0.4279(2) 1. 2 
+O11 O2- 4 e 0.2685(6) 0.2907(3) 0.3730(2) 1. 2 
+#Position of 32 Elements of H Are Undetermined.
+#End of data_1693-ICSD
+
+

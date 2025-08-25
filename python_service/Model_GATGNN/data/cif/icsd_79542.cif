@@ -1,0 +1,104 @@
+data_79542-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                79542
+_audit_creation_date               1996/10/14
+_audit_update_record               2015/02/01
+_chemical_name_systematic
+;
+Tetrapotassium Tetrahydrogenhexamolybdoplatinate Dihydrate
+;
+_chemical_formula_structural       'K4 (H4 Pt Mo6 O24) (H2 O)2'
+_chemical_formula_sum              'H8 K4 Mo6 O26 Pt1'
+_publ_section_title
+;
+Tetrapotassium tetrahydrogen-beta-hexamolybdoplatinate(IV) dihydrate, 
+K4 (H4 beta-Pt Mo6 O24) . 2(H2 O)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section C: Crystal Structure Communications'
+ 1994 50 * 1659 1661 ACSCEE
+_publ_author_name                  'Joo, H.C.;Park, K.M.;Lee, U.'
+_cell_length_a                     10.636(2)
+_cell_length_b                     12.041(2)
+_cell_length_c                     10.567(1)
+_cell_angle_alpha                  113.68(1)
+_cell_angle_beta                   110.54(1)
+_cell_angle_gamma                  81.97(1)
+_cell_volume                       1160.56
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.044
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+Mo6+	6
+O2-	-2
+Pt4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Pt1 Pt4+ 2 i 0.26247(3) 0.11887(2) 0.09688(3) 1. 0 
+Mo1 Mo6+ 2 i 0.50146(7) 0.30571(6) 0.16031(7) 1. 0 
+Mo2 Mo6+ 2 i 0.41385(7) 0.31209(6) 0.43662(7) 1. 0 
+Mo3 Mo6+ 2 i 0.34378(7) 0.13561(6) 0.82692(7) 1. 0 
+Mo4 Mo6+ 2 i 0.18213(7) 0.13642(6) 0.38760(7) 1. 0 
+Mo5 Mo6+ 2 i 0.06664(6) 0.25817(6) 0.88212(7) 1. 0 
+Mo6 Mo6+ 2 i 0.98789(6) 0.25707(6) 0.16591(7) 1. 0 
+O1 O2- 2 i 0.8290(6) 0.2139(6) 0.0399(8) 1. 0 
+O2 O2- 2 i 0.6653(7) 0.3025(7) 0.2649(8) 1. 0 
+O3 O2- 2 i 0.5809(7) 0.3100(7) 0.5343(8) 1. 0 
+O4 O2- 2 i 0.3887(7) 0.0060(6) 0.7000(7) 1. 0 
+O5 O2- 2 i 0.4899(8) 0.4211(6) 0.1000(8) 1. 0 
+O6 O2- 2 i 0.3671(7) 0.2527(7) 0.7856(8) 1. 0 
+O7 O2- 2 i 0.1772(8) 0.0093(6) 0.4220(8) 1. 0 
+O8 O2- 2 i 0.3409(8) 0.4259(6) 0.5478(8) 1. 0 
+O9 O2- 2 i 0.1303(7) 0.2525(7) 0.5162(7) 1. 0 
+O10 O2- 2 i 0.1058(7) 0.3874(6) 0.8721(8) 1. 0 
+O11 O2- 2 i -.0985(7) 0.2301(7) 0.7764(8) 1. 0 
+O12 O2- 2 i -.0351(7) 0.3802(6) 0.3086(8) 1. 0 
+O13 O2- 2 i 0.5096(6) 0.1643(5) -.0080(6) 1. 0 
+O14 O2- 2 i 0.3704(6) 0.1699(5) 0.4602(6) 1. 0 
+O15 O2- 2 i 0.3090(6) 0.0025(5) -.0784(6) 1. 0 
+O16 O2- 2 i 0.4152(6) 0.3854(5) 0.3070(6) 1. 0 
+O17 O2- 2 i 0.1522(6) 0.1299(6) 0.7559(6) 1. 0 
+O18 O2- 2 i 0.0105(6) 0.1227(5) 0.2292(7) 1. 0 
+O19 O2- 2 i 0.2485(6) 0.0047(5) 0.1875(6) 1. 0 
+O20 O2- 2 i 0.0479(6) 0.3373(5) 0.0731(6) 1. 0 
+O21 O2- 2 i 0.4514(6) 0.1607(5) 0.2308(6) 1. 0 
+O22 O2- 2 i 0.0689(5) 0.1086(5) -.0273(6) 1. 0 
+O23 O2- 2 i 0.2855(6) 0.2401(5) 0.0206(6) 1. 0 
+O24 O2- 2 i 0.2086(6) 0.2401(5) 0.2663(6) 1. 0 
+K1 K1+ 2 i 0.2505(3) 0.4673(2) 0.7656(3) 1. 0 
+K2 K1+ 2 i 0.2215(3) 0.5335(2) 0.2047(3) 1. 0 
+K3 K1+ 2 i 0.3935(3) 0.8662(3) 0.3454(3) 1. 0 
+K4 K1+ 2 i 0.1466(4) 0.8616(4) 0.5749(5) 1. 0 
+O25 O2- 2 i 0.6601(9) 0.3538(10) -.0954(12) 1. 2 
+O26 O2- 2 i 0.8622(10) 0.3880(11) 0.5557(11) 1. 2 
+#Position of 16 Elements of H Are Undetermined.
+#End of data_79542-ICSD
+
+

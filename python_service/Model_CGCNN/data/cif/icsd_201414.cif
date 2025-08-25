@@ -1,0 +1,75 @@
+data_201414-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                201414
+_audit_creation_date               1982/12/31
+_chemical_name_systematic
+;
+Copper(II) Bis(gallium Tetrachloride)
+;
+_chemical_formula_structural       'Cu (Ga Cl4)2'
+_chemical_formula_sum              'Cl8 Cu1 Ga2'
+_publ_section_title
+;
+Synthesis, Raman spectrum and crystal structure of Cu (Ga Cl4)2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary
+;
+Comptes Rendus Hebdomadaires des Seances de l`Academie des Sciences, 
+Serie C, Sciences Chimiques (1966-)
+;
+ 1982 295 * 171 174 CHDCAQ
+_publ_author_name                  'Verries-Peylhard, C.'
+_cell_length_a                     6.543(3)
+_cell_length_b                     7.406(2)
+_cell_length_c                     12.258(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   93.9(2)
+_cell_angle_gamma                  90.
+_cell_volume                       592.62
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.065
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Cu2+	2
+Ga3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu2+ 2 a 0 0 0 1. 0 
+Ga1 Ga3+ 4 e 0.1927(1) 0.2650(1) 0.1852(1) 1. 0 
+Cl1 Cl1- 4 e 0.3001(3) 0.0099(3) 0.1086(2) 1. 0 
+Cl2 Cl1- 4 e 0.1680(3) 0.2287(3) 0.3567(1) 1. 0 
+Cl3 Cl1- 4 e 0.8825(3) 0.2390(3) 0.0966(2) 1. 0 
+Cl4 Cl1- 4 e 0.3591(3) 0.4908(3) 0.1368(2) 1. 0 
+
+#End of data_201414-ICSD
+
+

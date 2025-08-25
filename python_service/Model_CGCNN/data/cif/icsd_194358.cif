@@ -1,0 +1,104 @@
+data_194358-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                194358
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Diytterbium Copper Bis(tellurate(IV)) Bis(sulfate)
+;
+_chemical_formula_structural       'Yb2 Cu (Te O3)2 (S O4)2'
+_chemical_formula_sum              'Cu1 O14 S2 Te2 Yb2'
+_publ_section_title
+;
+Challenges in the search for magnetic coupling in 3d/4f materials: 
+syntheses, structures, and magnetic properties of the lanthanide 
+copper heterobimetallic compounds, RE2 Cu (Te O3)2 (S O4)2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2014 26 6 2187 2194 CMATEX
+_publ_author_name
+;
+Lin, Jian;Chai, Ping;Diefenbach, Kariem;Shatruk, Michael;Albrecht-
+Schmitt, Thomas E.
+;
+_cell_length_a                     5.3283(15)
+_cell_length_b                     8.041(2)
+_cell_length_c                     8.113(2)
+_cell_angle_alpha                  114.570(2)
+_cell_angle_beta                   106.545(2)
+_cell_angle_gamma                  96.272(3)
+_cell_volume                       292.52
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0188
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+S6+	6
+Te4+	4
+Yb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Yb1 Yb3+ 2 i -0.16859(4) -0.23458(3) 0.46931(3) 1 0 0.00471(8) 
+Te1 Te4+ 2 i -0.12503(6) 0.23712(4) 0.85647(4) 1 0 0.00480(9) 
+Cu1 Cu2+ 1 e 0.5000 0.5000 1.0000 1 0 0.00519(16) 
+S1 S6+ 2 i 0.4147(2) -0.26997(16) 0.73261(17) 1 0 0.0053(2) 
+O1 O2- 2 i -0.3834(7) -0.1760(5) 0.6833(5) 1 0 0.0089(7) 
+O2 O2- 2 i -0.2995(7) -0.5297(5) 0.4182(5) 1 0 0.0085(7) 
+O3 O2- 2 i 0.1893(7) -0.1761(5) 0.7292(5) 1 0 0.0091(7) 
+O4 O2- 2 i 0.5445(7) -0.2534(5) 0.9259(5) 1 0 0.0094(7) 
+O5 O2- 2 i 0.1109(6) 0.4270(5) 0.8492(5) 1 0 0.0064(6) 
+O6 O2- 2 i -0.4444(6) 0.3054(5) 0.7708(5) 1 0 0.0059(6) 
+O7 O2- 2 i -0.1288(7) 0.0773(5) 0.6087(5) 1 0 0.0065(6) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Yb1 Yb3+ 0.00470(12) 0.00395(12) 0.00515(12) 0.00047(8) 0.00162(8) 
+0.00213(9)
+Te1 Te4+ 0.00485(15) 0.00507(16) 0.00530(16) 0.00126(12) 0.00227(12) 
+0.00290(13)
+Cu1 Cu2+ 0.0043(3) 0.0052(4) 0.0048(4) 0.0013(3) 0.0016(3) 0.0012(3)
+S1 S6+ 0.0037(5) 0.0049(5) 0.0069(6) -0.0002(4) 0.0017(4) 0.0030(5)
+O1 O2- 0.0118(17) 0.0046(17) 0.0103(18) -0.0008(13) 0.0055(14) 0.0030(14)
+O2 O2- 0.0118(16) 0.0029(16) 0.0080(17) 0.0000(13) 0.0042(14) 0.0001(14)
+O3 O2- 0.0093(16) 0.0093(17) 0.0084(17) 0.0040(14) 0.0026(13) 0.0037(14)
+O4 O2- 0.0079(15) 0.0099(18) 0.0102(18) 0.0025(14) 0.0016(13) 0.0058(15)
+O5 O2- 0.0062(15) 0.0058(16) 0.0083(17) 0.0012(13) 0.0032(13) 0.0039(14)
+O6 O2- 0.0047(15) 0.0075(16) 0.0060(16) 0.0036(12) 0.0025(12) 0.0028(14)
+O7 O2- 0.0111(16) 0.0047(16) 0.0048(16) 0.0026(13) 0.0048(13) 0.0019(13)
+#End of data_194358-ICSD
+
+

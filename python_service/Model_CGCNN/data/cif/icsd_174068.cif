@@ -1,0 +1,82 @@
+data_174068-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                174068
+_audit_creation_date               2010/02/01
+_chemical_name_systematic
+;
+Strontium Dicopper Bis(selenate(IV)) Dichloride
+;
+_chemical_formula_structural       'Sr Cu2 (Se O3)2 Cl2'
+_chemical_formula_sum              'Cl2 Cu2 O6 Se2 Sr1'
+_publ_section_title
+;
+Strontium - copper selenite - chlorides: synthesis and structural 
+investigation
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2009 182 9 2368 2373 JSSCBI
+_publ_author_name
+;
+Berdonosov, P.S.;Olenev, A.V.;Dolgikh, V.A.
+;
+_cell_length_a                     7.1630(14)
+_cell_length_b                     7.2070(14)
+_cell_length_c                     8.0430(16)
+_cell_angle_alpha                  90
+_cell_angle_beta                   95.92(3)
+_cell_angle_gamma                  90
+_cell_volume                       413
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21 1'
+_symmetry_Int_Tables_number        4
+_refine_ls_R_factor_all            0.0419
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Cu2+	2
+O2-	-2
+Se4+	4
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sr1 Sr2+ 2 a 0.3736(1) 0.4706(2) 0.9297(1) 1. 0 0.013(1) 
+Cu1 Cu2+ 2 a 0.8641(2) 0.4669(2) 0.0976(2) 1. 0 0.013(1) 
+Cu2 Cu2+ 2 a 0.1985(2) 0.4844(2) 0.4112(2) 1. 0 0.013(1) 
+Se1 Se4+ 2 a 0.3720(1) 0.8197(1) 0.6173(1) 1. 0 0.010(1) 
+Se2 Se4+ 2 a 0.1449(1) 0.1141(1) 0.2140(1) 1. 0 0.010(1) 
+Cl1 Cl1- 2 a 0.3749(4) 0.7208(4) 0.2156(3) 1. 0 0.019(1) 
+Cl2 Cl1- 2 a 0.0565(4) 0.1864(4) 0.6272(3) 1. 0 0.018(1) 
+O1 O2- 2 a 0.0647(11) 0.3384(10) 0.2313(10) 1. 0 0.013(2) 
+O2 O2- 2 a 0.3577(10) 0.8494(10) 0.8283(9) 1. 0 0.011(1) 
+O3 O2- 2 a 0.2933(10) 0.1358(10) 0.0546(9) 1. 0 0.011(1) 
+O4 O2- 2 a 0.6045(10) 0.7981(11) 0.6159(10) 1. 0 0.014(2) 
+O5 O2- 2 a 0.3125(12) 0.5902(12) 0.6164(10) 1. 0 0.017(2) 
+O6 O2- 2 a 0.0315(11) 0.5317(10) 0.9258(10) 1. 0 0.013(2) 
+
+#End of data_174068-ICSD
+
+

@@ -1,0 +1,83 @@
+data_183485-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                183485
+_audit_creation_date               2012/08/01
+_chemical_name_systematic          'Dilanthanum Tungstate - Alpha'
+_chemical_formula_structural       'La2 (W O6)'
+_chemical_formula_sum              'La2 O6 W1'
+_publ_section_title
+;
+Synthesis and structure determination of the high temperature form of 
+La2 W O6
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Crystal Growth and Design' 2011 11 * 5105 5112 CGDEFU
+_publ_author_name
+;
+Allix, M.;Chambrier, M.H.;Veron, E.;Porcher, F.;Suchomel, 
+M.;Goutenoire, F.
+;
+_cell_length_a                     16.55518(20)
+_cell_length_b                     5.52088(7)
+_cell_length_c                     8.88587(8)
+_cell_angle_alpha                  90.00000
+_cell_angle_beta                   90.00000
+_cell_angle_gamma                  90.00000
+_cell_volume                       812.16
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'P m 21 n'
+_symmetry_Int_Tables_number        31
+_refine_ls_R_factor_all            0.031
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y+1/2, -z'
+  2	'-x+1/2, y+1/2, -z'
+  3	'-x, y, z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+La3+	3
+O2-	-2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+W1 W6+ 2 a 0.00000 0.42000 0.2487(7) 1.00000 0 0.0055(11) 
+La1 La3+ 2 a 0.00000 0.3189(19) 0.7885(5) 1.00000 0 0.0077(9) 
+W2 W6+ 4 b 0.3321(3) 0.3896(17) 0.2309(4) 1.00000 0 0.0022(9) 
+La2 La3+ 4 b 0.16045(17) 0.4151(18) 0.4946(4) 1.00000 0 0.0025(5) 
+La3 La3+ 4 b 0.18078(19) 0.9435(19) 0.1590(3) 1.00000 0 0.0035(5) 
+La4 La3+ 2 a 0.00000 0.9112(19) 0.4598(4) 1.00000 0 0.0074(8) 
+O1 O2- 4 b 0.0795(3) 0.180(2) 0.2870(5) 1.00000 0 0.0049(8) 
+O2 O2- 4 b 0.0825(3) 0.663(2) 0.2853(5) 1.00000 0 0.0069(9) 
+O3 O2- 4 b 0.2598(3) 0.6422(20) 0.3003(4) 1.00000 0 0.0058(9) 
+O4 O2- 4 b 0.0994(3) 0.6340(18) 0.7331(5) 1.00000 0 0.0119(10) 
+O5 O2- 4 b 0.2539(3) 0.1782(19) 0.3596(4) 1.00000 0 0.0035(7) 
+O6 O2- 4 b 0.3892(3) 0.5513(19) 0.0842(5) 1.00000 0 0.0104(8) 
+O7 O2- 2 a 0.00000 0.451(2) 0.0519(6) 1.00000 0 0.0101(12) 
+O8 O2- 2 a 0.00000 0.438(2) 0.4952(6) 1.00000 0 0.0104(11) 
+O9 O2- 4 b 0.2705(3) 0.2661(19) 0.0709(5) 1.00000 0 0.0083(8) 
+O10 O2- 4 b 0.4041(3) 0.5767(19) 0.3754(5) 1.00000 0 0.0142(10) 
+
+#End of data_183485-ICSD
+
+

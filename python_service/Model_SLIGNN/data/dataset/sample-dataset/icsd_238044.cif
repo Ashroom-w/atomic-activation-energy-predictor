@@ -1,0 +1,99 @@
+data_238044-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238044
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Potassium Yttrium Bis(selenate(IV))
+;
+_chemical_formula_structural       'K Y (Se O3)2'
+_chemical_formula_sum              'K1 O6 Se2 Y1'
+_publ_section_title
+;
+Variable framework structures and centricities in alkali metal 
+yttrium selenites, A Y (Se O3)2 (A = Na, K, Rb, and Cs)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2014 53 9 4756 4762 INOCAJ
+_publ_author_name
+;
+Bang, Seong-eun;Lee, Dong Woo;Ok, Kang Min
+;
+_cell_length_a                     13.3838(2)
+_cell_length_b                     5.70270(10)
+_cell_length_c                     8.6759(2)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       662.17
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0294
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+O2-	-2
+Se4+	4
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Y1 Y3+ 4 c 0.40262(5) 0.25 0.69122(8) 1 0 0.01391(18) 
+Se1 Se4+ 4 c 0.29489(5) -0.25 0.48748(9) 1 0 0.01734(19) 
+Se2 Se4+ 4 c 0.06839(5) -0.25 0.77916(8) 1 0 0.01534(19) 
+K1 K1+ 4 c 0.12531(12) 0.25 0.5042(2) 1 0 0.0219(4) 
+O1 O2- 8 d 0.2917(2) -0.0195(5) 0.6091(4) 1 0 0.0233(8) 
+O2 O2- 4 c 0.1763(3) -0.25 0.4212(6) 1 0 0.0201(11) 
+O3 O2- 8 d 0.0055(2) -0.0212(5) 0.7030(4) 1 0 0.0172(8) 
+O4 O2- 4 c 0.0255(4) -0.25 0.9629(6) 1 0 0.0256(12) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Y1 Y3+ 0.0154(4) 0.0120(3) 0.0144(4) 0 -0.0002(3) 0
+Se1 Se4+ 0.0156(4) 0.0142(3) 0.0222(4) 0 -0.0001(3) 0
+Se2 Se4+ 0.0141(4) 0.0122(3) 0.0198(4) 0 -0.0009(3) 0
+K1 K1+ 0.0214(9) 0.0175(7) 0.0269(10) 0 -0.0036(7) 0
+O1 O2- 0.022(2) 0.0153(18) 0.032(2) 0.0001(15) -0.0039(18) -0.0030(15)
+O2 O2- 0.014(2) 0.020(3) 0.026(3) 0 -0.006(2) 0
+O3 O2- 0.0199(19) 0.0123(16) 0.0195(19) 0.0045(13) 0.0022(15) 0.0030(15)
+O4 O2- 0.028(3) 0.032(3) 0.016(3) 0 0.000(2) 0
+#End of data_238044-ICSD
+
+

@@ -1,0 +1,75 @@
+data_79432-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                79432
+_audit_creation_date               1996/10/14
+_chemical_name_systematic          'Diytterbium Dicopper Oxide'
+_chemical_formula_structural       'Yb2 Cu2 O5'
+_chemical_formula_sum              'Cu2 O5 Yb2'
+_publ_section_title
+;
+Structural characterization of R2 Cu2 O5 (R=Yb,Tm,Er,Y and Ho) oxides 
+by neutron diffraction
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 1995 115 * 324 331 JSSCBI
+_publ_author_name
+;
+Garcia Munoz, J.L.;Rodriguez Carvajal, J.
+;
+_cell_length_a                     10.7290(1)
+_cell_length_b                     3.4355(1)
+_cell_length_c                     12.3531(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       455.33
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n a 21'
+_symmetry_Int_Tables_number        33
+_refine_ls_R_factor_all            0.042
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+Yb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Yb1 Yb3+ 4 a 0.2088(6) 0.2269(7) 0 1. 0 0.3(1) 
+Yb2 Yb3+ 4 a 0.0416(1) 0.2231(6) 0.3304(2) 1. 0 0.3(1) 
+Cu1 Cu2+ 4 a 0.9907(4) 0.661(1) 0.113(1) 1. 0 0.5(1) 
+Cu2 Cu2+ 4 a 0.2608(4) 0.661(2) 0.217(1) 1. 0 0.5(1) 
+O1 O2- 4 a 0.174(1) 0.729(2) 0.357(1) 1. 0 0.1(2) 
+O2 O2- 4 a 0.323(1) 0.718(2) 0.064(1) 1. 0 0.4(2) 
+O3 O2- 4 a 0.125(1) 0.313(1) 0.165(1) 1. 0 0.6(1) 
+O4 O2- 4 a 0.428(1) 0.778(2) 0.263(1) 1. 0 0.3(2) 
+O5 O2- 4 a 0.425(2) 0.228(3) 0.476(2) 1. 0 0.9(3) 
+
+#End of data_79432-ICSD
+
+

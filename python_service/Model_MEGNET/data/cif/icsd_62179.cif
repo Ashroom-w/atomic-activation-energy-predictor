@@ -1,0 +1,114 @@
+data_62179-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                62179
+_audit_creation_date               1988/07/15
+_audit_update_record               2010/08/01
+_chemical_name_systematic          'Tripotassium Neodymium Disilicate'
+_chemical_formula_structural       'K3 Nd (Si2 O7)'
+_chemical_formula_sum              'K3 Nd1 O7 Si2'
+_publ_section_title
+;
+Structure of a new mini-laser material, K3 Nd Si2 O7
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section C: Crystal Structure Communications'
+ 1987 43 * 1241 1243 ACSCEE
+_publ_author_name
+;
+Hwang, M.S.;Hong, H.Y.-P.;Cheng, M.C.;Wang, Y.
+;
+_cell_length_a                     10.025(1)
+_cell_length_b                     10.025(1)
+_cell_length_c                     14.526(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       1264.29
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'P 63/m c m'
+_symmetry_Int_Tables_number        193
+_refine_ls_R_factor_all            0.0308
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -x+y, -z+1/2'
+  2	'x-y, -y, -z+1/2'
+  3	'y, x, -z+1/2'
+  4	'-x+y, -x, -z+1/2'
+  5	'-y, x-y, -z+1/2'
+  6	'x, y, -z+1/2'
+  7	'x, x-y, z+1/2'
+  8	'-x+y, y, z+1/2'
+  9	'-y, -x, z+1/2'
+ 10	'x-y, x, z+1/2'
+ 11	'y, -x+y, z+1/2'
+ 12	'-x, -y, z+1/2'
+ 13	'x, x-y, -z'
+ 14	'-x+y, y, -z'
+ 15	'-y, -x, -z'
+ 16	'x-y, x, -z'
+ 17	'y, -x+y, -z'
+ 18	'-x, -y, -z'
+ 19	'-x, -x+y, z'
+ 20	'x-y, -y, z'
+ 21	'y, x, z'
+ 22	'-x+y, -x, z'
+ 23	'-y, x-y, z'
+ 24	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+Nd3+	3
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Nd1 Nd3+ 2 a 0 0 0.25 1. 0 
+Nd2 Nd3+ 4 d 0.6667 0.3333 0 1. 0 
+K1 K1+ 4 c 0.6667 0.3333 0.25 1. 0 
+K2 K1+ 2 b 0 0 0 1. 0 
+K3 K1+ 12 k 0.3304(2) 0.3304(2) 0.5898(1) 1. 0 
+Si1 Si4+ 12 k 0.6594(2) 0.6594(2) 0.6437(1) 1. 0 
+O1 O2- 12 k 0.1795(3) 0.1795(3) 0.1432(2) 1. 0 
+O2 O2- 6 g 0.6012(4) 0.6012(4) 0.75 1. 0 
+O3 O2- 24 l 0.6780(3) 0.1522(3) 0.0941(1) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Nd1 Nd3+ 0.0049(2) 0.0049(2) 0.0059(4) 0.0024 0 0
+Nd2 Nd3+ 0.0053(1) 0.0053(1) 0.0057(2) 0.0026 0 0
+K1 K1+ 0.0229(7) 0.0229(7) 0.012(1) 0.0115 0 0
+K2 K1+ 0.021(1) 0.021(1) 0.014(2) 0.0126 0 0
+K3 K1+ 0.0174(4) 0.0174(4) 0.0268(6) 0.0112(6) 0.0050(6) 0.0050(6)
+Si1 Si4+ 0.0060(4) 0.0060(4) 0.0062(5) 0.0028(5) -.0006(6) -.0006(6)
+O1 O2- 0.011(1) 0.011(1) 0.011(2) 0.01(1) 0.002(1) 0.002(1)
+O2 O2- 0.014(2) 0.014(2) 0.007(2) -.001(2) 0 0
+O3 O2- 0.018(1) 0.013(1) 0.020(1) 0.009(1) 0.003(1) 0.008(1)
+#End of data_62179-ICSD
+
+

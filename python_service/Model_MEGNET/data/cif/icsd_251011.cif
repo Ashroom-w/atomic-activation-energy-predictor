@@ -1,0 +1,114 @@
+data_251011-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                251011
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Tristrontium Beryllium Tricecaoxohexaborate
+;
+_chemical_formula_structural       'Sr3 Be B6 O13'
+_chemical_formula_sum              'B6 Be1 O13 Sr3'
+_publ_section_title
+;
+Sr3BeB6O13: A new borate in the SrO/BeO/B2O3 system with novel tri-
+six-membered ring (Be B6 O15)10- building block
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2013 52 10 6136 6141 INOCAJ
+_publ_author_name
+;
+Yao, Wenjiao;Huang, Hongwei;Yao, Jiyong;Xu, Tao;Jiang, Xingxing;Lin, 
+Zheshuai;Chen, Chuangtian
+;
+_cell_length_a                     12.775(3)
+_cell_length_b                     10.029(2)
+_cell_length_c                     8.0453(16)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       1030.76
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0228
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Be2+	2
+O2-	-2
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sr1 Sr2+ 8 d 0.490801(16) 0.49813(2) 0.73484(2) 1 0 0.00375(7) 
+Sr2 Sr2+ 4 c 0.26203(2) 0.7500 0.90536(3) 1 0 0.00358(8) 
+O1 O2- 8 d 0.25431(11) 0.40113(16) 1.12671(19) 1 0 0.0048(3) 
+O2 O2- 4 c 0.44843(16) 0.7500 0.8306(3) 1 0 0.0049(4) 
+O3 O2- 4 c 0.77262(15) 0.2500 0.5979(3) 1 0 0.0015(4) 
+O4 O2- 8 d 0.30179(12) 0.48291(14) 0.85196(19) 1 0 0.0035(3) 
+O5 O2- 8 d 0.67046(11) 0.38274(14) 0.82428(19) 1 0 0.0044(3) 
+O6 O2- 4 c 0.54621(16) 0.2500 0.6292(3) 1 0 0.0073(4) 
+O7 O2- 8 d 0.58633(11) 0.62969(15) 0.51825(19) 1 0 0.0053(3) 
+O8 O2- 8 d 0.57437(11) 0.86864(15) 0.9895(2) 1 0 0.0048(3) 
+B1 B3+ 8 d 0.81155(18) 0.1252(2) 0.5266(3) 1 0 0.0035(4) 
+B2 B3+ 8 d 0.26272(18) 0.5179(2) 1.2132(3) 1 0 0.0041(4) 
+B3 B3+ 4 c 0.4591(3) 0.2500 0.5255(4) 1 0 0.0043(6) 
+B4 B3+ 4 c 0.5283(3) 0.7500 0.9359(4) 1 0 0.0043(6) 
+Be1 Be2+ 4 c 0.6588(3) 0.2500 0.7080(5) 1 0 0.0056(7) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sr1 Sr2+ 0.00381(10) 0.00498(12) 0.00246(10) -0.00046(7) 0.00026(7) 
+-0.00029(7)
+Sr2 Sr2+ 0.00320(12) 0.00482(15) 0.00272(12) 0.000 0.00016(9) 0.000
+O1 O2- 0.0078(7) 0.0042(7) 0.0025(6) -0.0016(6) 0.0013(5) -0.0008(5)
+O2 O2- 0.0041(9) 0.0061(10) 0.0046(10) 0.000 -0.0008(8) 0.000
+O4 O2- 0.0041(7) 0.0050(8) 0.0014(7) -0.0003(5) -0.0019(5) 0.0007(5)
+O5 O2- 0.0046(7) 0.0051(7) 0.0034(7) -0.0005(5) 0.0006(5) -0.0004(6)
+O6 O2- 0.0039(10) 0.0102(11) 0.0077(11) 0.000 -0.0034(8) 0.000
+O7 O2- 0.0052(7) 0.0066(8) 0.0041(7) -0.0004(6) -0.0001(5) 0.0003(6)
+O8 O2- 0.0034(6) 0.0048(7) 0.0061(7) 0.0006(5) -0.0018(5) 0.0000(6)
+B1 B3+ 0.0038(10) 0.0034(11) 0.0033(10) -0.0004(8) -0.0002(8) 0.0010(8)
+B2 B3+ 0.0036(10) 0.0068(13) 0.0017(10) 0.0020(8) -0.0004(8) 0.0003(8)
+B3 B3+ 0.0030(14) 0.0085(17) 0.0016(14) 0.000 0.0010(11) 0.000
+B4 B3+ 0.0030(13) 0.0054(17) 0.0044(16) 0.000 -0.0003(11) 0.000
+Be1 Be2+ 0.0049(17) 0.008(2) 0.0039(17) 0.000 -0.0002(14) 0.000
+#End of data_251011-ICSD
+
+

@@ -1,0 +1,130 @@
+data_422702-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                422702
+_audit_creation_date               2012/02/01
+_chemical_name_systematic
+;
+Tetraindium(III) Diarsenate Triarsenate Tribromide
+;
+_chemical_formula_structural       'In4 (As2 O5) (As3 O7) Br3'
+_chemical_formula_sum              'As5 Br3 In4 O12'
+_publ_section_title
+;
+Syntheses, crystal structures, and optical properties of indium 
+arsenic(III) oxide halides: In2 (As2 O5) Cl2 and In4 (As2 O5) (As3 
+O7) Br3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'European Journal of Inorganic Chemistry  (online)'
+ 2011 2011 26 4069 4076 EJICFO
+_publ_author_name
+;
+Jiang Xiaoming;Xu Zhongning;Zhao Zhongyan;Guo Shengping;Guo 
+Guocong;Huang Jinshun
+;
+_cell_length_a                     7.998(6)
+_cell_length_b                     10.523(6)
+_cell_length_c                     11.952(8)
+_cell_angle_alpha                  70.92(2)
+_cell_angle_beta                   79.62(2)
+_cell_angle_gamma                  80.27(3)
+_cell_volume                       928.51
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0483
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As3+	3
+Br1-	-1
+In3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+In1 In3+ 1 c 0.0000 0.5000 0.0000 1 0 0.0118(3) 
+In2 In3+ 1 a 0.0000 0.0000 0.0000 1 0 0.0119(3) 
+In3 In3+ 2 i 0.25950(11) 0.21023(9) 0.01313(8) 1 0 0.0121(2) 
+In4 In3+ 2 i 0.65161(11) 0.29032(9) 0.01227(8) 1 0 0.0124(2) 
+In5 In3+ 2 i 0.15362(13) 0.19910(10) 0.52284(9) 1 0 0.0216(3) 
+As1 As3+ 2 i 0.02775(16) 0.67955(13) 0.19629(11) 1 0 0.0119(3) 
+As2 As3+ 2 i 0.25471(17) 0.37816(13) 0.22828(12) 1 0 0.0137(3) 
+As3 As3+ 2 i 0.62440(16) 0.47832(13) 0.18240(11) 1 0 0.0127(3) 
+As4 As3+ 2 i 0.92460(17) 0.08979(14) 0.25407(12) 1 0 0.0145(3) 
+As5 As3+ 2 i 0.39772(17) 0.00754(13) 0.81718(12) 1 0 0.0131(3) 
+Br1 Br1- 2 i 0.0988(2) 0.64462(18) 0.55427(16) 1 0 0.0403(4) 
+Br2 Br1- 2 i 0.2646(2) 0.03008(18) 0.41125(15) 1 0 0.0383(4) 
+Br3 Br1- 2 i 0.3889(2) 0.32329(19) 0.52747(18) 1 0 0.0464(5) 
+O1 O2- 2 i 0.1628(11) 0.3456(9) 0.1226(7) 1 0 0.0130(19) 
+O2 O2- 2 i 0.2411(10) 0.0815(8) 0.9111(7) 1 0 0.0118(19) 
+O3 O2- 2 i 0.7762(11) 0.4075(8) 0.0829(7) 1 0 0.0128(19) 
+O4 O2- 2 i 0.1355(11) 0.8051(8) 0.0814(7) 1 0 0.0130(19) 
+O5 O2- 2 i 0.4722(10) 0.3856(9) 0.1491(8) 1 0 0.0139(19) 
+O6 O2- 2 i 0.5620(11) 0.6384(8) 0.0847(8) 1 0 0.016(2) 
+O7 O2- 2 i 0.2162(11) 0.5606(9) 0.1736(8) 1 0 0.0152(19) 
+O8 O2- 2 i 0.0929(11) 0.3638(8) 0.8962(7) 1 0 0.0130(19) 
+O9 O2- 2 i 0.4986(11) 0.1218(9) 0.0708(8) 1 0 0.018(2) 
+O10 O2- 2 i 0.0668(11) 0.0873(8) 0.1214(7) 1 0 0.0135(19) 
+O11 O2- 2 i 0.0866(13) 0.0833(9) 0.6926(8) 1 0 0.022(2) 
+O12 O2- 2 i 0.7282(11) 0.1227(8) 0.1781(8) 1 0 0.0147(19) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+In1 In3+ 0.0062(6) 0.0087(7) 0.0201(7) 0.0019(5) -0.0008(5) -0.0059(5)
+In2 In3+ 0.0081(6) 0.0085(7) 0.0196(7) 0.0008(5) -0.0023(5) -0.0056(5)
+In3 In3+ 0.0076(4) 0.0090(5) 0.0203(5) 0.0016(4) -0.0029(4) -0.0061(4)
+In4 In3+ 0.0072(4) 0.0102(5) 0.0206(5) 0.0013(4) -0.0027(4) -0.0065(4)
+In5 In3+ 0.0206(6) 0.0205(6) 0.0197(5) 0.0021(4) -0.0020(4) -0.0035(4)
+As1 As3+ 0.0101(7) 0.0108(7) 0.0148(7) 0.0012(5) -0.0021(6) -0.0049(5)
+As2 As3+ 0.0099(7) 0.0134(7) 0.0169(7) 0.0010(5) -0.0016(6) -0.0046(5)
+As3 As3+ 0.0092(7) 0.0129(7) 0.0161(7) 0.0022(5) -0.0033(6) -0.0056(5)
+As4 As3+ 0.0133(7) 0.0147(7) 0.0165(7) 0.0004(6) -0.0032(6) -0.0065(6)
+As5 As3+ 0.0086(6) 0.0108(7) 0.0175(7) 0.0018(5) -0.0003(6) -0.0035(5)
+Br1 Br1- 0.0276(9) 0.0355(10) 0.0508(11) 0.0115(8) -0.0109(8) -0.0081(8)
+Br2 Br1- 0.0375(10) 0.0373(10) 0.0403(10) 0.0093(8) -0.0018(8) -0.0208(8)
+Br3 Br1- 0.0354(10) 0.0399(11) 0.0644(13) -0.0116(9) -0.0131(9) -0.0097(9)
+O1 O2- 0.010(5) 0.013(5) 0.018(5) 0.003(4) -0.003(4) -0.009(4)
+O2 O2- 0.010(4) 0.011(5) 0.014(5) -0.001(4) 0.002(4) -0.004(4)
+O3 O2- 0.012(5) 0.005(5) 0.016(5) 0.001(4) 0.002(4) 0.000(4)
+O4 O2- 0.010(4) 0.010(5) 0.018(5) -0.004(4) 0.001(4) -0.002(4)
+O5 O2- 0.006(4) 0.012(4) 0.025(5) 0.004(3) 0.000(4) -0.012(4)
+O6 O2- 0.016(5) 0.005(5) 0.022(5) 0.000(4) -0.004(4) 0.000(4)
+O7 O2- 0.008(4) 0.015(5) 0.023(5) 0.003(4) -0.003(4) -0.009(4)
+O8 O2- 0.011(5) 0.009(5) 0.022(5) 0.004(4) -0.008(4) -0.008(4)
+O9 O2- 0.010(5) 0.014(5) 0.033(5) -0.002(4) 0.000(4) -0.010(4)
+O10 O2- 0.012(5) 0.014(5) 0.011(4) -0.003(4) 0.007(4) -0.002(4)
+O11 O2- 0.033(6) 0.014(5) 0.015(5) 0.004(4) -0.008(4) 0.000(4)
+O12 O2- 0.011(5) 0.007(5) 0.024(5) 0.007(4) -0.008(4) -0.003(4)
+#End of data_422702-ICSD
+
+

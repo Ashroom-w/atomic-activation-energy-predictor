@@ -1,0 +1,104 @@
+data_238928-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238928
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Diterbium Cobalt(II) Bis(tellurate(IV)) Bis(sulfate(VI))
+;
+_chemical_formula_structural       'Tb2 Co (Te O3)2 (S O4)2'
+_chemical_formula_sum              'Co1 O14 S2 Tb2 Te2'
+_publ_section_title
+;
+Structure-property correlations in the heterobimetallic 4f/3d 
+materials Ln2 M (Te O3)2 (S O4) (Ln = Y, Nd, Sm, Eu, Gd, Tb, Dy, Ho, 
+Er, Tm, Yb, or Lu; M = Co or Zn)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Crystal Growth and Design' 2015 15 9 4606 4615 CGDEFU
+_publ_author_name
+;
+Lin, Jian;Diefenbach, Kariem;Silver, Mark A.;Dalal, Naresh 
+S.;Albrecht-Schmitt, Thomas E.
+;
+_cell_length_a                     5.2762(7)
+_cell_length_b                     7.8186(11)
+_cell_length_c                     8.1109(11)
+_cell_angle_alpha                  64.3603(19)
+_cell_angle_beta                   72.8690(19)
+_cell_angle_gamma                  85.814(2)
+_cell_volume                       287.68
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0245
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Co2+	2
+O2-	-2
+S6+	6
+Tb3+	3
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Tb1 Tb3+ 2 i 1.08377(4) 0.25107(3) 0.01712(3) 1 0 0.01058(11) 
+Te1 Te4+ 2 i 0.51578(6) 0.27128(5) 0.33993(5) 1 0 0.01128(12) 
+Co1 Co2+ 1 b 0.0000 0.0000 0.5000 1 0 0.0118(2) 
+S1 S6+ 2 i -0.2325(3) 0.24694(18) 0.74761(18) 1 0 0.0124(3) 
+O1 O2- 2 i -0.0973(9) 0.4085(6) 0.7420(6) 1 0 0.0202(9) 
+O2 O2- 2 i -0.1272(8) 0.2278(6) 0.5700(6) 1 0 0.0164(8) 
+O3 O2- 2 i -0.5196(8) 0.2705(6) 0.7815(6) 1 0 0.0209(9) 
+O4 O2- 2 i -0.1786(8) 0.0780(6) 0.9110(5) 1 0 0.0157(8) 
+O5 O2- 2 i 0.7481(7) 0.4372(5) 0.1063(5) 1 0 0.0143(7) 
+O6 O2- 2 i 0.2790(7) 0.1926(6) 0.2506(5) 1 0 0.0134(7) 
+O7 O2- 2 i 0.7481(7) 0.0767(5) 0.3345(5) 1 0 0.0130(7) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Tb1 Tb3+ 0.00938(16) 0.01331(16) 0.01004(16) 0.00124(10) -0.00230(10) 
+-0.00635(11)
+Te1 Te4+ 0.00811(19) 0.0163(2) 0.01084(19) 0.00085(13) -0.00184(13) 
+-0.00776(15)
+Co1 Co2+ 0.0099(4) 0.0156(5) 0.0102(5) 0.0013(4) -0.0025(4) -0.0062(4)
+S1 S6+ 0.0101(6) 0.0141(6) 0.0115(6) 0.0016(4) -0.0032(5) -0.0043(5)
+O1 O2- 0.030(2) 0.016(2) 0.018(2) -0.0043(17) -0.0113(17) -0.0067(17)
+O2 O2- 0.018(2) 0.0167(19) 0.0149(19) 0.0018(15) -0.0027(15) -0.0086(16)
+O3 O2- 0.013(2) 0.031(2) 0.017(2) 0.0078(16) -0.0028(16) -0.0105(18)
+O4 O2- 0.021(2) 0.0167(19) 0.0124(18) 0.0027(15) -0.0069(15) -0.0077(16)
+O5 O2- 0.0098(17) 0.0177(19) 0.0123(18) -0.0004(14) 0.0013(14) -0.0064(15)
+O6 O2- 0.0101(17) 0.0197(19) 0.0124(18) -0.0004(14) -0.0056(14) -0.0070(16)
+O7 O2- 0.0100(17) 0.0181(19) 0.0145(18) 0.0045(14) -0.0046(14) -0.0100(16)
+#End of data_238928-ICSD
+
+

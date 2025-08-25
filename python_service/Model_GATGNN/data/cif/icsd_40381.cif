@@ -1,0 +1,98 @@
+data_40381-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                40381
+_audit_creation_date               1999/06/02
+_audit_update_record               2012/08/01
+_chemical_name_systematic
+;
+Copper(I) Neodymium Ditungstate - Beta
+;
+_chemical_formula_structural       'Cu Nd (W2 O8)'
+_chemical_formula_sum              'Cu1 Nd1 O8 W2'
+_publ_section_title
+;
+Synthese und Struktur einer neuen Form von Cu Nd W2 O8: beta-Cu Nd W2 
+O8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1988 566 * 25 30 ZAACAB
+_publ_author_name                  'Mumm, H.C.;Mueller Buschbaum, H.'
+_cell_length_a                     6.1330(82)
+_cell_length_b                     6.0760(35)
+_cell_length_c                     5.0190(67)
+_cell_angle_alpha                  111.79(10)
+_cell_angle_beta                   93.24(24)
+_cell_angle_gamma                  111.2(1)
+_cell_volume                       157.93
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P 1'
+_symmetry_Int_Tables_number        1
+_refine_ls_R_factor_all            0.088
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Nd3+	3
+O2-	-2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+W1 W6+ 1 a 0.0466 0.6129 0.3759 1. 0 
+W2 W6+ 1 a 0.3798(7) 0.5730(9) 0.8711(9) 1. 0 
+Nd1 Nd3+ 1 a 0.7499(9) 0.0974(11) 0.7070(12) 1. 0 
+Cu1 Cu1+ 1 a 0.2068(38) 0.0921(38) 0.1309(42) 1. 0 
+O1 O2- 1 a 0.941(6) 0.842(6) 0.594(7) 1. 0 
+O2 O2- 1 a 0.790(7) 0.355(7) 0.163(8) 1. 0 
+O3 O2- 1 a 0.383(7) 0.789(6) 0.666(7) 1. 0 
+O4 O2- 1 a 0.249(6) 0.414(7) 0.103(7) 1. 0 
+O5 O2- 1 a 0.049(7) 0.407(7) 0.606(7) 1. 0 
+O6 O2- 1 a 0.242(7) 0.821(7) 0.168(7) 1. 0 
+O7 O2- 1 a 0.480(7) 0.379(7) 0.603(8) 1. 0 
+O8 O2- 1 a 0.689(7) 0.833(7) 0.056(7) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+W1 W6+ 0.012(2) 0.024(2) 0.013(3) 0.004(2) -.002(2) 0.015(2)
+W2 W6+ 0.009(2) 0.016(2) 0.014(2) -.007(2) -.003(2) 0.010(2)
+Nd1 Nd3+ 0.008(2) 0.010(2) 0.011(2) 0.004(1) 0.002(1) 0.004(2)
+Cu1 Cu1+ 0.029(4) 0.021(4) 0.025(4) 0.021(3) 0.013(3) 0.016(3)
+O1 O2- 0.010(6) 0.002(7) 0.010(7) 0.008(7) -.001(7) 0.009(7)
+O2 O2- 0.038(8) 0.037(8) 0.016(8) 0.031(8) 0.003(8) 0.015(8)
+O3 O2- 0.016(8) 0.012(8) 0.009(8) 0.005(8) 0.005(8) 0.008(7)
+O4 O2- 0.022(8) 0.017(8) 0.014(8) 0.015(7) 0.014(8) 0.015(7)
+O5 O2- 0.024(8) 0.029(8) 0.014(8) 0.012(8) 0.010(8) 0.014(7)
+O6 O2- 0.032(8) 0.014(8) 0.023(8) 0.012(8) 0.010(8) 0.012(8)
+O7 O2- 0.028(8) 0.039(8) 0.045(8) 0.015(6) 0.007(8) 0.003(8)
+O8 O2- 0.035(8) 0.033(8) 0.022(8) 0.012(8) 0.021(8) 0.015(8)
+#End of data_40381-ICSD
+
+

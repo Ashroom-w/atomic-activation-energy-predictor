@@ -1,0 +1,81 @@
+data_59675-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                59675
+_audit_creation_date               2005/04/01
+_audit_update_record               2011/08/01
+_chemical_name_systematic          'Dicesium Aluminium Triphosphate(V)'
+_chemical_formula_structural       'Cs2 Al (P3 O10)'
+_chemical_formula_sum              'Al1 Cs2 O10 P3'
+_publ_section_title
+;
+A series of cesium triphosphates with a layer structure: Cs2 M P3 O10 
+(M= Ga, Al Cr)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2002 167 * 258 264 JSSCBI
+_publ_author_name                  'Guesdon, A.;Daguts, E.;Raveau, B.'
+_cell_length_a                     12.261(2)
+_cell_length_b                     9.010(1)
+_cell_length_c                     9.421(1)
+_cell_angle_alpha                  90
+_cell_angle_beta                   94.91(1)
+_cell_angle_gamma                  90
+_cell_volume                       1036.93
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.03
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+Cs1+	1
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cs1 Cs1+ 4 e .14600(6) .12281(9) .00556(7) 1. 0 .0202(4) 
+Cs2 Cs1+ 4 e .45843(6) .10636(9) .75842(7) 1. 0 .0212(4) 
+Al1 Al3+ 4 e .8521(2) .1484(3) .3539(3) 1. 0 .009(2) 
+P1 P5+ 4 e -.0479(2) .0840(3) .6780(3) 1. 0 .008(1) 
+P2 P5+ 4 e .2600(2) .0297(3) .4229(3) 1. 0 .012(1) 
+P3 P5+ 4 e .6945(2) .2113(3) .0659(3) 1. 0 .010(1) 
+O1 O2- 4 e .7668(5) .1344(8) .1827(7) 1. 0 .014(4) 
+O2 O2- 4 e .9363(6) .3089(7) .2974(7) 1. 0 .011(4) 
+O3 O2- 4 e .7525(6) .2797(7) .4304(7) 1. 0 .013(4) 
+O4 O2- 4 e .9471(6) .0078(7) .2829(7) 1. 0 .010(4) 
+O5 O2- 4 e .9448(5) .1536(8) .5325(7) 1. 0 .011(4) 
+O6 O2- 4 e .7712(6) -.0157(8) .4262(7) 1. 0 .015(4) 
+O7 O2- 4 e -.1484(6) -.0338(8) .6792(7) 1. 0 .014(4) 
+O8 O2- 4 e .3259(6) .1592(8) .3877(8) 1. 0 .020(4) 
+O9 O2- 4 e .3185(5) -.1164(8) .3799(7) 1. 0 .018(4) 
+O10 O2- 4 e .5812(6) .1534(8) .0480(8) 1. 0 .019(4) 
+
+#End of data_59675-ICSD
+
+

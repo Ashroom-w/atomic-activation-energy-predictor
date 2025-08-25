@@ -1,0 +1,74 @@
+data_169098-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                169098
+_audit_creation_date               2011/02/01
+_chemical_name_systematic          'Molybdenum(V) Oxide Phosphate'
+_chemical_formula_structural       '(Mo O) (P O4)'
+_chemical_formula_sum              'Mo1 O5 P1'
+_publ_section_title
+;
+Structural and mechanistic studies of the dehydration of Mo O2 P O3 O 
+H * (H2 O) and the in situ identification of two new molybdenum 
+phosphates
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2010 22 * 5279 5289 CMATEX
+_publ_author_name
+;
+Lister, S.E.;Rixom, V.J.;Evans, J.S.O
+;
+_cell_length_a                     7.40430(31)
+_cell_length_b                     7.21277(26)
+_cell_length_c                     7.28756(31)
+_cell_angle_alpha                  90
+_cell_angle_beta                   118.3456(17)
+_cell_angle_gamma                  90
+_cell_volume                       342.53
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 c 1'
+_symmetry_Int_Tables_number        9
+_refine_ls_R_factor_all            0.0144
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'x, y, z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mo5+	5
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Mo1 Mo5+ 4 a 0.5 0.2413(12) 0.5 1 0 4.25(12) 
+P1 P5+ 4 a 0.2341(13) 0.61474(88) 0.2231(18) 1 0 3.40(19) 
+O1 O2- 4 a 0.7409(22) 0.32848(97) 0.7281(22) 1 0 2.43(22) 
+O2 O2- 4 a 0.3935(15) 0.51764(92) 0.4144(13) 1 0 2.25(25) 
+O3 O2- 4 a 0.3210(10) 0.77366(84) 0.1415(11) 1 0 1.74(17) 
+O4 O2- 4 a 0.0880(10) 0.7096(16) 0.27977(94) 1 0 8.08(45) 
+O5 O2- 4 a 0.0493(14) 0.5044(10) 0.0508(15) 1 0 2.45(25) 
+
+#End of data_169098-ICSD
+
+

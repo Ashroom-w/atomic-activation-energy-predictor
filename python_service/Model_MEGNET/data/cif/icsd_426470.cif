@@ -1,0 +1,105 @@
+data_426470-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                426470
+_audit_creation_date               2014/08/01
+_chemical_name_systematic
+;
+Tetralanthanum Tetraoxide Orthophosphate Chloride
+;
+_chemical_formula_structural       'La4 O4 ((P O4) Cl)'
+_chemical_formula_sum              'Cl1 La4 O8 P1'
+_publ_section_title
+;
+X-Ray diffraction and SAED characterisations of RE4 O4 [P O4] Cl (RE 
+= La, Pr, and Nd) and photoluminescence properties of Eu3+ - doped 
+La4 O4 [P O4] Cl
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary
+;
+Journal of Materials Chemistry C: Materials for Optical and 
+Electronic Devices
+;
+ 2014 2 6 1131 1140 JMCCCX
+_publ_author_name
+;
+Yahia, Hamdi Ben;Rodewald, Ute Ch.;Feldmann, Claus;Roming, 
+Marcus;Weill, Francois;Poettgen, Rainer
+;
+_cell_length_a                     11.0803(5)
+_cell_length_b                     11.7675(4)
+_cell_length_c                     14.7797(7)
+_cell_angle_alpha                  90
+_cell_angle_beta                   104.152(4)
+_cell_angle_gamma                  90
+_cell_volume                       1868.6
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0376
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+La3+	3
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+P1 P5+ 4 e 0.0154(2) 0.7436(2) 0.00593(18) 1 0 0.0105(6) 
+O1 O2- 4 e 0.0259(2) 0.8071(2) -0.08119(17) 1 0 0.0105(6) 
+O2 O2- 4 e 0.14731(9) 0.7261(3) 0.06959(7) 1 0 0.0224(2) 
+O3 O2- 4 e -0.03813(9) 0.6243(3) -0.01962(6) 1 0 0.0126(2) 
+O4 O2- 4 e -0.06651(8) 0.8053(4) 0.06021(7) 1 0 0.01468(18) 
+P2 P5+ 4 e 0.74173(9) 0.4864(3) 0.37212(6) 1 0 0.0115(2) 
+O5 O2- 4 e 0.85354(18) 0.48100(18) 0.33591(13) 1 0 0.0151(5) 
+O6 O2- 4 e 0.7506(2) 0.5273(2) 0.47293(16) 1 0 0.0212(5) 
+O7 O2- 4 e 0.7278(6) 0.3550(3) 0.3708(6) 1 0 0.0179(11) 
+O8 O2- 4 e 0.6226(17) 0.5367(12) 0.3044(12) 1 0 0.019(3) 
+Cl1 Cl1- 4 e 0.4447(17) 0.3009(15) 0.2083(12) 1 0 0.027(3) 
+Cl2 Cl1- 4 e 0.3192(14) 0.5755(11) 0.1485(10) 1 0 0.028(3) 
+La1 La3+ 4 e 0.1580(19) 0.2405(13) 0.2355(13) 1 0 0.011(3) 
+La2 La3+ 4 e 0.6701(4) 0.2381(6) 0.0034(3) 1 0 0.0090(13) 
+La3 La3+ 4 e 0.4274(14) 0.4978(12) 0.3654(9) 1 0 0.008(3) 
+La4 La3+ 4 e 0.9082(17) 0.0030(11) 0.1350(12) 1 0 0.006(4) 
+La5 La3+ 4 e 0.5757(18) 0.5012(13) 0.1263(11) 1 0 0.007(3) 
+La6 La3+ 4 e 0.9168(18) 0.5027(12) 0.1134(12) 1 0 0.007(3) 
+La7 La3+ 4 e 0.1664(6) 0.7673(5) 0.2411(4) 1 0 0.0032(12) 
+La8 La3+ 4 e 0.6785(7) 0.7562(5) 0.0092(5) 1 0 0.0056(12) 
+O9 O2- 4 e 0.268(3) 0.632(2) 0.354(2) 1 0 0.010(6) 
+O10 O2- 4 e 0.7478(17) 0.3832(16) 0.1225(14) 1 0 0.001(4) 
+O11 O2- 4 e 0.508(3) 0.8784(8) -0.002(2) 1 0 0.009(3) 
+O12 O2- 4 e 0.747(2) 0.630(2) 0.1293(17) 1 0 0.016(7) 
+O13 O2- 4 e 0.502(3) 0.3725(8) 0.006(2) 1 0 0.008(3) 
+O14 O2- 4 e 0.740(2) -0.125(2) 0.143(2) 1 0 0.009(6) 
+O15 O2- 4 e 0.009(3) 0.384(2) 0.233(2) 1 0 0.018(6) 
+O16 O2- 4 e 0.0097(17) 0.6315(16) 0.2313(14) 1 0 0.000(4) 
+
+#End of data_426470-ICSD
+
+

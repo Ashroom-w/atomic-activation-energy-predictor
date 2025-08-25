@@ -1,0 +1,104 @@
+data_74947-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                74947
+_audit_creation_date               1995/10/17
+_audit_update_record               2000/07/15
+_chemical_name_systematic
+;
+Copper Terbium Molybdenum Oxide (1/1/2/8)
+;
+_chemical_formula_structural       'Cu Tb Mo2 O8'
+_chemical_formula_sum              'Cu1 Mo2 O8 Tb1'
+_publ_section_title
+;
+Ein Beitrag ueber Cu Pr Mo2 O8 und Cu Tb Mo2 O8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1994 620 * 647 650 ZAACAB
+_publ_author_name                  'Mueller Buschbaum, H.;Sedello, O.'
+_cell_length_a                     10.2243(26)
+_cell_length_b                     9.7385(35)
+_cell_length_c                     14.6000(15)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1453.71
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P b c a'
+_symmetry_Int_Tables_number        61
+_refine_ls_R_factor_all            0.041
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z+1/2'
+  3	'-x+1/2, y+1/2, z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'x+1/2, -y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Mo5.5+	5.5
+O2-	-2
+Tb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Mo1 Mo5.5+ 8 c 0.2218(1) 0.0018(1) 0.4441(1) 1. 0 
+Mo2 Mo5.5+ 8 c 0.6051(1) 0.3303(1) 0.8468(1) 1. 0 
+Tb1 Tb3+ 8 c 0.4676(1) 0.2231 0.605 1. 0 
+Cu1 Cu2+ 8 c 0.1823(1) 0.8087(1) 0.3064(1) 1. 0 
+O1 O2- 8 c 0.369(1) 0.090(1) 0.023(1) 1. 0 
+O2 O2- 8 c 0.617(1) 0.100(1) 0.124(1) 1. 0 
+O3 O2- 8 c 0.910(1) 0.006(1) 0.835(1) 1. 0 
+O4 O2- 8 c 0.178(1) 0.108(1) 0.872(1) 1. 0 
+O5 O2- 8 c 0.076(1) 0.210(1) 0.039(1) 1. 0 
+O6 O2- 8 c 0.737(1) 0.776(1) 0.820(1) 1. 0 
+O7 O2- 8 c 0.506(1) 0.757(1) 0.229(1) 1. 0 
+O8 O2- 8 c 0.172(1) 0.889(1) 0.999(1) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Mo1 Mo5.5+ 0.0113(3) 0.0120(3) 0.0092(3) -.0002(3) -.0001(3) -.0003(3)
+Mo2 Mo5.5+ 0.0108(3) 0.0159(3) 0.0098(3) 0.0017(3) 0.0000(3) -.0024(3)
+Tb1 Tb3+ 0.0102(2) 0.0121(2) 0.0086(2) -.0005(2) 0.0001(2) 0.0001(2)
+Cu1 Cu2+ 0.0193(5) 0.0333(5) 0.0171(5) -.0027(5) -.0010(5) -.0102(5)
+O1 O2- 0.0157(7) 0.0232(7) 0.0226(7) -.0012(7) 0.0050(7) -.0038(7)
+O2 O2- 0.0276(7) 0.0156(7) 0.0173(7) 0.0042(7) -.0009(7) -.0034(7)
+O3 O2- 0.0242(7) 0.0217(7) 0.0224(7) -.0027(7) 0.0022(7) -.0082(7)
+O4 O2- 0.0182(7) 0.0181(7) 0.0207(7) 0.0062(7) 0.0004(7) -.0011(7)
+O5 O2- 0.0231(7) 0.0454(7) 0.0135(7) -.0001(7) -.0012(7) -.0025(7)
+O6 O2- 0.0176(7) 0.0277(7) 0.0067(7) -.0037(7) 0.0066(7) 0.0001(7)
+O7 O2- 0.0171(7) 0.0235(7) 0.0140(7) -.0040(7) -.0010(7) 0.0013(7)
+O8 O2- 0.0228(7) 0.0205(7) 0.0266(7) -.0040(7) -.0023(7) 0.0040(7)
+#End of data_74947-ICSD
+
+

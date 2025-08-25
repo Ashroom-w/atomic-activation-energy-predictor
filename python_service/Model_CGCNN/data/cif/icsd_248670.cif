@@ -1,0 +1,104 @@
+data_248670-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                248670
+_audit_creation_date               2015/02/01
+_audit_update_record               2015/08/01
+_chemical_name_systematic          'Lead Beryllophosphate'
+_chemical_formula_structural       'Pb Be2 (P O4)2'
+_chemical_formula_sum              'Be2 O8 P2 Pb1'
+_chemical_name_mineral             Plumbohurlbutite
+_publ_section_title
+;
+Crystal chemistry of synthetic M(2+) Be2 P2 O8 (M2+= Ca, Sr, Pb, Ba) 
+beryllophosphates
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Canadian Mineralogist' 2014 52 2 337 350 CAMIA6
+_publ_author_name
+;
+Dal Bo, Fabrice;Hatert, Frederic;Baijot, Maxime
+;
+_cell_length_a                     8.08884(14)
+_cell_length_b                     9.01969(12)
+_cell_length_c                     8.39135(13)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.1221(14)
+_cell_angle_gamma                  90.00
+_cell_volume                       612.22
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0154
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Be2+	2
+O2-	-2
+P5+	5
+Pb2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 4 e 0.756214(15) 0.592730(13) 0.106101(14) 1 0 0.01170(5) 
+P1 P5+ 4 e 0.56368(10) 0.91347(8) 0.23133(9) 1 0 0.00633(15) 
+P2 P5+ 4 e 0.93382(10) 0.19688(8) 0.06753(9) 1 0 0.00615(15) 
+Be1 Be2+ 4 e 0.5761(5) 0.1935(4) 0.0641(5) 1 0 0.0087(8) 
+Be2 Be2+ 4 e 1.0725(5) 0.4184(5) 0.2730(5) 1 0 0.0089(8) 
+O1 O2- 4 e 0.5175(3) 1.0730(2) 0.1966(3) 1 0 0.0099(5) 
+O2 O2- 4 e 0.5554(3) 0.8154(2) 0.0834(2) 1 0 0.0088(4) 
+O3 O2- 4 e 0.7412(3) 0.8980(2) 0.2997(3) 1 0 0.0111(5) 
+O4 O2- 4 e 0.5538(3) 0.3612(2) 0.1369(3) 1 0 0.0094(4) 
+O5 O2- 4 e 0.9533(3) 0.3570(2) 0.1299(3) 1 0 0.0095(4) 
+O6 O2- 4 e 0.9375(3) 0.8204(2) 0.0666(3) 1 0 0.0093(4) 
+O7 O2- 4 e 1.0203(3) 0.5885(2) 0.2978(3) 1 0 0.0107(5) 
+O8 O2- 4 e 0.7621(3) 0.1689(2) 0.0045(3) 1 0 0.0106(5) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.01130(7) 0.01026(7) 0.01354(7) -0.00065(5) 0.00041(4) 0.00020(5)
+P1 P5+ 0.0063(4) 0.0056(4) 0.0071(4) 0.0002(3) 0.0005(3) 0.0001(3)
+P2 P5+ 0.0068(4) 0.0040(3) 0.0077(3) -0.0004(3) 0.0002(3) -0.0001(3)
+Be1 Be2+ 0.008(2) 0.0091(19) 0.0094(18) 0.0009(15) -0.0002(15) -0.0017(15)
+Be2 Be2+ 0.0046(19) 0.0113(19) 0.0109(19) 0.0014(15) 0.0014(15) 0.0012(15)
+O1 O2- 0.0139(12) 0.0044(10) 0.0115(11) 0.0021(9) 0.0040(9) 0.0015(8)
+O2 O2- 0.0091(11) 0.0093(10) 0.0080(10) 0.0017(9) 0.0004(8) -0.0019(8)
+O3 O2- 0.0063(12) 0.0181(12) 0.0088(11) -0.0010(9) 0.0004(9) -0.0004(9)
+O4 O2- 0.0107(12) 0.0070(10) 0.0104(11) 0.0000(9) 0.0038(9) -0.0023(8)
+O5 O2- 0.0096(12) 0.0060(10) 0.0129(11) 0.0020(9) -0.0012(9) -0.0003(9)
+O6 O2- 0.0087(11) 0.0083(10) 0.0109(10) -0.0025(8) 0.0018(9) -0.0015(9)
+O7 O2- 0.0144(12) 0.0078(11) 0.0100(11) 0.0005(9) -0.0017(9) -0.0023(9)
+O8 O2- 0.0076(11) 0.0118(11) 0.0125(11) -0.0008(9) 0.0000(9) -0.0050(9)
+#End of data_248670-ICSD
+
+

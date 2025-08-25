@@ -1,0 +1,72 @@
+data_192171-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                192171
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Dicopper Germanium Triselenide'
+_chemical_formula_structural       'Cu2 (Ge Se3)'
+_chemical_formula_sum              'Cu2 Ge1 Se3'
+_publ_section_title
+;
+Crystallographic and optical properties of narrow band gap Cu2 Ge Se3 
+and Cu2 (Sn1-x Gex) Se3 solid solution
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Japanese Journal of Applied Physics' 2014 53 * 05FW06-1 05FW06-5 JJAPB6
+_publ_author_name
+;
+Morihama, Masaru;Maeda, Tsuyoshi;Yamauchi, Issei;Wada, Takahiro
+;
+_cell_length_a                     6.738(6)
+_cell_length_b                     11.820(0)
+_cell_length_c                     6.750(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   108.41(5)
+_cell_angle_gamma                  90.
+_cell_volume                       510.08
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 c 1'
+_symmetry_Int_Tables_number        9
+_refine_ls_R_factor_all            0.0217
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'x, y, z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Ge4+	4
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cu1 Cu1+ 4 a 0.016(4) 0.412(2) 0.008(6) 1. 0 0.0376 
+Cu2 Cu1+ 4 a 0.006(2) 0.250(5) 0.516(3) 1. 0 0.0219 
+Ge1 Ge4+ 4 a 0.005(3) 0.085(6) 0.020(7) 1. 0 0.0213 
+Se1 Se2- 4 a 0.378(8) 0.085(1) 0.149(5) 1. 0 0.0350 
+Se2 Se2- 4 a 0.368(5) 0.251(3) 0.632(7) 1. 0 0.0592 
+Se3 Se2- 4 a 0.354(5) 0.415(7) 0.112(3) 1. 0 0.0670 
+
+#End of data_192171-ICSD
+
+

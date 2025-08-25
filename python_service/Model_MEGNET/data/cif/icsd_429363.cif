@@ -1,0 +1,101 @@
+data_429363-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                429363
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Neodymium Iron(II) Oxygen Sulfide (4/1/1/6)
+;
+_chemical_formula_structural       'Nd4 Fe O S6'
+_chemical_formula_sum              'Fe1 Nd4 O1 S6'
+_publ_section_title
+;
+Oxygen trapped by rare earth tetrahedral clusters in Nd4FeOS6: 
+Crystal structure, electronic structure, and magnetic properties
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2015 229 * 41 48 JSSCBI
+_publ_author_name
+;
+Lin, Qisheng;Taufour, Valentin;Zhang, Yuemei;Wood, Max;Drtina, 
+Thomas;Bud'ko, Sergey L.;Canfield, Paul C.;Miller, Gordon J.
+;
+_cell_length_a                     9.26930(10)
+_cell_length_b                     9.26930(10)
+_cell_length_c                     6.66500(10)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  120
+_cell_volume                       495.93
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 63 m c'
+_symmetry_Int_Tables_number        186
+_refine_ls_R_factor_all            0.0145
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -x+y, z+1/2'
+  2	'x-y, -y, z+1/2'
+  3	'y, x, z+1/2'
+  4	'x-y, x, z+1/2'
+  5	'y, -x+y, z+1/2'
+  6	'-x, -y, z+1/2'
+  7	'x, x-y, z'
+  8	'-x+y, y, z'
+  9	'-y, -x, z'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Fe2+	2
+Nd3+	3
+O2-	-2
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Nd1 Nd3+ 6 c 0.80241(2) 0.19759(2) 0.16997(8) 1 0 0.00910(12) 
+Nd2 Nd3+ 2 b 0.3333 0.6667 0.20215(11) 1 0 0.0229(2) 
+Fe1 Fe2+ 2 a 0.0000 0.0000 0.0000(3) 1 0 0.0128(4) 
+S1 S2- 6 c 0.12311(12) 0.87689(12) 0.2686(3) 1 0 0.0103(3) 
+S2 S2- 6 c 0.53031(12) 0.46969(12) 0.4480(3) 1 0 0.0132(4) 
+O1 O2- 2 b 0.3333 0.6667 0.5449(15) 1 0 0.0075(16) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Nd1 Nd3+ 0.00894(14) 0.00894(14) 0.01149(18) 0.00603(12) -0.00026(9) 
+0.00026(9)
+Nd2 Nd3+ 0.0311(3) 0.0311(3) 0.0064(4) 0.01553(13) 0.000 0.000
+Fe1 Fe2+ 0.0134(5) 0.0134(5) 0.0116(10) 0.0067(3) 0.000 0.000
+S1 S2- 0.0078(5) 0.0078(5) 0.0124(9) 0.0018(6) 0.0000(3) 0.0000(3)
+S2 S2- 0.0123(6) 0.0123(6) 0.0128(9) 0.0046(7) 0.0020(4) -0.0020(4)
+O1 O2- 0.006(2) 0.006(2) 0.010(4) 0.0031(12) 0.000 0.000
+#End of data_429363-ICSD
+
+

@@ -1,0 +1,90 @@
+data_154322-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                154322
+_audit_creation_date               2007/04/01
+_chemical_name_systematic
+;
+Dipotassium Zinc Bis(selenate(VI)) Dihydrate
+;
+_chemical_formula_structural       'K2 Zn (Se O4)2 (H2 O)2'
+_chemical_formula_sum              'H4 K2 O10 Se2 Zn1'
+_publ_section_title
+;
+Second update on compounds with kroehnkite-type chains
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie (1979-2010)' 2005 220 * 31 41 ZEKRDZ
+_publ_author_name                  'Kolitsch, U.;Fleck, M.'
+_cell_length_a                     5.571(1)
+_cell_length_b                     6.586(1)
+_cell_length_c                     7.458(2)
+_cell_angle_alpha                  111.14(3)
+_cell_angle_beta                   96.35(3)
+_cell_angle_gamma                  106.15(3)
+_cell_volume                       238.26
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.037
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+O2-	-2
+Se6+	6
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+K1 K1+ 2 i 0.7168(2) 0.31832(19) 0.73949(16) 1. 0 0.0231(2) 
+Zn1 Zn2+ 1 a 0 0 0 1. 0 0.01378(19) 
+Se1 Se6+ 2 i 0.63858(8) 0.30889(7) 0.22729(6) 1. 0 0.01249(17) 
+O1 O2- 2 i 0.6020(7) 0.1314(7) 0.3370(6) 1. 0 0.0213(7) 
+O2 O2- 2 i 0.7391(8) 0.5782(7) 0.3841(7) 1. 0 0.0292(9) 
+O3 O2- 2 i 0.3642(6) 0.2567(6) 0.0802(6) 1. 0 0.0198(7) 
+O4 O2- 2 i 0.8503(7) 0.2751(6) 0.0903(5) 1. 0 0.0173(6) 
+O5 O2- 2 i 0.9670(7) -0.0031(6) 0.7157(5) 1. 2 0.0175(6) 
+#Position of  Element of H Is Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+K1 K1+ 0.0286(5) 0.0186(5) 0.0195(5) 0.0082(6) 0.0007(4) 0.0063(4)
+Zn1 Zn2+ 0.0127(3) 0.0155(3) 0.0135(3) 0.0059(2) 0.0033(2) 0.0055(3)
+Se1 Se6+ 0.0095(2) 0.0133(2) 0.0121(2) 0.00373(14) 0.00280(13) 0.00250(15)
+O1 O2- 0.0199(16) 0.0280(18) 0.0202(16) 0.0082(14) 0.0079(13) 0.0137(14)
+O2 O2- 0.028(2) 0.0158(16) 0.027(2) 0.0029(14) 0.0048(16) -0.0048(14)
+O3 O2- 0.0104(13) 0.0210(16) 0.0244(17) 0.0033(12) -0.0010(12) 0.0084(13)
+O4 O2- 0.0175(14) 0.0215(15) 0.0193(15) 0.0105(12) 0.0110(12) 0.0109(13)
+O5 O2- 0.0160(14) 0.0198(15) 0.0162(14) 0.0059(12) 0.0043(11) 0.0068(12)
+#End of data_154322-ICSD
+
+

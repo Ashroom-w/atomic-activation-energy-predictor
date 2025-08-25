@@ -1,0 +1,84 @@
+data_174332-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                174332
+_audit_creation_date               2010/08/01
+_chemical_name_systematic
+;
+Potassium Zinc Hydroxophosphonoacetate
+;
+_chemical_formula_structural       '(K Zn (O3 P C H (O H) C O2))'
+_chemical_formula_sum              'C2 H2 K1 O6 P1 Zn1'
+_publ_section_title
+;
+Structural mapping and framework interconversions in 1D, 2D, and 3D 
+divalent metal R,S-hydroxyphosphonoacetate hybrids
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2010 49 2 761 768 INOCAJ
+_publ_author_name
+;
+Colodrero, R.M.P.;Olivera-Pastor, P.;Cabeza, A.;Papadaki, M.;Demadis, 
+K.D.;Aranda, M.A.G.
+;
+_cell_length_a                     10.28057(14)
+_cell_length_b                     12.28914(17)
+_cell_length_c                     5.03253(6)
+_cell_angle_alpha                  90.0
+_cell_angle_beta                   90.0
+_cell_angle_gamma                  90.0
+_cell_volume                       635.81
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n a 21'
+_symmetry_Int_Tables_number        33
+_refine_ls_R_factor_all            0.0324
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C2+	2
+H1+	1
+K1+	1
+O2-	-2
+P3+	3
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Zn1 Zn2+ 4 a 0.10116(18) 0.11444(11) 0.1513(7) 1.0 0 0.0108(6) 
+K1 K1+ 4 a 0.35680(30) 0.26105(21) -0.3654(15) 1.0 0 0.0293(11) 
+P1 P3+ 4 a 0.17854(33) -0.01474(27) -0.3467(13) 1.0 0 0.0092(11) 
+C1 C2+ 4 a 0.3444(6) -0.0488(6) -0.4639(17) 1.0 0 0.0162(12) 
+C2 C2+ 4 a 0.3872(12) -0.1601(6) -0.3685(23) 1.0 0 0.0162(12) 
+O1 O2- 4 a 0.1929(8) -0.0070(6) -0.0419(11) 1.0 0 0.0162(12) 
+O2 O2- 4 a 0.1428(7) 0.0928(5) -0.4747(13) 1.0 0 0.0162(12) 
+O3 O2- 4 a 0.0895(7) -0.1087(5) -0.4245(15) 1.0 0 0.0162(12) 
+O4 O2- 4 a 0.4290(6) 0.0304(5) -0.3680(26) 1.0 0 0.0162(12) 
+O5 O2- 4 a 0.3332(8) -0.2413(6) -0.4709(15) 1.0 0 0.0162(12) 
+O6 O2- 4 a 0.4490(8) -0.1703(6) -0.1542(14) 1.0 0 0.0162(12) 
+#Position of  Element of H Is Undetermined.
+#End of data_174332-ICSD
+
+

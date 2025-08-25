@@ -1,0 +1,105 @@
+data_427396-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                427396
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Cesium Lithium Hexaborate'
+_chemical_formula_structural       'Cs Li (B6 O10)'
+_chemical_formula_sum              'B6 Cs1 Li1 O10'
+_publ_section_title
+;
+Temperature- and moisture-dependency of Cs Li B6 O10. A new phase, 
+beta - Cs Li B6 O10
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie - Crystalline Materials'
+ 2014 229 11 741 751 ZKCMAJ
+_publ_author_name
+;
+Sennova, Natalia A.;Cordier, Gerhard;Albert, Barbara;Filatov, 
+Stanislav K.;Bubnova, Rimma S.;Isaenko, Ludmila I.;Gubenko, Lyubov 
+I.;Kloeckner, Jan-Peter;Prosenc, Marc H.
+;
+_cell_length_a                     10.4850(10)
+_cell_length_b                     10.4850(10)
+_cell_length_c                     8.977(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       986.89
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'I -4 2 d'
+_symmetry_Int_Tables_number        122
+_refine_ls_R_factor_all            0.0307
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y, -x+1/2, z+1/4'
+  2	'y, -x, -z'
+  3	'y, x+1/2, z+1/4'
+  4	'-y, x, -z'
+  5	'x, -y+1/2, -z+1/4'
+  6	'-x, -y, z'
+  7	'-x, y+1/2, -z+1/4'
+  8	'x, y, z'
+  9	'-y+1/2, -x, z+3/4'
+ 10	'y+1/2, -x+1/2, -z+1/2'
+ 11	'y+1/2, x, z+3/4'
+ 12	'-y+1/2, x+1/2, -z+1/2'
+ 13	'x+1/2, -y, -z+3/4'
+ 14	'-x+1/2, -y+1/2, z+1/2'
+ 15	'-x+1/2, y, -z+3/4'
+ 16	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Cs1+	1
+Li1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cs1 Cs1+ 4 a 0.0000 0.0000 0.0000 1 0 0.0392(5) 
+O1 O2- 8 d 0.7986(7) 0.2500 0.1250 1 0 0.0296(17) 
+O2 O2- 16 e 0.8020(4) 0.4429(4) -0.0060(5) 1 0 0.0182(9) 
+O3 O2- 16 e 0.6025(4) 0.3553(4) 0.0701(6) 1 0 0.0171(9) 
+B1 B3+ 8 d 0.5232(8) 0.2500 0.1250 1 0 0.015(2) 
+B2 B3+ 16 e 0.7324(7) 0.3507(7) 0.0604(8) 1 0 0.0183(15) 
+Li1 Li1+ 4 b 0.0000 0.0000 0.5000 1 0 0.022(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cs1 Cs1+ 0.0387(5) 0.0387(5) 0.0403(6) 0.000 0.000 0.000
+O1 O2- 0.014(3) 0.033(4) 0.042(4) 0.000 0.000 0.023(4)
+O2 O2- 0.0120(19) 0.019(2) 0.023(2) -0.0033(16) 0.002(2) 0.003(2)
+O3 O2- 0.012(2) 0.014(2) 0.026(2) 0.0007(17) 0.0031(18) 0.0061(19)
+B1 B3+ 0.011(6) 0.014(4) 0.019(4) 0.000 0.000 0.007(4)
+B2 B3+ 0.014(3) 0.022(4) 0.019(3) -0.003(3) -0.004(3) 0.009(3)
+Li1 Li1+ 0.016(5) 0.016(5) 0.034(10) 0.000 0.000 0.000
+#End of data_427396-ICSD
+
+

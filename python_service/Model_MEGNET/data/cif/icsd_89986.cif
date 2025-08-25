@@ -1,0 +1,80 @@
+data_89986-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                89986
+_audit_creation_date               2002/04/01
+_audit_update_record               2007/08/01
+_chemical_name_systematic
+;
+Diholmium Phyllo-cuprotetragermanate
+;
+_chemical_formula_structural       'Ho2 (Cu Ge4 O12)'
+_chemical_formula_sum              'Cu1 Ge4 Ho2 O12'
+_publ_section_title
+;
+Low-temperature magnetic ordering in rare-earth copper germanates R2 
+Cu Ge4 O12, R = Ho, Er
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2000 12 * 3369 3375 CMATEX
+2 'Powder Diffraction' 1986 1 * 256 260 PODIE2
+_publ_author_name
+;
+Cascales, C.;Fernandez Diaz, M.T.;Monge, M.A.
+;
+_cell_length_a                     7.1678(1)
+_cell_length_b                     7.9291(1)
+_cell_length_c                     4.89409(8)
+_cell_angle_alpha                  86.874(1)
+_cell_angle_beta                   102.686(1)
+_cell_angle_gamma                  113.792(1)
+_cell_volume                       248.12
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.019
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Ge4+	4
+Ho3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Ho1 Ho3+ 2 i 0.2307(3) 0.4512(3) 0.0435(4) 1. 0 0.14(4) 
+Ge1 Ge4+ 2 i 0.3808(3) 0.2057(3) 0.5790(4) 1. 0 0.61(3) 
+Ge2 Ge4+ 2 i 0.1674(3) 0.7778(3) 0.5428(4) 1. 0 0.68(3) 
+Cu1 Cu2+ 1 a 0 0 0 1. 0 0.87(8) 
+O1 O2- 2 i 0.2239(4) 0.1908(4) 0.2544(6) 1. 0 0.72(4) 
+O2 O2- 2 i -.0034(4) 0.7981(4) 0.2471(6) 1. 0 0.57(4) 
+O3 O2- 2 i 0.3004(5) -.0086(4) 0.7324(6) 1. 0 1.22(4) 
+O4 O2- 2 i 0.3474(5) 0.7166(5) 0.4222(7) 1. 0 1.33(4) 
+O5 O2- 2 i 0.4242(5) 0.3918(4) 0.7854(6) 1. 0 0.95(4) 
+O6 O2- 2 i 0.0647(5) 0.6109(4) 0.7732(6) 1. 0 0.88(4) 
+
+#End of data_89986-ICSD
+
+

@@ -1,0 +1,97 @@
+data_54023-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                54023
+_audit_creation_date               1999/01/19
+_chemical_name_systematic
+;
+Dirubidium Dicopper Tris(molybdate)
+;
+_chemical_formula_structural       'Rb2 Cu2 (Mo O4)3'
+_chemical_formula_sum              'Cu2 Mo3 O12 Rb2'
+_publ_section_title
+;
+New structure type in the morphotropic series of (A2)+ (M2)2+ (Mo 
+O4)3: crystal structure of Rb2 Cu2 (Mo O4)3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zhurnal Strukturnoi Khimii (Issue-No. from 1981)'
+ 1997 38 * 914 921 ZSTKAI
+2 'Journal of Structural Chemistry (USSR) (= Zhurnal Strukturnoi Khimii)'
+ 1997 38 * 765 771 JSTCAM
+_publ_author_name
+;
+Solodovnikov, S.F.;Solodovnikova, Z.A.
+;
+_cell_length_a                     27.698(2)
+_cell_length_b                     5.1018(3)
+_cell_length_c                     19.2920(10)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   107.256(2)
+_cell_angle_gamma                  90.
+_cell_volume                       2603.44
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0163
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Mo6+	6
+O2-	-2
+Rb1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Mo1 Mo6+ 8 f 0.01675(3) 0.2348(3) 0.07312(4) 1. 0 0.0139(3) 
+Mo2 Mo6+ 8 f 0.18339(3) 0.2518(3) 0.11078(4) 1. 0 0.0162(3) 
+Mo3 Mo6+ 8 f 0.11356(3) 0.2624(2) 0.36432(4) 1. 0 0.0143(3) 
+Rb1 Rb1+ 4 e 0 0.2027(4) 0.75 1. 0 0.0255(6) 
+Rb2 Rb1+ 8 f 0.31931(4) 0.1970(3) 0.22674(6) 1. 0 0.0306(5) 
+Rb3 Rb1+ 4 d 0.25 0.25 0.5 1. 0 0.0443(6) 
+Cu1 Cu2+ 8 f 0.42260(4) 0.2625(4) 0.04749(6) 1. 0 0.0149(4) 
+Cu2 Cu2+ 8 f 0.40043(4) 0.2363(4) 0.45375(6) 1. 0 0.0156(4) 
+O1 O2- 8 f 0.5542(3) 0.4860(15) 0.6315(4) 1. 0 0.023(3) 
+O2 O2- 8 f 0.4964(3) 0.0481(14) 0.6259(4) 1. 0 0.024(3) 
+O3 O2- 8 f 0.4461(3) 0.9350(14) 0.4734(4) 1. 0 0.016(2) 
+O4 O2- 8 f 0.4587(3) 0.4428(13) 0.5179(4) 1. 0 0.013(2) 
+O5 O2- 8 f 0.2956(3) 0.6246(17) 0.3030(4) 1. 0 0.031(3) 
+O6 O2- 8 f 0.2641(3) 0.7967(18) 0.4187(4) 1. 0 0.036(3) 
+O7 O2- 8 f 0.3477(3) 0.0566(15) 0.3828(4) 1. 0 0.029(3) 
+O8 O2- 8 f 0.3587(3) 0.5353(14) 0.4538(4) 1. 0 0.018(3) 
+O9 O2- 8 f 0.4171(3) 0.0828(15) 0.7151(4) 1. 0 0.027(3) 
+O10 O2- 8 f 0.3252(3) 0.2929(16) 0.6383(4) 1. 0 0.026(3) 
+O11 O2- 8 f 0.4162(3) 0.5447(14) 0.6299(4) 1. 0 0.022(3) 
+O12 O2- 8 f 0.3829(3) 0.0369(14) 0.5567(4) 1. 0 0.018(3) 
+
+#End of data_54023-ICSD
+
+

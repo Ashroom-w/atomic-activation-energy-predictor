@@ -1,0 +1,126 @@
+data_423713-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                423713
+_audit_creation_date               2013/08/01
+_chemical_name_systematic
+;
+Distrontium Tetrakis(disulfato)silicate
+;
+_chemical_formula_structural       'Sr2 (Si (S2 O7)4)'
+_chemical_formula_sum              'O28 S8 Si1 Sr2'
+_publ_section_title
+;
+The unprecedented tetrakis-(disulfato)-silicate anion(Si (S2 O7)4)(4-
+), its germanium congener (Ge (S2 O7)4)(4-), and the tris-(disulfato)-
+metallates (M (S2 O7)3)(2-) (M = Si, Ge, Ti), stabilized by divalent 
+counter cations B2+ (B = Sr, Ba, Pb)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry - an Asian Journal' 2012 7 12 2912 2920 CAAJBI
+_publ_author_name
+;
+Logemann, C.;Riess, K.;Wickleder, M.S.
+;
+_cell_length_a                     6.98860(10)
+_cell_length_b                     12.9570(2)
+_cell_length_c                     12.2030(2)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   96.9950(10)
+_cell_angle_gamma                  90.00
+_cell_volume                       1096.77
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0251
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+S6+	6
+Si4+	4
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sr1 Sr2+ 4 e 0.698809(16) 0.135298(9) 0.340801(9) 1 0 0.01455(3) 
+S1 S6+ 4 e 1.21231(4) 0.02853(2) 0.39327(2) 1 0 0.01380(5) 
+S2 S6+ 4 e 0.96721(4) -0.08445(2) 0.22688(2) 1 0 0.01453(5) 
+Si1 Si4+ 2 a 1.0000 0.0000 0.0000 1 0 0.01429(8) 
+S3 S6+ 4 e 0.96600(4) 0.21622(2) 0.08843(2) 1 0 0.01658(6) 
+O1 O2- 4 e 1.06297(14) -0.02470(8) 0.14246(7) 1 0 0.02099(19) 
+O2 O2- 4 e 1.06405(14) 0.10388(8) 0.36938(9) 1 0 0.02271(19) 
+O3 O2- 4 e 0.89507(14) 0.11920(8) 0.02986(9) 1 0 0.02277(19) 
+O4 O2- 4 e 1.12157(13) -0.08117(7) 0.33022(7) 1 0 0.01851(17) 
+O5 O2- 4 e 1.38051(14) 0.04524(9) 0.34035(8) 1 0 0.0244(2) 
+O6 O2- 4 e 0.95363(15) -0.19124(8) 0.19930(8) 1 0 0.02271(19) 
+O7 O2- 4 e 0.79550(14) -0.03338(8) 0.24942(8) 1 0 0.0237(2) 
+O8 O2- 4 e 0.97693(16) 0.29815(8) 0.01287(9) 1 0 0.0273(2) 
+O9 O2- 4 e 0.87270(15) 0.23236(9) 0.18359(8) 1 0 0.0261(2) 
+O10 O2- 4 e 1.24413(16) -0.00730(9) 0.50434(7) 1 0 0.0249(2) 
+S4 S6+ 4 e 1.33794(4) 0.14567(2) 0.05872(2) 1 0 0.01553(6) 
+O11 O2- 4 e 1.18581(13) 0.18649(8) 0.13878(7) 1 0 0.01836(17) 
+O12 O2- 4 e 1.23137(13) 0.05698(8) -0.00079(8) 1 0 0.01874(17) 
+O13 O2- 4 e 1.49634(14) 0.11186(9) 0.13277(8) 1 0 0.0245(2) 
+O14 O2- 4 e 1.36841(15) 0.22523(8) -0.01727(8) 1 0 0.0238(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sr1 Sr2+ 0.01431(5) 0.01339(5) 0.01590(5) 0.00137(4) 0.00162(3) 0.00124(4)
+S1 S6+ 0.01352(11) 0.01587(13) 0.01172(11) -0.00087(9) 0.00038(9) 
+0.00117(9)
+S2 S6+ 0.01770(12) 0.01327(13) 0.01247(11) -0.00302(10) 0.00128(9) 
+-0.00051(9)
+Si1 Si4+ 0.01563(19) 0.0136(2) 0.01376(19) -0.00139(16) 0.00228(15) 
+0.00063(16)
+S3 S6+ 0.02010(13) 0.01344(13) 0.01660(12) 0.00053(10) 0.00386(10) 
+-0.00002(10)
+O1 O2- 0.0249(4) 0.0233(5) 0.0144(4) -0.0099(4) 0.0008(3) 0.0024(3)
+O2 O2- 0.0186(4) 0.0177(5) 0.0306(5) 0.0025(4) -0.0018(4) -0.0009(4)
+O3 O2- 0.0186(4) 0.0168(4) 0.0315(5) 0.0014(3) -0.0024(4) -0.0068(4)
+O4 O2- 0.0217(4) 0.0147(4) 0.0174(4) -0.0005(3) -0.0049(3) 0.0003(3)
+O5 O2- 0.0173(4) 0.0329(6) 0.0242(5) -0.0065(4) 0.0073(3) -0.0033(4)
+O6 O2- 0.0300(5) 0.0135(4) 0.0244(5) -0.0062(4) 0.0027(4) -0.0037(3)
+O7 O2- 0.0193(4) 0.0282(6) 0.0230(5) 0.0024(4) 0.0011(3) -0.0063(4)
+O8 O2- 0.0334(5) 0.0197(5) 0.0293(5) 0.0029(4) 0.0056(4) 0.0097(4)
+O9 O2- 0.0273(5) 0.0308(6) 0.0219(5) 0.0016(4) 0.0097(4) -0.0033(4)
+O10 O2- 0.0341(5) 0.0269(5) 0.0124(4) -0.0041(4) -0.0026(3) 0.0034(4)
+S4 S6+ 0.01501(12) 0.01692(14) 0.01428(12) -0.00297(10) 0.00022(9) 
+0.00156(9)
+O11 O2- 0.0193(4) 0.0198(5) 0.0160(4) -0.0009(3) 0.0019(3) -0.0015(3)
+O12 O2- 0.0191(4) 0.0198(4) 0.0180(4) -0.0052(3) 0.0046(3) -0.0029(3)
+O13 O2- 0.0175(4) 0.0342(6) 0.0205(4) 0.0025(4) -0.0034(3) 0.0016(4)
+O14 O2- 0.0258(5) 0.0229(5) 0.0233(4) -0.0059(4) 0.0053(4) 0.0065(4)
+#End of data_423713-ICSD
+
+

@@ -1,0 +1,84 @@
+data_186720-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                186720
+_audit_creation_date               2013/08/01
+_chemical_name_systematic
+;
+Strontium Iron Rhenium Oxide (8/5/5/28)
+;
+_chemical_formula_structural       'Sr8 Fe5 Re5 O28'
+_chemical_formula_sum              'Fe5 O28 Re5 Sr8'
+_publ_section_title
+;
+Structural, electronic and magnetic properties of a symmetrical Fe Re 
+O terminated (001)-oriented slab of double perovskite Sr2 Fe Re O6
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Chemistry and Physics' 2012 136 2-3 570 576 MCHPDR
+_publ_author_name                  'Zhang Yan;Ji, V.;Xu Kewei'
+_cell_length_a                     5.579
+_cell_length_b                     5.579
+_cell_length_c                     25.78
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       802.41
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P 4/m'
+_symmetry_Int_Tables_number        83
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y, x, -z'
+  2	'y, -x, -z'
+  3	'x, y, -z'
+  4	'-x, -y, -z'
+  5	'y, -x, z'
+  6	'-y, x, z'
+  7	'-x, -y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Fe3+	3
+O2-	-2
+Re5+	5
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+O1 O2- 8 l 0.2572 0.2572 0.8122 1. 0 
+Fe1 Fe3+ 2 g 0 0 0.8099 1. 0 
+Re1 Re5+ 2 h 0.5 0.5 0.8082 1. 0 
+O2 O2- 2 g 0 0 0.7324 1. 0 
+O3 O2- 2 h 0.5 0.5 0.7349 1. 0 
+Sr1 Sr2+ 4 i 0.5 0 0.7375 1. 0 
+O4 O2- 8 l 0.2464 0.2464 0.6564 1. 0 
+Fe2 Fe3+ 2 h 0.5 0.5 0.6531 1. 0 
+Re2 Re5+ 2 g 0 0 0.6563 1. 0 
+O5 O2- 2 g 0 0 0.5803 1. 0 
+O6 O2- 2 h 0.5 0.5 0.5764 1. 0 
+Sr2 Sr2+ 4 i 0.5 0 0.5780 1. 0 
+O7 O2- 4 k 0.2530 0.2530 0.5 1. 0 
+Fe3 Fe3+ 1 b 0 0 0.5 1. 0 
+Re3 Re5+ 1 d 0.5 0.5 0.5 1. 0 
+
+#End of data_186720-ICSD
+
+

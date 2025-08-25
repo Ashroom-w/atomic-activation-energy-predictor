@@ -1,0 +1,104 @@
+data_413082-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                413082
+_audit_creation_date               2008/07/07
+_audit_update_record               2009/02/01
+_chemical_name_systematic
+;
+Trisilver Trioxotrifluoromolybdate(VI) - Trisilver Molybdate(VI) 
+Chloride (1/1)
+;
+_chemical_formula_structural       '(Ag3 (Mo O3 F3)) (Ag3 (Mo O4) Cl)'
+_chemical_formula_sum              'Ag6 Cl1 F3 Mo2 O7'
+_publ_section_title
+;
+Alignment of acentric (Mo O3 F3)(3-) anions in a polar material: (Ag3 
+Mo O3 F3) (Ag3 Mo O4) Cl
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2003 175 * 27 33 JSSCBI
+2 'Acta Crystallographica, Section B: Structural Science'
+ 2008 64 * 426 437 ASBSDK
+_publ_author_name
+;
+Maggard, P.A.;Nault, T.S.;Stern, C.L.;Poeppelmeier, K.R.
+;
+_cell_length_a                     7.4488(6)
+_cell_length_b                     7.4488(6)
+_cell_length_c                     5.9190(7)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       284.41
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P 3 m 1'
+_symmetry_Int_Tables_number        156
+_refine_ls_R_factor_all            0.024
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, y, z'
+  2	'x, x-y, z'
+  3	'-y, -x, z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ag1+	1
+Cl1-	-1
+F1-	-1
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ag1 Ag1+ 3 d 0.82580(6) 0.65160 0.19300(8) 1. 0 0.0128(3) 
+Ag2 Ag1+ 3 d 0.49398(5) 0.98796 0.72715(10) 1. 0 0.0149(3) 
+Mo1 Mo6+ 1 b 0.3333 -.3333 1.2369(3) 1. 0 0.0086(4) 
+Mo2 Mo6+ 1 a 0 0 0.6866(2) 1. 0 0.0092(4) 
+Cl1 Cl1- 1 c 0.6667 0.3333 0.4935(7) 1. 0 0.0142(8) 
+F1 F1- 3 d 0.1164(3) 0.2328(7) 0.4429(9) 1. 0 0.0136(9) 
+O1 O2- 3 d 0.4605(5) -.079(1) 1.1252(12) 1. 0 0.0139(11) 
+O2 O2- 3 d 0.2460(10) 0.1230(5) 0.8133(12) 1. 0 0.0162(12) 
+O3 O2- 1 b 0.3333 -.3333 0.5389(18) 1. 0 0.0124(19) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ag1 Ag1+ 0.0125(3) 0.0172(4) 0.0104(7) 0.00862(18) -0.00050(17) -0.0010(3)
+Ag2 Ag1+ 0.0165(4) 0.0136(4) 0.0135(7) 0.00682(19) -0.00039(18) -0.0008(4)
+Mo1 Mo6+ 0.0083(4) 0.0083(4) 0.0092(11) 0.0041(2) 0 0
+Mo2 Mo6+ 0.0090(4) 0.0090(4) 0.0095(11) 0.0045(2) 0 0
+Cl1 Cl1- 0.0141(10) 0.0141(10) 0.014(2) 0.0071(5) 0 0
+F1 F1- 0.0144(17) 0.012(2) 0.014(2) 0.0058(10) 0.002(1) 0.004(2)
+O1 O2- 0.0124(19) 0.014(3) 0.016(3) 0.0069(14) -0.0014(12) -0.003(2)
+O2 O2- 0.019(3) 0.0136(18) 0.017(3) 0.0097(16) -0.006(3) -0.0030(15)
+O3 O2- 0.012(2) 0.012(2) 0.013(5) 0.0059(12) 0 0
+#End of data_413082-ICSD
+
+

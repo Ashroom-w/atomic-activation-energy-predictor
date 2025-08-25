@@ -1,0 +1,86 @@
+data_188495-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                188495
+_audit_creation_date               2014/02/01
+_chemical_name_systematic          'Barium Erbium Dimanganate(II,III)'
+_chemical_formula_structural       'Ba Er (Mn2 O5)'
+_chemical_formula_sum              'Ba1 Er1 Mn2 O5'
+_publ_section_title
+;
+Synthesis, crystal structure and electrical properties of A-site 
+cation ordered Ba Er Mn2 O5 and Ba Er Mn2 O6
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2013 203 * 68 73 JSSCBI
+2 'Materials Research Bulletin' 1999 34 1 1 9 MRBUAC
+_publ_author_name
+;
+Swierczek, Konrad;Klimkowicz, Alicja;Zheng, Kun;Dabrowski, Bogdan
+;
+_cell_length_a                     5.5424(1)
+_cell_length_b                     5.5424(1)
+_cell_length_c                     7.6422(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       234.75
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 4/n m m Z'
+_symmetry_Int_Tables_number        129
+_refine_ls_R_factor_all            0.0493
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'y+1/2, x+1/2, -z'
+  2	'-y, x+1/2, -z'
+  3	'y+1/2, -x, -z'
+  4	'-y, -x, -z'
+  5	'x+1/2, y+1/2, -z'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y, -z'
+  8	'-x, -y, -z'
+  9	'-y+1/2, -x+1/2, z'
+ 10	'y, -x+1/2, z'
+ 11	'-y+1/2, x, z'
+ 12	'y, x, z'
+ 13	'-x+1/2, -y+1/2, z'
+ 14	'x, -y+1/2, z'
+ 15	'-x+1/2, y, z'
+ 16	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Er3+	3
+Mn2+	2
+Mn3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Er1 Er3+ 2 b 0.750 0.250 0.5 1. 0 
+Ba1 Ba2+ 2 a 0.750 0.250 0 1. 0 
+Mn1 Mn3+ 2 c 0.250 0.250 0.277(1) 1. 0 
+Mn2 Mn2+ 2 c 0.250 0.250 -0.251(1) 1. 0 
+O1 O2- 8 j 0.491 0.491 0.316 1. 0 
+O2 O2- 2 c 0.250 0.250 0.007 1. 0 
+
+#End of data_188495-ICSD
+
+

@@ -1,0 +1,105 @@
+data_428804-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                428804
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Pentastrontium Tetradecaoxo-hexagallate
+;
+_chemical_formula_structural       'Sr5 Ga6 O14'
+_chemical_formula_sum              'Ga6 O14 Sr5'
+_publ_section_title
+;
+High-pressure synthesis and crystal structures of the strontium 
+oxogallates Sr2 Ga2 O5 and Sr5 Ga6 O14
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2015 228 * 27 35 JSSCBI
+_publ_author_name
+;
+Kahlenberg, Volker;Goettgens, Valerie;Mair, Philipp;Schmidmair, 
+Daniela
+;
+_cell_length_a                     8.1426(3)
+_cell_length_b                     8.1803(3)
+_cell_length_c                     10.8755(4)
+_cell_angle_alpha                  90
+_cell_angle_beta                   91.970(4)
+_cell_angle_gamma                  90
+_cell_volume                       723.97
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.026
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ga3+	3
+O2-	-2
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sr1 Sr2+ 2 c 0 0.5 0 1 0 0.0148(3) 
+Sr2 Sr2+ 4 e 0.40697(7) 0.24520(7) 0.00188(6) 1 0 0.00828(19) 
+Sr3 Sr2+ 4 e 0.15845(8) 0.90702(8) 0.97077(6) 1 0 0.0142(2) 
+Ga1 Ga3+ 4 e 0.73113(9) 0.41325(8) 0.24645(6) 1 0 0.0055(2) 
+Ga2 Ga3+ 4 e 0.61397(9) 0.05860(8) 0.28846(6) 1 0 0.0063(2) 
+Ga3 Ga3+ 4 e 0.89641(8) 0.77081(8) 0.26142(6) 1 0 0.0052(2) 
+O1 O2- 4 e 0.6616(6) 0.2621(5) 0.3602(4) 1 0 0.0104(10) 
+O2 O2- 4 e 0.8353(6) 0.5775(5) 0.3377(4) 1 0 0.0128(10) 
+O3 O2- 4 e 0.7727(5) 0.9183(5) 0.3488(4) 1 0 0.0096(10) 
+O4 O2- 4 e 0.5762(6) 0.4894(6) 0.1351(4) 1 0 0.0098(10) 
+O5 O2- 4 e 0.8979(5) 0.3172(6) 0.1618(4) 1 0 0.0091(10) 
+O6 O2- 4 e 0.8957(6) 0.7779(5) 0.0957(4) 1 0 0.0100(10) 
+O7 O2- 4 e 0.5893(6) 0.0579(6) 0.1236(4) 1 0 0.0110(10) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sr1 Sr2+ 0.0202(5) 0.0152(5) 0.0092(5) 0.0083(4) 0.0045(4) 0.0067(4)
+Sr2 Sr2+ 0.0078(3) 0.0088(3) 0.0083(4) 0.0014(2) 0.0000(2) 0.0009(2)
+Sr3 Sr2+ 0.0152(4) 0.0149(4) 0.0127(4) -0.0005(3) 0.0014(3) -0.0037(2)
+Ga1 Ga3+ 0.0065(4) 0.0050(4) 0.0050(4) -0.0006(3) 0.0005(3) -0.0002(3)
+Ga2 Ga3+ 0.0071(4) 0.0053(4) 0.0065(4) 0.0002(3) 0.0013(3) 0.0010(3)
+Ga3 Ga3+ 0.0062(4) 0.0051(3) 0.0043(4) -0.0004(3) -0.0003(3) -0.0001(3)
+O1 O2- 0.015(3) 0.008(2) 0.009(2) -0.0034(18) 0.002(2) 0.0017(18)
+O2 O2- 0.023(3) 0.007(2) 0.008(2) -0.006(2) -0.001(2) 0.0016(18)
+O3 O2- 0.010(2) 0.011(2) 0.009(2) 0.0052(18) 0.0034(19) -0.0013(18)
+O4 O2- 0.010(2) 0.014(2) 0.006(2) 0.0039(18) 0.0000(19) 0.0029(18)
+O5 O2- 0.007(2) 0.015(2) 0.005(2) 0.0043(18) 0.0016(18) 0.0010(18)
+O6 O2- 0.014(3) 0.011(2) 0.005(2) 0.0009(19) 0.0006(19) -0.0007(18)
+O7 O2- 0.011(2) 0.014(2) 0.007(2) 0.0029(19) -0.0014(19) 0.0014(18)
+#End of data_428804-ICSD
+
+

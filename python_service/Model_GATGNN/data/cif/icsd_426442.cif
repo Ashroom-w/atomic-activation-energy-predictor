@@ -1,0 +1,107 @@
+data_426442-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                426442
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Tetrabarium Silver Indium Hexasulfide
+;
+_chemical_formula_structural       'Ba4 Ag In S6'
+_chemical_formula_sum              'Ag1 Ba4 In1 S6'
+_publ_section_title
+;
+Synthesis, structure and bonding, optical properties of Ba4 M Tr Q6 
+(M = Cu, Ag; Tr = Ga, In; Q = S, Se)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry - an Asian Journal' 2014 9 4 1123 1131 CAAJBI
+_publ_author_name
+;
+Lei, Xiao-Wu;Yang, Min;Xia, Sheng-Qing;Liu, Xiao-Cun;Pan, Ming-
+Yan;Li, Xin;Tao, Xu-Tang
+;
+_cell_length_a                     8.7241(10)
+_cell_length_b                     8.8799(11)
+_cell_length_c                     17.793(2)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   104.144(4)
+_cell_angle_gamma                  90.00
+_cell_volume                       1336.62
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.02
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ag1+	1
+Ba2+	2
+In3+	3
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 4 e 0.21817(7) 0.08060(4) 0.213948(17) 1 0 0.01205(9) 
+Ba2 Ba2+ 4 e 0.74550(7) 0.07717(4) 0.214301(17) 1 0 0.01184(8) 
+Ba3 Ba2+ 4 e 0.09768(8) 0.25763(3) 0.458461(17) 1 0 0.01211(8) 
+Ba4 Ba2+ 4 e 0.38929(9) 0.76602(3) 0.040706(18) 1 0 0.01314(8) 
+In1 In3+ 4 e 0.44389(9) 0.38084(4) 0.132204(18) 1 0 0.01058(8) 
+Ag1 Ag1+ 4 e 0.06211(12) 0.87258(4) 0.36681(2) 1 0 0.02025(10) 
+S1 S2- 4 e 0.6635(3) 0.51496(14) 0.09716(7) 1 0 0.0142(3) 
+S2 S2- 4 e 0.5124(4) 0.31989(14) 0.27163(6) 1 0 0.0129(2) 
+S3 S2- 4 e 0.4081(3) 0.12836(12) 0.07365(7) 1 0 0.0121(2) 
+S4 S2- 4 e 0.1860(3) 0.50963(15) 0.09793(8) 1 0 0.0129(3) 
+S5 S2- 4 e 0.0130(4) 0.31111(13) 0.27939(6) 1 0 0.0127(2) 
+S6 S2- 4 e 0.9026(3) 0.11353(13) 0.06961(7) 1 0 0.0113(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.0113(2) 0.01183(15) 0.01335(14) -0.0001(2) 0.00375(18) 
+-0.00013(11)
+Ba2 Ba2+ 0.0111(2) 0.01165(15) 0.01312(14) -0.0002(2) 0.00370(18) 
+0.00018(11)
+Ba3 Ba2+ 0.0125(2) 0.01335(17) 0.01095(15) -0.0001(2) 0.0038(3) 
+-0.00024(10)
+Ba4 Ba2+ 0.0133(2) 0.01353(18) 0.01345(15) 0.0006(2) 0.0050(3) 0.00193(10)
+In1 In3+ 0.0114(2) 0.00973(17) 0.01141(16) 0.0024(3) 0.0044(3) 0.00024(12)
+Ag1 Ag1+ 0.0282(3) 0.0160(2) 0.0170(2) -0.0041(4) 0.0063(4) -0.00040(14)
+S1 S2- 0.0117(8) 0.0147(6) 0.0168(6) -0.0002(8) 0.0044(9) 0.0027(5)
+S2 S2- 0.0154(7) 0.0137(6) 0.0102(5) 0.0013(10) 0.0043(11) -0.0001(4)
+S3 S2- 0.0139(7) 0.0098(6) 0.0132(6) 0.0034(8) 0.0044(10) -0.0017(4)
+S4 S2- 0.0093(8) 0.0137(6) 0.0159(6) 0.0010(8) 0.0034(8) 0.0015(4)
+S5 S2- 0.0153(7) 0.0126(6) 0.0110(5) 0.0002(9) 0.0052(11) -0.0008(4)
+S6 S2- 0.0112(7) 0.0110(6) 0.0120(5) -0.0011(8) 0.0032(9) 0.0002(4)
+#End of data_426442-ICSD
+
+

@@ -1,0 +1,80 @@
+data_195383-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                195383
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Holmium Fluoride Selenide'
+_chemical_formula_structural       'Ho F Se'
+_chemical_formula_sum              'F1 Ho1 Se1'
+_publ_section_title
+;
+Synthesis and crystal structures of the dimorphic holmium(III) 
+fluoride selenide Ho F Se
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie, Supplement Issue'
+ 2014 34 * 139 139 ZKSUP2
+_publ_author_name
+;
+Zimmermann, Dirk D.;Schleid, Thomas
+;
+_cell_length_a                     9.9345(6)
+_cell_length_b                     4.1112(3)
+_cell_length_c                     18.7736(11)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       766.76
+_cell_formula_units_Z              12
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.085
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+F1-	-1
+Ho3+	3
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ho1 Ho3+ 4 c 0.09134(9) 0.250 0.08317(5) 1. 0 0.0159(2) 
+Ho2 Ho3+ 4 c 0.25352(9) 0.250 0.75952(5) 1. 0 0.0169(2) 
+Ho3 Ho3+ 4 c 0.08452(9) 0.250 0.41288(5) 1. 0 0.0189(3) 
+F1 F1- 4 c 0.1975(11) 0.250 0.3056(6) 1. 0 0.0180(26) 
+F2 F1- 4 c 0.3685(13) 0.250 0.8696(7) 1. 0 0.0301(31) 
+F3 F1- 4 c 0.4872(15) 0.250 0.9868(8) 1. 0 0.0372(35) 
+Se1 Se2- 4 c 0.33592(19) 0.250 0.15902(10) 1. 0 0.0158(4) 
+Se2 Se2- 4 c 0.33547(19) 0.250 0.48680(10) 1. 0 0.0154(4) 
+Se3 Se2- 4 c 0.49438(18) 0.250 0.67782(11) 1. 0 0.0146(5) 
+
+#End of data_195383-ICSD
+
+

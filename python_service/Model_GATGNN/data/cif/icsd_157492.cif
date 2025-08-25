@@ -1,0 +1,117 @@
+data_157492-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                157492
+_audit_creation_date               2008/02/01
+_chemical_name_systematic
+;
+Pentacopper Tecto-diantimonosilicate
+;
+_chemical_formula_structural       'Cu5 ((Sb2 O8) (Si O4))'
+_chemical_formula_sum              'Cu5 O12 Sb2 Si1'
+_publ_section_title
+;
+Cu5 Sb2 O8 Si O4, an open framework structure with copper uncommon 
+coordination modes : Cu(2+2+2) O6 and Cu(4+4) O8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Research Bulletin' 2007 42 * 1539 1549 MRBUAC
+_publ_author_name
+;
+Fakhfakh, M.;Seguatni, A.;Molinie, P.;Jouini, N.
+;
+_cell_length_a                     19.031(2)
+_cell_length_b                     9.3944(6)
+_cell_length_c                     9.602(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1716.69
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P c c a'
+_symmetry_Int_Tables_number        54
+_refine_ls_R_factor_all            0.0432
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x+1/2, y, z+1/2'
+  3	'x+1/2, y, -z'
+  4	'-x, -y, -z'
+  5	'-x, y, -z+1/2'
+  6	'x+1/2, -y, -z+1/2'
+  7	'-x+1/2, -y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+Sb5+	5
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Si1 Si4+ 8 f 0.6270(2) 0.2542(6) -0.0082(6) 1. 0 0.0045(5) 
+Sb1 Sb5+ 8 f 0.62439(5) 0.5159(1) 0.22616(8) 1. 0 0.0043(2) 
+Sb2 Sb5+ 4 d 0.750 0 0.0399(1) 1. 0 0.0048(3) 
+Sb3 Sb5+ 4 a 0.5 0 0 1. 0 0.0046(3) 
+Cu1 Cu2+ 4 c 0.5 -0.2172(3) 0.250 1. 0 0.0071(5) 
+Cu2 Cu2+ 4 c 0.5 0.2798(3) 0.250 1. 0 0.0063(5) 
+Cu3 Cu2+ 4 e 0.750 0.5 0.4569(2) 1. 0 0.0060(5) 
+Cu4 Cu2+ 8 f 0.37595(9) 0.0213(3) 0.2243(2) 1. 0 0.0072(3) 
+Cu5 Cu2+ 4 b 0.5 0.5 0 1. 0 0.0071(5) 
+Cu6 Cu2+ 8 f 0.7511(2) 0.2474(4) 0.2456(2) 1. 0 0.0089(3) 
+Cu7 Cu2+ 8 f 0.62302(8) 0.7469(4) -0.0014(3) 1. 0 0.0116(3) 
+O1 O2- 8 f 0.4481(5) 0.144(2) 0.1224(8) 1. 0 0.009(2) 
+O2 O2- 8 f 0.8103(5) 0.605(2) 0.5911(8) 1. 0 0.010(2) 
+O3 O2- 8 f 0.6959(5) 0.398(1) 0.3095(9) 1. 0 0.009(2) 
+O4 O2- 8 f 0.8064(4) 0.0950(9) 0.1840(7) 1. 0 0.006(2) 
+O5 O2- 8 f 0.4443(5) 0.431(1) 0.1466(8) 1. 0 0.009(2) 
+O6 O2- 8 f 0.5563(5) -0.064(1) 0.1533(8) 1. 0 0.008(2) 
+O7 O2- 8 f 0.5547(5) -0.355(2) 0.1355(8) 1. 0 0.009(2) 
+O8 O2- 8 f 0.6924(5) -0.107(1) -0.0951(8) 1. 0 0.008(2) 
+O9 O2- 8 f 0.6608(4) 0.3357(9) -0.1404(8) 1. 0 0.008(2) 
+O10 O2- 8 f 0.5693(4) 0.1431(9) -0.0673(8) 1. 0 0.008(2) 
+O11 O2- 8 f 0.5892(4) 0.3641(9) 0.0972(8) 1. 0 0.010(2) 
+O12 O2- 8 f 0.6878(4) 0.170(1) 0.0751(8) 1. 0 0.010(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Si1 Si4+ 0.006(2) 0.003(1) 0.004(2) 0.002(3) 0.001(2) 0.001(1)
+Sb1 Sb5+ 0.0053(3) 0.0024(3) 0.0051(3) 0.0002(4) 0.0002(2) 0.0004(4)
+Sb2 Sb5+ 0.0057(5) 0.0026(6) 0.0062(4) 0.0005(7) 0. 0.
+Sb3 Sb5+ 0.0064(5) 0.0024(6) 0.0050(4) 0.0003(7) 0.0003(3) -0.0008(7)
+Cu1 Cu2+ 0.009(2) 0.006(2) 0.007(1) 0. -0.0002(7) 0.
+Cu2 Cu2+ 0.009(2) 0.003(1) 0.008(1) 0. -0.0012(7) 0.
+Cu3 Cu2+ 0.0062(9) 0.007(2) 0.0057(7) -0.001(2) 0. 0.
+Cu4 Cu2+ 0.0074(6) 0.0073(6) 0.0070(5) 0.0004(7) 0.0005(4) 0.0004(7)
+Cu5 Cu2+ 0.0057(9) 0.008(2) 0.0072(8) 0.002(2) 0.0014(6) 0.003(2)
+Cu6 Cu2+ 0.0087(5) 0.0054(5) 0.0126(5) 0.0019(4) -0.0011(5) -0.0036(5)
+Cu7 Cu2+ 0.0066(5) 0.0119(6) 0.0164(5) 0.003(2) -0.0009(9) 0.0091(5)
+#End of data_157492-ICSD
+
+

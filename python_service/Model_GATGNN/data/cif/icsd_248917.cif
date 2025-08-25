@@ -1,0 +1,117 @@
+data_248917-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                248917
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Cerium(IV) Tellurium(IV) Oxygen Chloride (2/4/11/2)
+;
+_chemical_formula_structural       'Ce2 Te4 O11 Cl2'
+_chemical_formula_sum              'Ce2 Cl2 O11 Te4'
+_publ_section_title
+;
+Unusual coordination for plutonium(IV), cerium(IV), and zirconium(IV) 
+in the cationic layered materials [M2Te4O11]X2 (M = Pu, Ce, Zr; X = 
+Cl, Br)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2012 51 21 11949 11954 INOCAJ
+_publ_author_name
+;
+Lin, Jian;Cross, Justin N.;Diwu, Juan;Polinski, Matthew J.;Villa, 
+Eric M.;Albrecht-Schmitt, Thomas E.
+;
+_cell_length_a                     8.1046(19)
+_cell_length_b                     9.521(2)
+_cell_length_c                     10.423(3)
+_cell_angle_alpha                  108.537(2)
+_cell_angle_beta                   108.932(2)
+_cell_angle_gamma                  98.327(2)
+_cell_volume                       693.18
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0436
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ce4+	4
+Cl1-	-1
+O2-	-2
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ce1 Ce4+ 2 i 0.12158(8) 0.38211(7) 0.38334(6) 1 0 0.00954(15) 
+Ce2 Ce4+ 2 i 0.62110(7) -0.11337(7) -0.11836(6) 1 0 0.00876(14) 
+Te1 Te4+ 2 i 0.00468(10) 0.27056(8) -0.00676(8) 1 0 0.01062(16) 
+Te2 Te4+ 2 i 0.25467(10) 0.50808(8) 0.80301(8) 1 0 0.01215(17) 
+Te3 Te4+ 2 i 0.20371(10) 0.03580(8) -0.26329(8) 1 0 0.01247(17) 
+Te4 Te4+ 2 i 0.53039(10) 0.23467(8) 0.54670(8) 1 0 0.01261(17) 
+Cl1 Cl1- 2 i 0.3712(5) 0.6047(4) 1.1132(3) 1 0 0.0302(8) 
+Cl2 Cl1- 2 i -0.1107(6) 0.1230(6) -0.3790(4) 1 0 0.0453(10) 
+O1 O2- 2 i 0.4004(11) 0.0110(10) -0.1181(9) 1 0 0.0153(16) 
+O2 O2- 2 i 0.3366(12) 0.3191(11) 0.5293(11) 1 0 0.026(2) 
+O3 O2- 2 i 0.5125(13) -0.1444(11) -0.3494(10) 1 0 0.027(2) 
+O4 O2- 2 i 0.1134(11) 0.4923(10) 0.6108(9) 1 0 0.0149(16) 
+O5 O2- 2 i 0.1660(11) 0.1432(9) -0.0894(9) 1 0 0.0144(16) 
+O6 O2- 2 i 0.0750(11) 0.6082(9) 0.8452(9) 1 0 0.0131(16) 
+O7 O2- 2 i 0.8254(11) -0.2621(9) -0.1656(9) 1 0 0.0133(16) 
+O8 O2- 2 i 0.0587(10) -0.1572(9) -0.3198(8) 1 0 0.0139(16) 
+O9 O2- 2 i 0.3001(11) 0.5892(9) 0.4135(9) 1 0 0.0182(18) 
+O10 O2- 2 i 0.4319(10) 0.6762(9) 0.8410(9) 1 0 0.0147(16) 
+O11 O2- 2 i -0.1737(10) 0.0931(9) -0.0622(8) 1 0 0.0108(15) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ce1 Ce4+ 0.0043(3) 0.0112(3) 0.0058(3) 0.0003(2) 0.0000(2) -0.0032(2)
+Ce2 Ce4+ 0.0040(3) 0.0091(3) 0.0068(3) -0.0001(2) 0.0003(2) -0.0022(2)
+Te1 Te4+ 0.0151(3) 0.0068(3) 0.0146(3) 0.0028(3) 0.0101(3) 0.0057(3)
+Te2 Te4+ 0.0138(3) 0.0110(3) 0.0162(4) 0.0040(3) 0.0073(3) 0.0092(3)
+Te3 Te4+ 0.0182(4) 0.0120(3) 0.0143(3) 0.0069(3) 0.0100(3) 0.0093(3)
+Te4 Te4+ 0.0178(4) 0.0095(3) 0.0162(4) 0.0046(3) 0.0098(3) 0.0086(3)
+Cl1 Cl1- 0.0425(17) 0.0467(18) 0.0148(13) 0.0365(15) 0.0121(12) 0.0173(12)
+Cl2 Cl1- 0.062(2) 0.079(2) 0.0242(15) 0.0619(19) 0.0231(14) 0.0317(16)
+O1 O2- 0.009(4) 0.019(4) 0.016(4) 0.004(3) 0.005(3) 0.004(3)
+O2 O2- 0.011(4) 0.030(5) 0.033(5) 0.004(4) 0.003(4) 0.013(4)
+O3 O2- 0.029(5) 0.027(5) 0.013(4) -0.003(4) 0.004(4) 0.002(4)
+O4 O2- 0.010(4) 0.023(4) 0.009(4) 0.004(3) 0.004(3) 0.002(3)
+O5 O2- 0.016(4) 0.014(4) 0.014(4) 0.007(3) 0.009(3) 0.002(3)
+O6 O2- 0.013(4) 0.019(4) 0.012(4) 0.009(3) 0.010(3) 0.005(3)
+O7 O2- 0.012(4) 0.016(4) 0.012(4) 0.005(3) 0.005(3) 0.005(3)
+O8 O2- 0.010(4) 0.014(4) 0.009(4) -0.004(3) 0.002(3) -0.002(3)
+O9 O2- 0.009(4) 0.011(4) 0.021(4) -0.007(3) 0.008(3) -0.007(3)
+O10 O2- 0.008(4) 0.009(4) 0.018(4) -0.004(3) 0.002(3) -0.001(3)
+O11 O2- 0.007(3) 0.007(3) 0.012(4) -0.002(3) 0.003(3) -0.001(3)
+#End of data_248917-ICSD
+
+

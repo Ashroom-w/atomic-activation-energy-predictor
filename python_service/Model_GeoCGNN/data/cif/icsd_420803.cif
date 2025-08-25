@@ -1,0 +1,126 @@
+data_420803-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                420803
+_audit_creation_date               2010/08/01
+_chemical_name_systematic          'Tricesium Iron Tetramolybdate'
+_chemical_formula_structural       'Cs3 Fe (Mo4 O15)'
+_chemical_formula_sum              'Cs3 Fe1 Mo4 O15'
+_publ_section_title
+;
+Phase formation features in the systems M2 Mo O4 - Fe2 (Mo O4)3 (M = 
+Rb, Cs) and crystal structures of new double polymolybdates M3 Fe Mo4 
+O15
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2010 183 3 712 719 JSSCBI
+_publ_author_name
+;
+Khal'baeva, K.M.;Solodovnikov, S.F.;Khaikina, E.G.;Kadyrova, 
+Y.M.;Solodovnikova, Z.A.;Basovich, O.M.
+;
+_cell_length_a                     11.5500(9)
+_cell_length_b                     9.9929(7)
+_cell_length_c                     14.5128(11)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.676(2)
+_cell_angle_gamma                  90.00
+_cell_volume                       1674.92
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0681
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cs1+	1
+Fe3+	3
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cs1 Cs1+ 4 e 0.24230(8) 0.31955(8) 0.56084(6) 1 0 0.0218(2) 
+Cs2 Cs1+ 4 e 0.51342(11) 0.37641(10) 0.31476(6) 1 0 0.0314(2) 
+Cs3 Cs1+ 4 e 0.48984(10) -0.11310(10) 0.18193(6) 1 0 0.0281(2) 
+Mo1 Mo6+ 4 e 0.39319(9) 0.22446(10) 0.05858(8) 1 0 0.0128(2) 
+Mo2 Mo6+ 4 e 0.09173(9) 0.20394(11) 0.06972(8) 1 0 0.0149(2) 
+Mo3 Mo6+ 4 e 0.74273(9) 0.56485(11) 0.12589(7) 1 0 0.0134(2) 
+Mo4 Mo6+ 4 e 0.24114(10) 0.51804(12) 0.14400(7) 1 0 0.0166(2) 
+Fe1 Fe3+ 2 b 0.5000 0.5000 0.0000 1 0 0.0137(5) 
+Fe2 Fe3+ 2 c 0.0000 0.5000 0.0000 1 0 0.0142(5) 
+O1 O2- 4 e 0.3813(9) 0.0650(9) 0.0139(7) 1 0 0.0204(19) 
+O2 O2- 4 e 0.4716(9) 0.1972(10) 0.1582(8) 1 0 0.023(2) 
+O3 O2- 4 e 0.5016(8) 0.3033(9) -0.0157(7) 1 0 0.0157(17) 
+O4 O2- 4 e 0.2374(8) 0.2545(9) 0.1115(6) 1 0 0.0166(17) 
+O5 O2- 4 e 0.3641(8) 0.4546(10) 0.0751(8) 1 0 0.022(2) 
+O6 O2- 4 e 0.2682(10) 0.2725(10) -0.0788(8) 1 0 0.026(2) 
+O7 O2- 4 e 0.1108(9) 0.0476(11) 0.0217(8) 1 0 0.024(2) 
+O8 O2- 4 e -0.0003(9) 0.1800(11) 0.1610(7) 1 0 0.022(2) 
+O9 O2- 4 e 0.0160(8) 0.3019(10) -0.0154(7) 1 0 0.0188(19) 
+O10 O2- 4 e 0.7788(12) 0.5769(16) 0.2408(8) 1 0 0.042(3) 
+O11 O2- 4 e 0.8499(9) 0.4712(11) 0.0667(9) 1 0 0.028(2) 
+O12 O2- 4 e 0.6078(8) 0.4816(10) 0.1139(7) 1 0 0.0191(18) 
+O13 O2- 4 e 0.2510(12) 0.6894(11) 0.1331(9) 1 0 0.035(3) 
+O14 O2- 4 e 0.2646(10) 0.4812(12) 0.2583(7) 1 0 0.025(2) 
+O15 O2- 4 e 0.0919(9) 0.4710(12) 0.1162(7) 1 0 0.025(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cs1 Cs1+ 0.0246(4) 0.0147(4) 0.0259(4) 0.0008(3) -0.0021(3) 0.0005(3)
+Cs2 Cs1+ 0.0555(7) 0.0222(4) 0.0165(4) 0.0068(4) -0.0047(4) -0.0017(3)
+Cs3 Cs1+ 0.0455(6) 0.0220(4) 0.0171(4) 0.0059(4) 0.0075(4) 0.0005(3)
+Mo1 Mo6+ 0.0123(4) 0.0100(4) 0.0162(5) 0.0005(3) 0.0002(4) -0.0020(4)
+Mo2 Mo6+ 0.0138(5) 0.0141(5) 0.0168(5) -0.0007(4) -0.0004(4) -0.0028(4)
+Mo3 Mo6+ 0.0145(5) 0.0128(4) 0.0130(4) 0.0002(4) 0.0004(4) -0.0014(3)
+Mo4 Mo6+ 0.0166(5) 0.0198(5) 0.0134(5) 0.0027(4) 0.0035(4) 0.0028(4)
+Fe1 Fe3+ 0.0136(11) 0.0099(11) 0.0175(12) -0.0025(9) 0.0020(9) 0.0012(9)
+Fe2 Fe3+ 0.0146(11) 0.0091(11) 0.0189(12) 0.0021(9) 0.0018(9) 0.0001(9)
+O1 O2- 0.027(5) 0.009(4) 0.026(5) 0.001(4) 0.001(4) -0.004(4)
+O2 O2- 0.026(5) 0.013(4) 0.029(5) -0.002(4) -0.008(4) 0.002(4)
+O3 O2- 0.016(4) 0.011(4) 0.020(4) -0.001(3) 0.001(3) -0.001(3)
+O4 O2- 0.020(4) 0.012(4) 0.017(4) 0.000(3) 0.004(3) -0.004(3)
+O5 O2- 0.018(4) 0.013(4) 0.036(6) 0.001(3) 0.007(4) 0.005(4)
+O6 O2- 0.030(5) 0.009(4) 0.040(6) 0.000(4) -0.004(5) 0.004(4)
+O7 O2- 0.016(4) 0.020(5) 0.036(6) 0.007(4) -0.002(4) -0.005(4)
+O8 O2- 0.025(5) 0.023(5) 0.018(5) -0.002(4) 0.004(4) -0.003(4)
+O9 O2- 0.019(4) 0.018(5) 0.020(5) 0.005(4) -0.001(4) -0.004(4)
+O10 O2- 0.042(7) 0.065(10) 0.019(5) -0.003(7) -0.010(5) -0.006(6)
+O11 O2- 0.020(5) 0.016(5) 0.049(7) 0.003(4) 0.014(5) 0.003(5)
+O12 O2- 0.020(4) 0.019(4) 0.019(4) -0.001(4) -0.003(4) 0.001(4)
+O13 O2- 0.048(7) 0.016(5) 0.041(7) 0.003(5) 0.004(6) -0.007(5)
+O14 O2- 0.029(5) 0.032(6) 0.015(4) -0.004(5) -0.002(4) 0.004(4)
+O15 O2- 0.019(5) 0.037(6) 0.020(5) 0.005(4) -0.003(4) 0.000(4)
+#End of data_420803-ICSD
+
+

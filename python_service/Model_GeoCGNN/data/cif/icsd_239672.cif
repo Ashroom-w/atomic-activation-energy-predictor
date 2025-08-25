@@ -1,0 +1,74 @@
+data_239672-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                239672
+_audit_creation_date               2016/08/01
+_chemical_name_systematic          'Distrontium Chromium Osmate(V)'
+_chemical_formula_structural       'Ca2 Cr Os O6'
+_chemical_formula_sum              'Ca2 Cr1 O6 Os1'
+_publ_section_title
+;
+The effect of chemical pressure on the structure and properties of A2 
+Cr Os O6 (A =Sr, Ca) ferrimagnetic double perovskite
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2016 238 * 46 52 JSSCBI
+_publ_author_name
+;
+Morrow, Ryan;Soliz, Jennifer R.;Hauser, Adam J.;Gallagher, James 
+C.;Susner, Michael A.;Sumption, Michael D.;Aczel, Adam A.;Yan, 
+Jiaqiang;Yang, Fengyuan;Woodward, Patrick M.
+;
+_cell_length_a                     5.36287(9)
+_cell_length_b                     5.4541(1)
+_cell_length_c                     7.6321(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.074(2)
+_cell_angle_gamma                  90.
+_cell_volume                       223.24
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0389
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ca2+	2
+Cr3+	3
+O2-	-2
+Os5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ca1 Ca2+ 4 e -.0086(4) 0.0434(2) 0.2505(5) 1. 0 
+O1 O2- 4 e 0.2050(4) 0.2081(5) -0.0403(4) 1. 0 
+O2 O2- 4 e 0.2069(4) 0.2073(5) 0.5417(4) 1. 0 
+O3 O2- 4 e 0.4211(3) -0.0199(3) 0.2519(4) 1. 0 
+Cr1 Cr3+ 2 b 0 0 0.5 1. 0 
+Os1 Os5+ 2 a 0 0 0 1. 0 
+
+#End of data_239672-ICSD
+
+

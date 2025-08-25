@@ -1,0 +1,91 @@
+data_423994-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                423994
+_audit_creation_date               2012/08/01
+_chemical_name_systematic          'Dirubidium Oxotrisulfidomolybdate'
+_chemical_formula_structural       'Rb2 Mo O S3'
+_chemical_formula_sum              'Mo1 O1 Rb2 S3'
+_publ_section_title
+;
+Gemischte Alkalimetall-Thiooxomolybdate A2 [Mo O(x) S(4-x)] (x = 1, 
+2, 3; A = K, Rb, Cs, NH4). Synthesen, Kristallstrukturen und 
+Eigenschaften
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 2012 67 2 127 148 ZNBSEN
+_publ_author_name                  'Lehner, A.J.;Kraut, K.;Roehr, C.'
+_cell_length_a                     9.4062(4)
+_cell_length_b                     7.1332(4)
+_cell_length_c                     11.6456(5)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       781.38
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0281
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mo6+	6
+O2-	-2
+Rb1+	1
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 4 c 0.45414(4) 0.2500 0.80819(3) 1 0 0.03414(10) 
+Rb2 Rb1+ 4 c 0.16444(4) 0.2500 0.12427(4) 1 0 0.04554(13) 
+Mo1 Mo6+ 4 c 0.24157(3) 0.2500 0.45161(2) 1 0 0.02235(8) 
+S1 S2- 4 c 0.01670(11) 0.2500 0.40154(9) 1 0 0.0379(2) 
+S2 S2- 8 d 0.34417(8) 0.49666(11) 0.37778(8) 1 0 0.04156(19) 
+O1 O2- 4 c 0.2578(3) 0.2500 0.5997(2) 1 0 0.0527(10) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Rb1 Rb1+ 0.0296(2) 0.0436(2) 0.02914(19) 0.000 -0.00076(15) 0.000
+Rb2 Rb1+ 0.0267(2) 0.0813(4) 0.0286(2) 0.000 0.00158(15) 0.000
+Mo1 Mo6+ 0.01914(14) 0.03088(15) 0.01702(13) 0.000 -0.00019(10) 0.000
+S1 S2- 0.0197(4) 0.0601(7) 0.0339(5) 0.000 -0.0032(4) 0.000
+S2 S2- 0.0353(4) 0.0288(3) 0.0606(5) -0.0029(3) 0.0086(3) 0.0047(3)
+O1 O2- 0.0334(16) 0.108(3) 0.0165(13) 0.000 -0.0029(12) 0.000
+#End of data_423994-ICSD
+
+

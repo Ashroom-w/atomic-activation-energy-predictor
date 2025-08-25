@@ -1,0 +1,85 @@
+data_239813-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                239813
+_audit_creation_date               2016/08/01
+_chemical_name_systematic          'Distrontium Zinc Tungstate'
+_chemical_formula_structural       'Sr2 Zn W O6'
+_chemical_formula_sum              'O6 Sr2 W1 Zn1'
+_publ_section_title
+;
+Pressure-induced structural and electronic transition in Sr2 Zn W O6 
+double perovskite
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2016 55 13 6770 6775 INOCAJ
+_publ_author_name
+;
+Li, Nana;Manoun, Bouchaib;Tang, Lingyun;Ke, Feng;Liu, Fengliang;Dong, 
+Haini;Lazor, Peter;Yang, Wenge
+;
+_cell_length_a                     7.72554(25)
+_cell_length_b                     7.7295(8)
+_cell_length_c                     7.8550(7)
+_cell_angle_alpha                  90.0073(20)
+_cell_angle_beta                   89.244(7)
+_cell_angle_gamma                  89.314(7)
+_cell_volume                       468.98
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Sr2+	2
+W6+	6
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sr1 Sr2+ 2 i 0.26307 0.5065 0.4944 1.0 0 0.02415 
+Sr2 Sr2+ 2 i 0.22699 -0.03254 0.50702 1.0 0 0.02415 
+Sr3 Sr2+ 2 i 0.25412 0.35101 -0.00562 1.0 0 0.02415 
+Sr4 Sr2+ 2 i 0.75261 0.01119 0.01669 1.0 0 0.02415 
+Zn1 Zn2+ 2 i -0.01271 0.24671 0.73315 1.0 0 0.02215 
+Zn2 Zn2+ 2 i 0.4972 0.25865 0.24848 1.0 0 0.02215 
+W1 W6+ 2 i -0.00131 0.24608 0.24698 1.0 0 0.02485 
+W2 W6+ 2 i 0.49927 0.25426 0.74451 1.0 0 0.02485 
+O1 O2- 2 i 0.01723 0.02838 0.26492 1.0 0 0.0229 
+O2 O2- 2 i -0.04228 0.31243 0.01668 1.0 0 0.0229 
+O3 O2- 2 i -0.00271 0.48093 0.27194 1.0 0 0.0229 
+O4 O2- 2 i -0.01015 0.22094 0.49365 1.0 0 0.0229 
+O5 O2- 2 i 0.24129 0.28453 0.23321 1.0 0 0.0229 
+O6 O2- 2 i 0.27082 0.22464 0.7869 1.0 0 0.0229 
+O7 O2- 2 i 0.21686 0.77502 0.70089 1.0 0 0.0229 
+O8 O2- 2 i 0.46755 -0.02822 0.2465 1.0 0 0.0229 
+O9 O2- 2 i 0.52263 0.28395 -0.01373 1.0 0 0.0229 
+O10 O2- 2 i 0.46638 0.23105 0.54169 1.0 0 0.0229 
+O11 O2- 2 i 0.53571 0.52916 0.28395 1.0 0 0.0229 
+O12 O2- 2 i 0.29257 0.71111 0.29255 1.0 0 0.0229 
+
+#End of data_239813-ICSD
+
+

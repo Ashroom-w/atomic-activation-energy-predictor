@@ -1,0 +1,107 @@
+data_194189-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                194189
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Dirubidium Dimagnesium Tritungstate
+;
+_chemical_formula_structural       'Rb2 Mg2 (W O4)3'
+_chemical_formula_sum              'Mg2 O12 Rb2 W3'
+_publ_section_title
+;
+Effect of the cation size on the framework structures of magnesium 
+tungstate, A4 Mg (W O4)3 (A = Na, K), R2 Mg2 (W O4)3 (R = Rb, Cs)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2015 44 12 5810 5817 DTARAF
+_publ_author_name
+;
+Han, Shujuan;Wang, Ying;Jing, Qun;Wu, Hongping;Pan, Shilie;Yang, 
+Zhihua
+;
+_cell_length_a                     10.7656(6)
+_cell_length_b                     10.7656(6)
+_cell_length_c                     10.7656(6)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       1247.71
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 21 3'
+_symmetry_Int_Tables_number        198
+_refine_ls_R_factor_all            0.0172
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-z+1/2, -x, y+1/2'
+  2	'-y+1/2, -z, x+1/2'
+  3	'-x+1/2, -y, z+1/2'
+  4	'-z, x+1/2, -y+1/2'
+  5	'-y, z+1/2, -x+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'z+1/2, -x+1/2, -y'
+  8	'y+1/2, -z+1/2, -x'
+  9	'x+1/2, -y+1/2, -z'
+ 10	'z, x, y'
+ 11	'y, z, x'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mg2+	2
+O2-	-2
+Rb1+	1
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+W1 W6+ 12 b 0.77568(2) 0.62689(3) 0.05067(2) 1 0 0.00996(9) 
+Rb1 Rb1+ 4 a 0.79496(9) 0.29496(9) 0.20504(9) 1 0 0.0407(4) 
+Rb2 Rb1+ 4 a 0.42940(7) 0.57060(7) 0.07060(7) 1 0 0.0241(3) 
+Mg1 Mg2+ 4 a 1.1360(2) 0.1360(2) 0.1360(2) 1 0 0.0123(7) 
+Mg2 Mg2+ 4 a 0.5875(2) 0.9125(2) 0.0875(2) 1 0 0.0110(8) 
+O1 O2- 12 b 0.9285(5) 0.6478(7) -0.0015(6) 1 0 0.0390(16) 
+O2 O2- 12 b 0.7683(8) 0.5784(7) 0.2065(5) 1 0 0.049(2) 
+O3 O2- 12 b 0.6962(6) 0.5162(7) -0.0387(6) 1 0 0.0427(18) 
+O4 O2- 12 b 0.6992(7) 0.7676(7) 0.0291(8) 1 0 0.054(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+W1 W6+ 0.01067(15) 0.01048(15) 0.00874(15) -0.00005(10) 0.00021(10) 
+-0.00104(10)
+Rb1 Rb1+ 0.0407(4) 0.0407(4) 0.0407(4) -0.0071(4) 0.0071(4) 0.0071(4)
+Rb2 Rb1+ 0.0241(3) 0.0241(3) 0.0241(3) 0.0028(3) 0.0028(3) -0.0028(3)
+Mg1 Mg2+ 0.0123(7) 0.0123(7) 0.0123(7) -0.0021(9) -0.0021(9) -0.0021(9)
+Mg2 Mg2+ 0.0110(8) 0.0110(8) 0.0110(8) 0.0016(8) -0.0016(8) 0.0016(8)
+O1 O2- 0.021(3) 0.052(4) 0.044(4) -0.001(3) 0.014(3) -0.015(3)
+O2 O2- 0.068(5) 0.069(5) 0.009(3) -0.030(4) -0.011(3) 0.011(3)
+O3 O2- 0.049(4) 0.050(4) 0.029(3) -0.032(3) 0.001(3) -0.020(3)
+O4 O2- 0.054(5) 0.040(4) 0.066(5) 0.033(4) 0.001(4) -0.010(4)
+#End of data_194189-ICSD
+
+

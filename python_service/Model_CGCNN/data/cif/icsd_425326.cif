@@ -1,0 +1,122 @@
+data_425326-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                425326
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Tellurium(IV) Bis(heptaoxodisulfate)
+;
+_chemical_formula_structural       'Te (S2 O7)2'
+_chemical_formula_sum              'O14 S4 Te1'
+_publ_section_title
+;
+Tellurium sulfates from reactions in oleum and sulfur trioxide: 
+syntheses and crystal structures of Te O (S O4), Te4 O3 (S O4)5, and 
+Te (S2 O7)2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2015 641 5 831 837 ZAACAB
+_publ_author_name
+;
+Logemann, Christian;Bruns, Joern;Schindler, Lisa Verena;Zimmermann, 
+Vanessa;Wickleder, Mathias S.
+;
+_cell_length_a                     10.6525(3)
+_cell_length_b                     8.1850(2)
+_cell_length_c                     12.0627(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   102.0970(10)
+_cell_angle_gamma                  90.00
+_cell_volume                       1028.4
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0226
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+S6+	6
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Te1 Te4+ 4 e -0.006013(7) 0.044105(10) 0.244693(6) 1 0 0.00723(3) 
+S1 S6+ 4 e -0.05756(3) 0.23970(4) -0.00025(3) 1 0 0.00873(5) 
+S2 S6+ 4 e 0.16365(3) 0.32612(4) 0.16354(3) 1 0 0.01049(5) 
+S3 S6+ 4 e 0.07484(3) 0.25128(4) 0.48680(3) 1 0 0.01001(5) 
+S4 S6+ 4 e -0.18082(3) 0.27306(4) 0.35345(3) 1 0 0.01031(5) 
+O1 O2- 4 e 0.05660(10) 0.09579(13) 0.41764(8) 1 0 0.01074(14) 
+O2 O2- 4 e -0.07066(9) 0.09458(12) 0.07513(8) 1 0 0.00980(14) 
+O3 O2- 4 e 0.09778(9) 0.27360(13) 0.03688(8) 1 0 0.01130(15) 
+O4 O2- 4 e -0.11571(10) 0.23538(13) 0.25117(8) 1 0 0.01184(15) 
+O5 O2- 4 e 0.14776(9) 0.16390(13) 0.22956(8) 1 0 0.01086(14) 
+O6 O2- 4 e -0.12364(11) 0.37985(13) 0.02407(10) 1 0 0.01389(16) 
+O7 O2- 4 e 0.08058(13) 0.21673(16) 0.60281(9) 1 0 0.01762(19) 
+O8 O2- 4 e -0.07150(11) 0.18546(14) -0.11429(8) 1 0 0.01275(16) 
+O9 O2- 4 e 0.09502(12) 0.45356(14) 0.20196(10) 1 0 0.01640(19) 
+O10 O2- 4 e 0.16309(12) 0.36019(15) 0.45391(11) 1 0 0.01832(19) 
+O11 O2- 4 e 0.29557(10) 0.33843(15) 0.16098(10) 1 0 0.01606(18) 
+O12 O2- 4 e -0.26260(10) 0.40938(15) 0.32088(10) 1 0 0.01696(19) 
+O13 O2- 4 e -0.06544(11) 0.34544(16) 0.44360(11) 1 0 0.0206(2) 
+O14 O2- 4 e -0.22549(13) 0.12720(17) 0.39303(12) 1 0 0.0225(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Te1 Te4+ 0.00808(3) 0.00725(4) 0.00653(3) 0.00002(2) 0.00190(2) 0.00021(2)
+S1 S6+ 0.01054(10) 0.00871(11) 0.00667(10) 0.00156(8) 0.00123(8) 0.00063(8)
+S2 S6+ 0.01123(11) 0.01098(12) 0.00905(11) -0.00288(9) 0.00167(9) 
+0.00072(9)
+S3 S6+ 0.00975(10) 0.01128(12) 0.00802(10) 0.00116(9) -0.00037(8) 
+-0.00177(9)
+S4 S6+ 0.00829(10) 0.01319(12) 0.00940(11) 0.00181(9) 0.00176(8) 
+-0.00195(9)
+O1 O2- 0.0127(3) 0.0106(4) 0.0082(3) 0.0015(3) 0.0006(3) -0.0013(3)
+O2 O2- 0.0115(3) 0.0097(3) 0.0078(3) -0.0004(3) 0.0009(3) 0.0013(3)
+O3 O2- 0.0108(3) 0.0143(4) 0.0088(3) -0.0015(3) 0.0022(3) 0.0003(3)
+O4 O2- 0.0139(4) 0.0130(4) 0.0095(3) 0.0054(3) 0.0043(3) 0.0015(3)
+O5 O2- 0.0094(3) 0.0123(4) 0.0106(3) -0.0014(3) 0.0014(3) 0.0030(3)
+O6 O2- 0.0164(4) 0.0102(4) 0.0155(4) 0.0042(3) 0.0042(3) 0.0006(3)
+O7 O2- 0.0246(5) 0.0194(5) 0.0082(4) 0.0006(4) 0.0020(3) -0.0028(3)
+O8 O2- 0.0169(4) 0.0142(4) 0.0066(3) 0.0030(3) 0.0013(3) -0.0003(3)
+O9 O2- 0.0221(5) 0.0124(4) 0.0146(4) 0.0011(3) 0.0035(4) -0.0018(3)
+O10 O2- 0.0181(4) 0.0155(4) 0.0220(5) -0.0041(4) 0.0057(4) -0.0020(4)
+O11 O2- 0.0116(3) 0.0221(5) 0.0143(4) -0.0062(3) 0.0023(3) 0.0031(4)
+O12 O2- 0.0130(4) 0.0193(5) 0.0168(4) 0.0082(3) -0.0010(3) -0.0045(4)
+O13 O2- 0.0147(4) 0.0213(5) 0.0211(5) 0.0082(4) -0.0071(4) -0.0124(4)
+O14 O2- 0.0217(5) 0.0229(5) 0.0262(6) -0.0023(4) 0.0127(4) 0.0049(5)
+#End of data_425326-ICSD
+
+

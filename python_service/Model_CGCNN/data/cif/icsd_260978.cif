@@ -1,0 +1,94 @@
+data_260978-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                260978
+_audit_creation_date               2011/02/01
+_chemical_name_systematic          'Dibarium Diphosphate - Alpha'
+_chemical_formula_structural       'Ba2 (P2 O7)'
+_chemical_formula_sum              'Ba2 O7 P2'
+_publ_section_title                'alpha - Ba2 P2 O7'
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section E. Structure Reports Online'
+ 2010 66 11 i76 i76 ACSEBH
+_publ_author_name
+;
+Zakaria, D.;Erragh, F.;Oudahmane, A.;El-Ghozzi, M.;Avignant, D.
+;
+_cell_length_a                     9.28750(10)
+_cell_length_b                     5.61390(10)
+_cell_length_c                     13.80640(10)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       719.85
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0209
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 4 c 0.159652(9) 0.2500 0.744870(6) 1 0 0.00801(2) 
+Ba2 Ba2+ 4 c 0.138138(9) 0.2500 0.417071(6) 1 0 0.00841(2) 
+P1 P5+ 4 c -0.04603(4) -0.2500 0.81569(3) 1 0 0.00724(6) 
+P2 P5+ 4 c -0.28072(4) -0.2500 0.95778(3) 1 0 0.00722(6) 
+O1 O2- 4 c -0.11642(14) -0.2500 0.92264(9) 1 0 0.0129(2) 
+O2 O2- 8 d -0.09496(10) -0.0264(2) 0.76295(7) 1 0 0.01169(13) 
+O3 O2- 8 d -0.35537(10) -0.0271(2) 0.91982(6) 1 0 0.01215(14) 
+O4 O2- 4 c -0.27382(15) -0.2500 0.06760(9) 1 0 0.0130(2) 
+O5 O2- 4 c 0.11429(14) -0.2500 0.83242(11) 1 0 0.0160(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.00795(3) 0.00736(4) 0.00873(3) 0.000 -0.00047(2) 0.000
+Ba2 Ba2+ 0.00856(3) 0.00891(4) 0.00776(3) 0.000 0.00084(2) 0.000
+P1 P5+ 0.00544(11) 0.00757(16) 0.00873(13) 0.000 0.00010(9) 0.000
+P2 P5+ 0.00839(12) 0.00706(16) 0.00622(12) 0.000 0.00066(9) 0.000
+O1 O2- 0.0088(4) 0.0198(7) 0.0100(4) 0.000 0.0012(3) 0.000
+O2 O2- 0.0126(3) 0.0091(4) 0.0133(3) 0.0008(3) 0.0005(2) 0.0022(3)
+O3 O2- 0.0145(3) 0.0101(4) 0.0119(3) 0.0029(3) 0.0000(2) 0.0022(3)
+O4 O2- 0.0161(5) 0.0160(6) 0.0069(4) 0.000 0.0003(3) 0.000
+O5 O2- 0.0061(3) 0.0243(8) 0.0176(5) 0.000 -0.0008(3) 0.000
+#End of data_260978-ICSD
+
+

@@ -1,0 +1,110 @@
+data_246131-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                246131
+_audit_creation_date               2009/02/01
+_audit_update_record               2013/02/01
+_chemical_name_systematic
+;
+Distrontium Manganese(II/III) Dioxide Sesquicopper(I) Disulfide
+;
+_chemical_formula_structural       'Sr2 Mn O2 Cu1.5 S2'
+_chemical_formula_sum              'Cu1.5 Mn1 O2 S2 Sr2'
+_publ_section_title
+;
+Structures, physical properties, and chemistry of layered 
+oxychalcogenides and oxypnictides
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2008 47 19 8473 8486 INOCAJ
+_publ_author_name
+;
+Clarke, S.J.;Adamson, P.;Herkelrath, S.J.C.;Rutt, O.J.;Parker, 
+D.R.;Pitcher, M.J.;Smura, C.F.
+;
+_cell_length_a                     11.3343(3)
+_cell_length_b                     5.6700(2)
+_cell_length_c                     17.0928(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1098.48
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'I b a m'
+_symmetry_Int_Tables_number        72
+_refine_ls_R_factor_all            0.0304
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, z+1/2'
+  2	'x, -y, z+1/2'
+  3	'x, y, -z'
+  4	'-x, -y, -z'
+  5	'x, -y, -z+1/2'
+  6	'-x, y, -z+1/2'
+  7	'-x, -y, z'
+  8	'x, y, z'
+  9	'-x+1/2, y+1/2, z'
+ 10	'x+1/2, -y+1/2, z'
+ 11	'x+1/2, y+1/2, -z+1/2'
+ 12	'-x+1/2, -y+1/2, -z+1/2'
+ 13	'x+1/2, -y+1/2, -z'
+ 14	'-x+1/2, y+1/2, -z'
+ 15	'-x+1/2, -y+1/2, z+1/2'
+ 16	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Mn2.5+	2.5
+O2-	-2
+S2-	-2
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Mn1 Mn2.5+ 8 j 0.1242(9) 0.247(2) 0 1. 0 0.0036 
+Sr1 Sr2+ 16 k 0.1242(4) 0.2569(6) 0.59991(6) 1. 0 0.0048 
+O1 O2- 4 c 0 0 0 1. 0 0.0071 
+O2 O2- 4 d 0.5 0 0 1. 0 0.0071 
+O3 O2- 8 j 0.2494(4) -0.007(2) 0 1. 0 0.0071 
+S1 S2- 16 k 0.1259(9) 0.245(2) 0.1698(2) 1. 0 0.0067 
+Cu1 Cu1+ 4 a 0 0 0.25 1. 0 0.0076 
+Cu2 Cu1+ 8 f 0.2551(3) 0 0.25 1. 0 0.0076 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Mn1 Mn2.5+ 0.0010(8) 0.0010(8) 0.0090(17) 0.0000 0.0000 0.0000
+Sr1 Sr2+ 0.0029(4) 0.0029(4) 0.0085(6) 0.0000 0.0000 0.0000
+O1 O2- 0.0059(5) 0.0059(5) 0.0096(7) 0.0019(5) 0.0000 0.0000
+O2 O2- 0.0059(5) 0.0059(5) 0.0096(7) 0.0019(5) 0.0000 0.0000
+O3 O2- 0.0059(5) 0.0059(5) 0.0096(7) -0.0019(5) 0.0000 0.0000
+S1 S2- 0.0062(8) 0.0062(8) 0.0077(16) 0.0000 0.0000 0.0000
+Cu1 Cu1+ 0.0068(5) 0.0068(5) 0.0090(7) 0.0000 0.0000 0.0000
+Cu2 Cu1+ 0.0068(5) 0.0068(5) 0.0090(7) 0.0000 0.0000 0.0000
+#End of data_246131-ICSD
+
+

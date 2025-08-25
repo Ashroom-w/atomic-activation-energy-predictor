@@ -1,0 +1,96 @@
+data_238498-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238498
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Rubidium Scandium Bis(selenate(IV))
+;
+_chemical_formula_structural       'Rb Sc (Se O3)2'
+_chemical_formula_sum              'O6 Rb1 Sc1 Se2'
+_publ_section_title
+;
+Modulation of framework and centricity: cation size effect in new 
+quaternary selenites, A Sc (Se O3)2 (A = Na, K, Rb, and Cs)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2015 54 10 5032 5038 INOCAJ
+_publ_author_name                  'Song, Seung Yoon;Ok, Kang Min'
+_cell_length_a                     5.59290(10)
+_cell_length_b                     5.59290(10)
+_cell_length_c                     12.2326(2)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  120
+_cell_volume                       331.37
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 63 m c'
+_symmetry_Int_Tables_number        186
+_refine_ls_R_factor_all            0.0198
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -x+y, z+1/2'
+  2	'x-y, -y, z+1/2'
+  3	'y, x, z+1/2'
+  4	'x-y, x, z+1/2'
+  5	'y, -x+y, z+1/2'
+  6	'-x, -y, z+1/2'
+  7	'x, x-y, z'
+  8	'-x+y, y, z'
+  9	'-y, -x, z'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Rb1+	1
+Sc3+	3
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 2 b 0.3333 -0.3333 0.58380(9) 1 0 0.0170(4) 
+Se1 Se4+ 2 b 0.3333 -0.3333 0.23889(11) 1 0 0.0095(3) 
+Se2 Se4+ 2 a 0 0 0.42984(9) 1 0 0.0102(3) 
+Sc1 Sc3+ 2 b -0.3333 -0.6667 0.39383(19) 1 0 0.0104(6) 
+O1 O2- 6 c 0.4894(6) -0.0212(12) 0.2967(5) 1 0 0.0245(13) 
+O2 O2- 6 c -0.1558(5) -0.3117(11) 0.4935(3) 1 0 0.0136(14) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Rb1 Rb1+ 0.0159(6) 0.0159(6) 0.0192(7) 0.0079(3) 0 0
+Se1 Se4+ 0.0081(5) 0.0081(5) 0.0123(6) 0.0040(3) 0 0
+Se2 Se4+ 0.0087(4) 0.0087(4) 0.0134(6) 0.00434(19) 0 0
+Sc1 Sc3+ 0.0071(7) 0.0071(7) 0.0171(16) 0.0036(4) 0 0
+O1 O2- 0.019(3) 0.013(3) 0.040(4) 0.0067(17) -0.0034(18) -0.007(4)
+O2 O2- 0.012(2) 0.003(3) 0.023(3) 0.0014(15) 0.0003(11) 0.001(2)
+#End of data_238498-ICSD
+
+

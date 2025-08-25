@@ -1,0 +1,98 @@
+data_423612-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                423612
+_audit_creation_date               2012/08/01
+_chemical_name_systematic          'Palladium Disulfate'
+_chemical_formula_structural       'Pd (S2 O7)'
+_chemical_formula_sum              'O7 Pd1 S2'
+_publ_section_title
+;
+Octahedral Pd(2+) coordination and ferromagnetic ordering in Pd (S2 
+O7)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Angewandte Chemie. International Edition' 2012 51 9 2204 2207 ACIEF5
+_publ_author_name
+;
+Bruns, J.;Eul, M.;Poettgen, R.;Wickleder, M.S.
+;
+_cell_length_a                     5.02200(10)
+_cell_length_b                     12.8050(3)
+_cell_length_c                     8.0430(2)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   91.4090(10)
+_cell_angle_gamma                  90.00
+_cell_volume                       517.06
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0181
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Pd2+	2
+S6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pd1 Pd2+ 4 e 0.699669(18) 0.151081(8) 0.332812(11) 1 0 0.00593(3) 
+S1 S6+ 4 e 0.69087(6) 0.18642(3) -0.08119(4) 1 0 0.00574(5) 
+S2 S6+ 4 e 1.17274(6) -0.02337(3) 0.30448(4) 1 0 0.00553(5) 
+O1 O2- 4 e 0.5385(2) 0.24585(9) -0.20391(12) 1 0 0.00931(16) 
+O2 O2- 4 e 0.9714(2) 0.21144(9) -0.07435(13) 1 0 0.00945(16) 
+O3 O2- 4 e 0.9207(2) 0.01496(9) 0.23715(13) 1 0 0.01030(17) 
+O4 O2- 4 e 1.1432(2) -0.11163(9) 0.41475(13) 1 0 0.00939(16) 
+O5 O2- 4 e 1.3457(2) 0.05694(8) 0.37034(13) 1 0 0.00950(16) 
+O6 O2- 4 e 1.3278(2) -0.06561(8) 0.14437(12) 1 0 0.00794(15) 
+O7 O2- 4 e 0.5629(2) 0.17850(9) 0.07689(12) 1 0 0.00879(16) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pd1 Pd2+ 0.00612(4) 0.00576(4) 0.00591(4) -0.00013(3) 0.00024(3) 
+-0.00005(3)
+S1 S6+ 0.00650(11) 0.00549(12) 0.00523(10) 0.00070(9) 0.00008(8) 
+-0.00008(9)
+S2 S6+ 0.00613(11) 0.00463(11) 0.00584(10) 0.00016(8) 0.00041(8) 
+-0.00056(9)
+O1 O2- 0.0109(4) 0.0097(4) 0.0072(3) 0.0042(3) -0.0005(3) 0.0014(3)
+O2 O2- 0.0077(3) 0.0093(4) 0.0114(4) -0.0023(3) -0.0004(3) 0.0007(3)
+O3 O2- 0.0085(4) 0.0110(4) 0.0113(4) 0.0035(3) -0.0022(3) -0.0033(3)
+O4 O2- 0.0127(4) 0.0086(4) 0.0070(3) -0.0018(3) 0.0007(3) 0.0017(3)
+O5 O2- 0.0097(4) 0.0080(4) 0.0108(4) -0.0028(3) 0.0012(3) -0.0023(3)
+O6 O2- 0.0098(4) 0.0059(4) 0.0083(3) -0.0008(3) 0.0034(3) -0.0011(3)
+O7 O2- 0.0100(4) 0.0114(4) 0.0051(3) 0.0023(3) 0.0014(3) -0.0003(3)
+#End of data_423612-ICSD
+
+

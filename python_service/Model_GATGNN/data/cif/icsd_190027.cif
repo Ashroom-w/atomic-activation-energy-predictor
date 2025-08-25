@@ -1,0 +1,99 @@
+data_190027-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                190027
+_audit_creation_date               2014/08/01
+_chemical_name_systematic          'Pentalead Triphosphate Chloride'
+_chemical_formula_structural       'Pb5 (P O4)3 Cl'
+_chemical_formula_sum              'Cl1 O12 P3 Pb5'
+_chemical_name_mineral             Pyromorphite
+_publ_section_title
+;
+Twinning in pyromorphite: The first documented occurrence of twinning 
+by merohedry in the apatite supergroup
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'American Mineralogist' 2012 97 2-3 415 418 AMMIAY
+_publ_author_name
+;
+Stuart J. Mills;Giovanni Ferraris;Anthony R. Kampf;Georges Favreau
+;
+_cell_length_a                     10.0017(19)
+_cell_length_b                     10.0017(19)
+_cell_length_c                     7.3413(16)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       635.99
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 63/m'
+_symmetry_Int_Tables_number        176
+_refine_ls_R_factor_all            0.034
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, -x, -z+1/2'
+  2	'-y, x-y, -z+1/2'
+  3	'x, y, -z+1/2'
+  4	'x-y, x, -z'
+  5	'y, -x+y, -z'
+  6	'-x, -y, -z'
+  7	'x-y, x, z+1/2'
+  8	'y, -x+y, z+1/2'
+  9	'-x, -y, z+1/2'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+O2-	-2
+P5+	5
+Pb2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 4 f 0.3333 0.6667 -0.00478(9) 1. 0 0.0247(3) 
+Pb2 Pb2+ 6 h 0.25475(6) 0.00601(6) 0.750 1. 0 0.0244(3) 
+Cl1 Cl1- 2 b 0 0 0.5 1. 0 0.0236(13) 
+P1 P5+ 6 h 0.4104(4) -0.6215(4) 0.750 1. 0 0.0156(7) 
+O1 O2- 6 h -0.1437(11) -0.6554(12) 0.250 1. 0 0.028(2) 
+O2 O2- 6 h 0.5248(11) 0.1154(11) 0.750 1. 0 0.022(2) 
+O3 O2- 12 i 0.3616(9) -0.7250(9) -0.0802(11) 1. 0 0.0286(17) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.0263(4) 0.0263(4) 0.0215(5) 0.01314(18) 0. 0.
+Pb2 Pb2+ 0.0176(4) 0.0209(4) 0.0344(5) 0.0093(3) 0. 0.
+Cl1 Cl1- 0.0204(18) 0.0204(18) 0.030(3) 0.0102(9) 0. 0.
+P1 P5+ 0.0125(16) 0.0163(17) 0.0176(16) 0.0069(14) 0. 0.
+O1 O2- 0.017(5) 0.033(6) 0.024(6) 0.006(5) 0. 0.
+O2 O2- 0.018(5) 0.015(5) 0.024(5) 0.002(4) 0. 0.
+O3 O2- 0.031(4) 0.032(4) 0.029(4) 0.020(4) 0.013(3) 0.012(4)
+#End of data_190027-ICSD
+
+

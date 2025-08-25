@@ -1,0 +1,129 @@
+data_170648-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                170648
+_audit_creation_date               2006/04/01
+_audit_update_record               2011/08/01
+_chemical_name_systematic
+;
+Didysprosium Copper Pentatellurium(IV) Tridecaoxide Bromide
+;
+_chemical_formula_structural       'Dy2 Cu Te5 O13 Br2'
+_chemical_formula_sum              'Br2 Cu1 Dy2 O13 Te5'
+_publ_section_title
+;
+Synthesis, crystal structures, and properties of six new 
+lanthanide(III) transition metal tellurium(IV) oxyhalides with three 
+types of structures
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2005 44 15 5328 5335 INOCAJ
+_publ_author_name                  'Shen, Y.-L.;Mao, J.-G.'
+_cell_length_a                     15.397(4)
+_cell_length_b                     5.4637(13)
+_cell_length_c                     17.838(5)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   104.577(2)
+_cell_angle_gamma                  90.00
+_cell_volume                       1452.31
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0378
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Br1-	-1
+Cu2+	2
+Dy3+	3
+O2-	-2
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Dy1 Dy3+ 4 e 0.47904(2) 0.23431(6) 0.07432(2) 1 0 0.00930(10) 
+Dy2 Dy3+ 4 e 0.44630(3) 0.74536(6) 0.22034(2) 1 0 0.01143(10) 
+Cu1 Cu2+ 4 e 0.40604(6) 0.33097(16) 0.34822(5) 1 0 0.00877(19) 
+Te1 Te4+ 4 e 0.59998(3) 0.19805(9) 0.28923(3) 1 0 0.00911(12) 
+Te2 Te4+ 4 e 0.53747(3) -0.17586(9) 0.44134(3) 1 0 0.00997(12) 
+Te3 Te4+ 4 e 0.36067(3) 0.31334(9) -0.11539(3) 1 0 0.00837(12) 
+Te4 Te4+ 4 e 0.30484(3) 0.70538(9) 0.04022(3) 1 0 0.00896(12) 
+Te5 Te4+ 4 e 0.23204(3) 0.40114(8) 0.17459(3) 1 0 0.00976(12) 
+Br1 Br1- 4 e 0.74200(6) 0.72793(14) 0.32042(5) 1 0 0.01707(19) 
+Br2 Br1- 4 e 0.69876(6) 0.27054(14) 0.47038(5) 1 0 0.01541(18) 
+O1 O2- 4 e 0.5447(4) -0.0676(9) 0.3321(3) 1 0 0.0109(11) 
+O2 O2- 4 e 0.5395(4) 0.0620(9) 0.1939(3) 1 0 0.0117(11) 
+O3 O2- 4 e 0.5116(4) 0.4212(9) 0.2963(3) 1 0 0.0159(12) 
+O4 O2- 4 e 0.4335(4) -0.3507(9) 0.4039(3) 1 0 0.0144(12) 
+O5 O2- 4 e 0.4802(4) 0.1375(9) 0.4429(3) 1 0 0.0121(11) 
+O6 O2- 4 e 0.4021(4) 0.5361(9) -0.0285(3) 1 0 0.0109(11) 
+O7 O2- 4 e 0.4277(4) 0.0716(9) -0.0500(3) 1 0 0.0122(11) 
+O8 O2- 4 e 0.4519(4) 0.4413(9) -0.1571(3) 1 0 0.0131(11) 
+O9 O2- 4 e 0.3647(4) 0.4645(9) 0.1105(3) 1 0 0.0112(11) 
+O10 O2- 4 e 0.3827(4) 0.9356(9) 0.0999(3) 1 0 0.0115(11) 
+O11 O2- 4 e 0.2181(4) 0.7009(9) 0.1111(3) 1 0 0.0161(12) 
+O12 O2- 4 e 0.1394(4) 0.5352(9) 0.2152(3) 1 0 0.0134(12) 
+O13 O2- 4 e 0.3228(4) 0.5415(10) 0.2545(3) 1 0 0.0159(12) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Dy1 Dy3+ 0.0121(2) 0.00720(18) 0.00960(19) 0.00016(13) 0.00461(15) 
+-0.00037(12)
+Dy2 Dy3+ 0.0140(2) 0.00889(18) 0.01262(19) -0.00082(13) 0.00567(16) 
+0.00035(13)
+Cu1 Cu2+ 0.0113(5) 0.0061(4) 0.0099(4) -0.0003(3) 0.0045(4) -0.0006(3)
+Te1 Te4+ 0.0109(3) 0.0074(2) 0.0100(2) -0.00154(18) 0.00436(19) 
+-0.00141(17)
+Te2 Te4+ 0.0117(3) 0.0082(2) 0.0111(2) 0.00028(18) 0.0048(2) -0.00118(18)
+Te3 Te4+ 0.0094(2) 0.0067(2) 0.0094(2) -0.00054(18) 0.00306(19) 0.00030(17)
+Te4 Te4+ 0.0095(3) 0.0070(2) 0.0105(2) -0.00080(17) 0.00281(19) 0.00096(17)
+Te5 Te4+ 0.0111(3) 0.0074(2) 0.0124(2) -0.00104(18) 0.00585(19) 
+-0.00198(17)
+Br1 Br1- 0.0211(5) 0.0117(4) 0.0191(4) -0.0004(3) 0.0064(4) -0.0002(3)
+Br2 Br1- 0.0174(5) 0.0136(4) 0.0163(4) 0.0002(3) 0.0061(3) 0.0000(3)
+O1 O2- 0.016(3) 0.007(3) 0.011(3) 0.002(2) 0.005(2) 0.003(2)
+O2 O2- 0.019(3) 0.008(3) 0.008(2) -0.005(2) 0.003(2) 0.000(2)
+O3 O2- 0.024(3) 0.005(3) 0.022(3) 0.005(2) 0.013(3) 0.002(2)
+O4 O2- 0.017(3) 0.010(3) 0.018(3) -0.003(2) 0.007(2) -0.003(2)
+O5 O2- 0.016(3) 0.010(3) 0.011(3) 0.003(2) 0.006(2) -0.001(2)
+O6 O2- 0.013(3) 0.008(2) 0.013(3) -0.001(2) 0.006(2) -0.005(2)
+O7 O2- 0.019(3) 0.005(2) 0.013(3) 0.005(2) 0.004(2) 0.000(2)
+O8 O2- 0.017(3) 0.009(3) 0.016(3) -0.003(2) 0.010(2) 0.002(2)
+O9 O2- 0.015(3) 0.007(2) 0.012(3) 0.003(2) 0.004(2) 0.001(2)
+O10 O2- 0.014(3) 0.006(2) 0.014(3) -0.005(2) 0.002(2) 0.000(2)
+O11 O2- 0.018(3) 0.009(3) 0.025(3) 0.003(2) 0.012(3) 0.005(2)
+O12 O2- 0.020(3) 0.008(3) 0.016(3) 0.003(2) 0.010(2) 0.000(2)
+O13 O2- 0.016(3) 0.019(3) 0.015(3) -0.003(2) 0.008(2) -0.003(2)
+#End of data_170648-ICSD
+
+

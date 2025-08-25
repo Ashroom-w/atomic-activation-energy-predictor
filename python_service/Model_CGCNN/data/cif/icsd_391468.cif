@@ -1,0 +1,99 @@
+data_391468-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                391468
+_audit_creation_date               2010/08/01
+_chemical_name_systematic          'Scandium Tris(tungstate(VI))'
+_chemical_formula_structural       'Sc2 (W O4)3'
+_chemical_formula_sum              'O12 Sc2 W3'
+_publ_section_title
+;
+Sc2 (Mo O4)3 and Sc2 (W O4)3: Halide flux growth of single crystals 
+and 45Sc solid state NMR
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 2010 65 1 13 17 ZNBSEN
+_publ_author_name
+;
+Balamurugan, S.;Rodewald, U.C.;Harmening, T.;van Wuellen, L.;Mohr, 
+D.;Eckert, H.;Poettgen, R.
+;
+_cell_length_a                     13.329(9)
+_cell_length_b                     9.594(7)
+_cell_length_c                     9.6791(19)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1237.75
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b c n'
+_symmetry_Int_Tables_number        60
+_refine_ls_R_factor_all            0.0204
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x+1/2, y+1/2, z'
+  3	'x+1/2, y+1/2, -z+1/2'
+  4	'-x, -y, -z'
+  5	'-x, y, -z+1/2'
+  6	'x+1/2, -y+1/2, -z'
+  7	'-x+1/2, -y+1/2, z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Sc3+	3
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sc1 Sc3+ 8 d 0.11905(8) 0.25078(10) 0.46644(9) 1 0 0.00701(18) 
+W1 W6+ 8 d 0.144096(17) 0.10539(2) 0.11678(2) 1 0 0.00779(6) 
+W2 W6+ 4 c 0.0000 0.52697(3) 0.2500 1 0 0.00814(7) 
+O1 O2- 8 d 0.0272(4) 0.1783(5) 0.0715(5) 1 0 0.0232(10) 
+O2 O2- 8 d 0.1409(4) -0.0775(4) 0.0913(4) 1 0 0.0197(9) 
+O3 O2- 8 d 0.2378(4) 0.1807(5) 0.0128(4) 1 0 0.0229(10) 
+O4 O2- 8 d 0.1681(4) 0.1393(4) 0.2936(4) 1 0 0.0192(10) 
+O5 O2- 8 d 0.0880(4) 0.4200(4) 0.3353(5) 1 0 0.0200(10) 
+O6 O2- 8 d 0.0633(4) 0.6332(5) 0.1301(4) 1 0 0.0258(11) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sc1 Sc3+ 0.0080(5) 0.0064(4) 0.0067(4) -0.0003(4) -0.0010(3) -0.0014(3)
+W1 W6+ 0.00581(9) 0.00928(8) 0.00829(8) -0.00038(9) 0.00074(8) -0.00272(7)
+W2 W6+ 0.01444(15) 0.00560(11) 0.00440(11) 0.000 0.00114(12) 0.000
+O1 O2- 0.013(2) 0.031(2) 0.025(2) 0.009(2) -0.0049(18) -0.0026(18)
+O2 O2- 0.026(3) 0.0130(17) 0.0197(19) 0.000(2) -0.004(2) -0.0065(14)
+O3 O2- 0.017(2) 0.032(3) 0.0200(19) -0.009(2) 0.0069(19) 0.0020(17)
+O4 O2- 0.026(3) 0.022(2) 0.0095(16) 0.0052(19) -0.0032(18) -0.0076(14)
+O5 O2- 0.020(3) 0.016(2) 0.025(2) 0.0028(19) -0.005(2) 0.0077(15)
+O6 O2- 0.032(3) 0.026(2) 0.019(2) -0.006(2) 0.005(2) 0.0166(18)
+#End of data_391468-ICSD
+
+

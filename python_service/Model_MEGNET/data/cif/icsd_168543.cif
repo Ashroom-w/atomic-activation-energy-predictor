@@ -1,0 +1,96 @@
+data_168543-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                168543
+_audit_creation_date               2011/02/01
+_chemical_name_systematic
+;
+Dipotassium Calcium Decaoxotetrasilicate Pentahydrate
+;
+_chemical_formula_structural       'K2 Ca (Si4 O10) (H2 O)5'
+_chemical_formula_sum              'H10 Ca1 K2 O15 Si4'
+_chemical_name_mineral             Cryptophyllite
+_publ_section_title
+;
+Crystal structures of shlykovite and cryptophyllite: comparative 
+crystal chemistry of phyllosilicate minerals of the mountainite 
+family
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'European Journal of Mineralogy' 2010 22 * 547 555 EJMIER
+_publ_author_name
+;
+Zubkova, N.V.;Filinchuk, Ya.E.;Pekov, I.V.;Pushcharovsky, 
+D.Yu.;Gobechiya, E.R.
+;
+_cell_length_a                     6.4934(14)
+_cell_length_b                     6.9919(5)
+_cell_length_c                     32.087(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   94.680(12)
+_cell_angle_gamma                  90.
+_cell_volume                       1451.93
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0856
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ca2+	2
+H1+	1
+K1+	1
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ca1 Ca2+ 4 e 0.2275(3) 0.8469(2) 0.24478(5) 1. 0 0.0101(4) 
+K1 K1+ 4 e -0.0773(4) 0.3757(4) 0.14911(7) 1. 0 0.0267(6) 
+K2 K1+ 4 e 0.4642(5) 0.3655(5) 0.05485(8) 1. 0 0.0458(8) 
+Si1 Si4+ 4 e 0.4166(4) 0.1350(4) 0.16108(6) 1. 0 0.0097(5) 
+Si2 Si4+ 4 e 0.4156(4) 0.5747(3) 0.16335(6) 1. 0 0.0091(5) 
+Si3 Si4+ 4 e -0.2152(4) 0.8568(4) 0.17356(6) 1. 0 0.0101(5) 
+Si4 Si4+ 4 e 0.1402(4) 0.8539(4) 0.11015(6) 1. 0 0.0102(5) 
+O1 O2- 4 e 0.2820(10) 0.5798(9) 0.20226(10) 1. 0 0.0134(13) 
+O2 O2- 4 e 0.4557(10) 0.3556(9) 0.14722(17) 1. 0 0.0141(12) 
+O3 O2- 4 e 0.3399(11) 0.1097(9) 0.20594(19) 1. 0 0.0171(14) 
+O4 O2- 4 e 0.0613(10) 0.8522(10) 0.06211(17) 1. 0 0.0168(13) 
+O5 O2- 4 e 0.3051(11) 0.6837(10) 0.12212(18) 1. 0 0.0192(15) 
+O6 O2- 4 e -0.1077(10) 0.9049(9) 0.21850(18) 1. 0 0.0141(13) 
+O7 O2- 4 e 0.6464(11) 0.6611(10) 0.17274(19) 1. 0 0.0202(14) 
+O8 O2- 4 e -0.0513(11) 0.8194(11) 0.13918(19) 1. 0 0.0221(15) 
+O9 O2- 4 e 0.2518(11) 0.0558(10) 0.12330(19) 1. 0 0.0206(15) 
+O10 O2- 4 e -0.3636(10) 0.0301(9) 0.15437(17) 1. 0 0.0140(13) 
+O11 O2- 4 e 0.5913(12) 0.7909(10) 0.26910(18) 1. 1 0.0203(15) 
+O12 O2- 4 e -0.3397(17) 0.007(2) 0.0629(3) 1. 1 0.064(3) 
+O13 O2- 4 e 0.4071(5) 0.7198(16) 0.0228(3) 1. 1 0.047(2) 
+O14 O2- 4 e 0.1115(15) 0.2050(12) 0.0224(2) 1. 1 0.035(2) 
+O15 O2- 4 e -0.1236(14) 0.4715(12) 0.0653(2) 1. 1 0.036(2) 
+#Position of  Element of H Is Undetermined.
+#End of data_168543-ICSD
+
+

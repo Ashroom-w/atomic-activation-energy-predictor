@@ -1,0 +1,67 @@
+data_36071-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                36071
+_audit_creation_date               1980/01/01
+_audit_update_record               2008/02/01
+_chemical_name_systematic          'Copper Uranium(VI) Oxide'
+_chemical_formula_structural       'Cu U O4'
+_chemical_formula_sum              'Cu1 O4 U1'
+_publ_section_title
+;
+The crystal structure of copper uranium tetraoxide
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1968 24 * 967 970 ACBCAR
+_publ_author_name                  'Siegel, S.;Hoekstra, H.R.'
+_cell_length_a                     5.475(6)
+_cell_length_b                     4.957(6)
+_cell_length_c                     6.569(6)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   118.87(15)
+_cell_angle_gamma                  90.
+_cell_volume                       156.12
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.04
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+U6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Cu1 Cu2+ 2 b 0 0 0.5 1. 0 0 
+U1 U6+ 2 a 0 0 0 1. 0 0 
+O1 O2- 4 e 0.1721(24) 0.1806(27) 0.3389(20) 1. 0 1.4 
+O2 O2- 4 e 0.2700(26) -.2958(30) 0.5858(22) 1. 0 2.01 
+
+#End of data_36071-ICSD
+
+

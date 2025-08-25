@@ -1,0 +1,82 @@
+data_195613-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                195613
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Diholmium Tris(tetraoxomolybdate)'
+_chemical_formula_structural       'Ho2 (Mo O4)3'
+_chemical_formula_sum              'Ho2 Mo3 O12'
+_publ_section_title
+;
+The structure, thermal expansion and phase transition properties of 
+Ho2 Mo3-x Wx O12 (x = 0, 1.0, 2.0) solid solutions
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Research Bulletin' 2015 70 * 640 644 MRBUAC
+_publ_author_name
+;
+Liu, X.Z.;Hao, L.J.;Wu, M.M.;Ma, X.B.;Chen, D.F.;Liu, Y.T.
+;
+_cell_length_a                     10.327
+_cell_length_b                     10.303
+_cell_length_c                     10.570
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1124.64
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b a 2'
+_symmetry_Int_Tables_number        32
+_refine_ls_R_factor_all            0.018
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z'
+  3	'-x, -y, z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ho3+	3
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ho1 Ho3+ 4 c 0.1863(0) 0.5064(0) 0.7398(11) 1. 0 
+Ho2 Ho3+ 4 c 0.4969(0) 0.3131(0) 0.2651(9) 1. 0 
+Mo1 Mo6+ 4 c 0.2050(0) 0.4971(0) 0.3603(12) 1. 0 
+Mo2 Mo6+ 4 c -0.0052(0) 0.2041(0) 0.6469(13) 1. 0 
+Mo3 Mo6+ 4 c 0.2517(1) 0.2527(1) 0.0018(15) 1. 0 
+O1 O2- 4 c 0.1920(3) 0.5384(2) 0.5208(18) 1. 0 
+O2 O2- 4 c 0.5152(4) 0.2937(2) 0.4844(19) 1. 0 
+O3 O2- 4 c 0.1203(2) 0.0069(5) 0.3168(13) 1. 0 
+O4 O2- 4 c 0.5065(6) 0.1514(2) 0.6846(18) 1. 0 
+O5 O2- 4 c 0.1260(18) 0.1526(3) 0.7063(15) 1. 0 
+O6 O2- 4 c 0.1559(3) 0.3351(4) 0.3122(17) 1. 0 
+O7 O2- 4 c 0.4577(2) 0.3758(2) 0.8301(16) 1. 0 
+O8 O2- 4 c 0.4560(3) 0.0666(3) 0.3044(15) 1. 0 
+O9 O2- 4 c 0.1435(4) 0.1740(5) 0.0860(16) 1. 0 
+O10 O2- 4 c 0.4025(2) 0.1120(2) 0.9804(18) 1. 0 
+O11 O2- 4 c 0.3711(4) 0.3182(5) 0.0842(16) 1. 0 
+O12 O2- 4 c 0.1752(4) 0.3648(4) 0.9162(17) 1. 0 
+
+#End of data_195613-ICSD
+
+

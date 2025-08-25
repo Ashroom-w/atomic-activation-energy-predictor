@@ -1,0 +1,85 @@
+data_174569-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                174569
+_audit_creation_date               2011/08/01
+_chemical_name_systematic
+;
+Dipotassium Zirconium Trisilicate Dihydrate
+;
+_chemical_formula_structural       'K2 Zr Si3 O9 (H2 O)2'
+_chemical_formula_sum              'H4 K2 O11 Si3 Zr1'
+_publ_section_title
+;
+Novel microporous zirconium silicate (K2 Zr Si3 O9 . 2H2 O) from high 
+temperature phase transformation
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2010 183 12 3067 3072 JSSCBI
+_publ_author_name
+;
+Ferreira, A.;Lin Zhi;Soares, M.R.;Rocha, J.
+;
+_cell_length_a                     8.105(3)
+_cell_length_b                     10.684(5)
+_cell_length_c                     12.030(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1041.72
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 2 2 21'
+_symmetry_Int_Tables_number        20
+_refine_ls_R_factor_all            0.0402
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z+1/2'
+  2	'-x, -y, z+1/2'
+  3	'x, -y, -z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z+1/2'
+  6	'-x+1/2, -y+1/2, z+1/2'
+  7	'x+1/2, -y+1/2, -z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+O2-	-2
+Si4+	4
+Zr4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Zr1 Zr4+ 4 b 0.5 0.0920(1) 0.25 1. 0 .82(5) 
+Si1 Si4+ 4 a 0.333(1) 0 0.5 1. 0 1.1(1) 
+Si2 Si4+ 8 c 0.3207(6) 0.3840(5) 0.2078(4) 1. 0 1.1(1) 
+K1 K1+ 8 c 0.1717(7) 0.2976(4) 0.4514(4) 1. 0 4.2(2) 
+O1 O2- 8 c 0.434(1) 0.0936(9) 0.4224(5) 1. 0 1.7(1) 
+O2 O2- 8 c 0.1791(9) 0.4528(7) 0.2739(8) 1. 0 1.7(1) 
+O3 O2- 8 c 0.291(1) 0.4175(9) 0.0740(6) 1. 0 1.7(1) 
+O4 O2- 8 c 0.333(1) 0.2404(6) 0.2322(9) 1. 0 1.7(1) 
+O5 O2- 4 b 0.5 0.442(1) 0.25 1. 0 1.7(1) 
+O6 O2- 8 c 0.074(1) 0.129(1) 0.0938(9) 1. 0 5.3(5) 
+#Position of  Element of H Is Undetermined.
+#End of data_174569-ICSD
+
+

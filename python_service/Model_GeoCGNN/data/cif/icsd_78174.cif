@@ -1,0 +1,75 @@
+data_78174-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                78174
+_audit_creation_date               1995/10/17
+_chemical_name_systematic          'Barium Lanthanum Copper(I) Sulfide'
+_chemical_formula_structural       'Ba La Cu S3'
+_chemical_formula_sum              'Ba1 Cu1 La1 S3'
+_publ_section_title
+;
+New quaternary chalcogenides BaLnMQ3 (Ln=rare earth; M=Cu,Ag; 
+Q=S,Se). I. Structures and grinding-induced phase transition in 
+BaLaCuQ3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 1994 110 * 330 336 JSSCBI
+_publ_author_name                  'Christuk, A.E.;Wu, P.;Ibers, J.A.'
+_cell_length_a                     11.316(2)
+_cell_length_b                     4.236(1)
+_cell_length_c                     11.724(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       561.98
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.019
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cu1+	1
+La3+	3
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+La1 La3+ 4 c 0.48904(2) 0.25 0.31890(2) 1. 0 0.00524(13) 
+Ba1 Ba2+ 4 c 0.81672(2) 0.25 0.50661(2) 1. 0 0.00565(14) 
+Cu1 Cu1+ 4 c 0.25375(5) 0.75 0.21001(5) 1. 0 0.0079(2) 
+S1 S2- 4 c 0.22497(9) 0.25 0.29667(9) 1. 0 0.0072(4) 
+S2 S2- 4 c 0.38814(8) 0.25 0.55809(8) 1. 0 0.0068(4) 
+S3 S2- 4 c 0.45044(9) 0.75 0.14883(9) 1. 0 0.0070(4) 
+
+#End of data_78174-ICSD
+
+

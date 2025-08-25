@@ -1,0 +1,79 @@
+data_59645-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                59645
+_audit_creation_date               2005/04/01
+_chemical_name_systematic
+;
+Potassium Iodato(V)trioxomolybdate - Beta
+;
+_chemical_formula_structural       'K (Mo O3 (I O3))'
+_chemical_formula_sum              'I1 K1 Mo1 O6'
+_publ_section_title
+;
+New molybdenyl iodates: hydrothermal preparation and structures of 
+molecular K2 Mo O2 (I O3)4 and two-dimansional beta-K Mo3 (I O3)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2002 166 * 442 448 JSSCBI
+_publ_author_name
+;
+Sykora, R.E.;Wells, D.M.;Albrecht Schmitt, T.E.
+;
+_cell_length_a                     7.4999(6)
+_cell_length_b                     7.4737(6)
+_cell_length_c                     10.5269(8)
+_cell_angle_alpha                  90
+_cell_angle_beta                   109.023(1)
+_cell_angle_gamma                  90
+_cell_volume                       557.83
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0273
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+I5+	5
+K1+	1
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Mo1 Mo6+ 4 e -.2308(1) .0032(1) .2803(1) 1. 0 .010(1) 
+I1 I5+ 4 e -.6443(1) -.1729(1) .0467(1) 1. 0 .012(1) 
+K1 K1+ 4 e -.3436(1) .2329(1) .5732(1) 1. 0 .023(1) 
+O1 O2- 4 e -.5194(4) .0309(4) .1311(3) 1. 0 .014(1) 
+O2 O2- 4 e -.7843(5) -.2150(5) .1506(3) 1. 0 .022(1) 
+O3 O2- 4 e -.8207(4) -.0503(4) -.0879(3) 1. 0 .013(1) 
+O4 O2- 4 e -.2776(4) -.2544(4) .1979(3) 1. 0 .014(1) 
+O5 O2- 4 e .0012(4) -.0496(4) .3577(3) 1. 0 .017(1) 
+O6 O2- 4 e -.3342(4) -.0616(4) .3993(3) 1. 0 .015(1) 
+
+#End of data_59645-ICSD
+
+

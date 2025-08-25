@@ -1,0 +1,85 @@
+data_380465-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                380465
+_audit_creation_date               2011/08/01
+_chemical_name_systematic          'Dichromium Tetravanadate'
+_chemical_formula_structural       'Cr2 (V4 O13)'
+_chemical_formula_sum              'Cr2 O13 V4'
+_publ_section_title
+;
+Crystal structure, thermal and magnetic properties of Cr2 V4 O13
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2010 183 12 2770 2778 JSSCBI
+_publ_author_name
+;
+Patwe, S.J.;Achary, S.N.;Manjanna, J.;Kadam, R.M.;Salunke, 
+H.G.;Tyagi, A.K.
+;
+_cell_length_a                     8.2651(3)
+_cell_length_b                     9.2997(3)
+_cell_length_c                     14.5215(5)
+_cell_angle_alpha                  90.00000
+_cell_angle_beta                   102.618(3)
+_cell_angle_gamma                  90.00000
+_cell_volume                       1089.21
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0724
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cr3+	3
+O2-	-2
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cr1 Cr3+ 4 e 0.1804(4) 0.5050(4) 0.0126(2) 1.00000 0 0.02110 
+Cr2 Cr3+ 4 e 0.3058(4) -0.0052(3) 0.9890(2) 1.00000 0 0.01592 
+V1 V5+ 4 e 0.5370(8) 0.2049(7) 0.5980(4) 1.00000 0 0.01535 
+V2 V5+ 4 e 0.7404(7) 0.2237(7) 0.8214(5) 1.00000 0 0.03234 
+V3 V5+ 4 e 0.1601(8) 0.2449(6) 0.8279(4) 1.00000 0 0.01853 
+V4 V5+ 4 e 0.9675(7) 0.7919(7) 0.9064(4) 1.00000 0 0.01137 
+O1 O2- 4 e 0.3741(18) 0.621(2) 0.9817(13) 1.00000 0 0.04723 
+O2 O2- 4 e 0.3064(20) 0.6224(16) 0.1320(10) 1.00000 0 0.03428 
+O3 O2- 4 e 0.3604(18) 0.381(2) 0.0866(12) 1.00000 0 0.01911 
+O4 O2- 4 e 0.0017(6) 0.3904(13) 0.0569(12) 1.00000 0 0.01911 
+O5 O2- 4 e 0.184(3) 0.3927(17) 0.8900(9) 1.00000 0 0.02050 
+O6 O2- 4 e 0.302(2) 0.1134(16) 0.8647(8) 1.00000 0 0.01911 
+O7 O2- 4 e 0.5100(7) 0.1227(13) 0.0441(15) 1.00000 0 0.02407 
+O8 O2- 4 e 0.353(2) 0.868(2) 0.1058(10) 1.00000 0 0.03902 
+O9 O2- 4 e 0.1542(17) 0.8565(19) 0.9221(14) 1.00000 0 0.01911 
+O10 O2- 4 e 0.153(2) 0.294(3) 0.7105(7) 1.00000 0 0.03876 
+O11 O2- 4 e 0.9488(11) 0.1735(16) 0.8077(14) 1.00000 0 0.02504 
+O12 O2- 4 e 0.604(2) 0.218(3) 0.7200(7) 1.00000 0 0.04071 
+O13 O2- 4 e 0.822(2) 0.8701(19) 0.9508(14) 1.00000 0 0.01799 
+
+#End of data_380465-ICSD
+
+

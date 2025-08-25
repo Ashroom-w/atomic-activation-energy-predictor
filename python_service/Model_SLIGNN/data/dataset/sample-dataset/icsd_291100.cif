@@ -1,0 +1,89 @@
+data_291100-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                291100
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Thorium Phosphate(V) Triphosphate(V)
+;
+_chemical_formula_structural       'Th2 (P O4) (P3 O10)'
+_chemical_formula_sum              'O14 P4 Th2'
+_publ_section_title
+;
+Thermal synthesis and structural characterization of the orthorhombic 
+Th2 (P O4) (P3 O10)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Thermal Analysis and Calorimetry' 2014 118 2 759 765 JTACF7
+_publ_author_name
+;
+Garcia-Glez, Jorge;Alfonso, Belen F.;Huidobro, Jose A.;Khainakov, 
+Sergei A.;Castro, German R.;Trobajo, Camino
+;
+_cell_length_a                     11.6846(3)
+_cell_length_b                     7.1746(2)
+_cell_length_c                     12.9320(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1084.12
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n 21 a'
+_symmetry_Int_Tables_number        33
+_refine_ls_R_factor_all            0.0978
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'-x+1/2, y+1/2, z+1/2'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+P5+	5
+Th4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Th1 Th4+ 4 a 0.5283(2) 0.218(2) 0.6740(2) 1. 0 
+Th2 Th4+ 4 a 0.1390(2) 0.721(2) 0.6899(2) 1. 0 
+P1 P5+ 4 a -0.040(1) 0.717(4) 0.8775(8) 1. 0 
+P2 P5+ 4 a 0.7088(9) 0.219(1) 0.8626(7) 1. 0 
+P3 P5+ 4 a 0.6616(9) -0.3097(5) 1.0911(9) 1. 0 
+P4 P5+ 4 a 0.6632(5) 0.1703(6) 1.0994(7) 1. 0 
+O1 O2- 4 a 0.006(3) 0.886(4) 0.831(2) 1. 0 
+O2 O2- 4 a 0.026(3) 0.549(4) 0.842(1) 1. 0 
+O3 O2- 4 a -0.023(2) 0.717(5) 0.9982(8) 1. 0 
+O4 O2- 4 a -0.159(1) 0.694(7) 0.859(2) 1. 0 
+O5 O2- 4 a 0.6436(8) 0.054(1) 0.8066(6) 1. 0 
+O6 O2- 4 a 0.8342(8) 0.222(1) 0.8733(8) 1. 0 
+O7 O2- 4 a 0.663(1) 0.378(1) 0.826(1) 1. 0 
+O8 O2- 4 a 0.571(1) -0.309(1) 1.1650(9) 1. 0 
+O9 O2- 4 a 0.778(1) -0.342(1) 1.1297(9) 1. 0 
+O10 O2- 4 a 0.6361(8) -0.3295(3) 0.9859(9) 1. 0 
+O11 O2- 4 a 0.7461(5) 0.225(1) 1.1593(8) 1. 0 
+O12 O2- 4 a 0.5520(5) 0.179(1) 1.1342(8) 1. 0 
+O13 O2- 4 a 0.6658(7) 0.2443(2) 0.9858(8) 1. 0 
+O14 O2- 4 a 0.6782(6) -0.0398(3) 1.0590(6) 1. 0 
+
+#End of data_291100-ICSD
+
+

@@ -1,0 +1,118 @@
+data_8080-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                8080
+_audit_creation_date               1980/01/01
+_audit_update_record               2012/08/01
+_chemical_name_systematic
+;
+Hexapotassium Heptamolybdate Tetrahydrate
+;
+_chemical_formula_structural       'K6 (Mo7 O24) (H2 O)4'
+_chemical_formula_sum              'H8 K6 Mo7 O28'
+_publ_section_title
+;
+Crystal structure of the heptamolybdate (VI) (paramolybdate) ion, 
+(Mo7 O24)(6-), in the ammonium and potassium tetrahydrate salts
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary
+;
+Journal of the Chemical Society. Dalton Transactions, Inorganic 
+Chemistry (1972-)
+;
+ 1975 1975 * 505 514 JCDTBI
+2 'Chemical Communications (1965 - 1969)' 1968 1968 * 901 902 CCOMA8
+_publ_author_name
+;
+Evans, H.T.jr.;Gatehouse, B.M.;Leverett, P.
+;
+_cell_length_a                     8.15(2)
+_cell_length_b                     35.68(10)
+_cell_length_c                     10.30(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   115.2(2)
+_cell_angle_gamma                  90.
+_cell_volume                       2710.1
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.12
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Mo1 Mo6+ 4 e 0.4461(7) 0.1060(1) 0.3708(3) 1. 0 0.53 
+Mo2 Mo6+ 4 e 0.3230(7) 0.0503(1) 0.0972(3) 1. 0 0.6 
+Mo3 Mo6+ 4 e 0.1757(7) 0.1970(1) 0.0930(3) 1. 0 0.66 
+Mo4 Mo6+ 4 e 0.0612(7) 0.1407(1) -.1805(3) 1. 0 0.5 
+Mo5 Mo6+ 4 e 0.5652(7) 0.1912(1) 0.3672(3) 1. 0 0.51 
+Mo6 Mo6+ 4 e 0.3077(7) 0.0732(1) -.2028(3) 1. 0 0.52 
+Mo7 Mo6+ 4 e 0.4936(7) 0.1363(1) 0.0781(3) 1. 0 0.42 
+O1 O2- 4 e 0.591(6) 0.069(1) 0.478(4) 1. 0 2.8 
+O2 O2- 4 e 0.461(6) 0.017(1) 0.224(4) 1. 0 2.8 
+O3 O2- 4 e 0.081(6) 0.233(1) -.029(4) 1. 0 2.8 
+O4 O2- 4 e -.027(6) 0.180(1) -.291(4) 1. 0 2.8 
+O5 O2- 4 e 0.327(7) 0.123(1) 0.459(4) 1. 0 2.8 
+O6 O2- 4 e 0.114(6) 0.027(1) 0.001(4) 1. 0 2.8 
+O7 O2- 4 e 0.067(6) 0.201(1) 0.200(4) 1. 0 2.8 
+O8 O2- 4 e -.128(6) 0.108(1) -.242(4) 1. 0 2.8 
+O9 O2- 4 e 0.493(7) 0.206(1) 0.489(4) 1. 0 2.8 
+O10 O2- 4 e 0.129(6) 0.045(1) -.299(4) 1. 0 2.8 
+O11 O2- 4 e 0.776(7) 0.215(1) 0.414(4) 1. 0 2.8 
+O12 O2- 4 e 0.448(6) 0.069(1) -.283(4) 1. 0 2.8 
+O13 O2- 4 e 0.658(7) 0.142(1) 0.446(4) 1. 0 2.8 
+O14 O2- 4 e 0.420(7) 0.044(1) -.031(4) 1. 0 2.8 
+O15 O2- 4 e 0.415(7) 0.222(1) 0.200(4) 1. 0 2.8 
+O16 O2- 4 e 0.193(7) 0.121(1) -.280(4) 1. 0 2.8 
+O17 O2- 4 e 0.665(7) 0.166(1) 0.192(4) 1. 0 2.8 
+O18 O2- 4 e 0.559(7) 0.120(1) -.037(4) 1. 0 2.8 
+O19 O2- 4 e 0.253(7) 0.077(1) 0.229(4) 1. 0 2.8 
+O20 O2- 4 e 0.020(7) 0.156(1) -.021(4) 1. 0 2.8 
+O21 O2- 4 e 0.534(7) 0.094(1) 0.208(4) 1. 0 2.8 
+O22 O2- 4 e 0.314(6) 0.171(1) -.037(4) 1. 0 2.8 
+O23 O2- 4 e 0.358(7) 0.153(1) 0.218(4) 1. 0 2.8 
+O24 O2- 4 e 0.250(7) 0.099(1) -.043(4) 1. 0 2.8 
+O25 O2- 4 e 0.810(7) 0.044(1) 0.098(4) 1. 2 2.8 
+O26 O2- 4 e 0.953(6) 0.111(1) 0.426(4) 1. 2 2.8 
+O27 O2- 4 e 0.197(6) 0.025(1) 0.432(4) 1. 2 2.8 
+O28 O2- 4 e 0.430(7) 0.206(1) 0.774(4) 1. 2 2.8 
+K1 K1+ 4 e 0.8246(24) 0.0354(3) 0.3805(13) 1. 0 2.5 
+K2 K1+ 4 e 0.9461(21) 0.1155(3) 0.1661(12) 1. 0 1.61 
+K3 K1+ 4 e 0.7938(24) 0.2484(3) 0.1769(14) 1. 0 2.43 
+K4 K1+ 4 e 0.1339(21) 0.1889(3) 0.4968(12) 1. 0 1.6 
+K5 K1+ 4 e 0.7789(22) 0.0375(3) 0.7505(12) 1. 0 1.83 
+K6 K1+ 4 e 0.5798(20) 0.1470(3) 0.7177(12) 1. 0 1.44 
+#Position of 32 Elements of H Are Undetermined.
+#End of data_8080-ICSD
+
+

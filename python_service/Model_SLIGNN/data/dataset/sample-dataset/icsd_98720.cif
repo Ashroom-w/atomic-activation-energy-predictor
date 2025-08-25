@@ -1,0 +1,117 @@
+data_98720-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                98720
+_audit_creation_date               2005/04/01
+_chemical_name_systematic
+;
+Tetrapotassium Pentakis(chromato(VI))tris(dioxouranate) Nitrate(V) 
+Octahydrate
+;
+_chemical_formula_structural       'K4 ((U O2)3 (Cr O4)5) (H2 O)8'
+_chemical_formula_sum              'H16 Cr5 K4 O34 U3'
+_publ_section_title
+;
+Structural topology of potassium uranyl chromates: crystal structures 
+of K8 ((U O2) (Cr O4)4) (N O3)2, K5 ((U O2) (Cr O4)3) (NO3) (H2 O)3, 
+K4 ((U O2)3 (Cr O4)5) (H2 O)8 and K2 ((U O2)2 (Cr O4)3(H2 O)2) (H2 
+O)4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie (1979-2010)' 2003 218 * 725 732 ZEKRDZ
+_publ_author_name                  'Krivovichev, S.V.;Burns, P.C.'
+_cell_length_a                     8.2336(7)
+_cell_length_b                     18.8042(17)
+_cell_length_c                     21.2413(18)
+_cell_angle_alpha                  90
+_cell_angle_beta                   89.979(2)
+_cell_angle_gamma                  90
+_cell_volume                       3288.71
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.06
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cr6+	6
+H1+	1
+K1+	1
+O2-	-2
+U6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+U1 U6+ 4 e 0.15877(7) 0.55903(2) 0.13039(3) 1. 0 0.0185(1) 
+U2 U6+ 4 e 0.85805(8) -.06950(2) 0.13020(3) 1. 0 0.0224(1) 
+U3 U6+ 4 e -.03741(7) 0.24806(3) 0.14122(3) 1. 0 0.0203(1) 
+Cr1 Cr6+ 4 e 0.6996(3) 0.10073(11) 0.20341(12) 1. 0 0.0211(5) 
+Cr2 Cr6+ 4 e -0.0113(3) 0.40354(11) 0.03398(11) 1. 0 0.0200(5) 
+Cr3 Cr6+ 4 e 0.7385(3) 0.88066(11) 0.29504(11) 1. 0 0.0212(5) 
+Cr4 Cr6+ 4 e 0.0123(3) 0.23781(12) 0.32149(11) 1. 0 0.0241(6) 
+Cr5 Cr6+ 4 e -0.0357(5) 0.09631(18) 0.03030(17) 1. 0 0.0497(8) 
+K1 K1+ 4 e 0.4750(6) 0.2395(2) 0.07219(19) 1. 0 0.0476(10) 
+K2 K1+ 4 e 0.2092(6) 0.0823(2) 0.2123(2) 1. 0 0.0481(11) 
+K3 K1+ 4 e 0.6572(10) 0.6200(4) 0.0859(3) 1. 0 0.100(2) 
+K4 K1+ 4 e 0.3525(10) 0.8628(4) 0.1256(4) 1. 0 0.117(2) 
+O1 O2- 4 e 0.7626(12) 0.2833(5) 0.1344(5) 1. 0 0.027(2) 
+O2 O2- 4 e 0.6997(14) 0.1010(5) 0.2814(5) 1. 0 0.030(3) 
+O3 O2- 4 e 0.1660(13) 0.2100(5) 0.1433(5) 1. 0 0.025(2) 
+O4 O2- 4 e 0.3349(14) 0.5781(5) 0.0837(5) 1. 0 0.031(2) 
+O5 O2- 4 e 0.8971(13) 0.1822(5) 0.3658(5) 1. 0 0.032(2) 
+O6 O2- 4 e 0.7260(14) 0.8790(6) 0.2155(5) 1. 0 0.033(3) 
+O7 O2- 4 e -0.0140(12) 0.5404(6) 0.1765(5) 1. 0 0.025(2) 
+O8 O2- 4 e -0.0774(13) 0.8538(5) 0.3176(5) 1. 0 0.022(2) 
+O9 O2- 4 e -0.0927(13) 0.1771(5) 0.0521(5) 1. 0 0.024(2) 
+O10 O2- 4 e 0.8719(14) 0.1339(6) 0.1761(5) 1. 0 0.032(3) 
+O11 O2- 4 e -0.0805(16) 0.2522(6) 0.2536(6) 1. 0 0.042(3) 
+O12 O2- 4 e 0.0234(13) 0.3182(5) 0.0547(5) 1. 0 0.028(2) 
+O13 O2- 4 e 0.1244(14) 0.4562(6) 0.0657(5) 1. 0 0.034(3) 
+O14 O2- 4 e 0.6953(14) 0.8977(6) 0.0835(5) 1. 0 0.032(3) 
+O15 O2- 4 e 0.5502(15) 0.1458(5) 0.1792(5) 1. 0 0.029(2) 
+O16 O2- 4 e -0.0529(16) 0.0926(6) -0.0463(5) 1. 0 0.034(3) 
+O17 O2- 4 e 0.6834(13) 0.0179(5) 0.1742(5) 1. 0 0.028(2) 
+O18 O2- 4 e 0.7031(13) -0.0370(5) 0.3227(5) 1. 0 0.026(2) 
+O19 O2- 4 e 0.0073(12) 0.4102(6) -0.0444(5) 1. 0 0.028(3) 
+O20 O2- 4 e 0.8093(15) 0.4270(6) 0.0557(6) 1. 0 0.037(3) 
+O21 O2- 4 e 0.7439(18) 0.7466(7) 0.0269(7) 1. 2 0.051(4) 
+O22 O2- 4 e 0.0319(15) 0.3137(6) 0.3596(6) 1. 0 0.042(3) 
+O23 O2- 4 e 0.6976(19) 0.2467(7) -0.0333(8) 1. 2 0.060(4) 
+O24 O2- 4 e 0.6007(14) 0.8286(6) 0.3230(5) 1. 0 0.036(3) 
+O25 O2- 4 e 0.541(2) 0.6110(8) -0.0393(8) 1. 2 0.071(5) 
+O26 O2- 4 e 0.8644(16) 0.0329(6) 0.0629(5) 1. 0 0.037(3) 
+O27 O2- 4 e 0.466(2) 0.7358(9) 0.1726(8) 1. 2 0.085(5) 
+O28 O2- 4 e 0.1840(17) 0.2026(7) 0.3109(6) 1. 0 0.050(3) 
+O29 O2- 4 e 0.0198(14) -0.0360(6) 0.1740(5) 1. 0 0.034(3) 
+O30 O2- 4 e 0.148(3) 0.0857(9) 0.0528(9) 1. 0 0.088(6) 
+O31 O2- 4 e 0.376(2) 0.0242(8) 0.3182(7) 1. 2 0.072(5) 
+O32 O2- 4 e 0.271(2) 0.8920(8) 0.2627(8) 1. 2 0.085(5) 
+O33 O2- 4 e 0.370(3) 0.0009(10) 0.1112(9) 1. 2 0.110(7) 
+O34 O2- 4 e 0.538(3) 0.0969(11) 0.0233(9) 1. 2 0.100(6) 
+#Position of 64 Elements of H Are Undetermined.
+#End of data_98720-ICSD
+
+

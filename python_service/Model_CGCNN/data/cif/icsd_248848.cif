@@ -1,0 +1,101 @@
+data_248848-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                248848
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Tripotassium Holmium Bis(orthovanadate)
+;
+_chemical_formula_structural       'K3 Ho (V O4)2'
+_chemical_formula_sum              'Ho1 K3 O8 V2'
+_publ_section_title
+;
+Hydrothermal synthesis and spectroscopic properties of a new 
+glaserite material, K3RE(VO4)2 (RE = Sc, Y, Dy, Ho, Er, Yb, Lu, or 
+Tm) with potential lasing and optical properties
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2012 51 24 13271 13280 INOCAJ
+_publ_author_name
+;
+Kimani, Martin M.;Thompson, Lindsey;Snider, Whitney;McMillen, Colin 
+D.;Kolis, Joseph W.
+;
+_cell_length_a                     5.8495(8)
+_cell_length_b                     5.8495(8)
+_cell_length_c                     7.5737(15)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  120.00
+_cell_volume                       224.42
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -3 m 1'
+_symmetry_Int_Tables_number        164
+_refine_ls_R_factor_all            0.0308
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, -y, -z'
+  2	'-x, -x+y, -z'
+  3	'y, x, -z'
+  4	'x-y, x, -z'
+  5	'y, -x+y, -z'
+  6	'-x, -y, -z'
+  7	'-x+y, y, z'
+  8	'x, x-y, z'
+  9	'-y, -x, z'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ho3+	3
+K1+	1
+O2-	-2
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ho1 Ho3+ 1 b 1.0000 0.0000 0.5000 1 0 0.0122(4) 
+K1 K1+ 2 d 0.6667 0.3333 0.7032(4) 1 0 0.0283(8) 
+O1 O2- 2 d 0.6667 0.3333 1.0409(15) 1 0 0.058(4) 
+V1 V5+ 2 d 0.6667 0.3333 1.2531(2) 1 0 0.0160(5) 
+K2 K1+ 1 a 0.0000 0.0000 1.0000 1 0 0.063(2) 
+O2 O2- 6 i 0.1732(8) 0.3463(15) 0.6717(12) 1 0 0.062(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ho1 Ho3+ 0.0107(5) 0.0107(5) 0.0152(5) 0.0053(2) 0.000 0.000
+K1 K1+ 0.0296(12) 0.0296(12) 0.0258(15) 0.0148(6) 0.000 0.000
+O1 O2- 0.075(7) 0.075(7) 0.023(6) 0.038(3) 0.000 0.000
+V1 V5+ 0.0169(8) 0.0169(8) 0.0143(11) 0.0085(4) 0.000 0.000
+K2 K1+ 0.084(3) 0.084(3) 0.022(2) 0.0419(17) 0.000 0.000
+O2 O2- 0.048(4) 0.042(5) 0.095(6) 0.021(2) -0.025(2) -0.050(4)
+#End of data_248848-ICSD
+
+

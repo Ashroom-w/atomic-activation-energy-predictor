@@ -1,0 +1,114 @@
+data_168809-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                168809
+_audit_creation_date               2011/02/01
+_chemical_name_systematic
+;
+Dibismuth Trioxide - Defective Fluorite Structure, Unstable, Pn3-m
+;
+_chemical_formula_structural       'Bi2 O3'
+_chemical_formula_sum              'Bi2 O3'
+_publ_section_title
+;
+Structures and energetics of Bi2 O3 polymorphs in a defective 
+fluorite family derived by systematic first-principles lattice 
+dynamics calculations
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physical Review, Serie 3. B - Condensed Matter (18,1978-)'
+ 2010 81 * 094117-1 094117-11 PRBMDO
+_publ_author_name
+;
+Matsumoto, A.;Koyama, Y.;Tanaka, I.
+;
+_cell_length_a                     5.59
+_cell_length_b                     5.59
+_cell_length_c                     5.59
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       174.68
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P n -3 m S'
+_symmetry_Int_Tables_number        224
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'y+1/2, x+1/2, -z+1/2'
+  2	'z+1/2, x+1/2, -y+1/2'
+  3	'z+1/2, y+1/2, -x+1/2'
+  4	'y+1/2, z+1/2, -x+1/2'
+  5	'x+1/2, z+1/2, -y+1/2'
+  6	'x+1/2, y+1/2, -z+1/2'
+  7	'y+1/2, -x+1/2, z+1/2'
+  8	'z+1/2, -x+1/2, y+1/2'
+  9	'z+1/2, -y+1/2, x+1/2'
+ 10	'y+1/2, -z+1/2, x+1/2'
+ 11	'x+1/2, -z+1/2, y+1/2'
+ 12	'x+1/2, -y+1/2, z+1/2'
+ 13	'-y+1/2, x+1/2, z+1/2'
+ 14	'-z+1/2, x+1/2, y+1/2'
+ 15	'-z+1/2, y+1/2, x+1/2'
+ 16	'-y+1/2, z+1/2, x+1/2'
+ 17	'-x+1/2, z+1/2, y+1/2'
+ 18	'-x+1/2, y+1/2, z+1/2'
+ 19	'-y+1/2, -x+1/2, -z+1/2'
+ 20	'-z+1/2, -x+1/2, -y+1/2'
+ 21	'-z+1/2, -y+1/2, -x+1/2'
+ 22	'-y+1/2, -z+1/2, -x+1/2'
+ 23	'-x+1/2, -z+1/2, -y+1/2'
+ 24	'-x+1/2, -y+1/2, -z+1/2'
+ 25	'-y, -x, z'
+ 26	'-z, -x, y'
+ 27	'-z, -y, x'
+ 28	'-y, -z, x'
+ 29	'-x, -z, y'
+ 30	'-x, -y, z'
+ 31	'-y, x, -z'
+ 32	'-z, x, -y'
+ 33	'-z, y, -x'
+ 34	'-y, z, -x'
+ 35	'-x, z, -y'
+ 36	'-x, y, -z'
+ 37	'y, -x, -z'
+ 38	'z, -x, -y'
+ 39	'z, -y, -x'
+ 40	'y, -z, -x'
+ 41	'x, -z, -y'
+ 42	'x, -y, -z'
+ 43	'y, x, z'
+ 44	'z, x, y'
+ 45	'z, y, x'
+ 46	'y, z, x'
+ 47	'x, z, y'
+ 48	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Bi1 Bi3+ 4 b 0.250 0.250 0.250 1. 0 
+O1 O2- 6 d 0 0.5 0.5 1. 0 
+
+#End of data_168809-ICSD
+
+

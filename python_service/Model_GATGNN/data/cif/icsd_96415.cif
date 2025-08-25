@@ -1,0 +1,78 @@
+data_96415-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                96415
+_audit_creation_date               2004/04/01
+_chemical_name_systematic
+;
+Tetralanthanum Manganese Hexacopper(I) Sulfide
+;
+_chemical_formula_structural       'La4 Mn Cu6 S10'
+_chemical_formula_sum              'Cu6 La4 Mn1 S10'
+_publ_section_title
+;
+Synthesis and characterization of La4 Mn Cu6 S10
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2003 172 * 127 131 JSSCBI
+_publ_author_name
+;
+Ijjaali, I.;McFarland, A.D.;Haynes, C.L.;van Duyne, R.P.;Ibers, J.A.
+;
+_cell_length_a                     6.6076(3)
+_cell_length_b                     7.3247(3)
+_cell_length_c                     8.7844(4)
+_cell_angle_alpha                  83.457(1)
+_cell_angle_beta                   74.398(1)
+_cell_angle_gamma                  89.996(1)
+_cell_volume                       406.61
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0226
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+La3+	3
+Mn2+	2
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+La1 La3+ 2 i 0.06091(4) 0.40980(3) 0.24570(3) 1. 0 0.00619(10) 
+La2 La3+ 2 i 0.27739(4) 0.07356(3) 0.82589(3) 1. 0 0.00645(10) 
+Mn1 Mn2+ 1 h 0.5 0.5 0.5 1. 0 0.0112(2) 
+Cu1 Cu1+ 2 i 0.21784(9) 0.80040(8) 0.33932(8) 1. 0 0.01291(15) 
+Cu2 Cu1+ 2 i 0.33467(9) 0.09936(8) 0.42608(7) 1. 0 0.01172(14) 
+Cu3 Cu1+ 2 i 0.56175(9) 0.33776(8) 0.05495(7) 1. 0 0.01100(14) 
+S1 S2- 2 i 0.08386(17) 0.73082(15) 0.00238(13) 1. 0 0.0068(2) 
+S2 S2- 2 i 0.13305(17) 0.30104(15) 0.57327(13) 1. 0 0.0070(2) 
+S3 S2- 2 i 0.31796(17) 0.09146(15) 0.16562(13) 1. 0 0.0073(2) 
+S4 S2- 2 i 0.47195(17) 0.58655(15) 0.21615(13) 1. 0 0.0071(2) 
+S5 S2- 2 i 0.68781(17) 0.19026(15) 0.41663(13) 1. 0 0.0078(2) 
+
+#End of data_96415-ICSD
+
+

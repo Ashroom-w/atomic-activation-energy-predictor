@@ -1,0 +1,76 @@
+data_168752-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                168752
+_audit_creation_date               2011/02/01
+_chemical_name_systematic
+;
+Terbium Phosphate - Hp, Monazite-type
+;
+_chemical_formula_structural       'Tb (P O4)'
+_chemical_formula_sum              'O4 P1 Tb1'
+_publ_section_title
+;
+Theoretical and experimental study of the structural stability of Tb 
+P O4 at high pressures
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physical Review, Serie 3. B - Condensed Matter (18,1978-)'
+ 2010 81 * 144126-1 144126-9 PRBMDO
+_publ_author_name
+;
+Lopez Solano, J.;Rodriguez Hernandez, P.;Munoz, A.;Gomis, 
+O.;Santamaria Perez, D.;Errandonea, D.;Manjon, F.J.;Kumar, 
+R.S.;Stavrou, E.;Raptis, C.
+;
+_cell_length_a                     6.49
+_cell_length_b                     6.702
+_cell_length_c                     6.212
+_cell_angle_alpha                  90.
+_cell_angle_beta                   103.78
+_cell_angle_gamma                  90.
+_cell_volume                       262.42
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+P5+	5
+Tb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Tb1 Tb3+ 4 e 0.284 0.152 0.094 1. 0 
+P1 P5+ 4 e 0.302 0.160 0.611 1. 0 
+O1 O2- 4 e 0.248 0.001 0.436 1. 0 
+O2 O2- 4 e 0.385 0.341 0.504 1. 0 
+O3 O2- 4 e 0.477 0.105 0.820 1. 0 
+O4 O2- 4 e 0.116 0.211 0.720 1. 0 
+
+#End of data_168752-ICSD
+
+

@@ -1,0 +1,92 @@
+data_290044-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                290044
+_audit_creation_date               2013/08/01
+_chemical_name_systematic          'Manganese(II) Germanate'
+_chemical_formula_structural       'Mn (Ge O3)'
+_chemical_formula_sum              'Ge1 Mn1 O3'
+_publ_section_title
+;
+Crystal structure and high temperature phase relations of monoclinic 
+and orthorhombic pyroxene-compounds Mn Ge O3: a comparison
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Neues Jahrbuch fuer Mineralogie. Abhandlungen (Band-Nr) (1950-)'
+ 2012 189 1 103 115 NJMIAK
+_publ_author_name
+;
+Redhammer, Gunther J.;Vorberg, Christina;Tippelt, Gerold
+;
+_cell_length_a                     9.9148(8)
+_cell_length_b                     9.2757(8)
+_cell_length_c                     5.2731(4)
+_cell_angle_alpha                  90
+_cell_angle_beta                   101.699(2)
+_cell_angle_gamma                  90
+_cell_volume                       474.88
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0217
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ge4+	4
+Mn2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Mn1 Mn2+ 4 e 0 0.90480(5) 0.25 1. 0 0.0091(2) 
+Mn2 Mn2+ 4 e 0 0.27773(6) 0.25 1. 0 0.0100(2) 
+Ge1 Ge4+ 8 f 0.29790(3) 0.09201(2) 0.21780(5) 1. 0 0.0073(2) 
+O1 O2- 8 f 0.1187(2) 0.0924(2) 0.1418(4) 1. 0 0.0087(4) 
+O2 O2- 8 f 0.3797(2) 0.2382(2) 0.3756(3) 1. 0 0.0109(4) 
+O3 O2- 8 f 0.3565(2) 0.0608(2) 0.9206(4) 1. 0 0.0102(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Mn1 Mn2+ 0.0087(3) 0.0111(3) 0.0073(3) 0 0.0014(2) 0
+Mn2 Mn2+ 0.0100(3) 0.0122(3) 0.0076(3) 0 0.0012(2) 0
+Ge1 Ge4+ 0.0057(2) 0.0099(2) 0.0061(2) -0.00022(8) 0.0012(1) -0.0002(2)
+O1 O2- 0.0049(9) 0.013(1) 0.0079(9) 0.0002(6) 0.0009(7) -0.0009(5)
+O2 O2- 0.0109(9) 0.0126(9) 0.0090(8) -0.0030(7) 0.0017(7) -0.0020(6)
+O3 O2- 0.0118(9) 0.0122(8) 0.0079(9) 0.0037(7) 0.0047(7) -0.0025(7)
+#End of data_290044-ICSD
+
+

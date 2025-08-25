@@ -1,0 +1,104 @@
+data_68683-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                68683
+_audit_creation_date               1992/01/20
+_audit_update_record               1998/06/26
+_chemical_name_systematic
+;
+Octalead Copper(I) Bis(arsenate(III)) Trioxide Pentachloride
+;
+_chemical_formula_structural       'Pb8 Cu (As O3)2 O3 Cl5'
+_chemical_formula_sum              'As2 Cl5 Cu1 O9 Pb8'
+_chemical_name_mineral             Freedite
+_publ_section_title
+;
+The structure of freedite, Pb8 Cu (AsO3)2 O3 Cl5
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Mineralogy and Petrology' 1987 36 * 85 92 MIPEE9
+_publ_author_name                  'Pertlik, F.'
+_cell_length_a                     13.578(2)
+_cell_length_b                     20.099(3)
+_cell_length_c                     7.465(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   105.73(1)
+_cell_angle_gamma                  90.
+_cell_volume                       1960.94
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.086
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As3+	3
+Cl1-	-1
+Cu1+	1
+O2-	-2
+Pb2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 4 i 0.8528(5) 0 0.4346(9) 1. 0 0 
+Pb2 Pb2+ 4 i 0.8587(5) 0 0.9334(9) 1. 0 0 
+Pb3 Pb2+ 8 j 0.6338(3) 0.9026(3) 0.0836(7) 1. 0 0 
+Pb4 Pb2+ 8 j 0.8503(3) 0.2037(2) 0.4193(7) 1. 0 0 
+Pb5 Pb2+ 8 j 0.8565(4) 0.2018(2) 0.9317(8) 1. 0 0 
+As1 As3+ 8 j 0.3299(8) 0.1120(4) 0.4198(9) 1. 0 0 
+Cu1 Cu1+ 4 h 0 0.4219(8) 0.5 1. 0 0 
+Cl1 Cl1- 4 i 0.4885(15) 0 0.7428(33) 1. 0 0.003(4) 
+Cl2 Cl1- 8 j 0.5074(31) 0.2069(12) 0.7377(53) 1. 0 0.040(6) 
+Cl3 Cl1- 8 j 0.0269(8) 0.0967(10) 0.2557(17) 1. 0 0.016(3) 
+O1 O2- 8 j 0.7190(28) 0.1946(19) 0.6019(55) 1. 0 0.030(3) 
+O2 O2- 8 j 0.7440(29) 0.0916(26) 0.4242(62) 1. 0 0.029(9) 
+O3 O2- 8 j 0.7407(28) 0.0822(20) 0.8017(56) 1. 0 0.030(9) 
+O4 O2- 8 j 0.7534(27) 0.3045(17) 0.8643(57) 1. 0 0.005(7) 
+O5 O2- 4 i 0.7606(37) 0 0.1211(76) 1. 0 0.009(9) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.025(3) 0.001(2) 0.012(3) 0 0.003(2) 0
+Pb2 Pb2+ 0.011(2) 0.022(3) 0.019(3) 0 0.003(2) 0
+Pb3 Pb2+ 0.017(1) 0.028(2) 0.030(23) 0.001(2) 0.009(1) -.008(2)
+Pb4 Pb2+ 0.009(2) 0.019(2) 0.011(2) -.005(1) 0.002(1) -.001(1)
+Pb5 Pb2+ 0.009(2) 0.019(2) 0.021(2) -.001(1) 0.000(2) -.002(2)
+As1 As3+ 0.018(4) 0.015(5) 0.008(3) -.015(3) 0.009(3) -.009(2)
+Cu1 Cu1+ 0.005(4) 0.037(8) 0.027(7) 0 0.005(4) 0
+#End of data_68683-ICSD
+
+

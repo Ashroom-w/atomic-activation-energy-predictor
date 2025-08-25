@@ -1,0 +1,82 @@
+data_252566-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                252566
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Niobium Pentaoxo-phosphate(V) - Beta
+;
+_chemical_formula_structural       'Nb P O5'
+_chemical_formula_sum              'Nb1 O5 P1'
+_publ_section_title
+;
+Investigation of physical and electrochemical properties of beta-Tax 
+Nb1-x P O5 as an electrode material for lithium batteries
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2016 28 9 2949 2961 CMATEX
+_publ_author_name
+;
+Lu, Matthew Y.;Badway, Fadwa;Kim, Joshua R.;Amatucci, Glenn G.
+;
+_cell_length_a                     13.08(4)
+_cell_length_b                     5.27(7)
+_cell_length_c                     13.22(6)
+_cell_angle_alpha                  90
+_cell_angle_beta                   120.68(1)
+_cell_angle_gamma                  90
+_cell_volume                       783.72
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0689
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Nb5+	5
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Nb1 Nb5+ 4 e 0.06240(3) 0.24193(10) 0.36515(4) 1. 0 
+Nb2 Nb5+ 4 e 0.56275(3) 0.24986(10) 0.19715(4) 1. 0 
+P1 P5+ 4 e 0.34538(10) 0.2583(4) 0.40791(11) 1. 0 
+P2 P5+ 4 e 0.15434(10) 0.7657(4) 0.06304(11) 1. 0 
+O1 O2- 4 e 0.2144(3) 0.2480(11) 0.3705(4) 1. 0 
+O2 O2- 4 e -0.0821(4) 0.2357(13) 0.3760(5) 1. 0 
+O3 O2- 4 e 0.0083(4) 0.5365(8) 0.2687(4) 1. 0 
+O4 O2- 4 e 0.1356(4) 0.4714(8) 0.5094(4) 1. 0 
+O5 O2- 4 e 0.1190(5) -0.0600(9) 0.4706(5) 1. 0 
+O6 O2- 4 e 0.7145(3) 0.2319(10) 0.3445(4) 1. 0 
+O7 O2- 4 e 0.4187(4) 0.2796(9) 0.0408(4) 1. 0 
+O8 O2- 4 e 0.4970(4) 0.4685(8) 0.2645(5) 1. 0 
+O9 O2- 4 e 0.6306(4) 0.0235(9) 0.1222(5) 1. 0 
+O10 O2- 4 e 0.6269(5) 0.5578(9) 0.1562(6) 1. 0 
+
+#End of data_252566-ICSD
+
+

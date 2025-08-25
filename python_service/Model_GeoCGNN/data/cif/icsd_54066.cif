@@ -1,0 +1,76 @@
+data_54066-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                54066
+_audit_creation_date               1999/06/02
+_audit_update_record               2003/10/01
+_chemical_name_systematic          'Copper Bis(tetrachloroaluminate)'
+_chemical_formula_structural       'Cu (Al Cl4)2'
+_chemical_formula_sum              'Al2 Cl8 Cu1'
+_publ_section_title
+;
+The crystal and molecular structure of Cu (Al Cl4)2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Bulletin of the Chemical Society of Japan' 1982 55 * 2064 2067 BCSJA8
+_publ_author_name
+;
+Kitajima, N.;Shimanouchi, H.;Ono, Y.;Sasada, Y.
+;
+_cell_length_a                     6.582(6)
+_cell_length_b                     7.362(5)
+_cell_length_c                     12.265(5)
+_cell_angle_alpha                  89.99(5)
+_cell_angle_beta                   85.97(6)
+_cell_angle_gamma                  89.77(6)
+_cell_volume                       592.85
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.11
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+Cl1-	-1
+Cu2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Cu1 Cu2+ 1 a 0 0 0 1. 0 3.3(6) 
+Cu2 Cu2+ 1 g 0 0.5 0.5 1. 0 3.2(6) 
+Al1 Al3+ 2 i -.1915(7) 0.2752(5) 0.1812(3) 1. 0 2.8(6) 
+Al2 Al3+ 2 i 0.1910(7) 0.7654(5) 0.3192(3) 1. 0 2.8(6) 
+Cl1 Cl1- 2 i 0.1109(6) 0.2442(4) 0.0941(3) 1. 0 3.4(6) 
+Cl2 Cl1- 2 i -.2993(6) 0.0130(5) 0.1082(3) 1. 0 3.6(6) 
+Cl3 Cl1- 2 i -.1650(7) 0.2333(5) 0.3502(3) 1. 0 4.2(6) 
+Cl4 Cl1- 2 i -.3589(7) 0.4868(6) 0.1368(4) 1. 0 4.9(6) 
+Cl5 Cl1- 2 i -.1123(6) 0.7441(5) 0.4053(3) 1. 0 3.3(6) 
+Cl6 Cl1- 2 i 0.3003(6) 0.5141(5) 0.3916(3) 1. 0 3.5(6) 
+Cl7 Cl1- 2 i 0.1666(7) 0.7332(5) 0.1500(3) 1. 0 4.1(6) 
+Cl8 Cl1- 2 i 0.3555(7) 0.9871(6) 0.3637(3) 1. 0 5.0(6) 
+
+#End of data_54066-ICSD
+
+

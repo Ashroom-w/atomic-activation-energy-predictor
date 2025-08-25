@@ -1,0 +1,84 @@
+data_36477-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                36477
+_audit_creation_date               1986/08/05
+_audit_update_record               2006/04/01
+_chemical_name_systematic          'Copper(I) Lead Antimony Sulfide'
+_chemical_formula_structural       'Cu Pb Sb S3'
+_chemical_formula_sum              'Cu1 Pb1 S3 Sb1'
+_chemical_name_mineral             Bournonite
+_publ_section_title
+;
+Ueber komplex zusammengesetzte sulfidische Erze
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary
+;
+Zeitschrift fuer Kristallographie, Kristallgeometrie, Kristallphysik, 
+Kristallchemie (-144,1977)
+;
+ 1956 107 * 150 153 ZEKGAX
+2
+;
+Zeitschrift fuer Kristallographie, Kristallgeometrie, Kristallphysik, 
+Kristallchemie (-144,1977)
+;
+ 1956 108 * 161 183 ZEKGAX
+_publ_author_name                  'Hellner, E.;Leineweber, G.'
+_cell_length_a                     8.162(1)
+_cell_length_b                     8.7105(10)
+_cell_length_c                     7.8105(9)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       555.29
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n 21 m'
+_symmetry_Int_Tables_number        31
+_refine_ls_R_factor_all            0.247
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, z+1/2'
+  2	'-x, y+1/2, -z+1/2'
+  3	'x, y, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Pb2+	2
+S2-	-2
+Sb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Pb1 Pb2+ 2 a 0.079 0 0 1. 0 
+Pb2 Pb2+ 2 a 0.56 0.17 0.5 1. 0 
+Sb1 Sb3+ 2 a 0.073 0.05 0.5 1. 0 
+Sb2 Sb3+ 2 a 0.515 0.125 0 1. 0 
+Cu1 Cu1+ 4 b 0.269 0.44 0.249 1. 0 
+S1 S2- 2 a 0.225 0.31 0 1. 0 
+S2 S2- 2 a 0.225 0.31 0.5 1. 0 
+S3 S2- 4 b 0.084 0.706 0.248 1. 0 
+S4 S2- 4 b 0.564 0.425 0.267 1. 0 
+
+#End of data_36477-ICSD
+
+

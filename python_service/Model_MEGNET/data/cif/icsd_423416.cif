@@ -1,0 +1,84 @@
+data_423416-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                423416
+_audit_creation_date               2012/08/01
+_chemical_name_systematic          'Lanthanum Arsenate(III)'
+_chemical_formula_structural       'La (As O3)'
+_chemical_formula_sum              'As1 La1 O3'
+_publ_section_title
+;
+La [As O3]: lanthanum oxoarsenate(III) with K [Cl O3]-type crystal 
+structure
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2012 637 7-8 1119 1122 ZAACAB
+_publ_author_name
+;
+Metzger, S.J.;Heymann, G.;Huppertz, H.;Schleid, T.
+;
+_cell_length_a                     4.4291(4)
+_cell_length_b                     5.3140(5)
+_cell_length_c                     6.2283(6)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   105.564(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       141.22
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.0197
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As3+	3
+La3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+La1 La3+ 2 e 0.33572(8) 0.2500 0.70404(6) 1 0 0.00668(17) 
+As1 As3+ 2 e 0.07805(15) 0.2500 0.14657(11) 1 0 0.00617(18) 
+O1 O2- 2 e 0.6707(11) 0.2500 0.1227(8) 1 0 0.0128(10) 
+O2 O2- 4 f 0.1926(8) 0.0033(6) 0.3418(6) 1 0 0.0093(7) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+La1 La3+ 0.0060(2) 0.0074(2) 0.0066(2) 0.000 0.00160(14) 0.000
+As1 As3+ 0.0066(3) 0.0071(3) 0.0049(3) 0.000 0.0018(2) 0.000
+O1 O2- 0.008(2) 0.019(3) 0.010(2) 0.000 -0.0001(19) 0.000
+O2 O2- 0.0128(16) 0.0066(15) 0.0095(17) 0.0001(12) 0.0047(13) -0.0002(12)
+#End of data_423416-ICSD
+
+

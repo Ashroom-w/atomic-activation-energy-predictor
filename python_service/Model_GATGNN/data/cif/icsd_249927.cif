@@ -1,0 +1,111 @@
+data_249927-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                249927
+_audit_creation_date               2010/02/01
+_chemical_name_systematic
+;
+Digallium Tricopper(II) Hexakis(selenate(IV))
+;
+_chemical_formula_structural       'Ga2 Cu3 (Se O3)6'
+_chemical_formula_sum              'Cu3 Ga2 O18 Se6'
+_publ_section_title
+;
+Explorations of new phases in the Ga(III)/In(III)-Cu(II)-Se(IV)-O 
+system
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2009 48 14 6794 6803 INOCAJ
+_publ_author_name
+;
+Kong Fang;Lin Qipu;Yi Fei Yan;Mao Jiang Gao
+;
+_cell_length_a                     12.269(4)
+_cell_length_b                     8.186(3)
+_cell_length_c                     7.594(2)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   95.895(6)
+_cell_angle_gamma                  90.00
+_cell_volume                       758.66
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0222
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Ga3+	3
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ga1 Ga3+ 4 e 0.17355(3) 0.49344(5) -0.13596(6) 1 0 0.00590(12) 
+Cu1 Cu2+ 2 b 0.5000 1.0000 0.0000 1 0 0.00672(16) 
+Cu2 Cu2+ 4 e 0.37919(4) 0.62153(6) 0.12771(7) 1 0 0.00884(13) 
+Se1 Se4+ 4 e 0.21383(3) 0.90305(5) -0.05223(5) 1 0 0.00544(11) 
+Se2 Se4+ 4 e 0.60640(3) 0.68653(5) 0.18578(5) 1 0 0.00555(11) 
+Se3 Se4+ 4 e -0.04414(3) 0.69701(5) -0.13839(5) 1 0 0.00667(12) 
+O1 O2- 4 e 0.2523(2) 0.9818(3) 0.1500(4) 1 0 0.0122(6) 
+O2 O2- 4 e 0.3231(2) 0.9664(3) -0.1524(4) 1 0 0.0096(6) 
+O3 O2- 4 e 0.2493(2) 0.6997(3) -0.0133(4) 1 0 0.0095(6) 
+O4 O2- 4 e 0.5004(2) 0.7661(3) 0.0410(4) 1 0 0.0080(6) 
+O5 O2- 4 e 0.6774(2) 0.5925(3) 0.0354(4) 1 0 0.0076(6) 
+O6 O2- 4 e 0.5184(2) 0.5342(3) 0.2422(4) 1 0 0.0071(6) 
+O7 O2- 4 e 0.0522(2) 0.6097(3) -0.2570(4) 1 0 0.0108(6) 
+O8 O2- 4 e -0.1131(2) 0.5261(3) -0.0878(4) 1 0 0.0083(6) 
+O9 O2- 4 e -0.1330(2) 0.7665(3) -0.3081(4) 1 0 0.0098(6) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ga1 Ga3+ 0.0078(2) 0.0076(2) 0.0027(2) 0.00012(16) 0.00257(16) 0.00048(16)
+Cu1 Cu2+ 0.0138(3) 0.0050(3) 0.0018(3) 0.0011(3) 0.0031(3) 0.0005(3)
+Cu2 Cu2+ 0.0089(2) 0.0112(3) 0.0066(3) 0.00003(19) 0.00121(19) 0.0033(2)
+Se1 Se4+ 0.00747(19) 0.0071(2) 0.00203(19) 0.00017(14) 0.00185(15) 
+-0.00002(14)
+Se2 Se4+ 0.00830(19) 0.0065(2) 0.0022(2) 0.00015(14) 0.00207(15) 
+-0.00055(14)
+Se3 Se4+ 0.00942(19) 0.0084(2) 0.0026(2) -0.00091(15) 0.00251(15) 
+0.00040(15)
+O1 O2- 0.0150(14) 0.0178(16) 0.0044(14) -0.0058(12) 0.0042(12) -0.0058(12)
+O2 O2- 0.0145(14) 0.0122(15) 0.0025(14) -0.0021(12) 0.0030(12) 0.0004(11)
+O3 O2- 0.0125(13) 0.0027(15) 0.0130(15) 0.0002(11) -0.0008(12) 0.0010(11)
+O4 O2- 0.0100(13) 0.0083(14) 0.0058(14) -0.0003(11) 0.0006(11) 0.0003(12)
+O6 O2- 0.0067(12) 0.0095(14) 0.0059(13) -0.0019(11) 0.0039(11) 0.0020(11)
+O7 O2- 0.0090(12) 0.0183(16) 0.0057(14) 0.0065(12) 0.0039(11) 0.0047(12)
+O8 O2- 0.0114(13) 0.0103(14) 0.0037(13) -0.0037(11) 0.0028(11) 0.0000(11)
+O9 O2- 0.0143(13) 0.0074(14) 0.0078(14) 0.0031(11) 0.0020(12) 0.0036(12)
+#End of data_249927-ICSD
+
+

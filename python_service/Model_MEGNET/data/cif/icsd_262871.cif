@@ -1,0 +1,78 @@
+data_262871-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                262871
+_audit_creation_date               2012/08/01
+_chemical_name_systematic          'Bismuth Manganese Oxide (2/4/10)'
+_chemical_formula_structural       'Bi2 Mn4 O10'
+_chemical_formula_sum              'Bi2 Mn4 O10'
+_publ_section_title
+;
+Mixed crystal formation and structural studies in the mullite-type 
+system Bi2 Fe4 O9 - Bi2 Mn4 O10
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2012 185 1 62 71 JSSCBI
+_publ_author_name
+;
+Kann, Z.R.;Auletta, J.T.;Hearn, E.W.;Weber, S.U.;Becker, 
+K.D.;Schneider, H.;Lufaso, M.W.
+;
+_cell_length_a                     7.56919(7)
+_cell_length_b                     8.53118(8)
+_cell_length_c                     5.76238(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       372.1
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P b a m'
+_symmetry_Int_Tables_number        55
+_refine_ls_R_factor_all            0.0838
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z'
+  3	'x, y, -z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'x+1/2, -y+1/2, -z'
+  7	'-x, -y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Mn3.55+	3.55
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Bi1 Bi3+ 4 g 0.15944(15) 0.16539(15) 0 1. 0 0.48(3) 
+Mn1 Mn3.55+ 4 f 0.5 0 0.2633(8) 1. 0 0.22(10) 
+Mn2 Mn3.55+ 4 h 0.4068(5) 0.3503(6) 0.5 1. 0 0.41(10) 
+O1 O2- 4 e 0 0 0.3011(26) 1. 0 0.16(19) 
+O2 O2- 8 i 0.3863(14) 0.1995(12) 0.2650(16) 1. 0 0.16(19) 
+O3 O2- 4 h 0.1427(22) 0.4242(17) 0.5 1. 0 0.16(19) 
+O4 O2- 4 g 0.1466(22) 0.4476(18) 0 1. 0 0.16(19) 
+
+#End of data_262871-ICSD
+
+

@@ -1,0 +1,97 @@
+data_252311-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                252311
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Trilead(II) Trizinc Tetradecaoxo-telluro-diphosphate
+;
+_chemical_formula_structural       'Pb3 Zn3 Te P2 O14'
+_chemical_formula_sum              'O14 P2 Pb3 Te1 Zn3'
+_publ_section_title
+;
+Electronic, crystal chemistry, and nonlinear optical property 
+relationships in the dugganite A3 B3 C D2 O14 family
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of the American Chemical Society' 2016 138 14 4984 4989 JACSAT
+_publ_author_name
+;
+Yu, Hongwei;Young, Joshua;Wu, Hongping;Zhang, Weiguo;Rondinelli, 
+James M.;Halasyamani, P. Shiv
+;
+_cell_length_a                     8.3831(3)
+_cell_length_b                     8.3831(3)
+_cell_length_c                     5.1930(4)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  120.00
+_cell_volume                       316.05
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P 3 2 1'
+_symmetry_Int_Tables_number        150
+_refine_ls_R_factor_all            0.0206
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, -y, -z'
+  2	'-x, -x+y, -z'
+  3	'y, x, -z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+P5+	5
+Pb2+	2
+Te6+	6
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 3 e 0.40786(6) 0.40786(6) 1.0000 1 0 0.0127(2) 
+Te1 Te6+ 1 a 0.0000 0.0000 1.0000 1 0 0.0076(3) 
+Zn1 Zn2+ 3 f 0.25020(17) 0.0000 0.5000 1 0 0.0078(4) 
+P1 P5+ 2 d 0.3333 0.6667 0.5375(8) 1 0 0.0091(8) 
+O1 O2- 6 g 0.2150(9) 0.1229(10) 0.7889(11) 1 0 0.0136(15) 
+O2 O2- 2 d 0.3333 0.6667 0.245(2) 1 0 0.018(3) 
+O3 O2- 6 g 0.2032(11) 0.4757(11) 0.6566(13) 1 0 0.027(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.0142(2) 0.0142(2) 0.0111(3) 0.0084(2) 0.00044(9) -0.00044(9)
+Te1 Te6+ 0.0103(5) 0.0103(5) 0.0022(6) 0.0052(2) 0.000 0.000
+Zn1 Zn2+ 0.0102(6) 0.0086(7) 0.0042(6) 0.0043(4) -0.0009(3) -0.0018(6)
+P1 P5+ 0.0066(12) 0.0066(12) 0.0140(19) 0.0033(6) 0.000 0.000
+O1 O2- 0.015(4) 0.012(3) 0.006(3) 0.001(3) 0.006(2) -0.003(2)
+O2 O2- 0.019(4) 0.019(4) 0.018(6) 0.009(2) 0.000 0.000
+O3 O2- 0.027(5) 0.015(4) 0.016(4) -0.007(4) 0.004(3) 0.001(3)
+#End of data_252311-ICSD
+
+

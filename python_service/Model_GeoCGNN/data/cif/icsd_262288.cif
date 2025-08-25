@@ -1,0 +1,132 @@
+data_262288-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                262288
+_audit_creation_date               2012/08/01
+_audit_update_record               2013/02/01
+_chemical_name_systematic
+;
+Strontium Gallium Scandium Oxide (10/6/4/25)
+;
+_chemical_formula_structural       'Sr10 Ga6 Sc4 O25'
+_chemical_formula_sum              'Ga6 O25 Sc4 Sr10'
+_publ_section_title
+;
+Sr2 Ga Sc O5, Sr10 Ga6 Sc4 O25 and Sr Ga0.75 Sc0.25 O2.5: a play in 
+the octahedra to tetrahedra ratio in oxygen-deficient perovskites.
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2012 51 2 1094 1103 INOCAJ
+_publ_author_name
+;
+Chernov, S.V.;Dobrovolsky, Yu.A.;Istomin, S.Ya.;Antipov, E.V.;Grins, 
+J.;Svensson, G.;Tarakina, N.V.;Abakumov, A.M.;van Tendeloo, 
+G.;Eriksson, S.G.;Rahman, S.M.H.
+;
+_cell_length_a                     17.52963
+_cell_length_b                     17.52963
+_cell_length_c                     32.85747(9)
+_cell_angle_alpha                  90.0
+_cell_angle_beta                   90.0
+_cell_angle_gamma                  90.0
+_cell_volume                       10096.7
+_cell_formula_units_Z              16
+_symmetry_space_group_name_H-M     'I 41/a Z'
+_symmetry_Int_Tables_number        88
+_refine_ls_R_factor_all            0.0618
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y+3/4, x+3/4, -z+3/4'
+  2	'y+1/4, -x+3/4, -z+3/4'
+  3	'x, y+1/2, -z'
+  4	'-x, -y, -z'
+  5	'y+1/4, -x+1/4, z+1/4'
+  6	'-y+3/4, x+1/4, z+1/4'
+  7	'-x, -y+1/2, z'
+  8	'x, y, z'
+  9	'-y+1/4, x+1/4, -z+1/4'
+ 10	'y+3/4, -x+1/4, -z+1/4'
+ 11	'x+1/2, y, -z+1/2'
+ 12	'-x+1/2, -y+1/2, -z+1/2'
+ 13	'y+3/4, -x+3/4, z+3/4'
+ 14	'-y+1/4, x+3/4, z+3/4'
+ 15	'-x+1/2, -y, z+1/2'
+ 16	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ga3+	3
+O2-	-2
+Sc3+	3
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sr1 Sr2+ 8 e 0.0 0.25 0.67965(10) 1.0 0 0.0158(10) 
+Sr2 Sr2+ 16 f 0.58558(13) 0.96315(15) 0.57173(7) 1.0 0 0.0175(7) 
+Sr3 Sr2+ 16 f 0.70275(18) 0.14535(18) 0.69284(11) 1.0 0 0.0461(10) 
+Sr4 Sr2+ 16 f 0.61048(14) 0.44634(14) 0.69738(8) 1.0 0 0.0211(8) 
+Sr5 Sr2+ 8 e 0.0 0.25 0.45015(10) 1.0 0 0.0150(9) 
+Sr6 Sr2+ 16 f 0.07372(13) 0.45149(14) 0.18766(8) 1.0 0 0.0191(7) 
+Sr7 Sr2+ 8 e 0.5 0.25 0.56018(12) 1.0 0 0.0130(9) 
+Sr8 Sr2+ 16 f 0.10988(15) 0.45708(15) 0.93649(8) 1.0 0 0.0198(7) 
+Sr9 Sr2+ 16 f 0.10026(15) 0.44392(15) 0.56709(8) 1.0 0 0.0164(7) 
+Sr10 Sr2+ 16 f 0.69682(15) 0.65823(14) 0.06189(8) 1.0 0 0.0192(8) 
+Ga1 Ga3+ 16 f 0.75394(21) 0.49863(19) 0.38188(11) 1.0 0 0.0172(8) 
+Ga2 Ga3+ 16 f 0.98272(17) 0.39166(17) 0.86606(9) 1.0 0 0.0205(9) 
+Ga3 Ga3+ 16 f 0.26422(17) 0.52470(17) 0.75786(11) 1.0 0 0.0224(9) 
+Ga4 Ga3+ 16 f 0.94833(17) 0.38618(19) 0.00816(11) 1.0 0 0.0134(8) 
+Sc1 Sc3+ 16 f 0.84646(19) 0.69500(19) 0.49949(11) 1.0 0 0.0026(10) 
+Sr11 Sr2+ 8 e 0.5 0.25 0.43012(11) 1.0 0 0.0220(10) 
+Sc2 Sc3+ 16 f 0.14519(25) 0.81844(25) -0.00091(13) 1.0 0 0.0305(13) 
+Sc3 Sc3+ 16 f 0.56743(21) 0.60072(23) 0.62565(12) 1.0 0 0.0130(11) 
+Ga5 Ga3+ 16 f 0.04643(18) 0.61208(21) 0.49269(11) 1.0 0 0.0202(9) 
+Sr12 Sr2+ 16 f 0.30871(15) 0.83828(14) 0.44000(8) 1.0 0 0.0188(7) 
+Sc4 Sc3+ 16 f 0.65958(22) 0.80379(24) 0.12625(14) 1.0 0 0.0195(12) 
+Ga6 Ga3+ 16 f 0.15362(19) 0.31000(17) 0.88037(10) 1.0 0 0.0208(10) 
+O1 O2- 16 f 0.1471(5) 0.8346(4) -0.06525(30) 1.0 0 0.0179(27) 
+O2 O2- 16 f 0.2478(6) 0.7573(5) -0.00416(32) 1.0 0 0.0089(25) 
+O3 O2- 16 f 0.0890(6) 0.7147(5) -0.00524(32) 1.0 0 0.0199(28) 
+O4 O2- 16 f 0.0459(5) 0.8854(5) 0.01028(29) 1.0 0 0.0086(26) 
+O5 O2- 16 f 0.2224(5) 0.9182(5) 0.01541(29) 1.0 0 0.0072(25) 
+O6 O2- 16 f 0.1421(6) 0.8013(6) 0.06440(34) 1.0 0 0.0282(35) 
+O7 O2- 16 f 0.5509(6) 0.5869(5) 0.5628(4) 1.0 0 0.0224(29) 
+O8 O2- 16 f 0.4569(5) 0.6407(5) 0.63160(28) 1.0 0 0.0022(23) 
+O9 O2- 16 f 0.6874(5) 0.5704(4) 0.61180(22) 1.0 0 0.0021(21) 
+O10 O2- 16 f 0.5252(5) 0.4851(5) 0.62814(30) 1.0 0 0.0154(25) 
+O11 O2- 16 f 0.1040(7) 0.0472(8) 0.4784(4) 1.0 0 0.092(6) 
+O12 O2- 16 f -0.0553(5) 0.6350(6) 0.50210(32) 1.0 0 0.0138(27) 
+O13 O2- 16 f 0.0497(6) 0.5902(6) 0.4383(4) 1.0 0 0.0227(27) 
+O14 O2- 16 f 0.0931(5) 0.7062(5) 0.49481(27) 1.0 0 0.0050(25) 
+O15 O2- 16 f 0.2564(6) 0.9951(6) 0.43597(33) 1.0 0 0.0088(23) 
+O16 O2- 16 f 0.4311(5) 0.8737(4) 0.41236(24) 1.0 0 0.0204(25) 
+O17 O2- 16 f 0.8448(6) 0.4448(6) 0.3761(4) 1.0 0 0.038(4) 
+O18 O2- 16 f 0.2184(6) 0.9110(6) 0.36274(34) 1.0 0 0.048(4) 
+O19 O2- 16 f 0.2717(6) 0.7586(6) 0.36782(31) 1.0 0 0.0281(33) 
+O20 O2- 16 f 0.0628(6) 0.3178(6) 0.85819(31) 1.0 0 0.0312(34) 
+O21 O2- 16 f 0.2193(6) 0.9060(6) 0.51038(34) 1.0 0 0.0281(34) 
+O22 O2- 16 f 0.6418(6) 0.3086(5) 0.06570(32) 1.0 0 0.0226(31) 
+O23 O2- 16 f 0.1258(5) 0.0469(5) 0.98801(27) 1.0 0 0.0071(24) 
+O24 O2- 16 f 0.1046(7) 0.1973(6) 0.6208(4) 1.0 0 0.0240(30) 
+O25 O2- 16 f 0.0654(4) 0.0851(4) 0.68802(26) 1.0 0 0.0010(19) 
+
+#End of data_262288-ICSD
+
+

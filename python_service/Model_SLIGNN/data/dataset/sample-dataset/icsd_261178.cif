@@ -1,0 +1,119 @@
+data_261178-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                261178
+_audit_creation_date               2011/02/01
+_chemical_name_systematic
+;
+Distrontium Tris(vanadyl) Pentakis(selenite)
+;
+_chemical_formula_structural       'Sr2 (V O)3 (Se O3)5'
+_chemical_formula_sum              'O18 Se5 Sr2 V3'
+_publ_section_title
+;
+Syntheses and crystal structures of a series of alkaline earth 
+vanadium selenites and tellurites
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2010 49 24 11627 11636 INOCAJ
+_publ_author_name
+;
+Zhang Suyun;Hu Chunli;Sun Chuan Fu;Mao Jiang Gao
+;
+_cell_length_a                     16.921(9)
+_cell_length_b                     10.644(6)
+_cell_length_c                     9.059(5)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       1631.59
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0219
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Se4+	4
+Sr2+	2
+V4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sr1 Sr2+ 4 c 0.21758(3) -0.2500 0.64486(5) 1 0 0.01030(11) 
+Sr2 Sr2+ 4 c 0.19099(3) 0.2500 0.61426(6) 1 0 0.01645(12) 
+V1 V4+ 8 d 0.15925(3) -0.00761(5) 0.96940(7) 1 0 0.01080(13) 
+V2 V4+ 4 c 0.02057(5) -0.2500 0.52069(9) 1 0 0.00811(17) 
+Se1 Se4+ 8 d 0.047098(19) 0.01873(3) 0.68250(4) 1 0 0.00839(9) 
+Se2 Se4+ 8 d 0.314638(19) 0.01946(3) 0.82138(4) 1 0 0.01009(9) 
+Se3 Se4+ 4 c 0.06277(3) 0.2500 1.10364(6) 1 0 0.01033(11) 
+O1 O2- 8 d 0.12146(13) 0.0827(2) 0.7831(3) 1 0 0.0131(5) 
+O2 O2- 8 d 0.06039(13) 0.1154(2) 0.5331(3) 1 0 0.0108(5) 
+O3 O2- 8 d 0.08976(13) -0.1157(2) 0.6191(3) 1 0 0.0111(5) 
+O4 O2- 8 d 0.26058(14) 0.1199(2) 0.9219(3) 1 0 0.0144(5) 
+O5 O2- 8 d 0.25180(14) -0.1059(2) 0.8604(3) 1 0 0.0144(5) 
+O6 O2- 8 d 0.28279(14) 0.0653(2) 0.6505(3) 1 0 0.0161(5) 
+O7 O2- 8 d 0.13023(15) 0.1305(3) 1.1005(3) 1 0 0.0237(6) 
+O8 O2- 4 c 0.0440(2) 0.2500 1.2813(4) 1 0 0.0215(8) 
+O9 O2- 8 d 0.08886(17) -0.1065(3) 0.9646(3) 1 0 0.0321(7) 
+O10 O2- 4 c 0.0677(2) -0.2500 0.3680(4) 1 0 0.0178(8) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sr1 Sr2+ 0.0112(2) 0.0089(2) 0.0108(2) 0.000 -0.00059(18) 0.000
+Sr2 Sr2+ 0.0096(2) 0.0083(2) 0.0314(3) 0.000 0.0011(2) 0.000
+V1 V4+ 0.0107(3) 0.0108(3) 0.0109(3) 0.0011(2) -0.0017(2) -0.0008(2)
+V2 V4+ 0.0072(4) 0.0069(4) 0.0102(4) 0.000 -0.0011(3) 0.000
+Se1 Se4+ 0.00666(16) 0.00707(16) 0.01144(17) -0.00008(11) -0.00081(13) 
+0.00044(12)
+Se2 Se4+ 0.00958(17) 0.01013(17) 0.01057(17) 0.00149(12) -0.00054(14) 
+-0.00040(13)
+Se3 Se4+ 0.0074(2) 0.0097(2) 0.0139(2) 0.000 0.00061(19) 0.000
+O1 O2- 0.0142(12) 0.0129(12) 0.0121(12) -0.0032(10) -0.0075(10) 0.0003(10)
+O2 O2- 0.0117(11) 0.0099(11) 0.0107(12) 0.0017(9) -0.0019(10) 0.0040(10)
+O3 O2- 0.0089(11) 0.0060(10) 0.0183(13) 0.0019(9) -0.0034(10) -0.0020(10)
+O4 O2- 0.0135(12) 0.0139(12) 0.0158(13) -0.0008(10) 0.0000(10) -0.0065(11)
+O5 O2- 0.0170(12) 0.0108(12) 0.0153(13) -0.0013(10) 0.0006(11) -0.0020(10)
+O6 O2- 0.0178(13) 0.0200(13) 0.0103(12) 0.0096(11) 0.0016(10) 0.0017(11)
+O7 O2- 0.0263(15) 0.0282(14) 0.0165(14) 0.0198(12) -0.0020(12) -0.0068(12)
+O8 O2- 0.028(2) 0.0204(19) 0.0162(19) 0.000 0.0114(17) 0.000
+O9 O2- 0.0277(15) 0.0331(17) 0.0356(18) -0.0153(13) -0.0116(14) 0.0106(14)
+O10 O2- 0.0177(18) 0.0202(19) 0.0156(19) 0.000 0.0035(16) 0.000
+#End of data_261178-ICSD
+
+

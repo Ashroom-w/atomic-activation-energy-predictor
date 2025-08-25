@@ -1,0 +1,91 @@
+data_41971-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                41971
+_audit_creation_date               2000/07/15
+_chemical_name_systematic
+;
+Copper(I) Lead Pentabismuth Sulfide
+;
+_chemical_formula_structural       'Cu Pb Bi5 S9'
+_chemical_formula_sum              'Bi5 Cu1 Pb1 S9'
+_chemical_name_mineral             Gladite
+_publ_section_title
+;
+The crystal structure of krupkaite, Cu Pb Bi3 S6, and of gladite, Cu 
+Pb Bi5 S9, and the classification of superstructures in the 
+bismuthinite-aikinite group
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Neues Jahrbuch fuer Mineralogie. Monatshefte (Band=Jahr) (1950-)'
+ 1974 1974 * 541 560 NJMMAW
+2 'Neues Jahrbuch fuer Mineralogie. Monatshefte (Band=Jahr) (1950-)'
+ 1974 1974 * 531 541 NJMMAW
+_publ_author_name                  'Synecek, V.;Hybler, J.'
+_cell_length_a                     33.65999
+_cell_length_b                     11.45
+_cell_length_c                     4.02
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1549.34
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b n m'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.25
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, z'
+  2	'x, y, -z+1/2'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'x+1/2, -y+1/2, -z'
+  6	'-x, -y, z+1/2'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Cu1+	1
+Pb2+	2
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Bi1 Bi3+ 4 c 0.228 0.02 0.25 1. 0 
+Bi2 Bi3+ 4 c 0.057 0.48 0.75 1. 0 
+Bi3 Bi3+ 4 c 0.392 0.485 0.75 1. 0 
+Bi4 Bi3+ 4 c 0.155 0.352 0.25 1. 0 
+Bi5 Bi3+ 4 c 0.487 0.343 0.25 1. 0 
+Pb1 Pb2+ 4 c 0.334 0.185 0.75 1. 0 
+Cu1 Cu1+ 4 c 0.235 0.28 0.75 1. 0 
+S1 S2- 4 c 0.046 0.054 0.25 1. 0 
+S2 S2- 4 c 0.213 0.46 0.75 1. 0 
+S3 S2- 4 c 0.379 0.058 0.25 1. 0 
+S4 S2- 4 c 0.017 0.364 0.25 1. 0 
+S5 S2- 4 c 0.185 0.129 0.75 1. 0 
+S6 S2- 4 c 0.348 0.382 0.25 1. 0 
+S7 S2- 4 c 0.104 0.275 0.75 1. 0 
+S8 S2- 4 c 0.274 0.233 0.25 1. 0 
+S9 S2- 4 c 0.438 0.28 0.75 1. 0 
+
+#End of data_41971-ICSD
+
+

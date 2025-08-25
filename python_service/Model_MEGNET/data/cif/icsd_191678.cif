@@ -1,0 +1,74 @@
+data_191678-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                191678
+_audit_creation_date               2014/08/01
+_chemical_name_systematic
+;
+Distrontium Holmium Tantalum Hexaoxide
+;
+_chemical_formula_structural       'Sr2 Ho Ta O6'
+_chemical_formula_sum              'Ho1 O6 Sr2 Ta1'
+_publ_section_title
+;
+Structural and transport properties of A2 Ho Ta O6 (A=Ba, Sr and Ca)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Magnetism and Magnetic Materials' 2014 360 * 211 216 JMMMDC
+_publ_author_name
+;
+Dutta, Alo;Sinha, T.P.;Das, Dipankar
+;
+_cell_length_a                     5.810(3)
+_cell_length_b                     5.854(5)
+_cell_length_c                     8.230(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   89.950
+_cell_angle_gamma                  90.
+_cell_volume                       279.92
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.092
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ho3+	3
+O2-	-2
+Sr2+	2
+Ta5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Sr1 Sr2+ 4 e 0.009(2) 0.537(1) 0.255(0) 1. 0 
+Ho1 Ho3+ 2 a 0 0 0 1. 0 
+Ta1 Ta5+ 2 b 0 0 0.5 1. 0 
+O1 O2- 4 e 0.036(0) 0.055(2) -0.243(1) 1. 0 
+O2 O2- 4 e 0.262(2) -0.217(4) 0.040(1) 1. 0 
+O3 O2- 4 e 0.205(1) 0.283(0) 0.060(3) 1. 0 
+
+#End of data_191678-ICSD
+
+

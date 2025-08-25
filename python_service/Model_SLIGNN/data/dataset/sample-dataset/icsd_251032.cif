@@ -1,0 +1,100 @@
+data_251032-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                251032
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Dibismuth Bis(tellurate(IV)) Selenate(VI)
+;
+_chemical_formula_structural       'Bi2 (Te O3)2 (Se O4)'
+_chemical_formula_sum              'Bi2 O10 Se1 Te2'
+_publ_section_title
+;
+New bismuth selenium oxides: Syntheses, structures, and 
+characterizations of centrosymmetric Bi2(SeO3)2(SeO4) and 
+Bi2(TeO3)2(SeO4) and noncentrosymmetric Bi(SeO3)(HSeO3)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2013 52 7 4097 4103 INOCAJ
+_publ_author_name
+;
+Lee, Eun Pyo;Song, Seung Yoon;Lee, Dong Woo;Ok, Kang Min
+;
+_cell_length_a                     8.0995(2)
+_cell_length_b                     7.4835(2)
+_cell_length_c                     14.8219(5)
+_cell_angle_alpha                  90
+_cell_angle_beta                   97.824(3)
+_cell_angle_gamma                  90
+_cell_volume                       890.03
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'I 1 2/a 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.047
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z'
+  2	'-x, -y, -z'
+  3	'-x+1/2, y, -z'
+  4	'x, y, z'
+  5	'x, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z+1/2'
+  7	'-x, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+O2-	-2
+Se6+	6
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 8 f 0.96961(9) 0.15023(10) 0.31632(6) 1 0 0.0145(3) 
+Te1 Te4+ 8 f 1.1517(2) 0.0727(2) 0.11823(12) 1 0 0.0267(5) 
+Se1 Se6+ 4 e 0.75 0.1050(4) 0.5 1 0 0.0125(6) 
+O1 O2- 8 f 0.913(2) 0.231(3) 0.4845(12) 1 0 0.044(5) 
+O2 O2- 8 f 0.781(2) -0.006(2) 0.5914(13) 1 0 0.033(4) 
+O3 O2- 8 f 1.0756(18) 0.2364(19) 0.1927(10) 1 0 0.016(3) 
+O4 O2- 8 f 1.3699(19) 0.127(2) 0.1267(11) 1 0 0.021(4) 
+O5 O2- 8 f 1.1896(19) -0.1077(19) 0.2035(10) 1 0 0.021(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Bi1 Bi3+ 0.0126(4) 0.0135(4) 0.0184(5) 0.0008(3) 0.0054(3) 0.0018(3)
+Te1 Te4+ 0.0238(9) 0.0269(9) 0.0301(10) 0.0007(7) 0.0066(7) 0.0025(7)
+Se1 Se6+ 0.0132(14) 0.0151(14) 0.0100(14) 0 0.0040(11) 0
+O1 O2- 0.045(12) 0.059(13) 0.031(12) -0.038(10) 0.021(9) -0.008(10)
+O2 O2- 0.018(9) 0.042(11) 0.042(12) 0.011(8) 0.010(8) -0.004(9)
+O3 O2- 0.019(8) 0.009(7) 0.023(9) 0.001(6) 0.016(7) -0.001(6)
+O4 O2- 0.016(8) 0.020(8) 0.030(9) -0.013(6) 0.010(7) -0.007(7)
+O5 O2- 0.021(8) 0.020(8) 0.020(9) -0.014(7) 0.009(7) -0.014(6)
+#End of data_251032-ICSD
+
+

@@ -1,0 +1,78 @@
+data_247325-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                247325
+_audit_creation_date               2011/02/01
+_audit_update_record               2013/02/01
+_chemical_name_systematic          'Bismuth Manganate(III)'
+_chemical_formula_structural       'Bi (Mn O3.03)'
+_chemical_formula_sum              'Bi1 Mn1 O3.03'
+_publ_section_title
+;
+Crystal and magnetic structures and properties of Bi Mn O(3+d)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of the American Chemical Society' 2010 132 23 8137 8144 JACSAT
+_publ_author_name
+;
+Belik, A.A.;Kodama, K.;Igawa, N.;Shamoto, S.;Kosuda, K.;Takayama 
+Muromachi, E.
+;
+_cell_length_a                     9.53135(24)
+_cell_length_b                     5.57803(12)
+_cell_length_c                     9.73793(26)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   108.9514(18)
+_cell_angle_gamma                  90.
+_cell_volume                       489.66
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'C 1 2 1'
+_symmetry_Int_Tables_number        5
+_refine_ls_R_factor_all            0.096
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'x, y, z'
+  3	'-x+1/2, y+1/2, -z'
+  4	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Mn3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 4 c 0.13148(61) 0.22346(332) 0.37598(55) 1. 0 0.00481(125) 
+Bi2 Bi3+ 4 c 0.86418(79) 0.79256(338) 0.11965(68) 1. 0 0.02402(188) 
+Mn1 Mn3+ 2 a 0 0.21492(416) 0 1. 0 0.00103(149) 
+Mn2 Mn3+ 2 b 0 0.76470(376) 0.5 1. 0 0.00103(149) 
+Mn3 Mn3+ 4 c 0.25078(172) 0.25 0.75193(136) 1. 0 0.00826(153) 
+O1 O2- 4 c 0.08409(81) 0.19100(388) 0.84058(82) 1. 0 0.01407(62) 
+O2 O2- 4 c 0.90397(89) 0.82221(396) 0.66525(87) 1. 0 0.01407(62) 
+O3 O2- 4 c 0.15895(86) 0.56083(386) 0.62989(79) 1. 0 0.01407(62) 
+O4 O2- 4 c 0.85167(93) 0.45125(395) 0.88944(82) 1. 0 0.01407(62) 
+O5 O2- 4 c 0.35833(93) 0.56545(373) 0.41083(85) 1. 0 0.01407(62) 
+O6 O2- 4 c 0.64959(87) 0.47149(389) 0.09365(86) 1. 0 0.01407(62) 
+
+#End of data_247325-ICSD
+
+

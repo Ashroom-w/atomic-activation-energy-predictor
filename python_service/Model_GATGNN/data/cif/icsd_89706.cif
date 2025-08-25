@@ -1,0 +1,102 @@
+data_89706-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                89706
+_audit_creation_date               2002/04/01
+_audit_update_record               2008/08/01
+_chemical_name_systematic
+;
+Hexapotassium Cobaltododecatungstate Hexadecahydrate
+;
+_chemical_formula_structural       'K6 (Co W12 O40) (H2 O)16'
+_chemical_formula_sum              'H32 Co1 K6 O56 W12'
+_publ_section_title
+;
+X-ray structural studies of K6 (Co(II) W12 O40) . ca 16(H2 O) and K5 
+(Co(III) W12 O40). ca 16(H2 O) and structural trends along the (X W12 
+O40)(n-) series, where X = P(V), Si(IV), Co(III) and Co(II)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Australian Journal of Chemistry' 2000 53 * 59 66 AJCHAS
+_publ_author_name
+;
+Nolan, A.L.;Allen, C.C.;Burns, R.C.;Craig, D.C.;Lawrance, G.A.
+;
+_cell_length_a                     19.118(7)
+_cell_length_b                     19.118(7)
+_cell_length_c                     12.383(9)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       3919.6
+_cell_formula_units_Z              3
+_symmetry_space_group_name_H-M     'P 62 2 2'
+_symmetry_Int_Tables_number        180
+_refine_ls_R_factor_all            0.045
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, x-y, -z+1/3'
+  2	'-x+y, y, -z'
+  3	'-y, -x, -z+2/3'
+  4	'-x, -x+y, -z+1/3'
+  5	'x-y, -y, -z'
+  6	'y, x, -z+2/3'
+  7	'x-y, x, z+1/3'
+  8	'y, -x+y, z+2/3'
+  9	'-x, -y, z'
+ 10	'-x+y, -x, z+1/3'
+ 11	'-y, x-y, z+2/3'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Co2+	2
+H1+	1
+K1+	1
+O2-	-2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Co1 Co2+ 3 d 0.5 0 0.5 1. 0 0.0253(10) 
+W1 W6+ 12 k 0.56422(5) 0.14419(4) 0.29656(7) 1. 0 0.0314(2) 
+W2 W6+ 12 k 0.37288(4) 0.01009(4) 0.30505(7) 1. 0 0.0323(3) 
+W3 W6+ 12 k 0.45130(4) 0.15309(4) 0.48705(7) 1. 0 0.0312(2) 
+O1 O2- 12 k 0.4749(7) 0.0675(8) 0.4109(11) 1. 0 0.028(3) 
+O2 O2- 12 k 0.6177(10) 0.2185(7) 0.2036(11) 1. 0 0.046(4) 
+O3 O2- 12 k 0.2993(8) 0.9890(8) 0.2148(14) 1. 0 0.051(4) 
+O4 O2- 12 k 0.4215(8) 0.2205(8) 0.5115(18) 1. 0 0.051(5) 
+O5 O2- 12 k 0.4651(8) 0.0928(7) 0.2201(12) 1. 0 0.031(3) 
+O6 O2- 12 k 0.5248(8) 0.2102(7) 0.3749(11) 1. 0 0.032(3) 
+O7 O2- 12 k 0.5896(8) 0.0634(7) 0.2629(13) 1. 0 0.036(3) 
+O8 O2- 12 k 0.3154(8) -.0635(8) 0.4162(14) 1. 0 0.038(3) 
+O9 O2- 12 k 0.6413(7) 0.1750(7) 0.4100(11) 1. 0 0.030(3) 
+O10 O2- 12 k 0.3655(8) 0.0951(8) 0.3800(12) 1. 0 0.038(3) 
+K1 K1+ 6 i 0.6354(2) 0.2708(5) 0 1. 0 0.043(2) 
+K2 K1+ 3 c 0.5 0 0 1. 0 0.252(27) 
+K3 K1+ 6 i 0.1431(5) 0.2862(9) 0 1. 0 0.127(5) 
+O11 O2- 6 g 0.7291(29) 0 0 1. 2 0.139(19) 
+O12 O2- 12 k 0.6534(13) 0.1145(11) 0.0174(22) 1. 2 0.085(7) 
+#Position of 96 Elements of H Are Undetermined.
+#Position of 3 Elements of K Are Undetermined.
+#Position of 30 Elements of O Are Undetermined.
+#End of data_89706-ICSD
+
+

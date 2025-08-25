@@ -1,0 +1,75 @@
+data_430933-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                430933
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Dibarium Dioxide Dibismuth Triselenide
+;
+_chemical_formula_structural       'Ba2 O2 Bi2 Se3'
+_chemical_formula_sum              'Ba2 Bi2 O2 Se3'
+_publ_section_title
+;
+Synthesis and structure of three new oxychalcogenides: A2 O2 Bi2 Se3 
+(A = Sr, Ba) and Sr2 O2 Sb2 Se3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2016 28 3 890 895 CMATEX
+_publ_author_name
+;
+Panella, Jessica R.;Chamorro, Juan;McQueen, Tyrel M.
+;
+_cell_length_a                     9.82047(6)
+_cell_length_b                     4.19033(3)
+_cell_length_c                     13.90442(8)
+_cell_angle_alpha                  90
+_cell_angle_beta                   123.6919(3)
+_cell_angle_gamma                  90
+_cell_volume                       476.07
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.041
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Bi3+	3
+O2-	-2
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Se1 Se2- 2 b 0.5 0 0 1.0 0 0.0176(8) 
+Se2 Se2- 4 e 0.2204(2) 0.009(4) 0.63641(12) 1.0 0 0.0177(6) 
+Bi1 Bi3+ 4 e 0.6338(10) 0.997(2) 0.68721(5) 1.0 0 0.0146(3) 
+O1 O2- 4 e 0.1511(9) 0.983(11) 0.3158(5) 1.0 0 0.0177(6) 
+Ba1 Ba2+ 4 e 0.10553(10) 0.008(3) 0.90206(6) 1.0 0 0.0081(4) 
+
+#End of data_430933-ICSD
+
+

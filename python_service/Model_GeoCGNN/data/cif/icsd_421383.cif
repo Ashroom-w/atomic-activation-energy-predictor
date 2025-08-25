@@ -1,0 +1,107 @@
+data_421383-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                421383
+_audit_creation_date               2012/02/01
+_chemical_name_systematic
+;
+Iron Tellurium(IV) Oxide Chloride (1/3/7/1)
+;
+_chemical_formula_structural       'Fe Te3 O7 Cl'
+_chemical_formula_sum              'Cl1 Fe1 O7 Te3'
+_publ_section_title
+;
+Crystal structure and magnetic properties of two new 
+antiferromagnetic spin dimer compounds; Fe Te3 O7 X (X = Cl, Br)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2011 50 24 12877 12885 INOCAJ
+_publ_author_name
+;
+Zhang Dong;Kremer, R.K.;Lemmens, P.;Choi Kwang-Yong;Liu Jia;Whangbo 
+Myunghwan;Berger, H.;Skourski, Yu.;Johnsson, M.
+;
+_cell_length_a                     10.7938(5)
+_cell_length_b                     7.3586(4)
+_cell_length_c                     10.8714(6)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   111.041(5)
+_cell_angle_gamma                  90.00
+_cell_volume                       805.91
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0151
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Fe3+	3
+O2-	-2
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Te1 Te4+ 4 e 0.10084(2) 0.00764(3) 0.26808(2) 1 0 0.00917(8) 
+Te2 Te4+ 4 e 0.24304(2) 0.47631(3) 0.43803(2) 1 0 0.00999(8) 
+Te3 Te4+ 4 e 0.38143(2) 0.60108(3) 0.08354(2) 1 0 0.01088(8) 
+Fe1 Fe3+ 4 e 0.11803(5) 0.36914(7) 0.09027(5) 1 0 0.00904(12) 
+Cl1 Cl1- 4 e 0.49396(11) 0.21648(15) 0.11892(11) 1 0 0.0257(2) 
+O1 O2- 4 e 0.0404(3) 0.0089(3) 0.4115(3) 1 0 0.0114(6) 
+O2 O2- 4 e 0.1351(3) 0.2598(4) 0.2643(2) 1 0 0.0114(5) 
+O3 O2- 4 e 0.0916(3) 0.6108(4) 0.3368(3) 1 0 0.0147(6) 
+O4 O2- 4 e 0.1525(3) 0.1414(4) 0.0328(3) 1 0 0.0155(6) 
+O5 O2- 4 e 0.2726(3) 0.5018(4) 0.1664(3) 1 0 0.0153(6) 
+O6 O2- 4 e 0.2915(3) 0.8291(4) 0.0686(3) 1 0 0.0180(6) 
+O7 O2- 4 e 0.2875(3) 0.5092(4) -0.0871(3) 1 0 0.0173(6) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Te1 Te4+ 0.01243(13) 0.00752(14) 0.00907(13) -0.00097(9) 0.00568(10) 
+-0.00066(9)
+Te2 Te4+ 0.00991(13) 0.00952(14) 0.01046(14) -0.00033(9) 0.00356(10) 
+0.00095(9)
+Te3 Te4+ 0.00884(13) 0.01041(14) 0.01280(13) -0.00045(9) 0.00316(10) 
+0.00056(10)
+Fe1 Fe3+ 0.0100(3) 0.0083(3) 0.0092(3) 0.0009(2) 0.0040(2) 0.0003(2)
+Cl1 Cl1- 0.0221(5) 0.0231(6) 0.0265(5) 0.0001(4) 0.0021(4) 0.0016(5)
+O1 O2- 0.0127(13) 0.0145(14) 0.0083(13) -0.0058(11) 0.0054(11) -0.0025(11)
+O2 O2- 0.0170(13) 0.0074(13) 0.0105(13) -0.0029(10) 0.0055(11) 0.0010(10)
+O3 O2- 0.0114(13) 0.0108(14) 0.0179(15) 0.0004(11) 0.0004(11) 0.0024(11)
+O4 O2- 0.0215(14) 0.0109(14) 0.0178(14) 0.0030(11) 0.0116(12) -0.0010(11)
+O5 O2- 0.0165(14) 0.0162(15) 0.0143(14) -0.0062(11) 0.0067(12) 0.0013(11)
+O6 O2- 0.0256(15) 0.0133(14) 0.0155(14) 0.0075(12) 0.0080(12) 0.0044(12)
+O7 O2- 0.0110(13) 0.0257(17) 0.0134(14) -0.0029(12) 0.0021(11) -0.0062(12)
+#End of data_421383-ICSD
+
+

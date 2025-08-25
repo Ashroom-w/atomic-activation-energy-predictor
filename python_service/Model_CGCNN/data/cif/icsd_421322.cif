@@ -1,0 +1,96 @@
+data_421322-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                421322
+_audit_creation_date               2011/02/01
+_audit_update_record               2013/08/01
+_chemical_name_systematic
+;
+Tribarium Dodecaoxodinitridohexasilicate
+;
+_chemical_formula_structural       'Ba3 Si6 O12 N2'
+_chemical_formula_sum              'Ba3 N2 O12 Si6'
+_publ_section_title
+;
+Material properties and structural characterization of M3 Si6 O12 
+N2:Eu2+ (M = Ba, Sr) - A comprehensive study on a promising green 
+phosphor for pc-LEDs
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry - A European Journal' 2010 16 31 9646 9657 CEUJED
+_publ_author_name
+;
+Braun, C.;Seibald, M.;Boerger, S.L.;Oeckler, O.;Boyko, T.D.;Moewes, 
+A.;Miehe, G.;Tuecks, A.;Schnick, W.
+;
+_cell_length_a                     7.5218(1)
+_cell_length_b                     7.5218(1)
+_cell_length_c                     6.4684(1)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  120.00
+_cell_volume                       316.94
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -3'
+_symmetry_Int_Tables_number        147
+_refine_ls_R_factor_all            0.0256
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, x, -z'
+  2	'y, -x+y, -z'
+  3	'-x, -y, -z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+N3-	-3
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 1 a 0.0000 0.0000 0.0000 1 0 0.01192(16) 
+Ba2 Ba2+ 2 d 0.3333 0.6667 0.10335(7) 1 0 0.01157(13) 
+Si1 Si4+ 6 g 0.40651(17) 0.23528(18) 0.38956(17) 1 0 0.0077(2) 
+N1 N3- 2 d 0.3333 0.6667 0.5667(9) 1 0 0.0096(12) 
+O1 O2- 6 g 0.6978(5) 0.0158(4) 0.5907(5) 1 0 0.0097(6) 
+O2 O2- 6 g 0.6399(5) 0.7006(5) 0.8289(5) 1 0 0.0108(6) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.0093(2) 0.0093(2) 0.0171(3) 0.00466(10) 0.000 0.000
+Ba2 Ba2+ 0.01170(17) 0.01170(17) 0.0113(2) 0.00585(8) 0.000 0.000
+Si1 Si4+ 0.0064(5) 0.0066(5) 0.0106(5) 0.0036(4) -0.0011(4) -0.0005(4)
+N1 N3- 0.0086(17) 0.0086(17) 0.012(3) 0.0043(9) 0.000 0.000
+O1 O2- 0.0081(14) 0.0066(14) 0.0131(15) 0.0027(12) -0.0015(11) 0.0004(11)
+O2 O2- 0.0086(14) 0.0111(15) 0.0126(14) 0.0048(12) 0.0001(11) -0.0002(11)
+#End of data_421322-ICSD
+
+

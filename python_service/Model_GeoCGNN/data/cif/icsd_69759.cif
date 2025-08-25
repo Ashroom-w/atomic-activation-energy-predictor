@@ -1,0 +1,70 @@
+data_69759-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                69759
+_audit_creation_date               1994/01/19
+_audit_update_record               2012/08/01
+_chemical_name_systematic          'Copper Tungstate'
+_chemical_formula_structural       'Cu (W O4)'
+_chemical_formula_sum              'Cu1 O4 W1'
+_publ_section_title
+;
+The antiferromagnetic structure of copper tungstate, CuWO4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Physics: Condensed Matter' 1991 3 * 8433 8440 JCOMEL
+_publ_author_name
+;
+Forsyth, J.B.;Wilkinson, C.;Zvyagin, A.I.
+;
+_cell_length_a                     4.694(1)
+_cell_length_b                     5.830(1)
+_cell_length_c                     4.877(1)
+_cell_angle_alpha                  91.64(1)
+_cell_angle_beta                   92.41(2)
+_cell_angle_gamma                  82.91(1)
+_cell_volume                       132.29
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.033
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Cu1 Cu2+ 2 i 0.49537(13) 0.65942(11) 0.24524(14) 1. 0 0.169(9) 
+W1 W6+ 2 i 0.02146(22) 0.17353(17) 0.25405(22) 1. 0 0.106(13) 
+O1 O2- 2 i 0.25042(18) 0.35475(15) 0.4252(2) 1. 0 0.282(12) 
+O2 O2- 2 i 0.21551(18) 0.88077(15) 0.42901(20) 1. 0 0.236(12) 
+O3 O2- 2 i 0.73511(18) 0.38077(15) 0.09822(20) 1. 0 0.269(12) 
+O4 O2- 2 i 0.78214(19) 0.90774(15) 0.05459(20) 1. 0 0.266(12) 
+
+#End of data_69759-ICSD
+
+

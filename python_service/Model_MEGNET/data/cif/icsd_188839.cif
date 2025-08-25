@@ -1,0 +1,80 @@
+data_188839-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                188839
+_audit_creation_date               2014/02/01
+_chemical_name_systematic
+;
+Ditellurium(IV) Molybdenum Heptaoxide
+;
+_chemical_formula_structural       'Te2 Mo O7'
+_chemical_formula_sum              'Mo1 O7 Te2'
+_publ_section_title
+;
+The first combined experimental and theoretical evaluation of 
+tetravalent cation conduction in a solid
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'European Journal of Inorganic Chemistry  (online)'
+ 2013 2013 24 4300 4304 EJICFO
+_publ_author_name
+;
+Nunotani, Naoyoshi;Tamura, Shinji;Imanaka, Nobuhito
+;
+_cell_length_a                     4.32284(6)
+_cell_length_b                     8.67033(9)
+_cell_length_c                     15.96491(17)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   96.0015(11)
+_cell_angle_gamma                  90.
+_cell_volume                       595.09
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0123
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mo6+	6
+O2-	-2
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Te1 Te4+ 4 e 0.69243(39) 0.80485(18) 0.88892(10) 1. 0 0.01209(46) 
+Te2 Te4+ 4 e 0.84201(33) 0.54067(17) 0.72770(9) 1. 0 0.00606(40) 
+Mo1 Mo6+ 4 e 0.12387(43) 0.86434(23) 0.56788(13) 1. 0 0.01452(63) 
+O1 O2- 4 e 0.02416(254) 0.67166(155) 0.56021(82) 1. 0 0.02457(179) 
+O2 O2- 4 e 0.52407(285) 0.87590(150) 0.57125(68) 1. 0 0.02457(179) 
+O3 O2- 4 e 0.99306(278) 0.61143(157) 0.95524(84) 1. 0 0.02457(179) 
+O4 O2- 4 e 0.03928(263) 0.89811(146) 0.68481(82) 1. 0 0.02457(179) 
+O5 O2- 4 e 0.10653(304) 0.83462(160) 0.86077(76) 1. 0 0.02457(179) 
+O6 O2- 4 e 0.53845(267) 0.98637(143) 0.80330(84) 1. 0 0.02457(179) 
+O7 O2- 4 e 0.53726(274) 0.66775(163) 0.80502(85) 1. 0 0.02457(179) 
+
+#End of data_188839-ICSD
+
+

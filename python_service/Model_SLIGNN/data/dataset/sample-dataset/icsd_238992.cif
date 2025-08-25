@@ -1,0 +1,73 @@
+data_238992-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238992
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Dicadmium Diborate'
+_chemical_formula_structural       'Cd2 B2 O5'
+_chemical_formula_sum              'B2 Cd2 O5'
+_publ_section_title
+;
+Cd2 B2 O5 and alpha-Cd3 B2 O6: comparison of the structures and 
+properties
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Focus' 2015 4 1 50 57 MFAOC9
+_publ_author_name
+;
+Kang, Jing;Jing, Qun;Yang, Yun;Pan, Shilie;Yang, Zhihua
+;
+_cell_length_a                     3.4414(3)
+_cell_length_b                     6.3570(6)
+_cell_length_c                     9.9389(9)
+_cell_angle_alpha                  105.474(6)
+_cell_angle_beta                   90.842(6)
+_cell_angle_gamma                  91.969(6)
+_cell_volume                       209.36
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0166
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Cd2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cd1 Cd2+ 2 i 0.2490(1) 0.2782(1) 0.1250(1) 1. 0 0.0011(1) 
+Cd2 Cd2+ 2 i 0.7747(1) 0.1526(1) 0.4070(1) 1. 0 0.0010(1) 
+B1 B3+ 2 i 0.3289(15) 0.8268(10) 0.1555(5) 1. 0 0.0011(1) 
+B2 B3+ 2 i 0.6797(15) 0.6247(9) 0.3210(5) 1. 0 0.0010(1) 
+O1 O2- 2 i 0.2734(9) 0.0238(5) 0.2484(3) 1. 0 0.0012(1) 
+O2 O2- 2 i 0.7286(9) 0.7965(5) 0.4369(3) 1. 0 0.0010(1) 
+O3 O2- 2 i 0.2569(9) 0.7893(6) 0.0162(3) 1. 0 0.0014(1) 
+O4 O2- 2 i 0.8049(10) 0.4214(5) 0.3039(3) 1. 0 0.0013(1) 
+O5 O2- 2 i 0.4786(9) 0.6531(5) 0.1998(3) 1. 0 0.0014(1) 
+
+#End of data_238992-ICSD
+
+

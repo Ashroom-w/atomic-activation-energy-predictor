@@ -1,0 +1,85 @@
+data_239436-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                239436
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Dilead(II) Manganese(II) Tungstate(VI)
+;
+_chemical_formula_structural       'Pb2 Mn W O6'
+_chemical_formula_sum              'Mn1 O6 Pb2 W1'
+_publ_section_title
+;
+Polar order and frustrated antiferromagnetism in perovskite Pb2 Mn W 
+O6 single crystals
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2016 55 6 2791 2805 INOCAJ
+_publ_author_name
+;
+Ivanov, Sergey A.;Bush, Alexander A.;Stash, Adam I.;Kamentsev, 
+Konstantin E.;Shkuratov, Valerii Ya.;Kvashnin, Yaroslav O.;Autieri, 
+Carmine;Di Marco, Igor;Sanyal, Biplab;Eriksson, Olle;Nordblad, 
+Per;Mathieu, Roland
+;
+_cell_length_a                     11.640(2)
+_cell_length_b                     8.0198(16)
+_cell_length_c                     5.7809(12)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       539.65
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0289
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mn2+	2
+O2-	-2
+Pb2+	2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 8 d 0.3559(3) 0.4937(7) 0.7133(8) 1 0 0.0274(3) 
+Mn1 Mn2+ 4 c 0.6196(4) 0.25 0.7565(11) 1 0 0.0094(5) 
+W1 W6+ 4 c 0.3823(4) 0.25 0.2474(5) 1 0 0.0089(4) 
+O1 O2- 4 c 0.2485(9) 0.25 0.0468(8) 1 0 0.016(3) 
+O2 O2- 8 d 0.3653(7) 0.0148(9) 0.2793(7) 1 0 0.021(2) 
+O3 O2- 4 c 0.2685(8) 0.25 0.5320(9) 1 0 0.014(3) 
+O4 O2- 4 c 0.4941(9) 0.25 0.4822(8) 1 0 0.024(5) 
+O5 O2- 4 c 0.4867(7) 0.25 0.0139(9) 1 0 0.020(4) 
+
+#End of data_239436-ICSD
+
+

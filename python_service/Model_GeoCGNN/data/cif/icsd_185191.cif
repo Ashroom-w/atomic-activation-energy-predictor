@@ -1,0 +1,79 @@
+data_185191-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                185191
+_audit_creation_date               2013/02/01
+_audit_update_record               2013/08/01
+_chemical_name_systematic
+;
+Nickel Titanium Oxide Phosphate (0.5/1/1/1)
+;
+_chemical_formula_structural       'Ni0.5 Ti O (P O4)'
+_chemical_formula_sum              'Ni0.5 O5 P1 Ti1'
+_publ_section_title
+;
+Structural changes upon lithium insertion in Ni0.5 Ti O P O4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Alloys and Compounds' 2012 530 * 178 185 JALCEU
+_publ_author_name
+;
+Essehli, R.;El Bali, B.;Faik, A.;Benmokhtar, S.;Manoun, B.;Zhang, 
+Y.;Zhang, X.-J.
+;
+_cell_length_a                     7.3330(10)
+_cell_length_b                     7.316(2)
+_cell_length_c                     7.339(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   119.62(3)
+_cell_angle_gamma                  90.
+_cell_volume                       342.27
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0142
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ni2+	2
+O2-	-2
+P5+	5
+Ti4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ni1 Ni2+ 2 b 0.5 0 0 1. 0 0.0046(2) 
+Ti1 Ti4+ 4 e 0.23530(6) -0.27845(6) -0.29510(6) 1. 0 0.0034(2) 
+P1 P5+ 4 e 0.25459(8) -0.62393(8) -0.00500(9) 1. 0 0.0032(2) 
+O1 O2- 4 e 0.2409(3) -0.5097(2) -0.1755(3) 1. 0 0.0079(4) 
+O2 O2- 4 e 0.5551(3) -0.2478(2) -0.0907(3) 1. 0 0.0065(4) 
+O3 O2- 4 e -0.0582(3) -0.2389(2) -0.4294(3) 1. 0 0.0085(4) 
+O4 O2- 4 e 0.7169(3) 0.0030(2) 0.3150(3) 1. 0 0.0064(4) 
+O5 O2- 4 e 0.7330(2) 0.1554(2) 0.0010(3) 1. 0 0.0069(4) 
+
+#End of data_185191-ICSD
+
+

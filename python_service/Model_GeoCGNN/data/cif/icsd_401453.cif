@@ -1,0 +1,91 @@
+data_401453-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                401453
+_audit_creation_date               1997/11/10
+_audit_update_record               2011/02/01
+_chemical_name_systematic          'Copper Terbium Pentaborate'
+_chemical_formula_structural       'Cu Tb (B5 O10)'
+_chemical_formula_sum              'B5 Cu1 O10 Tb1'
+_publ_section_title
+;
+Cu Tb (B5 O10): Das erste "Metaborat" mit einem 1-infinite (B5 O10)5- 
+- Anion
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1995 621 * 567 570 ZAACAB
+_publ_author_name                  'Schaefer, J.;Bluhm, K.'
+_cell_length_a                     6.294(1)
+_cell_length_b                     8.406(8)
+_cell_length_c                     12.733(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       673.67
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'I b a 2'
+_symmetry_Int_Tables_number        45
+_refine_ls_R_factor_all            0.0752
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, y, z+1/2'
+  3	'-x, -y, z'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z'
+  6	'-x+1/2, y+1/2, z'
+  7	'-x+1/2, -y+1/2, z+1/2'
+  8	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Cu2+	2
+O2-	-2
+Tb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cu1 Cu2+ 4 b 0 0.5 0.9456(7) 1. 0 0 
+Tb1 Tb3+ 4 b 0 0.5 0.1946(3) 1. 0 0 
+O1 O2- 8 c 0.0740(12) 0.6568(8) 0.3370(6) 1. 0 0.0074(11) 
+O2 O2- 8 c 0.1534(10) 0.9119(7) 0.2626(5) 1. 0 0.0032(10) 
+O3 O2- 8 c 0.1519(8) 0.1204(5) 0.9454(25) 1. 0 0.0079(8) 
+O4 O2- 8 c 0.1385(13) 0.1030(9) 0.1351(6) 1. 0 0.0098(14) 
+O5 O2- 8 c 0.0454(9) 0.3400(8) 0.0544(5) 1. 0 0.0031(11) 
+B1 B3+ 8 c 0.1076(16) 0.8072(12) 0.3499(8) 1. 0 0.005(2) 
+B2 B3+ 8 c 0.1220(16) 0.1852(13) 0.0463(9) 1. 0 0.005(2) 
+B3 B3+ 4 a 0 0 0.1966(59) 1. 0 0.0050(11) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu2+ 0.0126(3) 0.0063(3) 0.0015(3) 0.0003(7) 0 0
+Tb1 Tb3+ 0.00828(12) 0.00965(13) 0.00098(12) 0.0026(5) 0 0
+#End of data_401453-ICSD
+
+

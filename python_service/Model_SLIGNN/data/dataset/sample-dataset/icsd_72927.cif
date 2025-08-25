@@ -1,0 +1,86 @@
+data_72927-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                72927
+_audit_creation_date               1994/06/30
+_audit_update_record               2012/02/01
+_chemical_name_systematic
+;
+Dirubidium Dicopper Phyllo-octasilicate
+;
+_chemical_formula_structural       'Rb2 Cu2 (Si8 O19)'
+_chemical_formula_sum              'Cu2 O19 Rb2 Si8'
+_publ_section_title
+;
+Structure of a synthetic double-layer silicate, Rb2Cu2Si8O19
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section C: Crystal Structure Communications'
+ 1993 49 * 854 856 ACSCEE
+_publ_author_name                  'Watanabe, I.;Kawahara, A.'
+_cell_length_a                     11.450(2)
+_cell_length_b                     8.409(2)
+_cell_length_c                     9.847(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   95.28(1)
+_cell_angle_gamma                  90.
+_cell_volume                       944.08
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.045
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+Rb1+	1
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu2+ 4 f 0.5185(1) 0.4929(2) 0.8499(1) 1. 0 
+Rb1 Rb1+ 2 e 0.4422(2) 0.75 0.4740(2) 1. 0 
+Rb2 Rb1+ 2 e 0.0236(1) 0.25 0.8967(1) 1. 0 
+Si1 Si4+ 4 f 0.2839(2) 0.0689(3) 0.6587(2) 1. 0 
+Si2 Si4+ 4 f 0.7414(2) 0.4347(3) 0.0741(2) 1. 0 
+Si3 Si4+ 4 f 0.8890(2) 0.0663(3) 0.5652(2) 1. 0 
+Si4 Si4+ 4 f 0.2236(2) 0.0626(4) 0.1937(2) 1. 0 
+O1 O2- 2 e 0.7657(10) 0.25 0.111(1) 1. 0 
+O2 O2- 4 f 0.5821(5) 0.9729(9) 0.3130(6) 1. 0 
+O3 O2- 4 f 0.6065(5) 0.0278(9) 0.0300(6) 1. 0 
+O4 O2- 4 f 0.7733(6) 0.0461(8) 0.4640(6) 1. 0 
+O5 O2- 2 c 0 0 0.5 1. 0 
+O6 O2- 4 f 0.8787(5) 0.9779(9) 0.7086(6) 1. 0 
+O7 O2- 4 f 0.7882(5) 0.9609(8) 0.2075(6) 1. 0 
+O8 O2- 4 f 0.3464(6) 0.5009(11) 0.2476(6) 1. 0 
+O9 O2- 4 f 0.1760(5) 0.5179(10) 0.0457(5) 1. 0 
+O10 O2- 2 e 0.0927(12) 0.75 0.3994(14) 1. 0 
+O11 O2- 2 e 0.7438(10) 0.75 0.3906(9) 1. 0 
+O12 O2- 2 e 0.2142(14) 0.25 0.1619(13) 1. 0 
+
+#End of data_72927-ICSD
+
+

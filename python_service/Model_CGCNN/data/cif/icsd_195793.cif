@@ -1,0 +1,88 @@
+data_195793-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                195793
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Cesium Tantalum Octaoxodivanadate'
+_chemical_formula_structural       'Cs Ta (V2 O8)'
+_chemical_formula_sum              'Cs1 O8 Ta1 V2'
+_publ_section_title
+;
+Synthesis and structural characterization of A M V2 O8 (A = K, Rb, 
+Tl, Cs; M = Nb, Ta) vanadates: a structural comparison of A(+) M(5+) 
+V2 O8 vanadates and A(+) M(5+) P2 O8 phosphates
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2015 44 39 17399 17408 DTARAF
+_publ_author_name
+;
+Paidi, Anil Kumar;Devi, R. Nandini;Vidyasagar, Kanamaluru
+;
+_cell_length_a                     8.9874(2)
+_cell_length_b                     5.6412(10)
+_cell_length_c                     16.6261(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   105.431(10)
+_cell_angle_gamma                  90.
+_cell_volume                       812.55
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.0153
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cs1+	1
+O2-	-2
+Ta5+	5
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ta1 Ta5+ 2 e 0.0587(1) 0.250 0.1505(1) 1. 0 0.008(1) 
+Ta2 Ta5+ 2 e -0.0754(1) 0.250 0.3474(1) 1. 0 0.008(1) 
+Cs1 Cs1+ 2 e -0.5994(1) 0.250 0.3867(1) 1. 0 0.019(1) 
+Cs2 Cs1+ 2 e -0.4161(1) 0.250 0.1234(1) 1. 0 0.028(1) 
+V1 V5+ 2 e -0.1692(1) 0.750 0.0407(1) 1. 0 0.008(1) 
+V2 V5+ 2 e 0.1538(1) 0.750 0.4446(1) 1. 0 0.007(1) 
+V3 V5+ 2 e -0.3220(1) 0.750 0.3389(1) 1. 0 0.010(1) 
+V4 V5+ 2 e 0.3112(1) 0.750 0.2049(1) 1. 0 0.013(1) 
+O1 O2- 4 f -0.0764(3) 0.4954(4) 0.0893(1) 1. 0 0.022(1) 
+O2 O2- 2 e -0.1783(4) 0.750 -0.0633(2) 1. 0 0.017(1) 
+O3 O2- 4 f 0.2082(3) 0.4930(4) 0.2100(1) 1. 0 0.018(1) 
+O4 O2- 2 e -0.0422(3) 0.250 0.2383(2) 1. 0 0.014(1) 
+O5 O2- 4 f -0.2435(2) 0.4934(4) 0.3104(1) 1. 0 0.017(1) 
+O6 O2- 2 e 0.1205(4) 0.750 0.5414(2) 1. 0 0.019(1) 
+O7 O2- 4 f 0.0768(2) 0.4967(4) 0.3869(1) 1. 0 0.016(1) 
+O8 O2- 2 e -0.3441(4) 0.750 0.0498(2) 1. 0 0.021(1) 
+O9 O2- 2 e 0.3376(3) 0.750 0.4541(2) 1. 0 0.018(1) 
+O10 O2- 2 e -0.2974(4) 0.750 0.4383(2) 1. 0 0.030(1) 
+O11 O2- 2 e -0.5256(4) 0.750 0.2945(2) 1. 0 0.032(1) 
+O12 O2- 2 e 0.3671(5) 0.750 0.1216(2) 1. 0 0.043(1) 
+
+#End of data_195793-ICSD
+
+

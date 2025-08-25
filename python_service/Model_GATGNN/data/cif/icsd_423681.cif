@@ -1,0 +1,97 @@
+data_423681-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                423681
+_audit_creation_date               2012/08/01
+_chemical_name_systematic
+;
+Rubidium Uranyl(VI) Chromate(VI) Nitrate(V)
+;
+_chemical_formula_structural       'Rb ((U O2) (Cr O4) (N O3))'
+_chemical_formula_sum              'Cr1 N1 O9 Rb1 U1'
+_publ_section_title
+;
+Highly kinked uranyl chromate nitrate layers in the crystal 
+structures of A [(U O2) (Cr O4) (N O3)] (A = K, Rb)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2012 638 6 982 986 ZAACAB
+_publ_author_name
+;
+Siidra, O.I.;Nazarchuk, E.V.;Krivovichev, S.V.
+;
+_cell_length_a                     9.8041(9)
+_cell_length_b                     7.3588(6)
+_cell_length_c                     14.2695(9)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   122.048(4)
+_cell_angle_gamma                  90.00
+_cell_volume                       872.6
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0621
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cr6+	6
+N5+	5
+O2-	-2
+Rb1+	1
+U6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+U1 U6+ 4 e 0.17279(5) 0.30192(6) -0.04926(4) 1 0 0.0186(2) 
+Rb1 Rb1+ 4 e 0.32740(15) -0.06828(19) -0.18367(12) 1 0 0.0358(4) 
+Cr1 Cr6+ 4 e 0.1330(3) 0.4237(3) -0.32039(18) 1 0 0.0260(5) 
+O1 O2- 4 e 0.1697(13) 0.3039(14) -0.2121(11) 1 0 0.040(3) 
+O2 O2- 4 e 0.3564(12) 0.1816(14) 0.0101(10) 1 0 0.035(2) 
+O3 O2- 4 e -0.0105(12) 0.0769(15) 0.3885(9) 1 0 0.040(3) 
+O4 O2- 4 e 0.3072(14) 0.5951(18) -0.0457(11) 1 0 0.050(3) 
+O5 O2- 4 e -0.0461(13) 0.5283(17) -0.3739(10) 1 0 0.043(3) 
+O6 O2- 4 e 0.1332(15) 0.2884(16) -0.4138(12) 1 0 0.047(3) 
+O7 O2- 4 e 0.2692(15) 0.5691(19) -0.2806(12) 1 0 0.057(3) 
+O8 O2- 4 e 0.3163(14) -0.0277(18) 0.6022(11) 1 0 0.049(3) 
+O9 O2- 4 e 0.4338(19) -0.269(2) 0.5987(15) 1 0 0.070(4) 
+N1 N5+ 4 e 0.3534(16) -0.140(2) 0.5512(12) 1 0 0.046(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+U1 U6+ 0.0174(3) 0.0189(3) 0.0167(3) -0.00076(16) 0.0071(2) 0.00176(16)
+Rb1 Rb1+ 0.0302(6) 0.0336(7) 0.0287(7) 0.0018(6) 0.0055(5) -0.0041(6)
+Cr1 Cr6+ 0.0393(11) 0.0176(10) 0.0228(11) 0.0056(8) 0.0175(9) 0.0025(8)
+#End of data_423681-ICSD
+
+

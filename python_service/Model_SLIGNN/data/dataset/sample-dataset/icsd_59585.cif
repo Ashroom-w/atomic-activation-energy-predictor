@@ -1,0 +1,71 @@
+data_59585-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                59585
+_audit_creation_date               2005/04/01
+_chemical_name_systematic          'Tetrasodium Ferrate(IV)'
+_chemical_formula_structural       'Na4 (Fe O4)'
+_chemical_formula_sum              'Fe1 Na4 O4'
+_publ_section_title
+;
+Synthesis, crystal, and magnetic structures of the sodium ferrate 
+(IV) Na4 Fe O4 by neutron diffraction and Moessbauer techniques
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2002 165 * 266 277 JSSCBI
+_publ_author_name
+;
+Jeannot, C.;Malaman, B.;Gerardin, R.;Oulladiaf, B.
+;
+_cell_length_a                     8.4810(2)
+_cell_length_b                     5.7688(1)
+_cell_length_c                     6.5622(1)
+_cell_angle_alpha                  124.662(2)
+_cell_angle_beta                   98.848(2)
+_cell_angle_gamma                  101.761(2)
+_cell_volume                       243.6
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Fe4+	4
+Na1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Fe1 Fe4+ 2 i .251(1) .567(1) .842(1) 1 0 
+Na1 Na1+ 2 i .568(1) .797(1) .515(1) 1 0 
+Na2 Na1+ 2 i .990(1) .049(1) .785(1) 1 0 
+Na3 Na1+ 2 i .825(1) .360(1) .588(1) 1 0 
+Na4 Na1+ 2 i .365(1) .162(2) .960(1) 1 0 
+O1 O2- 2 i .201(1) .164(1) .640(1) 1 0 
+O2 O2- 2 i .614(1) .327(1) .302(2) 1 0 
+O3 O2- 2 i .671(1) .341(1) .840(1) 1 0 
+O4 O2- 2 i .893(1) .237(1) .135(1) 1 0 
+
+#End of data_59585-ICSD
+
+

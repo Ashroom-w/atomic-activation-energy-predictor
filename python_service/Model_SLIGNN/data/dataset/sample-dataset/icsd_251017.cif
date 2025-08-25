@@ -1,0 +1,105 @@
+data_251017-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                251017
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Bismuth Selenide Bromine Aluminium Chloride (2/2/1/1/4)
+;
+_chemical_formula_structural       '(Bi2 Se2 Br) (Al Cl4)'
+_chemical_formula_sum              'Al1 Bi2 Br1 Cl4 Se2'
+_publ_section_title
+;
+Semiconducting [(Bi4Te4Br2)(Al2Cl6-xBrx)]Cl2 and [Bi2Se2Br](AlCl4): 
+Cationic chalcogenide frameworks from Lewis acidic ionic liquids
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2013 52 10 5657 5659 INOCAJ
+_publ_author_name
+;
+Biswas, Kanishka;Chung, In;Song, Jung-Hwan;Malliakas, Christos 
+D.;Freeman, Arthur J.;Kanatzidis, Mercouri G.
+;
+_cell_length_a                     6.8705(9)
+_cell_length_b                     8.2425(10)
+_cell_length_c                     11.4800(15)
+_cell_angle_alpha                  69.096(9)
+_cell_angle_beta                   73.458(10)
+_cell_angle_gamma                  72.469(9)
+_cell_volume                       567.53
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0589
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+Bi3+	3
+Br1-	-1
+Cl1-	-1
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 2 i 0.27908(7) 0.61449(6) 0.12969(4) 1 0 0.0165(2) 
+Bi2 Bi3+ 2 i 0.72181(7) 0.87903(6) -0.12291(4) 1 0 0.0166(2) 
+Br1 Br1- 1 a 1.0000 1.0000 0.0000 1 0 0.0190(4) 
+Br2 Br1- 1 c 1.0000 0.5000 0.0000 1 0 0.0182(4) 
+Se1 Se2- 2 i 0.43057(19) 0.70943(18) -0.13328(11) 1 0 0.0164(3) 
+Se2 Se2- 2 i 0.56257(19) 0.79076(18) 0.14147(12) 1 0 0.0162(3) 
+Al1 Al3+ 2 i 0.1679(7) 0.2276(6) 0.4630(4) 1 0 0.0213(8) 
+Cl1 Cl1- 2 i -0.0601(5) 0.3498(4) 0.3383(3) 1 0 0.0169(6) 
+Cl2 Cl1- 2 i 0.0544(5) 0.1529(4) 0.6658(3) 1 0 0.0194(6) 
+Cl3 Cl1- 2 i 0.3564(5) 0.4246(4) 0.4140(3) 1 0 0.0175(6) 
+Cl4 Cl1- 2 i 0.6585(5) 1.0124(4) -0.4070(3) 1 0 0.0192(6) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Bi1 Bi3+ 0.0155(3) 0.0141(3) 0.0211(3) -0.0027(2) -0.00494(19) -0.0061(2)
+Bi2 Bi3+ 0.0152(3) 0.0143(4) 0.0218(3) -0.0023(2) -0.00545(19) -0.0064(2)
+Br1 Br1- 0.0179(8) 0.0159(10) 0.0247(8) -0.0017(7) -0.0080(6) -0.0063(7)
+Br2 Br1- 0.0157(8) 0.0145(10) 0.0253(8) -0.0011(7) -0.0085(6) -0.0053(7)
+Se1 Se2- 0.0163(6) 0.0144(7) 0.0199(5) -0.0030(5) -0.0062(4) -0.0051(5)
+Se2 Se2- 0.0157(6) 0.0137(7) 0.0204(5) -0.0016(5) -0.0063(4) -0.0058(5)
+Al1 Al3+ 0.0201(19) 0.023(2) 0.0221(17) -0.0063(17) -0.0023(14) -0.0082(15)
+Cl1 Cl1- 0.0151(13) 0.0172(16) 0.0178(12) -0.0018(12) -0.0041(10) 
+-0.0052(11)
+Cl2 Cl1- 0.0212(14) 0.0189(17) 0.0183(12) -0.0070(13) -0.0010(10) 
+-0.0059(11)
+Cl3 Cl1- 0.0141(13) 0.0162(16) 0.0224(12) -0.0026(12) -0.0056(10) 
+-0.0052(11)
+Cl4 Cl1- 0.0198(14) 0.0172(16) 0.0210(12) -0.0022(12) -0.0055(10) 
+-0.0067(11)
+#End of data_251017-ICSD
+
+

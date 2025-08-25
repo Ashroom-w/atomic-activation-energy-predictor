@@ -1,0 +1,97 @@
+data_422757-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                422757
+_audit_creation_date               2013/02/01
+_chemical_name_systematic
+;
+Barium Cobalt Gadolinium Oxide (1/2/1/5)
+;
+_chemical_formula_structural       'Gd Ba Co2 O5'
+_chemical_formula_sum              'Ba1 Co2 Gd1 O5'
+_publ_section_title
+;
+Crystal structure and structural phase transitions in the Gd Ba Co2 
+O5 cobaltite
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physical Review, Serie 3. B - Condensed Matter (18,1978-)'
+ 2011 84 * 104107-1 104107-9 PRBMDO
+_publ_author_name
+;
+Lo Presti, L.;Allieta, M.;Scavini, M.;Ghigna, P.;Loconte, 
+L.;Scagnoli, V.;Brunelli, M.
+;
+_cell_length_a                     3.920(1)
+_cell_length_b                     3.919(1)
+_cell_length_c                     7.510(1)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       115.37
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P m m m'
+_symmetry_Int_Tables_number        47
+_refine_ls_R_factor_all            0.0215
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z'
+  2	'-x, y, z'
+  3	'x, y, -z'
+  4	'-x, -y, -z'
+  5	'-x, y, -z'
+  6	'x, -y, -z'
+  7	'-x, -y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Co2.5+	2.5
+Gd3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Gd1 Gd3+ 1 h 0.5000 0.5000 0.5000 1 0 0.01152(12) 
+Co1 Co2.5+ 2 q 0.0000 0.0000 0.25694(16) 1 0 0.01249(14) 
+Ba1 Ba2+ 1 f 0.5000 0.5000 0.0000 1 0 0.01440(14) 
+O1 O2- 1 a 0.0000 0.0000 0.0000 1 0 0.0162(12) 
+O2 O2- 2 s 0.5000 0.0000 0.3093(6) 1 0 0.0153(8) 
+O3 O2- 2 r 0.0000 0.5000 0.3095(6) 1 0 0.0150(8) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Gd1 Gd3+ 0.0119(2) 0.0116(2) 0.01098(18) 0.000 0.000 0.000
+Co1 Co2.5+ 0.0118(3) 0.0112(3) 0.0144(3) 0.000 0.000 0.000
+Ba1 Ba2+ 0.0140(2) 0.0137(2) 0.0155(2) 0.000 0.000 0.000
+O1 O2- 0.019(3) 0.020(3) 0.010(2) 0.000 0.000 0.000
+O2 O2- 0.0155(18) 0.0170(19) 0.0135(16) 0.000 0.000 0.000
+O3 O2- 0.0162(18) 0.0149(18) 0.0140(16) 0.000 0.000 0.000
+#End of data_422757-ICSD
+
+

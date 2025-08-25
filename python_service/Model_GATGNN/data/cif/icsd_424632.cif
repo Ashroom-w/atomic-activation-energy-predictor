@@ -1,0 +1,90 @@
+data_424632-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                424632
+_audit_creation_date               2013/08/01
+_chemical_name_systematic          'Titanyl Diiodate(V)'
+_chemical_formula_structural       '(Ti O) (I O3)2'
+_chemical_formula_sum              'I2 O7 Ti1'
+_publ_section_title
+;
+Titanyl iodate - A promising material for infrared nonlinear optics 
+showing structural similarities with KTP
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'European Journal of Inorganic Chemistry  (online)'
+ 2012 2012 27 4264 4267 EJICFO
+_publ_author_name                  'Suffren, Y.;Gautier-Luneau, I.'
+_cell_length_a                     10.222(1)
+_cell_length_b                     8.254(1)
+_cell_length_c                     7.277(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       613.98
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C m c 21'
+_symmetry_Int_Tables_number        36
+_refine_ls_R_factor_all            0.0242
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, z+1/2'
+  3	'-x, y, z'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, z+1/2'
+  7	'-x+1/2, y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+I5+	5
+O2-	-2
+Ti4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ti1 Ti4+ 4 a 0 0.0091(4) 0.43649(19) 1 0 0.0041(4) 
+I1 I5+ 8 b 0.25504(4) 0.19056(4) 0.7096(3) 1 0 0.00880(13) 
+O1 O2- 4 a 0 0.0756(6) 0.2105(17) 1 0 0.0085(11) 
+O2 O2- 8 b 0.1343(10) 0.1638(9) 0.9016(11) 1 0 0.0096(17) 
+O3 O2- 8 b 0.1401(10) 0.1691(9) 0.5189(10) 1 0 0.0109(18) 
+O4 O2- 8 b 0.3310(4) -0.0040(6) 0.7102(12) 1 0 0.0220(11) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ti1 Ti4+ 0.0056(7) 0.0048(8) 0.0018(7) 0 0 0.0022(9)
+I1 I5+ 0.00815(18) 0.01214(18) 0.00612(17) -0.00411(17) 0.0000(3) 
+-0.0001(3)
+O1 O2- 0.010(2) 0.009(2) 0.006(2) 0 0 -0.006(3)
+O2 O2- 0.012(5) 0.012(3) 0.006(4) -0.010(3) 0.006(3) -0.005(2)
+O3 O2- 0.011(5) 0.017(4) 0.004(4) -0.002(3) 0.000(3) -0.006(3)
+O4 O2- 0.020(2) 0.021(2) 0.025(3) 0.006(2) -0.010(4) -0.004(6)
+#End of data_424632-ICSD
+
+

@@ -1,0 +1,94 @@
+data_422640-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                422640
+_audit_creation_date               2012/08/01
+_chemical_name_systematic          'Trilead Diselenate(IV) Dibromide'
+_chemical_formula_structural       'Pb3 (Se O3)2 Br2'
+_chemical_formula_sum              'Br2 O6 Pb3 Se2'
+_publ_section_title
+;
+Lead(II) selenite-halides: synthesis and crystal structure
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary Kristallografiya 2012 57 2 248 252 KRISAJ
+2 'Crystallography Reports' 2012 57 2 200 204 CYSTE3
+_publ_author_name
+;
+Berdonosov, P.S.;Olenev, A.V.;Dolgikh, V.A.
+;
+_cell_length_a                     13.401(2)
+_cell_length_b                     5.6548(9)
+_cell_length_c                     13.306(4)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   92.94(2)
+_cell_angle_gamma                  90.00
+_cell_volume                       1007
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0489
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Br1-	-1
+O2-	-2
+Pb2+	2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 4 e 0.5000 0.0505(2) 0.2500 1 0 0.0211(4) 
+Pb2 Pb2+ 8 f 0.70509(5) 0.51190(14) 0.35480(5) 1 0 0.0152(3) 
+Se1 Se4+ 8 f 0.60606(13) 0.4963(3) 0.61875(14) 1 0 0.0116(4) 
+Br1 Br1- 8 f 0.64144(15) 0.9910(4) 0.44412(15) 1 0 0.0202(5) 
+O1 O2- 8 f 0.3442(9) 0.276(3) 0.3041(10) 1 0 0.016(3) 
+O2 O2- 8 f 0.4841(11) 0.457(3) 0.1390(10) 1 0 0.023(3) 
+O3 O2- 8 f 0.6427(10) 0.735(2) 0.1952(10) 1 0 0.016(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.0125(5) 0.0259(7) 0.0246(6) 0.000 -0.0013(4) 0.000
+Pb2 Pb2+ 0.0147(4) 0.0168(4) 0.0138(4) -0.0015(2) -0.0019(3) 0.0002(2)
+Se1 Se4+ 0.0089(9) 0.0136(9) 0.0121(9) 0.0004(6) -0.0017(6) 0.0005(6)
+Br1 Br1- 0.0227(11) 0.0170(10) 0.0202(11) 0.0019(6) -0.0058(8) -0.0006(6)
+O1 O2- 0.011(6) 0.022(7) 0.014(7) -0.001(5) 0.000(5) -0.003(5)
+O2 O2- 0.013(7) 0.049(10) 0.006(6) -0.001(6) -0.006(5) 0.003(6)
+O3 O2- 0.020(7) 0.015(6) 0.014(7) 0.001(5) 0.006(5) -0.003(5)
+#End of data_422640-ICSD
+
+

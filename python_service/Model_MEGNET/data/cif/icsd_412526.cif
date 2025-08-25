@@ -1,0 +1,115 @@
+data_412526-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                412526
+_audit_creation_date               2003/10/01
+_chemical_name_systematic          'Tripotassium Thulium Disilicate'
+_chemical_formula_structural       'K3 Tm (Si2 O7)'
+_chemical_formula_sum              'K3 O7 Si2 Tm1'
+_publ_section_title
+;
+Crystal growth, structure determination and optical properties of new 
+potassium-rare-earth silicates K3 RE Si2 O7 (RE = Gd, Tb, Dy, Ho, Er, 
+Tm, Yb, Lu)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2003 170 * 203 210 JSSCBI
+_publ_author_name
+;
+Vidican, I.;Smith, M.D.;zur Loye, H.C.
+;
+_cell_length_a                     9.8020(1)
+_cell_length_b                     9.8020(1)
+_cell_length_c                     14.2863(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       1188.72
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'P 63/m c m'
+_symmetry_Int_Tables_number        193
+_refine_ls_R_factor_all            0.023
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -x+y, -z+1/2'
+  2	'x-y, -y, -z+1/2'
+  3	'y, x, -z+1/2'
+  4	'-x+y, -x, -z+1/2'
+  5	'-y, x-y, -z+1/2'
+  6	'x, y, -z+1/2'
+  7	'x, x-y, z+1/2'
+  8	'-x+y, y, z+1/2'
+  9	'-y, -x, z+1/2'
+ 10	'x-y, x, z+1/2'
+ 11	'y, -x+y, z+1/2'
+ 12	'-x, -y, z+1/2'
+ 13	'x, x-y, -z'
+ 14	'-x+y, y, -z'
+ 15	'-y, -x, -z'
+ 16	'x-y, x, -z'
+ 17	'y, -x+y, -z'
+ 18	'-x, -y, -z'
+ 19	'-x, -x+y, z'
+ 20	'x-y, -y, z'
+ 21	'y, x, z'
+ 22	'-x+y, -x, z'
+ 23	'-y, x-y, z'
+ 24	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+O2-	-2
+Si4+	4
+Tm3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+K1 K1+ 12 k 0.33176(7) 0 0.09226(5) 1. 0 0.01687(12) 
+K2 K1+ 4 c 0.3333 0.6667 0.25 1. 0 0.0145(2) 
+K3 K1+ 2 b 0 0 0 1. 0 0.0148(3) 
+Tm1 Tm3+ 4 d 0.3333 0.6667 0 1. 0 0.00586(6) 
+Tm2 Tm3+ 2 a 0 0 0.25 1. 0 0.00593(6) 
+Si1 Si4+ 12 k 0.65735(7) 0 0.14272(5) 1. 0 0.00601(11) 
+O1 O2- 24 l 0.67838(18) 0.52249(17) 0.90866(10) 1. 0 0.0117(2) 
+O2 O2- 12 k 0.8232(2) 0 0.14780(14) 1. 0 0.0103(3) 
+O3 O2- 6 g 0.5914(3) 0 0.25 1. 0 0.0112(5) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+K1 K1+ 0.01441(19) 0.0106(2) 0.0243(3) 0.00529(12) 0.0038(2) 0
+K2 K1+ 0.0164(3) 0.0164(3) 0.0107(4) 0.00820(15) 0 0
+K3 K1+ 0.0178(4) 0.0178(4) 0.0087(6) 0.0089(2) 0 0
+Tm1 Tm3+ 0.00578(6) 0.00578(6) 0.00602(9) 0.00289(3) 0 0
+Tm2 Tm3+ 0.00588(7) 0.00588(7) 0.00603(12) 0.00294(4) 0 0
+Si1 Si4+ 0.0058(2) 0.0063(3) 0.0061(2) 0.00315(13) -0.00017(19) 0
+O1 O2- 0.0141(6) 0.0105(6) 0.0124(5) 0.0075(5) -0.0011(5) 0.0032(5)
+O2 O2- 0.0086(5) 0.0155(8) 0.0091(8) 0.0078(4) -0.0007(5) 0
+O3 O2- 0.0123(8) 0.0184(13) 0.005(1) 0.0092(7) 0 0
+#End of data_412526-ICSD
+
+

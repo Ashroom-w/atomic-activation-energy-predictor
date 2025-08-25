@@ -1,0 +1,108 @@
+data_409272-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                409272
+_audit_creation_date               1999/06/02
+_chemical_name_systematic
+;
+Dicopper(I) Octa-mue3-chloro-octahedro-hexakis(chlorotungstate)
+;
+_chemical_formula_structural       'Cu2 ((W Cl)6 Cl8)'
+_chemical_formula_sum              'Cl14 Cu2 W6'
+_publ_section_title
+;
+Crystal structure of dicopper(I) octa-mue3-chlorohexachloro-octahedro-
+hexatungstate(2-), Cu2 ((W6 Cl8) Cl6)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie - New Crystal Structures'
+ 1998 213 * 680 680 ZKNSFT
+_publ_author_name
+;
+Zheng, Y.-Q.;Nuss, J.;von Schnering, H.G.
+;
+_cell_length_a                     12.8052(5)
+_cell_length_b                     12.8052(5)
+_cell_length_c                     12.8052(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       2099.71
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n -3 Z'
+_symmetry_Int_Tables_number        201
+_refine_ls_R_factor_all            0.1022
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-z, x+1/2, y+1/2'
+  2	'z+1/2, x+1/2, -y'
+  3	'z+1/2, -x, y+1/2'
+  4	'-z, -x, -y'
+  5	'y+1/2, -z, x+1/2'
+  6	'-y, z+1/2, x+1/2'
+  7	'y+1/2, z+1/2, -x'
+  8	'-y, -z, -x'
+  9	'x+1/2, y+1/2, -z'
+ 10	'x+1/2, -y, z+1/2'
+ 11	'-x, y+1/2, z+1/2'
+ 12	'-x, -y, -z'
+ 13	'z, -x+1/2, -y+1/2'
+ 14	'-z+1/2, -x+1/2, y'
+ 15	'-z+1/2, x, -y+1/2'
+ 16	'z, x, y'
+ 17	'-y+1/2, z, -x+1/2'
+ 18	'y, -z+1/2, -x+1/2'
+ 19	'-y+1/2, -z+1/2, x'
+ 20	'y, z, x'
+ 21	'-x+1/2, -y+1/2, z'
+ 22	'-x+1/2, y, -z+1/2'
+ 23	'x, -y+1/2, -z+1/2'
+ 24	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Cu1+	1
+W2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+W1 W2+ 24 h 0.13760(11) -.02654(12) 0.03346(12) 1. 0 
+Cl1 Cl1- 8 e 0.1393(7) 0.1393(7) 0.1393(7) 1. 0 
+Cl2 Cl1- 24 h 0.1873(7) 0.0748(8) -.1252(8) 1. 0 
+Cl3 Cl1- 24 h 0.3197(7) -.0652(8) 0.0832(8) 1. 0 
+Cu1 Cu1+ 8 e 0.4339(4) 0.4339(4) 0.4339(4) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+W1 W2+ 0.0136(9) 0.0163(9) 0.0153(9) -.0021(7) -.0028(7) -.0029(7)
+Cl1 Cl1- 0.028(4) 0.028(4) 0.028(4) -.010(5) -.010(5) -.010(5)
+Cl2 Cl1- 0.022(5) 0.025(5) 0.025(5) -.014(4) 0.003(5) -.008(5)
+Cl3 Cl1- 0.013(5) 0.033(6) 0.029(6) 0.004(5) 0.001(5) -.002(5)
+Cu1 Cu1+ 0.035(2) 0.035(2) 0.035(2) -.002(3) -.002(3) -.002(3)
+#End of data_409272-ICSD
+
+

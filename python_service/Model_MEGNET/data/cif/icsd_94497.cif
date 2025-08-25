@@ -1,0 +1,97 @@
+data_94497-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                94497
+_audit_creation_date               2003/10/01
+_audit_update_record               2006/04/01
+_chemical_name_systematic
+;
+Octastrontium Dodecaaluminate Bis(chromate)
+;
+_chemical_formula_structural       'Sr8 (Al12 O24) (Cr O4)2'
+_chemical_formula_sum              'Al12 Cr2 O32 Sr8'
+_chemical_name_mineral             Unnamed
+_publ_section_title
+;
+Superstructure of strontium chromate aluminate sodalite at low 
+temperatures
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie (1979-2010)' 2001 216 * 586 590 ZEKRDZ
+2 'Golden Book of Phase Transitions, Wroclaw' 2002 1 * 1 123 GBOPT5
+_publ_author_name                  'Toebbens, D.M.;Depmeier, W.'
+_cell_length_a                     9.4560(4)
+_cell_length_b                     13.3304(6)
+_cell_length_c                     13.3011(6)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       1676.63
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P n a 21'
+_symmetry_Int_Tables_number        33
+_refine_ls_R_factor_all            0.038
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+Cr6+	6
+O2-	-2
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Al1 Al3+ 4 a 0.4923(14) 0.2458(9) 0.2684(13) 1. 0 0.255(6) 
+Al2 Al3+ 4 a 0.4887(3) 0.7482(9) 0.2616(13) 1. 0 0.255(6) 
+Al3 Al3+ 4 a 0.2605(12) 0.8795(12) 0.8867(12) 1. 0 0.255(6) 
+Al4 Al3+ 4 a 0.2540(14) 0.1290(12) 0.1420(13) 1. 0 0.255(6) 
+Al5 Al3+ 4 a 0.7385(10) 0.8745(12) 0.3862(13) 1. 0 0.255(6) 
+Al6 Al3+ 4 a 0.7607(9) 0.1274(11) 0.6351(13) 1. 0 0.255(6) 
+O1 O2- 4 a 0.7767(12) 0.1642(9) 0.5094(14) 1. 0 0.251(2) 
+O2 O2- 4 a 0.2423(12) 0.9985(14) 0.1690(11) 1. 0 0.251(2) 
+O3 O2- 4 a 0.7335(12) 0.8428(9) 0.5098(15) 1. 0 0.251(2) 
+O4 O2- 4 a 0.2770(14) 0.0003(14) 0.8542(11) 1. 0 0.251(2) 
+O5 O2- 4 a 0.4264(11) 0.3351(11) 0.6843(11) 1. 0 0.251(2) 
+O6 O2- 4 a 0.0820(11) 0.6741(10) 0.3442(11) 1. 0 0.251(2) 
+O7 O2- 4 a 0.9043(11) 0.6688(10) 0.1840(11) 1. 0 0.251(2) 
+O8 O2- 4 a 0.6054(13) 0.3261(9) 0.8450(10) 1. 0 0.251(2) 
+O9 O2- 4 a 0.3830(13) 0.3324(9) 0.3192(9) 1. 0 0.251(2) 
+O10 O2- 4 a 0.0761(15) 0.6577(10) 0.6845(11) 1. 0 0.251(2) 
+O11 O2- 4 a 0.5734(15) 0.1745(9) 0.3639(9) 1. 0 0.251(2) 
+O12 O2- 4 a 0.88361(6) 0.8081(9) 0.6925(10) 1. 0 0.251(2) 
+Sr1 Sr2+ 4 a 0.9693(3) 0.7309(2) 0.5122(6) 1. 0 0.274(7) 
+Sr2 Sr2+ 4 a 0.5418(3) 0.2852(2) 0.5130(5) 1. 0 0.274(7) 
+Sr3 Sr2+ 4 a 0.0243(3) 0.9958(3) 0.7437(5) 1. 0 0.274(7) 
+Sr4 Sr2+ 4 a 0.4696(3) 0.9972(3) 0.2893(5) 1. 0 0.274(7) 
+Cr1 Cr6+ 4 a 0.7038(3) 0.5119(3) 0.5 1. 0 0.518(8) 
+O13 O2- 4 a 0.8636(8) 0.5499(9) 0.4664(10) 1. 0 0.812(19) 
+O14 O2- 4 a 0.6111(14) 0.6106(8) 0.5456(9) 1. 0 0.812(19) 
+O15 O2- 4 a 0.7097(8) 0.4262(9) 0.5965(10) 1. 0 0.812(19) 
+O16 O2- 4 a 0.6123(14) 0.4618(10) 0.4128(9) 1. 0 0.812(19) 
+
+#End of data_94497-ICSD
+
+

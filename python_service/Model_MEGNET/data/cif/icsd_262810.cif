@@ -1,0 +1,98 @@
+data_262810-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                262810
+_audit_creation_date               2012/08/01
+_chemical_name_systematic
+;
+Thallium(I) Copper(I) Thorium(IV) Triselenide
+;
+_chemical_formula_structural       'Tl Cu Th Se3'
+_chemical_formula_sum              'Cu1 Se3 Th1 Tl1'
+_publ_section_title
+;
+Thallium(I) copper(I) thorium(IV) triselenide, Tl Cu Th Se3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section E. Structure Reports Online'
+ 2012 68 7 i52 i53 ACSEBH
+_publ_author_name                  'Koscielski, L.A.;Ibers, J.A.'
+_cell_length_a                     4.1678(2)
+_cell_length_b                     14.2227(7)
+_cell_length_c                     10.8476(5)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       643.02
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C m c m'
+_symmetry_Int_Tables_number        63
+_refine_ls_R_factor_all            0.0206
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z+1/2'
+  2	'-x, -y, z+1/2'
+  3	'-x, y, z'
+  4	'-x, -y, -z'
+  5	'x, -y, z+1/2'
+  6	'x, y, -z+1/2'
+  7	'x, -y, -z'
+  8	'x, y, z'
+  9	'-x+1/2, y+1/2, -z+1/2'
+ 10	'-x+1/2, -y+1/2, z+1/2'
+ 11	'-x+1/2, y+1/2, z'
+ 12	'-x+1/2, -y+1/2, -z'
+ 13	'x+1/2, -y+1/2, z+1/2'
+ 14	'x+1/2, y+1/2, -z+1/2'
+ 15	'x+1/2, -y+1/2, -z'
+ 16	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Se2-	-2
+Th4+	4
+Tl1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Th1 Th4+ 4 a 0.0000 0.0000 0.0000 1 0 0.00558(15) 
+Tl1 Tl1+ 4 c 0.0000 0.74746(3) 0.2500 1 0 0.01247(16) 
+Se1 Se2- 8 f 0.0000 0.36628(5) 0.06410(7) 1 0 0.0067(2) 
+Se2 Se2- 4 c 0.0000 0.06909(8) 0.2500 1 0 0.0059(2) 
+Cu1 Cu1+ 4 c 0.0000 0.46554(10) 0.2500 1 0 0.0085(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Th1 Th4+ 0.0050(2) 0.0078(2) 0.0040(2) 0.000 0.000 -0.00012(14)
+Tl1 Tl1+ 0.0101(3) 0.0092(3) 0.0181(3) 0.000 0.000 0.000
+Se1 Se2- 0.0062(4) 0.0071(4) 0.0067(4) 0.000 0.000 -0.0002(3)
+Se2 Se2- 0.0069(5) 0.0064(5) 0.0043(5) 0.000 0.000 0.000
+Cu1 Cu1+ 0.0100(7) 0.0096(7) 0.0060(6) 0.000 0.000 0.000
+#End of data_262810-ICSD
+
+

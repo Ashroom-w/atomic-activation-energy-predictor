@@ -1,0 +1,111 @@
+data_160879-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                160879
+_audit_creation_date               2009/02/01
+_chemical_name_systematic
+;
+Heptabarium Dicalcium Trimangano(IV)divanadate
+;
+_chemical_formula_structural       'Ba7 Ca2 (Mn3 V2 O20)'
+_chemical_formula_sum              'Ba7 Ca2 Mn3 O20 V2'
+_publ_section_title
+;
+Structure, magnetism and substitutional chemistry of cation-ordered 
+(Ba/Sr)5+n Mn3+n Cr2 O3n+14 phases
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2008 20 * 4612 4618 CMATEX
+_publ_author_name                  'Clark, J.H.;Hayward, M.A.'
+_cell_length_a                     5.83094(4)
+_cell_length_b                     5.83094(4)
+_cell_length_c                     51.3934(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       1513.27
+_cell_formula_units_Z              3
+_symmetry_space_group_name_H-M     'R -3 m H'
+_symmetry_Int_Tables_number        166
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, -y, -z'
+  2	'-x, -x+y, -z'
+  3	'y, x, -z'
+  4	'x-y, x, -z'
+  5	'y, -x+y, -z'
+  6	'-x, -y, -z'
+  7	'-x+y, y, z'
+  8	'x, x-y, z'
+  9	'-y, -x, z'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+ 13	'x-y+2/3, -y+1/3, -z+1/3'
+ 14	'x-y+1/3, -y+2/3, -z+2/3'
+ 15	'-x+2/3, -x+y+1/3, -z+1/3'
+ 16	'-x+1/3, -x+y+2/3, -z+2/3'
+ 17	'y+2/3, x+1/3, -z+1/3'
+ 18	'y+1/3, x+2/3, -z+2/3'
+ 19	'x-y+2/3, x+1/3, -z+1/3'
+ 20	'x-y+1/3, x+2/3, -z+2/3'
+ 21	'y+2/3, -x+y+1/3, -z+1/3'
+ 22	'y+1/3, -x+y+2/3, -z+2/3'
+ 23	'-x+2/3, -y+1/3, -z+1/3'
+ 24	'-x+1/3, -y+2/3, -z+2/3'
+ 25	'-x+y+2/3, y+1/3, z+1/3'
+ 26	'-x+y+1/3, y+2/3, z+2/3'
+ 27	'x+2/3, x-y+1/3, z+1/3'
+ 28	'x+1/3, x-y+2/3, z+2/3'
+ 29	'-y+2/3, -x+1/3, z+1/3'
+ 30	'-y+1/3, -x+2/3, z+2/3'
+ 31	'-x+y+2/3, -x+1/3, z+1/3'
+ 32	'-x+y+1/3, -x+2/3, z+2/3'
+ 33	'-y+2/3, x-y+1/3, z+1/3'
+ 34	'-y+1/3, x-y+2/3, z+2/3'
+ 35	'x+2/3, y+1/3, z+1/3'
+ 36	'x+1/3, y+2/3, z+2/3'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Ca2+	2
+Mn4+	4
+O2-	-2
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 3 a 0 0 0 1. 0 0.026(1) 
+Ba2 Ba2+ 6 c 0 0 0.1457(2) 1. 0 0.026(1) 
+Ba3 Ba2+ 6 c 0 0 0.2268(1) 1. 0 0.026(1) 
+Ba4 Ba2+ 6 c 0 0 0.3875 1. 0 0.026(1) 
+V1 V5+ 6 c 0 0 0.6971(5) 1. 0 0.009(2) 
+Ca1 Ca2+ 6 c 0 0 0.0710(7) 1. 0 0.012(2) 
+Mn1 Mn4+ 6 c 0 0 0.4499(5) 1. 0 0.019(1) 
+Mn2 Mn4+ 3 b 0 0 0.5 1. 0 0.019(1) 
+O1 O2- 18 h 0.173(1) 0.827(1) 0.0930(2) 1. 0 0.028(2) 
+O2 O2- 18 h 0.144(1) 0.856(1) 0.4763(2) 1. 0 0.028(2) 
+O3 O2- 18 h 0.487(1) 0.512(1) 0.3760(2) 1. 0 0.028(2) 
+O4 O2- 6 c 0 0 0.3358(2) 1. 0 0.028(2) 
+
+#End of data_160879-ICSD
+
+

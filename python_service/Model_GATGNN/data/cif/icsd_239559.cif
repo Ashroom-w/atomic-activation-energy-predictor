@@ -1,0 +1,115 @@
+data_239559-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                239559
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Dibarium Triiron Tetrakis(phosphate) Dihydrate
+;
+_chemical_formula_structural       'Ba2 Fe3 (P O4)4 (H2 O)2'
+_chemical_formula_sum              'H4 Ba2 Fe3 O18 P4'
+_publ_section_title
+;
+Common building motifs in Ba2 Fe3 (P O4)4.2 H2 O, Ba Fe3 (P O4)3, and 
+Na3 Fe3 (P O4)4: labile Fe2+/Fe3+ ordering and charge-dependent 
+magnetism
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2016 55 9 4354 4361 INOCAJ
+_publ_author_name
+;
+David, Renald;Pautrat, Alain;Kabbour, Houria;Mentre, Olivier
+;
+_cell_length_a                     6.71240(10)
+_cell_length_b                     10.6077(2)
+_cell_length_c                     20.9975(5)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       1495.08
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b c a'
+_symmetry_Int_Tables_number        61
+_refine_ls_R_factor_all            0.0343
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z+1/2'
+  3	'-x+1/2, y+1/2, z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'x+1/2, -y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Fe2.67+	2.67
+H1+	1
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 8 c 0.10966(2) -0.006573(14 0.336313(7) 1 0 0.00992(6) 
+Fe1 Fe2.67+ 4 a 0 -0.5 0.5 1 0 0.00605(13) 
+Fe2 Fe2.67+ 8 c 0.24213(4) -0.25003(2) 0.585948(16) 1 0 0.00766(11) 
+P1 P5+ 8 c 0.60607(9) 0.00190(5) 0.34706(4) 1 0 0.00555(16) 
+P2 P5+ 8 c 0.24422(6) -0.24913(4) 0.45483(3) 1 0 0.00607(15) 
+O1 O2- 8 c -0.2012(2) -0.64145(15) 0.49621(8) 1 0 0.0072(4) 
+O2 O2- 8 c -0.2097(2) -0.36122(15) 0.49740(8) 1 0 0.0075(4) 
+O3 O2- 8 c 0.4675(3) 0.00047(12) 0.40600(8) 1 0 0.0074(4) 
+O4 O2- 8 c 0.7352(3) -0.11818(16) 0.34652(8) 1 0 0.0114(4) 
+O5 O2- 8 c 0.7538(3) 0.11245(16) 0.35197(8) 1 0 0.0117(4) 
+O6 O2- 8 c 0.4820(3) 0.01354(16) 0.28712(9) 1 0 0.0125(5) 
+O7 O2- 8 c 0.4236(3) -0.28398(17) 0.41428(8) 1 0 0.0129(4) 
+O8 O2- 8 c 0.0613(3) -0.21594(17) 0.41528(8) 1 0 0.0125(4) 
+O9 O2- 8 c 0.1992(3) -0.2421(2) 0.27590(11) 1 0 0.0301(4) 
+#Position of  Element of H Is Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.00560(11) 0.01543(11) 0.00871(12) 0.00035(3) -0.00047(4) 
+-0.00011(4)
+Fe1 Fe2.67+ 0.0049(2) 0.0097(2) 0.0035(2) -0.00015(11) 0.00008(15) 
+0.00036(12)
+Fe2 Fe2.67+ 0.00961(17) 0.00769(18) 0.0057(2) -0.00090(10) 0.00005(9) 
+-0.00031(9)
+P1 P5+ 0.0051(3) 0.0078(3) 0.0038(3) -0.00018(14) -0.00039(19) -0.00018(15)
+P2 P5+ 0.0071(2) 0.0075(3) 0.0036(3) 0.00083(19) 0.00054(15) 0.00008(16)
+O1 O2- 0.0086(6) 0.0073(7) 0.0057(7) -0.0010(5) -0.0013(5) 0.0004(5)
+O2 O2- 0.0087(6) 0.0076(7) 0.0062(7) 0.0014(5) -0.0019(5) 0.0004(5)
+O3 O2- 0.0070(7) 0.0119(8) 0.0033(8) -0.0004(4) 0.0006(6) 0.0007(5)
+O4 O2- 0.0108(7) 0.0098(7) 0.0138(8) 0.0032(6) -0.0005(6) -0.0025(6)
+O5 O2- 0.0089(6) 0.0107(8) 0.0156(8) -0.0027(5) 0.0015(6) -0.0012(6)
+O6 O2- 0.0092(8) 0.0238(10) 0.0045(8) -0.0005(5) -0.0018(6) 0.0010(6)
+O7 O2- 0.0169(7) 0.0111(8) 0.0108(8) 0.0025(6) 0.0072(6) 0.0000(6)
+O8 O2- 0.0154(7) 0.0121(8) 0.0101(8) 0.0026(6) -0.0058(6) 0.0009(6)
+#End of data_239559-ICSD
+
+

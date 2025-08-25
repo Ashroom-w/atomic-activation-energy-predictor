@@ -1,0 +1,104 @@
+data_427343-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                427343
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Discandium Tritellurate(IV)'
+_chemical_formula_structural       'Sc2 (Te3 O9)'
+_chemical_formula_sum              'O9 Sc2 Te3'
+_publ_section_title
+;
+Sc2 Te3 O9: new crystal structure of the rare-earth metal(III) 
+oxotellurates(IV) with the composition M2 Te3 O9
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary '22.Jahrestagung der DGK,Berlin, 17-20 Maerz 2014'
+ 2014 1 * MS05-P33 MS05-P33 DUMMY7
+_publ_author_name                  'Chou, Sheng-Chun;Schleid, Thomas'
+_cell_length_a                     5.2334(3)
+_cell_length_b                     24.3809(14)
+_cell_length_c                     6.8643(4)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   106.932(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       837.88
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0224
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Sc3+	3
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sc1 Sc3+ 4 e 0.19679(16) 0.02736(4) 0.86349(13) 1 0 0.00821(19) 
+Sc2 Sc3+ 4 e 0.01262(16) 0.16037(4) 0.62210(13) 1 0 0.00945(19) 
+Te1 Te4+ 4 e 0.34552(5) 0.064590(12) 0.39953(4) 1 0 0.00832(9) 
+Te2 Te4+ 4 e 0.20623(5) 0.382298(12) 0.47549(4) 1 0 0.00888(9) 
+Te3 Te4+ 4 e 0.33311(5) 0.223468(12) 0.32799(4) 1 0 0.01058(9) 
+O1 O2- 4 e 0.2818(6) 0.01650(13) 0.5917(5) 1 0 0.0114(7) 
+O2 O2- 4 e 0.0699(6) 0.11500(13) 0.3797(5) 1 0 0.0138(7) 
+O3 O2- 4 e 0.1354(6) 0.02682(13) 0.1643(5) 1 0 0.0102(7) 
+O4 O2- 4 e 0.3737(6) 0.12169(13) 0.7826(5) 1 0 0.0225(8) 
+O5 O2- 4 e 0.0937(6) 0.45119(13) 0.5482(5) 1 0 0.0094(7) 
+O6 O2- 4 e 0.3936(6) 0.40822(13) 0.2941(5) 1 0 0.0126(7) 
+O7 O2- 4 e 0.2078(6) 0.22637(13) 0.5536(5) 1 0 0.0186(8) 
+O8 O2- 4 e 0.1412(6) 0.31702(13) 0.9377(5) 1 0 0.0217(8) 
+O9 O2- 4 e 0.4575(6) 0.29598(13) 0.3619(5) 1 0 0.0163(7) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sc1 Sc3+ 0.0073(4) 0.0106(5) 0.0075(4) 0.0015(4) 0.0034(3) 0.0002(3)
+Sc2 Sc3+ 0.0103(4) 0.0083(5) 0.0109(4) 0.0028(4) 0.0047(3) 0.0010(4)
+Te1 Te4+ 0.00894(15) 0.00820(17) 0.00727(15) 0.00007(12) 0.00151(11) 
+0.00025(12)
+Te2 Te4+ 0.00808(15) 0.00896(17) 0.00979(15) 0.00045(12) 0.00291(12) 
+0.00005(12)
+Te3 Te4+ 0.01141(16) 0.00901(18) 0.01000(16) 0.00064(12) 0.00106(12) 
+0.00043(12)
+O1 O2- 0.0171(17) 0.0076(17) 0.0122(16) 0.0006(14) 0.0084(13) 0.0018(14)
+O2 O2- 0.0145(16) 0.0106(18) 0.0140(17) 0.0065(14) 0.0006(14) 0.0004(14)
+O3 O2- 0.0107(16) 0.0099(18) 0.0099(15) -0.0012(13) 0.0029(13) -0.0018(13)
+O4 O2- 0.0105(17) 0.022(2) 0.027(2) 0.0081(15) -0.0060(15) -0.0050(17)
+O5 O2- 0.0079(15) 0.0068(17) 0.0150(16) 0.0014(12) 0.0059(13) -0.0024(13)
+O6 O2- 0.0129(16) 0.0114(18) 0.0162(17) -0.0027(14) 0.0086(13) -0.0022(14)
+O7 O2- 0.0232(18) 0.0126(19) 0.0253(19) -0.0041(15) 0.0155(16) 0.0013(15)
+O8 O2- 0.0124(17) 0.019(2) 0.029(2) -0.0064(14) 0.0016(15) -0.0068(16)
+O9 O2- 0.0271(19) 0.0093(18) 0.0137(16) -0.0011(15) 0.0080(14) -0.0017(14)
+#End of data_427343-ICSD
+
+

@@ -1,0 +1,109 @@
+data_92827-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                92827
+_audit_creation_date               2003/04/01
+_chemical_name_systematic
+;
+Hexapotassium Mue-oxo-tetrakis(molybdato)bis(dioxouranate)
+;
+_chemical_formula_structural       'K6 ((U O2)2 O (Mo O4)4)'
+_chemical_formula_sum              'K6 Mo4 O21 U2'
+_publ_section_title
+;
+Crystal chemistry of uranyl molybdates.III.New structural themes in 
+Na6 ((U O2)2 O (Mo O4)4), Na6 ((U O2) (Mo O4)4) and K6 ((U O2)2 O(Mo 
+O4)4)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Canadian Mineralogist' 2001 39 * 197 206 CAMIA6
+_publ_author_name                  'Krivovichev, S.V.;Burns, P.C.'
+_cell_length_a                     7.8282(8)
+_cell_length_b                     7.8298(8)
+_cell_length_c                     10.302(1)
+_cell_angle_alpha                  83.893(2)
+_cell_angle_beta                   73.131(2)
+_cell_angle_gamma                  80.338(2)
+_cell_volume                       594.59
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.049
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+Mo6+	6
+O2-	-2
+U6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+U1 U6+ 2 i 0.21675(7) 0.48425(7) 0.31435(5) 1. 0 0.0196(2) 
+Mo1 Mo6+ 2 i 0.3649(2) 0.7436(2) -0.0340(1) 1. 0 0.0181(3) 
+Mo2 Mo6+ 2 i 0.8490(2) 0.8456(2) 0.3938(1) 1. 0 0.0238(3) 
+K1 K1+ 2 i 0.8381(5) 0.7060(4) 0.0294(4) 1. 0 0.0340(8) 
+K2 K1+ 2 i 0.2735(4) 0.6026(4) 0.6579(3) 1. 0 0.0308(8) 
+K3 K1+ 2 i 0.6072(4) 0.0678(4) 0.7222(3) 1. 0 0.0318(8) 
+O1 O2- 2 i 0.069(1) 0.447(1) 0.218(1) 1. 0 0.031(2) 
+O2 O2- 2 i 0.373(1) 0.535(1) 0.398(1) 1. 0 0.034(3) 
+O3 O2- 2 i 0.405(1) 0.645(1) 0.120(1) 1. 0 0.024(2) 
+O4 O2- 2 i 0.728(1) 0.755(2) 0.307(1) 1. 0 0.036(3) 
+O5 O2- 2 i 0.775(1) 0.797(1) 0.573(1) 1. 0 0.036(3) 
+O6 O2- 2 i 0.564(1) 0.718(1) 0.832(1) 1. 0 0.037(3) 
+O7 O2- 2 i 0.084(1) 0.782(1) 0.3188(9) 1. 0 0.027(2) 
+O8 O2- 2 i 0.200(1) 0.653(1) -0.072(1) 1. 0 0.035(3) 
+O9 O2- 2 i 0.300(1) 0.962(1) -0.013(1) 1. 0 0.038(3) 
+O10 O2- 2 i 0.798(2) 0.066(1) 0.374(1) 1. 0 0.049(3) 
+O11 O2- 1 g 0 0.5 0.5 1. 0 0.060(5) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+U1 U6+ 0.0172(3) 0.0258(3) 0.0138(3) -0.0055(2) 0.0028(2) -0.0085(2)
+Mo1 Mo6+ 0.0182(6) 0.0190(6) 0.0140(6) -0.0009(5) 0.0002(4) -0.0043(5)
+Mo2 Mo6+ 0.0234(7) 0.0225(7) 0.0207(6) -0.0008(5) 0.0006(5) -0.0031(5)
+K1 K1+ 0.037(2) 0.025(2) 0.036(2) 0.003(1) -0.005(1) -0.011(1)
+K2 K1+ 0.033(2) 0.030(2) 0.026(2) -0.004(1) -0.001(1) -0.006(1)
+K3 K1+ 0.029(2) 0.027(2) 0.035(2) -0.004(1) -0.000(1) -0.010(1)
+O1 O2- 0.021(5) 0.037(6) 0.040(6) -0.004(5) -0.012(5) -0.018(5)
+O2 O2- 0.038(6) 0.056(7) 0.022(5) -0.024(5) -0.017(5) -0.008(5)
+O3 O2- 0.024(5) 0.029(5) 0.017(5) 0.003(4) -0.009(4) 0.004(4)
+O4 O2- 0.029(6) 0.052(7) 0.030(6) 0.001(5) -0.012(5) -0.012(5)
+O5 O2- 0.042(6) 0.031(6) 0.027(6) 0.002(5) 0.001(5) -0.005(5)
+O6 O2- 0.034(6) 0.021(6) 0.038(6) 0.013(4) 0.013(5) -0.011(5)
+O7 O2- 0.026(5) 0.025(5) 0.025(5) -0.006(4) 0.000(4) -0.002(4)
+O8 O2- 0.026(6) 0.051(7) 0.032(6) -0.005(5) -0.016(5) -0.002(5)
+O9 O2- 0.044(7) 0.021(6) 0.042(7) 0.007(5) -0.007(5) -0.004(5)
+O10 O2- 0.051(7) 0.032(7) 0.052(8) 0.005(5) -0.003(6) 0.006(6)
+O11 O2- 0.063(8) 0.045(8) 0.049(8) -0.010(7) 0.029(6) -0.021(7)
+#End of data_92827-ICSD
+
+

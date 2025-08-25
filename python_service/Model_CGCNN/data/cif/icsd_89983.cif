@@ -1,0 +1,88 @@
+data_89983-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                89983
+_audit_creation_date               2002/04/01
+_chemical_name_systematic
+;
+Dipotassium Titanium Catena-trisilicate Hydrate
+;
+_chemical_formula_structural       'K2 Ti (Si3 O9) (H2 O)'
+_chemical_formula_sum              'H2 K2 O10 Si3 Ti1'
+_publ_section_title
+;
+Synthesis, characterization, and ion exchange behaviour of a 
+framework potassium titanium trisilicate K2 Ti Si3 O9 . (H2 O) and 
+its protonated phases
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2000 12 * 294 305 CMATEX
+_publ_author_name
+;
+Bortun, A.I.;Bortun, L.N.;Poojary, D.M.;Xiang, O.-Y.;Clearfield, A.
+;
+_cell_length_a                     9.9081(4)
+_cell_length_b                     12.9445(5)
+_cell_length_c                     7.1384(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       915.54
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 21 21 21'
+_symmetry_Int_Tables_number        19
+_refine_ls_R_factor_all            0.042
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z+1/2'
+  2	'x+1/2, -y+1/2, -z'
+  3	'-x+1/2, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+O2-	-2
+Si4+	4
+Ti4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ti1 Ti4+ 4 a 0.4548(4) 0.2123(2) 0.2573(4) 1. 0 0.029(1) 
+Si1 Si4+ 4 a 0.1809(6) 0.1735(4) 0.0048(6) 1. 0 0.034(2) 
+Si2 Si4+ 4 a 0.0378(6) 0.0462(3) 0.7302(7) 1. 0 0.036(2) 
+Si3 Si4+ 4 a 0.6419(6) 0.3316(4) 0.5814(6) 1. 0 0.036(2) 
+O1 O2- 4 a 0.4171(7) 0.3672(4) 0.2439(10) 1. 0 0.014(3) 
+O2 O2- 4 a 0.3359(7) 0.1869(6) 0.0410(9) 1. 0 0.046(4) 
+O3 O2- 4 a 0.5145(8) 0.0664(4) 0.2693(11) 1. 0 0.033(4) 
+O4 O2- 4 a 0.5666(9) 0.2406(5) 0.4858(9) 1. 0 0.023(4) 
+O5 O2- 4 a 0.6152(7) 0.2290(6) 0.0946(9) 1. 0 0.015(3) 
+O6 O2- 4 a 0.2966(7) 0.1886(6) 0.4289(9) 1. 0 0.024(4) 
+O7 O2- 4 a 0.0992(8) 0.1539(5) 0.1982(7) 1. 0 0.021(3) 
+O8 O2- 4 a 0.0956(9) 0.0582(5) 0.5237(9) 1. 0 0.013(3) 
+O9 O2- 4 a 0.1593(8) 0.0724(5) 0.8776(10) 1. 0 0.024(3) 
+K1 K1+ 4 a 0.2069(5) 0.6335(3) 0.1527(5) 1. 0 0.055(2) 
+K2 K1+ 4 a 0.4294(5) 0.0798(2) 0.7045(5) 1. 0 0.045(2) 
+O10 O2- 4 a 0.6858(12) 0.0662(6) 0.8840(12) 1. 2 0.046(4) 
+#Position of 8 Elements of H Are Undetermined.
+#End of data_89983-ICSD
+
+

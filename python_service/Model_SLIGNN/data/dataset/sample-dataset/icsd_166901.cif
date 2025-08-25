@@ -1,0 +1,87 @@
+data_166901-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                166901
+_audit_creation_date               2010/08/01
+_audit_update_record               2012/02/01
+_chemical_name_systematic
+;
+Tetrabarium Ditantalate - Gamma, Rt
+;
+_chemical_formula_structural       'Ba4 (Ta2 O9)'
+_chemical_formula_sum              'Ba4 O9 Ta2'
+_publ_section_title
+;
+Structures, phase transitions, hydration and ionic conductivity of 
+Ba4 Ta2 O9
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2010 22 * 532 540 CMATEX
+_publ_author_name
+;
+Ling, C.-D.;Avdeev, M.;Kharton, V.V.;Yaremchenko, A.A.;Macquart, 
+R.B.;Hoelzel, M.
+;
+_cell_length_a                     6.1106(4)
+_cell_length_b                     16.1109(8)
+_cell_length_c                     12.2127(10)
+_cell_angle_alpha                  90.0
+_cell_angle_beta                   120.3324(29)
+_cell_angle_gamma                  90.0
+_cell_volume                       1037.72
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0643
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+O2-	-2
+Ta5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 4 e 0.009(4) 0.7387(10) 0.0003(22) 1.0 0 0.0197(20) 
+Ba2 Ba2+ 4 e 0.663(4) 0.9017(9) 0.6505(21) 1.0 0 0.0197(20) 
+Ba3 Ba2+ 4 e 0.661(4) 0.8613(8) 0.1640(21) 1.0 0 0.0197(20) 
+Ba4 Ba2+ 2 a 0.0 0.0 0.0 1.0 0 0.0197(20) 
+Ba5 Ba2+ 2 c 0.0 0.0 0.5 1.0 0 0.0197(20) 
+Ta1 Ta5+ 4 e 0.6411(31) 0.1658(7) 0.6699(17) 1.0 0 0.0247(24) 
+Ta2 Ta5+ 4 e 0.6852(33) 0.1560(7) 0.1770(16) 1.0 0 0.0247(24) 
+O1 O2- 4 e 0.4413(30) 0.7346(10) -0.0151(15) 1.0 0 0.0222(12) 
+O2 O2- 4 e 0.4819(28) 0.2452(10) 0.2154(15) 1.0 0 0.0222(12) 
+O3 O2- 4 e 0.0308(33) 0.7327(9) 0.2254(16) 1.0 0 0.0222(12) 
+O4 O2- 4 e 0.2582(30) 0.9064(10) 0.1801(16) 1.0 0 0.0222(12) 
+O5 O2- 4 e 0.194(4) 0.9026(8) 0.6603(19) 1.0 0 0.0222(12) 
+O6 O2- 4 e 0.9045(34) 0.3765(10) 0.1436(13) 1.0 0 0.0222(12) 
+O7 O2- 4 e 0.8770(32) 0.3868(9) 0.6059(16) 1.0 0 0.0222(12) 
+O8 O2- 4 e 0.6524(31) 0.8733(9) 0.9552(18) 1.0 0 0.0222(12) 
+O9 O2- 4 e 0.6022(28) 0.9366(9) 0.4405(16) 1.0 0 0.0222(12) 
+
+#End of data_166901-ICSD
+
+

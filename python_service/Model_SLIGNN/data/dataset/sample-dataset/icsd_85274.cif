@@ -1,0 +1,90 @@
+data_85274-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                85274
+_audit_creation_date               1999/06/02
+_chemical_name_systematic
+;
+Yttrium Dibarium Tricopper Copper(III) Oxide
+;
+_chemical_formula_structural       'Y Ba2 Cu4 O8'
+_chemical_formula_sum              'Ba2 Cu4 O8 Y1'
+_publ_section_title
+;
+Single-crystal growth and characterization of Zn- and Ni-substituted 
+Y Ba2 Cu4 O8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physica C, Superconductivity' 1997 291 * 287 296 PHYCE6
+_publ_author_name
+;
+Dabrowski, B.;Rogacki, K.;Zheng, C.;Hinks, D.G.
+;
+_cell_length_a                     3.8316(3)
+_cell_length_b                     3.8599(3)
+_cell_length_c                     27.151(10)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       401.55
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'A m m m'
+_symmetry_Int_Tables_number        65
+_refine_ls_R_factor_all            0.04
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z'
+  2	'x, y, -z'
+  3	'-x, y, z'
+  4	'-x, -y, -z'
+  5	'-x, y, -z'
+  6	'-x, -y, z'
+  7	'x, -y, -z'
+  8	'x, y, z'
+  9	'x, -y+1/2, z+1/2'
+ 10	'x, y+1/2, -z+1/2'
+ 11	'-x, y+1/2, z+1/2'
+ 12	'-x, -y+1/2, -z+1/2'
+ 13	'-x, y+1/2, -z+1/2'
+ 14	'-x, -y+1/2, z+1/2'
+ 15	'x, -y+1/2, -z+1/2'
+ 16	'x, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cu2.25+	2.25
+O2-	-2
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Y1 Y3+ 2 c 0.5 0.5 0 1. 0 0.003(1) 
+Ba1 Ba2+ 4 j 0.5 0.5 0.1350(1) 1. 0 0.009(2) 
+Cu1 Cu2.25+ 4 i 0 0 0.2126(1) 1. 0 0.009(2) 
+Cu2 Cu2.25+ 4 i 0 0 0.0607(1) 1. 0 0.005(2) 
+O1 O2- 4 i 0 0 0.1459(9) 1. 0 0.019(6) 
+O2 O2- 4 j 0.5 0 0.0541(8) 1. 0 0.009(6) 
+O3 O2- 4 i 0 0.5 0.0506(7) 1. 0 0.005(5) 
+O4 O2- 4 i 0 0.5 0.2175(9) 1. 0 0.029(9) 
+
+#End of data_85274-ICSD
+
+

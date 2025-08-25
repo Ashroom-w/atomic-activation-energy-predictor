@@ -1,0 +1,85 @@
+data_50606-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                50606
+_audit_creation_date               2000/07/15
+_chemical_name_systematic
+;
+Tristrontium Tricopper Phosphate(V)
+;
+_chemical_formula_structural       'Sr3 Cu3 (P O4)4'
+_chemical_formula_sum              'Cu3 O16 P4 Sr3'
+_publ_section_title
+;
+Sr3 Cu3 (P O4)4, Pb3 Cu3 (P O4)4, Ba Cu2 (P O4)4.H2 O, and Ba2 Cu (P 
+O4)4.H2 O: Crystal structures and topological relationsships
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 1999 142 * 6 13 JSSCBI
+_publ_author_name                  'Effenberger, H.'
+_cell_length_a                     18.0350(40)
+_cell_length_b                     4.921(2)
+_cell_length_c                     17.3370(40)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   117.20(1)
+_cell_angle_gamma                  90.
+_cell_volume                       1368.51
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.086
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+P5+	5
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sr1 Sr2+ 4 e 0 0.27466(16) 0.25 1. 0 0.01716(14) 
+Sr2 Sr2+ 8 f 0.34689(3) 0.19923(10) 0.86078(3) 1. 0 0.01372(10) 
+Cu1 Cu2+ 4 c 0.25 0.25 0 1. 0 0.01174(16) 
+Cu2 Cu2+ 8 f 0.39948(4) 0.23306(13) 0.52924(4) 1. 0 0.01282(12) 
+P1 P5+ 8 f 0.21933(7) 0.2552(2) 0.38092(8) 1. 0 0.0097(2) 
+P2 P5+ 8 f 0.51691(8) 0.2981(3) 0.10217(8) 1. 0 0.012410(2) 
+O1 O2- 8 f 0.2848(2) 0.0675(7) 0.4543(2) 1. 0 0.012620(2) 
+O2 O2- 8 f 0.1346(2) 0.2129(9) 0.3792(2) 1. 0 0.0180(7) 
+O3 O2- 8 f 0.2493(3) 0.5503(8) 0.4051(3) 1. 0 0.0163(7) 
+O4 O2- 8 f 0.2172(3) 0.1784(9) 0.2957(3) 1. 0 0.0187(8) 
+O5 O2- 8 f 0.5082(2) 0.6104(8) 0.1134(3) 1. 0 0.0176(7) 
+O6 O2- 8 f 0.5890(2) 0.2758(8) 0.0767(3) 1. 0 0.0173(7) 
+O7 O2- 8 f 0.4334(3) 0.1956(9) 0.0313(3) 1. 0 0.0193(7) 
+O8 O2- 8 f 0.5464(3) 0.1521(10) 0.1882(3) 1. 0 0.0252(9) 
+
+#End of data_50606-ICSD
+
+

@@ -1,0 +1,120 @@
+data_194085-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                194085
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Yttrium Vanadium Ditellurium(IV) Octaoxide
+;
+_chemical_formula_structural       'Y V Te2 O8'
+_chemical_formula_sum              'O8 Te2 V1 Y1'
+_publ_section_title
+;
+Noncentrosymmetric Y V Se2 O8 and centrosymmetric Y V Te2 O8: 
+macroscopic centricities influenced by the size of lone pair cation 
+linkers
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2014 53 2 1250 1256 INOCAJ
+_publ_author_name
+;
+Kim, Yeong Hun;Lee, Dong Woo;Ok, Kang Min
+;
+_cell_length_a                     7.9396(10)
+_cell_length_b                     7.5625(10)
+_cell_length_c                     21.282(2)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90.010(10)
+_cell_angle_gamma                  90
+_cell_volume                       1277.83
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.0288
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Te4+	4
+V5+	5
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Te1 Te4+ 4 i 0.30786(6) 0 0.10963(2) 1 0 0.00882(14) 
+Te2 Te4+ 4 i -0.17699(6) 0 0.13527(2) 1 0 0.01193(15) 
+Te3 Te4+ 4 i -0.17700(6) 0.5 0.36476(2) 1 0 0.01206(15) 
+Te4 Te4+ 4 i -0.19209(6) 0 0.39037(2) 1 0 0.00890(14) 
+Y1 Y3+ 4 g 0 0.24733(10) 0 1 0 0.00971(19) 
+Y2 Y3+ 4 h 0 0.25256(10) 0.5 1 0 0.01000(19) 
+V1 V5+ 8 j 0.00569(13) 0.25015(18) 0.24997(6) 1 0 0.0275(3) 
+O1 O2- 8 j 0.2424(5) 0.1904(6) 0.05841(19) 1 0 0.0123(8) 
+O2 O2- 4 i 0.5176(6) 0 0.0673(3) 1 0 0.0098(11) 
+O3 O2- 4 i -0.0714(6) 0 0.0574(3) 1 0 0.0100(11) 
+O4 O2- 8 j -0.0394(5) 0.1896(6) 0.16445(19) 1 0 0.0153(8) 
+O5 O2- 4 i -0.0710(7) 0.5 0.4420(2) 1 0 0.0114(11) 
+O6 O2- 8 j -0.0391(5) 0.3097(6) 0.33550(19) 1 0 0.0153(9) 
+O7 O2- 8 j -0.2570(5) 0.1907(6) 0.44147(19) 1 0 0.0123(8) 
+O8 O2- 4 i 0.0173(6) 0 0.4327(3) 1 0 0.0113(12) 
+O9 O2- 4 i -0.0243(8) 0.5 0.2302(3) 1 0 0.0221(14) 
+O10 O2- 8 j -0.2893(5) 0.2503(6) 0.2502(3) 1 0 0.0204(10) 
+O11 O2- 4 i -0.0243(8) 0 0.2699(3) 1 0 0.0205(14) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Te1 Te4+ 0.0102(2) 0.0093(3) 0.0069(3) 0 0.00075(17) 0
+Te2 Te4+ 0.0101(2) 0.0153(3) 0.0103(3) 0 0.00182(18) 0
+Te3 Te4+ 0.0100(2) 0.0155(3) 0.0107(3) 0 -0.00108(18) 0
+Te4 Te4+ 0.0103(2) 0.0094(3) 0.0071(3) 0 0.00006(17) 0
+Y1 Y3+ 0.0106(3) 0.0094(5) 0.0091(4) 0 -0.0009(3) 0
+Y2 Y3+ 0.0109(3) 0.0095(5) 0.0096(4) 0 0.0019(3) 0
+V1 V5+ 0.0098(5) 0.0631(10) 0.0095(5) -0.0004(5) 0.0007(4) -0.0125(5)
+O1 O2- 0.0108(16) 0.011(2) 0.015(2) 0.0009(16) 0.0001(14) 0.0058(17)
+O2 O2- 0.010(2) 0.012(3) 0.007(3) 0 0.0040(19) 0
+O3 O2- 0.016(2) 0.006(3) 0.008(3) 0 0.003(2) 0
+O4 O2- 0.0204(19) 0.017(2) 0.0086(19) -0.0034(18) 0.0005(15) -0.0017(18)
+O5 O2- 0.016(3) 0.014(3) 0.004(2) 0 -0.003(2) 0
+O6 O2- 0.0201(19) 0.017(2) 0.0091(19) 0.0032(18) 0.0016(15) -0.0018(18)
+O7 O2- 0.0120(17) 0.010(2) 0.015(2) 0.0001(16) 0.0013(15) -0.0045(17)
+O8 O2- 0.009(2) 0.017(3) 0.008(3) 0 0.000(2) 0
+O9 O2- 0.027(3) 0.025(4) 0.015(3) 0 -0.005(3) 0
+O10 O2- 0.0129(19) 0.029(3) 0.020(2) -0.0009(16) 0.0021(17) 0.0000(19)
+O11 O2- 0.025(3) 0.024(4) 0.012(3) 0 0.005(2) 0
+#End of data_194085-ICSD
+
+

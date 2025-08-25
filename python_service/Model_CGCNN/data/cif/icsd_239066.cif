@@ -1,0 +1,138 @@
+data_239066-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                239066
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Tetrapotassium Dilithium Manganese(IV) 14-heteropolyvanadate 21-
+hydrate
+;
+_chemical_formula_structural       'K4 Li2 (Mn V14 O40) (H2 O)21'
+_chemical_formula_sum              'H42 K4 Li2 Mn1 O61 V14'
+_publ_section_title
+;
+A layered manganese(IV)-containing heteropolyvanadate with a 1:14 
+stoichiometry
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2015 54 22 10604 10609 INOCAJ
+_publ_author_name
+;
+Guo, Weiwei;Bacsa, John;Leusen, Jan van;Sullivan, Kevin P.;Lv, 
+Hongjin;Koegerler, Paul;Hill, Craig L.
+;
+_cell_length_a                     11.2933(2)
+_cell_length_b                     11.2933(2)
+_cell_length_c                     19.4985(4)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       2486.81
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'I 4/m m m'
+_symmetry_Int_Tables_number        139
+_refine_ls_R_factor_all            0.056
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'y, x, -z'
+  2	'-y, -x, -z'
+  3	'-y, x, -z'
+  4	'y, -x, -z'
+  5	'-x, y, -z'
+  6	'x, -y, -z'
+  7	'x, y, -z'
+  8	'-x, -y, -z'
+  9	'-y, -x, z'
+ 10	'y, x, z'
+ 11	'y, -x, z'
+ 12	'-y, x, z'
+ 13	'x, -y, z'
+ 14	'-x, y, z'
+ 15	'-x, -y, z'
+ 16	'x, y, z'
+ 17	'y+1/2, x+1/2, -z+1/2'
+ 18	'-y+1/2, -x+1/2, -z+1/2'
+ 19	'-y+1/2, x+1/2, -z+1/2'
+ 20	'y+1/2, -x+1/2, -z+1/2'
+ 21	'-x+1/2, y+1/2, -z+1/2'
+ 22	'x+1/2, -y+1/2, -z+1/2'
+ 23	'x+1/2, y+1/2, -z+1/2'
+ 24	'-x+1/2, -y+1/2, -z+1/2'
+ 25	'-y+1/2, -x+1/2, z+1/2'
+ 26	'y+1/2, x+1/2, z+1/2'
+ 27	'y+1/2, -x+1/2, z+1/2'
+ 28	'-y+1/2, x+1/2, z+1/2'
+ 29	'x+1/2, -y+1/2, z+1/2'
+ 30	'-x+1/2, y+1/2, z+1/2'
+ 31	'-x+1/2, -y+1/2, z+1/2'
+ 32	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+Li1+	1
+Mn4+	4
+O2-	-2
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+O1 O2- 16 m 0.6660(3) 0.3340(3) 0.0940(2) 1 0 0.0150(8) 
+O2 O2- 8 j 0.5000 0.6684(6) 0.0000 1 0 0.0179(12) 
+O3 O2- 4 e 0.5000 0.5000 0.2966(4) 1 0 0.0229(19) 
+O4 O2- 16 n 0.5000 0.3361(4) 0.1936(2) 1 0 0.0177(8) 
+O5 O2- 16 n 0.5000 0.1565(4) 0.1061(2) 1 0 0.0223(10) 
+O6 O2- 4 e 0.5000 0.5000 0.0953(4) 1 0 0.0127(15) 
+O7 O2- 16 l 0.8514(5) 0.3111(6) 0.0000 1 0 0.0359(13) 
+V1 V5+ 4 e 0.5000 0.5000 0.21487(10) 1 0 0.0161(5) 
+V2 V5+ 8 h 0.70764(11) 0.29236(11) 0.0000 1 0 0.0267(5) 
+V3 V5+ 16 n 0.5000 0.29918(9) 0.10525(5) 1 0 0.0152(3) 
+Mn1 Mn4+ 2 b 0.5000 0.5000 0.0000 1 0 0.0116(5) 
+K1 K1+ 4 c 0.5000 0.0000 0.0000 1 0 0.0280(7) 
+#Position of  Element of O Is Undetermined.
+#Position of  Element of H Is Undetermined.
+#Position of  Element of K Is Undetermined.
+#Position of  Element of Li Is Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+O1 O2- 0.0161(12) 0.0161(12) 0.0130(16) 0.0029(15) -0.0010(10) 0.0010(10)
+O2 O2- 0.026(3) 0.016(3) 0.011(2) 0.000 0.000 0.000
+O3 O2- 0.028(3) 0.028(3) 0.012(4) 0.000 0.000 0.000
+O4 O2- 0.021(2) 0.017(2) 0.0150(18) 0.000 0.000 0.0032(15)
+O5 O2- 0.028(2) 0.012(2) 0.027(2) 0.000 0.000 0.0003(16)
+O6 O2- 0.015(2) 0.015(2) 0.008(3) 0.000 0.000 0.000
+O7 O2- 0.024(3) 0.044(3) 0.040(3) 0.003(2) 0.000 0.000
+V1 V5+ 0.0198(6) 0.0198(6) 0.0087(8) 0.000 0.000 0.000
+V2 V5+ 0.0261(6) 0.0261(6) 0.0277(8) 0.0035(6) 0.000 0.000
+V3 V5+ 0.0172(5) 0.0111(5) 0.0175(6) 0.000 0.000 -0.0002(3)
+Mn1 Mn4+ 0.0133(7) 0.0133(7) 0.0082(10) 0.000 0.000 0.000
+K1 K1+ 0.0464(18) 0.0123(12) 0.0254(13) 0.000 0.000 0.000
+#End of data_239066-ICSD
+
+

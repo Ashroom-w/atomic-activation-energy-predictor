@@ -1,0 +1,66 @@
+data_186674-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                186674
+_audit_creation_date               2013/08/01
+_chemical_name_systematic          'Zirconium Dioxide'
+_chemical_formula_structural       'Zr O2'
+_chemical_formula_sum              'O2 Zr1'
+_publ_section_title
+;
+Cation coordination and interstitial oxygen occupancy in co-doped 
+zirconia from first principles
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Solid State Ionics' 2012 227 * 66 72 SSIOD3
+_publ_author_name
+;
+Miller, S.P.;Dunlap, B.I.;Fleischer, A.S.
+;
+_cell_length_a                     5.085
+_cell_length_b                     5.186
+_cell_length_c                     5.233
+_cell_angle_alpha                  90.
+_cell_angle_beta                   99.50
+_cell_angle_gamma                  90.
+_cell_volume                       136.11
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Zr4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Zr1 Zr4+ 4 e 0.2779 0.04225 0.2092 1. 0 
+O1 O2- 4 e 0.07389 0.3439 0.3349 1. 0 
+O2 O2- 4 e 0.4473 0.7582 0.4820 1. 0 
+
+#End of data_186674-ICSD
+
+

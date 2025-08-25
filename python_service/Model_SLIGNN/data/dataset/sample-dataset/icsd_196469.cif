@@ -1,0 +1,74 @@
+data_196469-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                196469
+_audit_creation_date               2016/08/01
+_chemical_name_systematic          'Lanthanum Holmium Trioxide'
+_chemical_formula_structural       'La Ho O3'
+_chemical_formula_sum              'Ho1 La1 O3'
+_publ_section_title
+;
+Effects of the preparation processes on structural, electronic, and 
+optical properties of La Ho O3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Research Bulletin' 2016 76 * 179 186 MRBUAC
+_publ_author_name
+;
+Siai, Amira;Horchani-Naifer, Karima;Haro-Gonzalez, Patricia;Ferid, 
+Mokhtar
+;
+_cell_length_a                     6.09418
+_cell_length_b                     8.49943
+_cell_length_c                     5.88232
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       304.69
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ho3+	3
+La3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+La1 La3+ 4 c 0.05028 0.250 0.98539 1. 0 0.825 
+Ho1 Ho3+ 4 b 0.5 0 0 1. 0 1.114 
+O1 O2- 4 c 0.43496 0.250 0.1275 1. 0 2.211 
+O2 O2- 8 d 0.31165 0.06342 0.69191 1. 0 2.589 
+
+#End of data_196469-ICSD
+
+

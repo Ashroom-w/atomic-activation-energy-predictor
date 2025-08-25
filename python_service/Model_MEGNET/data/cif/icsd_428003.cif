@@ -1,0 +1,100 @@
+data_428003-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                428003
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Potassium Boron Disulfate'
+_chemical_formula_structural       'K (B (S O4)2)'
+_chemical_formula_sum              'B1 K1 O8 S2'
+_publ_section_title
+;
+Further new borosulfates: synthesis, crystal structure, and 
+vibrational spectra of A (B (S O4)2) (A = Na, K, N H4) and the 
+crystal structures of Li5 (B (S O4)4) and N H4 (B (S2 O7)2)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2014 640 14 2914 2921 ZAACAB
+_publ_author_name
+;
+Daub, Michael;Hoeppe, Henning A.;Hillebrecht, Harald
+;
+_cell_length_a                     8.9739(3)
+_cell_length_b                     8.9739(3)
+_cell_length_c                     7.4114(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       596.85
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 4/n c c Z'
+_symmetry_Int_Tables_number        130
+_refine_ls_R_factor_all            0.0234
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'y+1/2, x+1/2, -z+1/2'
+  2	'-y, x+1/2, -z'
+  3	'y+1/2, -x, -z'
+  4	'-y, -x, -z+1/2'
+  5	'x+1/2, y+1/2, -z'
+  6	'-x, y+1/2, -z+1/2'
+  7	'x+1/2, -y, -z+1/2'
+  8	'-x, -y, -z'
+  9	'-y+1/2, -x+1/2, z+1/2'
+ 10	'y, -x+1/2, z'
+ 11	'-y+1/2, x, z'
+ 12	'y, x, z+1/2'
+ 13	'-x+1/2, -y+1/2, z'
+ 14	'x, -y+1/2, z+1/2'
+ 15	'-x+1/2, y, z+1/2'
+ 16	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+K1+	1
+O2-	-2
+S6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+K1 K1+ 4 c 0.2500 0.2500 0.06434(6) 1 0 0.01808(10) 
+S1 S6+ 8 f 0.59417(2) 0.40583(2) 0.2500 1 0 0.00892(8) 
+O1 O2- 16 g 0.04907(8) 0.12143(9) 0.32569(11) 1 0 0.01590(14) 
+O2 O2- 16 g 0.21824(8) 0.61766(8) 0.10985(9) 1 0 0.01115(13) 
+B1 B3+ 4 b 0.7500 0.2500 0.0000 1 0 0.0099(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+K1 K1+ 0.02067(13) 0.02067(13) 0.01289(17) 0.000 0.000 0.000
+S1 S6+ 0.00934(9) 0.00934(9) 0.00807(13) 0.00021(9) 0.00041(7) 0.00041(7)
+O1 O2- 0.0115(3) 0.0198(3) 0.0164(3) -0.0005(2) -0.0047(3) 0.0016(3)
+O2 O2- 0.0139(3) 0.0120(3) 0.0075(3) 0.0009(2) 0.0027(2) 0.0013(2)
+B1 B3+ 0.0116(4) 0.0116(4) 0.0064(7) 0.000 0.000 0.000
+#End of data_428003-ICSD
+
+

@@ -1,0 +1,107 @@
+data_425934-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                425934
+_audit_creation_date               2014/02/01
+_chemical_name_systematic
+;
+Tetraerbium Tetraoxide Chloride Borate
+;
+_chemical_formula_structural       'Er4 O4 Cl (B O3)'
+_chemical_formula_sum              'B1 Cl1 Er4 O7'
+_publ_section_title
+;
+Syntheses and crystal structures of the novel oxide chloride 
+oxoborates Ln4 O4 Cl (B O3) (Ln = Eu - Tm)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie - Crystalline Materials'
+ 2013 228 9 483 488 ZKCMAJ
+_publ_author_name
+;
+Schaefer, Marion C.;Nikelski, Tanja;Schleid, Thomas
+;
+_cell_length_a                     8.5197(6)
+_cell_length_b                     7.9879(5)
+_cell_length_c                     10.8408(7)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   103.276(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       718.05
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0364
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Cl1-	-1
+Er3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Er1 Er3+ 4 e 0.48107(6) 0.12555(5) 0.27911(4) 1 0 0.01093(18) 
+Er2 Er3+ 4 e 0.16696(6) 0.11801(5) 0.59019(4) 1 0 0.01106(18) 
+Er3 Er3+ 4 e 0.34851(6) 0.13832(5) 0.91967(4) 1 0 0.01204(18) 
+Er4 Er3+ 4 e 0.03836(6) 0.11482(5) 0.22027(4) 1 0 0.01155(18) 
+O1 O2- 4 e 0.5559(11) 0.1225(9) 0.0981(7) 1 0 0.0153(17) 
+O2 O2- 4 e 0.4166(11) 0.1363(9) 0.7243(7) 1 0 0.0177(17) 
+O3 O2- 4 e 0.1036(11) 0.1183(9) 0.7839(7) 1 0 0.0153(17) 
+O4 O2- 4 e 0.9818(11) 0.1213(9) 0.4065(7) 1 0 0.0122(16) 
+Cl1 Cl1- 4 e 0.3495(4) 0.3503(3) 0.4677(3) 1 0 0.0227(6) 
+B1 B3+ 4 e 0.2182(16) 0.3676(14) 0.0845(12) 1 0 0.014(2) 
+O5 O2- 4 e 0.1825(11) 0.3899(9) 0.9568(7) 1 0 0.0161(16) 
+O6 O2- 4 e 0.2283(11) 0.5027(9) 0.1652(7) 1 0 0.0193(16) 
+O7 O2- 4 e 0.2483(11) 0.2105(9) 0.1328(7) 1 0 0.0212(17) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Er1 Er3+ 0.0142(3) 0.0081(3) 0.0093(3) -0.00068(16) 0.0002(2) 0.00064(15)
+Er2 Er3+ 0.0141(3) 0.0079(3) 0.0097(3) 0.00032(16) -0.00020(19) 
+-0.00014(14)
+Er3 Er3+ 0.0149(3) 0.0090(3) 0.0105(3) 0.00060(17) -0.0007(2) -0.00028(15)
+Er4 Er3+ 0.0146(3) 0.0087(3) 0.0104(3) -0.00036(17) 0.0009(2) 0.00103(15)
+O1 O2- 0.022(4) 0.005(3) 0.016(4) 0.000(3) 0.000(3) 0.001(2)
+O2 O2- 0.024(5) 0.011(4) 0.013(4) -0.002(3) -0.005(3) 0.001(3)
+O3 O2- 0.016(4) 0.004(3) 0.023(4) 0.003(3) -0.002(3) 0.000(2)
+O4 O2- 0.014(4) 0.004(3) 0.017(4) -0.002(3) -0.001(3) -0.002(2)
+Cl1 Cl1- 0.0269(16) 0.0221(13) 0.0185(12) -0.0034(11) 0.0038(12) 0.0013(10)
+B1 B3+ 0.009(6) 0.020(6) 0.014(5) -0.004(4) 0.004(4) 0.000(4)
+O5 O2- 0.012(4) 0.018(4) 0.016(4) -0.003(3) -0.002(3) 0.000(3)
+O6 O2- 0.011(4) 0.022(4) 0.023(4) -0.003(3) 0.001(3) -0.007(3)
+O7 O2- 0.017(4) 0.017(4) 0.028(4) -0.001(3) 0.000(3) 0.007(3)
+#End of data_425934-ICSD
+
+

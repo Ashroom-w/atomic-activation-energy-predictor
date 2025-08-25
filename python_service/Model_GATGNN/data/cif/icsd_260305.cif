@@ -1,0 +1,95 @@
+data_260305-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                260305
+_audit_creation_date               2009/08/01
+_chemical_name_systematic
+;
+Dipotassium Hexatungsten Octadecachloride
+;
+_chemical_formula_structural       'K2 (W6 Cl18)'
+_chemical_formula_sum              'Cl18 K2 W6'
+_publ_section_title
+;
+Compounds with the electron - rich [W6 Cl18]2- cluster anion
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2009 48 8 3825 3831 INOCAJ
+_publ_author_name
+;
+Trag, S.;Stroebele, M.;Glaser, J.;Vicent, C.;Llusar, R.;Meyer, H.J.
+;
+_cell_length_a                     9.3223(9)
+_cell_length_b                     9.3223(9)
+_cell_length_c                     8.4528(8)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  120.00
+_cell_volume                       636.18
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -3 1 m'
+_symmetry_Int_Tables_number        162
+_refine_ls_R_factor_all            0.0223
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, y, -z'
+  2	'x, x-y, -z'
+  3	'-y, -x, -z'
+  4	'x-y, x, -z'
+  5	'y, -x+y, -z'
+  6	'-x, -y, -z'
+  7	'x-y, -y, z'
+  8	'-x, -x+y, z'
+  9	'y, x, z'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+K1+	1
+W2.67+	2.67
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+W1 W2.67+ 6 k 0.0000 0.82006(3) 0.13777(4) 1 0 0.02338(14) 
+Cl1 Cl1- 6 k -0.2091(2) 0.7909(2) 0.3230(3) 1 0 0.0315(5) 
+Cl2 Cl1- 6 k 0.0000 0.6015(2) 0.3070(3) 1 0 0.0383(5) 
+Cl3 Cl1- 6 i -0.20962(13) 0.5808(3) 0.0000 1 0 0.0347(5) 
+K1 K1+ 2 d -0.3333 0.3333 0.5000 1 0 0.0616(13) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+W1 W2.67+ 0.02617(19) 0.02143(16) 0.0241(2) 0.01308(10) 0.000 0.00210(11)
+Cl1 Cl1- 0.0330(8) 0.0330(8) 0.0298(13) 0.0174(8) 0.0072(7) 0.0072(7)
+Cl2 Cl1- 0.0501(13) 0.0322(8) 0.0386(14) 0.0250(7) 0.000 0.0097(8)
+Cl3 Cl1- 0.0393(9) 0.0215(9) 0.0375(14) 0.0107(4) -0.0056(8) 0.000
+K1 K1+ 0.0524(16) 0.0524(16) 0.080(4) 0.0262(8) 0.000 0.000
+#End of data_260305-ICSD
+
+

@@ -1,0 +1,86 @@
+data_172850-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                172850
+_audit_creation_date               2008/02/01
+_chemical_name_systematic          'Copper(I) Thulium(III) Disulfide'
+_chemical_formula_structural       'Cu Tm S2'
+_chemical_formula_sum              'Cu1 S2 Tm1'
+_publ_section_title
+;
+Muenzmetall-Lanthanid-Chalkogenide: II. Kupfer(I)-Lanthanid(III)-
+Sulfide der Zusammensetzung Cu M S2 (M = Dy - Lu) im orthorhombischen 
+B-Typ
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 2007 62 1 15 22 ZNBSEN
+_publ_author_name                  'Strobel, S.;Schleid, T.'
+_cell_length_a                     13.2573(9)
+_cell_length_b                     3.9379(3)
+_cell_length_c                     6.2532(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       326.45
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.041
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+S2-	-2
+Tm3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cu1 Cu1+ 4 c 0.4456(1) 0.25 0.3921(3) 1. 0 0.0379(4) 
+Tm1 Tm3+ 4 c 0.13466(3) 0.25 0.49373(9) 1. 0 0.0160(2) 
+S1 S2- 4 c 0.4611(2) 0.25 0.7607(4) 1. 0 0.0142(5) 
+S2 S2- 4 c 0.2917(2) 0.25 0.2287(4) 1. 0 0.0168(5) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu1+ 0.0364(8) 0.0505(11) 0.0269(9) 0 -0.0093(7) 0
+Tm1 Tm3+ 0.0154(2) 0.0162(2) 0.0164(2) 0 0.0016(2) 0
+S1 S2- 0.0130(10) 0.0230(14) 0.0066(11) 0 -0.0008(9) 0
+S2 S2- 0.0165(11) 0.0191(14) 0.0148(12) 0 0.0062(10) 0
+#End of data_172850-ICSD
+
+

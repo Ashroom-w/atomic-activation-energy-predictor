@@ -1,0 +1,102 @@
+data_401027-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                401027
+_audit_creation_date               1997/11/10
+_chemical_name_systematic          'Disodium Octachlorotrititanate(II)'
+_chemical_formula_structural       'Na2 (Ti3 Cl8)'
+_chemical_formula_sum              'Cl8 Na2 Ti3'
+_publ_section_title
+;
+Natrium-octachlorotrititanat(II), Na2 Ti3 Cl8: Von isolierten (Ti2)+ -
+Ionen zu (Ti3)6+ -Clustern ?
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Angewandte Chemie (Edition international)' 1995 34 * 71 73 ACIEAY
+_publ_author_name
+;
+Hinz, D.J.;Meyer, G.;Dedecke, T.;Urland, W.
+;
+_cell_length_a                     6.991(1)
+_cell_length_b                     6.991(1)
+_cell_length_c                     20.3110(60)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       859.69
+_cell_formula_units_Z              3
+_symmetry_space_group_name_H-M     'R 3 m H'
+_symmetry_Int_Tables_number        160
+_refine_ls_R_factor_all            0.0701
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, y, z'
+  2	'x, x-y, z'
+  3	'-y, -x, z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+  7	'-x+y+2/3, y+1/3, z+1/3'
+  8	'-x+y+1/3, y+2/3, z+2/3'
+  9	'x+2/3, x-y+1/3, z+1/3'
+ 10	'x+1/3, x-y+2/3, z+2/3'
+ 11	'-y+2/3, -x+1/3, z+1/3'
+ 12	'-y+1/3, -x+2/3, z+2/3'
+ 13	'-x+y+2/3, -x+1/3, z+1/3'
+ 14	'-x+y+1/3, -x+2/3, z+2/3'
+ 15	'-y+2/3, x-y+1/3, z+1/3'
+ 16	'-y+1/3, x-y+2/3, z+2/3'
+ 17	'x+2/3, y+1/3, z+1/3'
+ 18	'x+1/3, y+2/3, z+2/3'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Na1+	1
+Ti2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Na1 Na1+ 3 a 0 0 0.1581(5) 1. 0 
+Na2 Na1+ 3 a -.3333 -.6667 0.1634(6) 1. 0 
+Ti1 Ti2+ 9 b 0.4762(2) -.0476(4) 0 1. 0 
+Cl1 Cl1- 3 a 0 0 0.4185(5) 1. 0 
+Cl2 Cl1- 9 b 0.1682(4) 0.8318(4) 0.9241(4) 1. 0 
+Cl3 Cl1- 3 a 0.6667 0.3333 -.0635(5) 1. 0 
+Cl4 Cl1- 9 b -.1684(4) -.3368(9) 0.0691(4) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Na1 Na1+ 0.017(3) 0.017(3) 0.023(6) 0.008(2) 0 0
+Na2 Na1+ 0.021(3) 0.021(3) 0.031(7) 0.010(2) 0 0
+Ti1 Ti2+ 0.0147(10) 0.021(2) 0.0194(13) 0.0103(8) -.0022(8) -.004(2)
+Cl1 Cl1- 0.010(3) 0.010(3) 0.030(5) 0.0052(14) 0 0
+Cl2 Cl1- 0.013(2) 0.013(2) 0.025(4) 0.009(2) -.0024(9) 0.0024(9)
+Cl3 Cl1- 0.011(3) 0.011(3) 0.039(6) 0.0054(15) 0 0
+Cl4 Cl1- 0.014(2) 0.015(3) 0.022(4) 0.0073(13) -.0008(9) -.002(2)
+#End of data_401027-ICSD
+
+

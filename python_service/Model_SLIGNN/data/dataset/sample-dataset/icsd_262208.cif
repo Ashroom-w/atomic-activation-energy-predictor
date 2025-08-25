@@ -1,0 +1,104 @@
+data_262208-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                262208
+_audit_creation_date               2012/02/01
+_chemical_name_systematic
+;
+Barium Divanadate(V) (selenate(IV))
+;
+_chemical_formula_structural       'Ba (V2 O5) (Se O3)'
+_chemical_formula_sum              'Ba1 O8 Se1 V2'
+_publ_section_title
+;
+New vanadium selenites: centrosymmetric Ca2 (V O2)2 (Se O3)3 (H2 O)2, 
+Sr2 (V O2)2 (Se O3)3, and Ba (V2 O5) (Se O3), and noncentrosymmetric 
+and polar A4 (V O2)2 (Se O3)4 (Se2 O5) (A = Sr(2+) or Pb(2+))
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2012 51 1 609 619 INOCAJ
+_publ_author_name
+;
+Yeon Jeongho;Kim Sang-Hwan;Nguyen Sau Doan;Lee Hana;Halasyamani, P.S.
+;
+_cell_length_a                     13.9287(7)
+_cell_length_b                     5.3787(3)
+_cell_length_c                     8.9853(5)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       673.16
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.017
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+O2-	-2
+Se4+	4
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 4 c 0.076752(15) 0.25 0.19238(2) 1 0 0.01371(9) 
+V1 V5+ 4 c 0.28505(4) 0.25 0.43321(7) 1 0 0.01083(14) 
+V2 V5+ 4 c 0.34195(4) 0.25 0.02321(6) 1 0 0.00911(14) 
+Se1 Se4+ 4 c 0.10087(3) 0.25 0.77895(4) 1 0 0.01195(11) 
+O1 O2- 4 c 0.30106(18) 0.25 0.6082(3) 1 0 0.0171(6) 
+O2 O2- 8 d 0.19129(13) 0.4873(3) 0.4135(2) 1 0 0.0164(4) 
+O3 O2- 8 d 0.39006(13) 0.5047(3) 0.4034(2) 1 0 0.0166(4) 
+O4 O2- 4 c 0.27723(19) 0.25 0.1800(3) 1 0 0.0152(6) 
+O5 O2- 4 c 0.4542(2) 0.25 0.0730(3) 1 0 0.0223(6) 
+O6 O2- 4 c 0.48265(19) 0.25 0.7400(3) 1 0 0.0188(6) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.01134(13) 0.01668(14) 0.01310(14) 0 0.00005(8) 0
+V1 V5+ 0.0110(3) 0.0102(3) 0.0113(3) 0 0.0008(2) 0
+V2 V5+ 0.0098(3) 0.0090(3) 0.0085(3) 0 -0.0015(2) 0
+Se1 Se4+ 0.01239(19) 0.0121(2) 0.01135(19) 0 0.00199(13) 0
+O1 O2- 0.0183(14) 0.0197(14) 0.0133(14) 0 -0.0004(11) 0
+O2 O2- 0.0188(9) 0.0163(10) 0.0142(9) 0.0055(7) -0.0034(8) -0.0042(8)
+O3 O2- 0.0176(10) 0.0160(9) 0.0162(9) -0.0053(7) -0.0015(7) 0.0039(8)
+O4 O2- 0.0165(14) 0.0168(14) 0.0123(13) 0 0.0009(10) 0
+O5 O2- 0.0151(13) 0.0310(16) 0.0208(15) 0 -0.0051(12) 0
+O6 O2- 0.0112(13) 0.0222(15) 0.0231(15) 0 0.0051(11) 0
+#End of data_262208-ICSD
+
+

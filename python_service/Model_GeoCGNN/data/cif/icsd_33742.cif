@@ -1,0 +1,82 @@
+data_33742-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                33742
+_audit_creation_date               1990/12/27
+_audit_update_record               1997/11/10
+_chemical_name_systematic          'Aluminium Phosphate'
+_chemical_formula_structural       'Al P O4'
+_chemical_formula_sum              'Al1 O4 P1'
+_chemical_name_mineral             Berlinite
+_publ_section_title
+;
+The crystal structure of berlinite AlPO4 at high pressure
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie (1979-2010)' 1990 192 * 119 136 ZEKRDZ
+_publ_author_name                  'Sowa, H.;Macavei, J.;Schulz, H.'
+_cell_length_a                     4.941(2)
+_cell_length_b                     4.941(2)
+_cell_length_c                     10.940(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       231.3
+_cell_formula_units_Z              3
+_symmetry_space_group_name_H-M     'P 31 2 1'
+_symmetry_Int_Tables_number        152
+_refine_ls_R_factor_all            0.0345
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, -y, -z+2/3'
+  2	'-x, -x+y, -z+1/3'
+  3	'y, x, -z'
+  4	'-x+y, -x, z+2/3'
+  5	'-y, x-y, z+1/3'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Al1 Al3+ 3 a 0.4663(3) 0 0.3333 1. 0 
+P1 P5+ 3 b 0.4667(2) 0 0.8333 1. 0 
+O1 O2- 6 c 0.4162(5) 0.2915(5) 0.3977(1) 1. 0 
+O2 O2- 6 c 0.4153(6) 0.2570(5) 0.8838(1) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Al1 Al3+ 0.0114(5) 0.0093(7) 0.0111(4) 0.0047(4) -.0001(2) -.0002(4)
+P1 P5+ 0.0119(4) 0.0097(6) 0.0113(4) 0.0049(3) -.0001(2) -.0002(4)
+O1 O2- 0.021(1) 0.017(1) 0.0154(8) 0.011(1) -.0029(9) -.0038(7)
+O2 O2- 0.023(2) 0.015(1) 0.0165(8) 0.013(1) -.0038(8) -.0048(7)
+#End of data_33742-ICSD
+
+

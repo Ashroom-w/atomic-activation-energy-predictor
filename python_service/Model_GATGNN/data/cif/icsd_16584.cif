@@ -1,0 +1,77 @@
+data_16584-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                16584
+_audit_creation_date               1980/01/01
+_audit_update_record               2003/10/01
+_chemical_name_systematic
+;
+Tetrapotassium Tetrahydrogen Cyclo-tetrasilicate
+;
+_chemical_formula_structural       'K4 H4 (Si4 O12)'
+_chemical_formula_sum              'H4 K4 O12 Si4'
+_publ_section_title
+;
+Die Kristallstruktur des sauren Kaliummetasilikates K4 (H Si O3)4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica (1,1948-23,1967)' 1964 17 * 1063 1066 ACCRA9
+2 Naturwissenschaften 1963 50 * 662 662 NATWAY
+_publ_author_name                  'Hilmer, W.'
+_cell_length_a                     7.51(3)
+_cell_length_b                     11.25(4)
+_cell_length_c                     7.50(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   100.87
+_cell_angle_gamma                  90.
+_cell_volume                       622.29
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.134
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+K1 K1+ 4 e 0.487 0.251 0.486 1. 0 
+K2 K1+ 4 e 0.322 0.043 0.822 1. 0 
+Si1 Si4+ 4 e 0.987 0.184 0.485 1. 0 
+Si2 Si4+ 4 e 0.803 0.998 0.7 1. 0 
+O1 O2- 4 e 0.062 0.31 0.559 1. 0 
+O2 O2- 4 e 0.93 0.112 0.658 1. 0 
+O3 O2- 4 e 0.152 0.107 0.435 1. 0 
+O4 O2- 4 e 0.826 0.199 0.324 1. 0 
+O5 O2- 4 e 0.596 0.029 0.646 1. 0 
+O6 O2- 4 e 0.861 0.972 0.905 1. 0 
+#Position of 8 Elements of H Are Undetermined.
+#End of data_16584-ICSD
+
+

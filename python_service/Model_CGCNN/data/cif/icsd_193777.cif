@@ -1,0 +1,109 @@
+data_193777-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                193777
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Dicesium Zinc Octaselenotristannate
+;
+_chemical_formula_structural       'Cs2 Zn (Sn3 Se8)'
+_chemical_formula_sum              'Cs2 Se8 Sn3 Zn1'
+_publ_section_title
+;
+Cs2 M(II) M(IV)3 Q8 (Q = S, Se, Te): An extensive family of layered 
+semiconductors with diverse band gaps
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2013 25 16 3344 3356 CMATEX
+_publ_author_name
+;
+Morris, Collin D.;Li, Hao;Jin, Hosub;Malliakas, Christos D.;Peters, 
+John A.;Trikalitis, Pantelis N.;Freeman, Arthur J.;Wessels, Bruce 
+W.;Kanatzidis, Mercouri G.
+;
+_cell_length_a                     7.8146(3)
+_cell_length_b                     12.6534(4)
+_cell_length_c                     18.3747(5)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       1816.91
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 21 21 21'
+_symmetry_Int_Tables_number        19
+_refine_ls_R_factor_all            0.047
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z+1/2'
+  2	'x+1/2, -y+1/2, -z'
+  3	'-x+1/2, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cs1+	1
+Se2-	-2
+Sn4+	4
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Zn1 Zn2+ 4 a 0.01503(14) 0.00125(9) 0.15306(8) 1 0 0.0250(3) 
+Se1 Se2- 4 a 0.49006(14) 0.11894(10) 0.04482(6) 1 0 0.0283(2) 
+Se2 Se2- 4 a 0.03766(14) 0.12229(11) 0.04733(7) 1 0 0.0279(2) 
+Se3 Se2- 4 a 0.23206(12) 0.38001(8) 0.34393(5) 1 0 0.02588(18) 
+Se4 Se2- 4 a 0.25177(13) 0.13129(7) 0.64834(5) 1 0 0.02468(17) 
+Se5 Se2- 4 a 0.48754(15) 0.11465(11) 0.25950(6) 1 0 0.0293(3) 
+Se6 Se2- 4 a 0.03273(14) 0.11065(12) 0.26443(6) 1 0 0.0311(3) 
+Se7 Se2- 4 a 0.25778(17) 0.62452(7) 0.05081(5) 1 0 0.02831(19) 
+Se8 Se2- 4 a 0.26010(18) 0.35705(8) 0.14454(5) 1 0 0.0298(2) 
+Sn1 Sn4+ 4 a 0.23853(10) 0.55165(5) 0.18139(3) 1 0 0.02376(13) 
+Sn2 Sn4+ 4 a 0.27150(9) 0.42981(5) 0.01489(3) 1 0 0.02188(13) 
+Sn3 Sn4+ 4 a 0.49822(8) 0.48665(6) 0.34916(4) 1 0 0.02071(12) 
+Cs1 Cs1+ 4 a 0.25110(12) 0.12850(6) 0.44658(3) 1 0 0.03749(15) 
+Cs2 Cs1+ 4 a 0.76919(12) 0.31815(6) 0.15614(4) 1 0 0.04199(17) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Zn1 Zn2+ 0.0194(5) 0.0328(7) 0.0229(5) 0.0010(5) -0.0012(5) -0.0002(5)
+Se1 Se2- 0.0218(5) 0.0366(6) 0.0265(5) 0.0064(5) 0.0052(4) 0.0088(5)
+Se2 Se2- 0.0233(5) 0.0327(6) 0.0276(5) -0.0055(4) -0.0051(4) 0.0059(5)
+Se3 Se2- 0.0185(4) 0.0295(4) 0.0297(4) -0.0018(4) -0.0012(5) 0.0009(4)
+Se4 Se2- 0.0205(4) 0.0241(4) 0.0295(4) -0.0001(4) 0.0007(5) -0.0002(3)
+Se5 Se2- 0.0219(5) 0.0412(7) 0.0249(5) 0.0075(5) -0.0039(4) -0.0087(5)
+Se6 Se2- 0.0217(5) 0.0468(8) 0.0249(5) -0.0097(5) 0.0043(4) -0.0085(5)
+Se7 Se2- 0.0369(5) 0.0257(4) 0.0223(4) 0.0016(6) 0.0001(5) 0.0015(3)
+Se8 Se2- 0.0401(5) 0.0278(4) 0.0215(4) 0.0013(5) -0.0001(6) 0.0036(3)
+Sn1 Sn4+ 0.0192(3) 0.0337(3) 0.0184(2) 0.0010(3) -0.0005(3) -0.0037(2)
+Sn2 Sn4+ 0.0204(3) 0.0283(3) 0.0169(2) 0.0010(3) -0.0006(2) -0.0020(2)
+Sn3 Sn4+ 0.0168(2) 0.0267(3) 0.0186(3) 0.0005(2) -0.0001(3) -0.0006(3)
+Cs1 Cs1+ 0.0403(4) 0.0413(4) 0.0309(3) 0.0005(4) -0.0010(4) -0.0031(3)
+Cs2 Cs1+ 0.0465(4) 0.0419(4) 0.0375(3) -0.0019(4) 0.0048(4) -0.0018(3)
+#End of data_193777-ICSD
+
+

@@ -1,0 +1,100 @@
+data_404377-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                404377
+_audit_creation_date               1996/10/14
+_chemical_name_systematic
+;
+Dicopper(I) Octa-mue3-iodo-hexaiodo-octahedrohexamolybdate(I)
+;
+_chemical_formula_structural       'Cu2 ((Mo6 I8) I6)'
+_chemical_formula_sum              'Cu2 I14 Mo6'
+_publ_section_title
+;
+Trigonal-planare Cu X3-Gruppen in Cu2 Mo6 X14, X=Cl, Br, I
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1996 622 * 663 669 ZAACAB
+_publ_author_name                  'Peppenhorst, A.;Keller, H.L.'
+_cell_length_a                     16.058(3)
+_cell_length_b                     10.643(2)
+_cell_length_c                     16.963(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       2899.07
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b c a'
+_symmetry_Int_Tables_number        61
+_refine_ls_R_factor_all            0.0683
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z+1/2'
+  3	'-x+1/2, y+1/2, z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'x+1/2, -y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+I1-	-1
+Mo2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu1+ 8 c 0.28017(6) 0.63204(9) 0.20985(6) 1. 0 
+Mo1 Mo2+ 8 c 0.03949(3) 0.35253(4) 0.04964(3) 1. 0 
+Mo2 Mo2+ 8 c 0.06002(3) 0.59937(4) 0.07235(3) 1. 0 
+Mo3 Mo2+ 8 c 0.90680(3) 0.50117(4) 0.06826(3) 1. 0 
+I1 I1- 8 c 0.19912(2) 0.44757(4) 0.05699(2) 1. 0 
+I2 I1- 8 c 0.00818(2) 0.45194(4) 0.19690(2) 1. 0 
+I3 I1- 8 c 0.92395(2) 0.75742(4) 0.09534(2) 1. 0 
+I4 I1- 8 c 0.11805(2) 0.75454(4) 0.95245(2) 1. 0 
+I5 I1- 8 c 0.76097(2) 0.49967(4) 0.16646(2) 1. 0 
+I6 I1- 8 c 0.09238(3) 0.12331(4) 0.12361(3) 1. 0 
+I7 I1- 8 c 0.14665(2) 0.75273(4) 0.18230(2) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu1+ 0.0286(4) 0.0459(5) 0.0379(5) 0.0012(4) 0.0014(4) 0.0107(4)
+Mo1 Mo2+ 0.0137(2) 0.0141(2) 0.0152(2) 0.00137(15) -.00043(14) 0.0017(2)
+Mo2 Mo2+ 0.0131(2) 0.0146(2) 0.0142(2) 0.00085(15) -.00048(14) -.00042(15)
+Mo3 Mo2+ 0.0126(2) 0.0162(2) 0.0139(2) 0.00104(15) 0.00074(14) 0.0002(2)
+I1 I1- 0.01393(14) 0.0229(2) 0.0221(2) 0.00263(12) -.00225(12) 0.00001(13)
+I2 I1- 0.0221(2) 0.0271(2) 0.01410(14) -.00006(14) 0.00035(12) 0.00273(13)
+I3 I1- 0.0219(2) 0.0200(2) 0.0251(2) 0.00443(13) 0.00046(13) -.00559(14)
+I4 I1- 0.0197(2) 0.0190(2) 0.0249(2) -.00402(13) 0.00027(13) 0.00320(14)
+I5 I1- 0.0190(2) 0.0378(2) 0.0211(2) 0.0015(2) 0.00338(13) -.0028(2)
+I6 I1- 0.0267(2) 0.0246(2) 0.0409(2) 0.00241(15) -.0057(2) 0.0138(2)
+I7 I1- 0.0226(2) 0.0241(2) 0.0246(2) -.00007(14) -.00416(13) -.00626(14)
+#End of data_404377-ICSD
+
+

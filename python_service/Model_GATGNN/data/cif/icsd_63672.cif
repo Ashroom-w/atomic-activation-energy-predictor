@@ -1,0 +1,81 @@
+data_63672-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                63672
+_audit_creation_date               1988/12/19
+_audit_update_record               2006/04/01
+_chemical_name_systematic          'Diyttrium Barium Copper Oxide'
+_chemical_formula_structural       'Y2 Ba Cu O5'
+_chemical_formula_sum              'Ba1 Cu1 O5 Y2'
+_publ_section_title
+;
+Crystallographic description of phases in the Y-Ba-Cu-O 
+superconductor.
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physical Review, Serie 3. B - Condensed Matter (18,1978-)'
+ 1987 35 * 7238 7241 PRBMDO
+2 'Journal of Solid State Chemistry' 1982 43 * 73 80 JSSCBI
+3 'American Chemical Society: Symposium Series' 1987 351 * 164 172 ACSMC8
+_publ_author_name
+;
+Hazen, R.M.;Finger, L.W.;Angel, R.J.;Prewitt, C.T.;Ross, N.L.;Mao, 
+H.K.;Hadidiacos, C.G.;Hor, P.H.;Meng, R.L.;Chu, C.W.
+;
+_cell_length_a                     7.132(2)
+_cell_length_b                     12.181(2)
+_cell_length_c                     5.658(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       491.54
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b n m'
+_symmetry_Int_Tables_number        62
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, z'
+  2	'x, y, -z+1/2'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'x+1/2, -y+1/2, -z'
+  6	'-x, -y, z+1/2'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cu2+	2
+O2-	-2
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ba1 Ba2+ 4 c 0.93 0.9 0.25 1. 0 
+Y1 Y3+ 4 c 0.12 0.29 0.25 1. 0 
+Y2 Y3+ 4 c 0.4 0.07 0.25 1. 0 
+Cu1 Cu2+ 4 c 0.71 0.66 0.25 1. 0 
+O1 O2- 8 d 0.16 0.43 0 1. 0 
+O2 O2- 8 d 0.36 0.23 0.5 1. 0 
+O3 O2- 4 c 0.03 0.1 0.25 1. 0 
+
+#End of data_63672-ICSD
+
+

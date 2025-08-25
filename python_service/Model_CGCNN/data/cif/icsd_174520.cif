@@ -1,0 +1,113 @@
+data_174520-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                174520
+_audit_creation_date               2011/02/01
+_audit_update_record               2013/08/01
+_chemical_name_systematic
+;
+Barium Palladium Tetrakis(iodate(V))
+;
+_chemical_formula_structural       'Ba Pd (I O3)4'
+_chemical_formula_sum              'Ba1 I4 O12 Pd1'
+_publ_section_title
+;
+Polar or non-polar? Syntheses, crystal structures, and optical 
+properties of three new palladium(II) iodates
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2010 49 20 9581 9589 INOCAJ
+_publ_author_name
+;
+Sun Chuan Fu;Hu Chunli;Xu Xiang;Mao Jiang Gao
+;
+_cell_length_a                     5.7529(17)
+_cell_length_b                     7.330(2)
+_cell_length_c                     8.119(3)
+_cell_angle_alpha                  105.491(4)
+_cell_angle_beta                   94.387(10)
+_cell_angle_gamma                  112.421(9)
+_cell_volume                       298.81
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P 1'
+_symmetry_Int_Tables_number        1
+_refine_ls_R_factor_all            0.0359
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+I5+	5
+O2-	-2
+Pd2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 1 a 0.03064(19) 0.74435(13) 0.75187(13) 1 0 0.0145(3) 
+Pd1 Pd2+ 1 a 0.2434(2) 0.74162(19) 1.22761(18) 1 0 0.0112(3) 
+I1 I5+ 1 a 0.33837(16) 0.38844(12) 0.92744(11) 1 0 0.0109(2) 
+I2 I5+ 1 a 0.32913(18) 0.43564(13) 1.44081(12) 1 0 0.0120(2) 
+I3 I5+ 1 a 0.63785(15) 1.08720(12) 1.60081(11) 1 0 0.0105(2) 
+I4 I5+ 1 a 0.71273(18) 1.05132(13) 1.09741(12) 1 0 0.0137(3) 
+O1 O2- 1 a 0.138(2) 0.5349(16) 0.9848(15) 1 0 0.016(2) 
+O2 O2- 1 a 0.455(3) 0.391(2) 1.1384(18) 1 0 0.026(3) 
+O3 O2- 1 a 0.062(3) 0.1419(16) 0.8468(19) 1 0 0.024(3) 
+O4 O2- 1 a 0.105(2) 0.5188(17) 1.3403(15) 1 0 0.015(2) 
+O5 O2- 1 a 0.200(3) 0.4385(19) 1.6364(17) 1 0 0.022(3) 
+O6 O2- 1 a 0.609(2) 0.6823(18) 1.5230(18) 1 0 0.021(3) 
+O7 O2- 1 a 0.319(3) 0.9563(16) 1.4585(16) 1 0 0.019(2) 
+O8 O2- 1 a 0.657(3) 1.3472(17) 1.6291(19) 1 0 0.024(3) 
+O9 O2- 1 a 0.515(3) 1.0541(19) 1.7972(16) 1 0 0.020(3) 
+O10 O2- 1 a 0.373(2) 0.9610(15) 1.1087(15) 1 0 0.017(2) 
+O11 O2- 1 a 0.844(3) 1.085(2) 1.3160(19) 1 0 0.027(3) 
+O12 O2- 1 a 0.725(3) 0.8071(16) 0.9789(17) 1 0 0.020(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.0142(5) 0.0096(4) 0.0176(5) 0.0034(3) 0.0011(4) 0.0039(4)
+Pd1 Pd2+ 0.0127(6) 0.0105(5) 0.0097(6) 0.0038(4) 0.0024(5) 0.0039(4)
+I1 I5+ 0.0125(6) 0.0097(4) 0.0097(5) 0.0032(4) 0.0033(4) 0.0039(4)
+I2 I5+ 0.0152(6) 0.0122(4) 0.0083(5) 0.0046(4) 0.0025(4) 0.0043(4)
+I3 I5+ 0.0111(6) 0.0116(4) 0.0090(5) 0.0044(4) 0.0033(4) 0.0040(4)
+I4 I5+ 0.0163(5) 0.0122(4) 0.0099(5) 0.0024(4) 0.0022(4) 0.0048(4)
+O1 O2- 0.023(6) 0.020(5) 0.008(5) 0.010(5) 0.001(4) 0.007(4)
+O2 O2- 0.038(9) 0.025(6) 0.020(7) 0.014(6) 0.006(6) 0.014(5)
+O3 O2- 0.021(7) 0.010(5) 0.032(7) -0.003(5) 0.006(6) 0.006(5)
+O4 O2- 0.007(5) 0.022(5) 0.022(6) 0.008(4) 0.000(4) 0.014(5)
+O5 O2- 0.027(7) 0.035(7) 0.013(6) 0.021(6) 0.009(5) 0.009(5)
+O6 O2- 0.015(7) 0.018(5) 0.026(7) 0.007(5) -0.004(5) 0.003(5)
+O7 O2- 0.038(7) 0.011(5) 0.010(5) 0.014(5) 0.003(5) 0.000(4)
+O8 O2- 0.022(7) 0.015(5) 0.029(7) 0.004(5) 0.003(6) 0.006(5)
+O9 O2- 0.020(6) 0.026(6) 0.014(6) 0.004(5) 0.005(5) 0.011(5)
+O10 O2- 0.022(6) 0.015(5) 0.016(6) 0.006(5) 0.007(5) 0.009(5)
+O11 O2- 0.019(7) 0.036(6) 0.018(7) -0.001(5) -0.001(5) 0.014(5)
+O12 O2- 0.026(7) 0.015(5) 0.022(7) 0.013(5) 0.009(5) 0.004(5)
+#End of data_174520-ICSD
+
+

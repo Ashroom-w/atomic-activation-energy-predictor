@@ -1,0 +1,107 @@
+data_4438-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                4438
+_audit_creation_date               1980/01/01
+_audit_update_record               2012/08/01
+_chemical_name_systematic
+;
+Disodium Tetrapotassium Dihydroxooctaoxoditellurate 14-hydrate
+;
+_chemical_formula_structural       'Na2 K4 (Te2 O8 (O H)2) (H2 O)14'
+_chemical_formula_sum              'H30 K4 Na2 O24 Te2'
+_publ_section_title
+;
+The crystal structure of the tellurate Na2 K4 (Te2 O8 (O H)2) (H2 
+O)14
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Chemica Scandinavica (1-27,1973-42,1988)' 1969 23 * 3062 3070 ACSAA4
+_publ_author_name                  'Lindqvist, O.'
+_cell_length_a                     8.06(1)
+_cell_length_b                     7.05(1)
+_cell_length_c                     21.40(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   93.0(5)
+_cell_angle_gamma                  90.
+_cell_volume                       1214.35
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'I 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.078
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z'
+  2	'-x, -y, -z'
+  3	'-x, y, -z'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z+1/2'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+Na1+	1
+O2-	-2
+Te6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Te1 Te6+ 4 i -.0109(2) 0 0.0731(5) 1. 0 
+K1 K1+ 4 i 0.2558(10) 0 0.5041(3) 1. 0 
+K2 K1+ 4 i 0.2841(10) 0 0.7975(3) 1. 0 
+Na1 Na1+ 4 i 0.0219(14) 0 0.3461(4) 1. 0 
+O1 O2- 4 g 0 0.1833(20) 0 1. 0 
+O2 O2- 8 j -.0469(18) 0.2020(14) 0.1305(5) 1. 0 
+O3 O2- 4 i 0.2252(17) 0 0.0802(5) 1. 0 
+O4 O2- 4 i 0.2612(29) 0 -.0581(10) 1. 0 
+O5 O2- 4 i 0.2909(21) 0 0.2066(7) 1. 0 
+O6 O2- 4 i 0.7383(30) 0 0.3567(13) 1. 0 
+O7 O2- 8 j 0.0008(16) 0.2177(18) 0.2551(6) 1. 0 
+O8 O2- 8 j 0.0287(18) 0.2482(19) 0.4209(7) 1. 0 
+O9 O2- 4 i 0.3194(31) 0 0.3754(10) 1. 0 
+#Position of 60 Elements of H Are Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Te1 Te6+ 0.007(2) 0.0062(5) 0.0029(5) 0 -.0015(5) 0
+K1 K1+ 0.066(8) 0.059(4) 0.030(3) 0 0.004(4) 0
+K2 K1+ 0.054(7) 0.041(3) 0.039(4) 0 0.016(4) 0
+Na1 Na1+ 0.020(9) 0.024(4) 0.034(5) 0 -.021(5) 0
+O1 O2- 0.089(17) 0.015(6) 0.010(7) 0 0.001(8) 0
+O2 O2- 0.066(11) 0.020(5) 0.016(5) 0.000(6) 0.016(6) -.005(4)
+O3 O2- 0.032(11) 0.014(5) 0.006(6) 0 0.009(15) 0
+O4 O2- 0.012(7) 0.027(8) 0.080(14) 0 -.013(11) 0
+O5 O2- 0.020(12) 0.045(8) 0.025(8) 0 0.009(7) 0
+O6 O2- 0.006(19) 0.070(15) 0.123(11) 0 -.004(14) 0
+O7 O2- 0.016(11) 0.042(7) 0.052(6) -.008(6) -.002(7) 0.005(6)
+O8 O2- 0.043(12) 0.036(6) 0.071(10) -.013(17) 0.016(8) -.022(6)
+O9 O2- 0.053(20) 0.049(11) 0.065(14) 0 -.008(12) 0
+#End of data_4438-ICSD
+
+

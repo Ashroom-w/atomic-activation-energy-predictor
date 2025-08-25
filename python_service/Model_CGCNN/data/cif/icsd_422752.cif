@@ -1,0 +1,106 @@
+data_422752-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                422752
+_audit_creation_date               2011/08/01
+_chemical_name_systematic          'Dicesium Diiron Tris(molybdate)'
+_chemical_formula_structural       'Cs2 Fe2 (Mo O4)3'
+_chemical_formula_sum              'Cs2 Fe2 Mo3 O12'
+_publ_section_title
+;
+Orthomolybdates in the Cs-Fe(II,III)-Mo-O system: Cs4 Fe (Mo O4)3, 
+Cs2 Fe2 (Mo O4)3 and Cs Fe5 (Mo O4)7
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'European Journal of Inorganic Chemistry  (online)'
+ 2011 2011 18 2832 2841 EJICFO
+_publ_author_name
+;
+Namsaraeva, T.;Bazarov, B.;Mikhailova, D.;Kuratieva, N.;Sarapulova, 
+A.;Senyshyn, A.;Ehrenberg, H.
+;
+_cell_length_a                     10.9161(2)
+_cell_length_b                     10.9161(2)
+_cell_length_c                     10.9161(2)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       1300.78
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 21 3'
+_symmetry_Int_Tables_number        198
+_refine_ls_R_factor_all            0.0129
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-z+1/2, -x, y+1/2'
+  2	'-y+1/2, -z, x+1/2'
+  3	'-x+1/2, -y, z+1/2'
+  4	'-z, x+1/2, -y+1/2'
+  5	'-y, z+1/2, -x+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'z+1/2, -x+1/2, -y'
+  8	'y+1/2, -z+1/2, -x'
+  9	'x+1/2, -y+1/2, -z'
+ 10	'z, x, y'
+ 11	'y, z, x'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cs1+	1
+Fe2+	2
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cs1 Cs1+ 4 a 0.179380(14) 0.320620(14) 0.679380(14) 1 0 0.02046(6) 
+Mo1 Mo6+ 12 b 0.300614(17) 0.623626(17) 0.525973(17) 1 0 0.01052(5) 
+Fe1 Fe2+ 4 a 0.33737(3) 0.33737(3) 0.33737(3) 1 0 0.01066(11) 
+O1 O2- 12 b 0.27587(18) 0.48544(17) 0.44750(17) 1 0 0.0249(4) 
+Cs2 Cs1+ 4 a 0.457613(17) 0.957613(17) 0.542387(17) 1 0 0.02955(8) 
+Fe2 Fe2+ 4 a 0.61246(3) 0.61246(3) 0.61246(3) 1 0 0.01152(11) 
+O2 O2- 12 b 0.45432(16) 0.67110(17) 0.51709(18) 1 0 0.0242(4) 
+O3 O2- 12 b 0.25187(18) 0.60297(17) 0.67761(16) 1 0 0.0226(4) 
+O4 O2- 12 b 0.21150(17) 0.73545(18) 0.45198(18) 1 0 0.0253(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cs1 Cs1+ 0.02046(6) 0.02046(6) 0.02046(6) 0.00186(6) -0.00186(6) 0.00186(6)
+Mo1 Mo6+ 0.01040(9) 0.01038(9) 0.01079(9) 0.00086(7) 0.00039(6) -0.00032(6)
+Fe1 Fe2+ 0.01066(11) 0.01066(11) 0.01066(11) -0.00094(11) -0.00094(11) 
+-0.00094(11)
+O1 O2- 0.0331(10) 0.0181(9) 0.0235(10) 0.0007(8) -0.0010(8) -0.0102(7)
+Cs2 Cs1+ 0.02955(8) 0.02955(8) 0.02955(8) -0.00302(7) 0.00302(7) 0.00302(7)
+Fe2 Fe2+ 0.01152(11) 0.01152(11) 0.01152(11) -0.00027(11) -0.00027(11) 
+-0.00027(11)
+O2 O2- 0.0113(8) 0.0311(10) 0.0301(10) -0.0027(7) -0.0033(7) 0.0104(9)
+O3 O2- 0.0282(10) 0.0256(10) 0.0139(8) 0.0019(8) 0.0069(8) -0.0001(7)
+O4 O2- 0.0215(9) 0.0262(10) 0.0281(10) 0.0115(8) -0.0010(8) 0.0072(8)
+#End of data_422752-ICSD
+
+

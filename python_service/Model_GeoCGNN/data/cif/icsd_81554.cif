@@ -1,0 +1,97 @@
+data_81554-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                81554
+_audit_creation_date               1997/05/13
+_audit_update_record               1997/11/10
+_chemical_name_systematic
+;
+Dithallium Dicopper(I) Phyllo-octaselenotrihafnate
+;
+_chemical_formula_structural       'Tl2 (Cu2 Hf3 Se8)'
+_chemical_formula_sum              'Cu2 Hf3 Se8 Tl2'
+_publ_section_title
+;
+Quaternary chalcogenides of the IVa metals with layered structures: 
+1.Preparation and structural characterization of Tl2 Cu2 Hf3 Se8, Tl2 
+Cu2 Zr3 S8 and Tl2 Cu2 Zr3 Se8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Alloys and Compounds' 1996 239 * 1 7 JALCEU
+_publ_author_name                  'Klepp, K.O.;Gurtner, D.'
+_cell_length_a                     14.328(2)
+_cell_length_b                     3.7870(8)
+_cell_length_c                     14.250(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   113.59(2)
+_cell_angle_gamma                  90.
+_cell_volume                       708.59
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.032
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Hf4+	4
+Se2-	-2
+Tl1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Tl1 Tl1+ 4 i 0.32809(7) 0 0.19605(7) 1. 0 
+Hf1 Hf4+ 2 b 0.5 0 0 1. 0 
+Hf2 Hf4+ 4 i 0.34575(6) 0 0.61897(6) 1. 0 
+Cu1 Cu1+ 4 i 0.0379(2) 0 0.1978(2) 1. 0 
+Se1 Se2- 4 i 0.2983(1) 0 0.4177(1) 1. 0 
+Se2 Se2- 4 i 0.0170(1) 0 0.3578(1) 1. 0 
+Se3 Se2- 4 i 0.1112(1) 0 0.9612(1) 1. 0 
+Se4 Se2- 4 i 0.3566(1) 0 0.8089(1) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Tl1 Tl1+ 0.0238(4) 0.0244(5) 0.0346(4) 0 0.0161(3) 0
+Hf1 Hf4+ 0.0099(4) 0.0093(6) 0.0097(4) 0 0.0029(3) 0
+Hf2 Hf4+ 0.0097(3) 0.0082(4) 0.0077(3) 0 0.0025(2) 0
+Cu1 Cu1+ 0.014(1) 0.016(1) 0.011(1) 0 0.0023(8) 0
+Se1 Se2- 0.0060(7) 0.0064(9) 0.0047(7) 0 0.0012(5) 0
+Se2 Se2- 0.0076(7) 0.0071(9) 0.0102(7) 0 0.0033(5) 0
+Se3 Se2- 0.0069(7) 0.0077(9) 0.0067(7) 0 0.0040(5) 0
+Se4 Se2- 0.0083(7) 0.009(1) 0.0044(7) 0 0.0010(5) 0
+#End of data_81554-ICSD
+
+

@@ -1,0 +1,110 @@
+data_423405-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                423405
+_audit_creation_date               2012/08/01
+_chemical_name_systematic
+;
+Dinitrosyl Hexanitratoplatinate(II)
+;
+_chemical_formula_structural       '(N O)2 (Pt (N O3)6)'
+_chemical_formula_sum              'N8 O20 Pt1'
+_publ_section_title
+;
+Thermolabile noble metal precursors: (N O) [Au (N O3)4], (N O)2 [Pd 
+(N O3)4], and (N O)2 [Pt (N O3)6]
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Angewandte Chemie. International Edition' 2012 51 9 2199 2203 ACIEF5
+_publ_author_name
+;
+Wickleder, M.S.;Gerlach, F.;Gagelmann, S.;Bruns, J.;Fenske, M.;Al-
+Shamery, K.
+;
+_cell_length_a                     7.1138(2)
+_cell_length_b                     9.3496(3)
+_cell_length_c                     11.5668(4)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   107.559(2)
+_cell_angle_gamma                  90.00
+_cell_volume                       733.48
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0258
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+N3+	3
+N5+	5
+O2-	-2
+Pt4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pt1 Pt4+ 2 b 0.5000 0.5000 0.5000 1 0 0.01708(6) 
+O1 O2- 4 e 0.2545(3) 0.56598(19) 0.37363(17) 1 0 0.0244(4) 
+O2 O2- 4 e 0.7780(4) 0.8684(3) 0.4724(2) 1 0 0.0337(5) 
+N1 N5+ 4 e 0.1692(5) 0.4807(3) 0.2783(3) 1 0 0.0267(6) 
+O3 O2- 4 e 0.5688(3) 0.70324(18) 0.47503(18) 1 0 0.0236(4) 
+O4 O2- 4 e 0.0439(4) 0.5426(3) 0.1966(2) 1 0 0.0376(5) 
+N2 N5+ 4 e 0.7513(3) 0.7401(3) 0.47778(19) 1 0 0.0238(5) 
+O5 O2- 4 e 0.8745(3) 0.6487(2) 0.48244(19) 1 0 0.0325(5) 
+O6 O2- 4 e 0.2170(3) 0.3576(2) 0.27921(18) 1 0 0.0296(4) 
+O7 O2- 4 e 0.7286(4) 0.3654(3) 0.2406(2) 1 0 0.0462(6) 
+O8 O2- 4 e 0.5479(4) 0.5521(3) 0.2468(2) 1 0 0.0366(5) 
+O9 O2- 4 e 0.6382(3) 0.39626(19) 0.39786(17) 1 0 0.0256(4) 
+N3 N5+ 4 e 0.6366(4) 0.4425(3) 0.2882(2) 1 0 0.0293(6) 
+O10 O2- 4 e 0.2304(4) 0.8561(3) 0.5065(3) 1 0 0.0351(6) 
+N4 N3+ 4 e 0.1275(4) 0.8200(3) 0.4289(3) 1 0 0.0327(6) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pt1 Pt4+ 0.01574(8) 0.01660(8) 0.02001(8) 0.00269(4) 0.00706(5) 0.00080(4)
+O1 O2- 0.0200(9) 0.0218(10) 0.0279(10) 0.0037(7) 0.0022(8) 0.0007(8)
+O2 O2- 0.0441(14) 0.0229(11) 0.0339(12) -0.0116(10) 0.0114(10) -0.0008(9)
+N1 N5+ 0.0209(13) 0.0328(15) 0.0234(13) -0.0021(9) 0.0024(10) 0.0017(9)
+O3 O2- 0.0210(9) 0.0201(8) 0.0303(9) 0.0003(7) 0.0084(8) 0.0027(7)
+O4 O2- 0.0308(12) 0.0381(10) 0.0328(12) -0.0016(12) -0.0070(10) 0.0067(12)
+N2 N5+ 0.0261(12) 0.0242(11) 0.0216(11) -0.0048(9) 0.0082(9) 0.0006(9)
+O5 O2- 0.0218(10) 0.0339(11) 0.0448(12) -0.0011(9) 0.0146(9) 0.0031(9)
+O6 O2- 0.0310(11) 0.0271(10) 0.0285(10) 0.0005(8) 0.0056(8) -0.0033(8)
+O7 O2- 0.0495(15) 0.0543(15) 0.0469(14) -0.0025(12) 0.0328(12) -0.0170(12)
+O8 O2- 0.0425(15) 0.0385(13) 0.0309(12) -0.0028(13) 0.0142(11) 0.0049(11)
+O9 O2- 0.0268(10) 0.0270(9) 0.0275(10) 0.0051(8) 0.0147(8) -0.0006(8)
+N3 N5+ 0.0307(14) 0.0324(15) 0.0288(13) -0.0068(12) 0.0151(11) -0.0060(11)
+O10 O2- 0.0379(14) 0.0290(12) 0.0358(13) 0.0062(11) 0.0072(11) 0.0011(10)
+N4 N3+ 0.0311(14) 0.0306(13) 0.0397(15) 0.0074(11) 0.0156(12) 0.0090(11)
+#End of data_423405-ICSD
+
+

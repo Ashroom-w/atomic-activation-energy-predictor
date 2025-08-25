@@ -1,0 +1,77 @@
+data_34026-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                34026
+_audit_creation_date               1980/01/01
+_audit_update_record               1987/11/19
+_chemical_name_systematic
+;
+Dipotassium Dialuminium Hexahydroxide Oxide
+;
+_chemical_formula_structural       'K2 (Al2 O (O H)6)'
+_chemical_formula_sum              'H6 Al2 K2 O7'
+_publ_section_title
+;
+The crystal structure of the potassium aluminate K2 (Al2 O (O H)6)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Chemica Scandinavica (1-27,1973-42,1988)' 1966 20 * 505 515 ACSAA4
+_publ_author_name                  'Johansson, G.'
+_cell_length_a                     10.23
+_cell_length_b                     7.58
+_cell_length_c                     10.04
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       778.54
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'A b a 2'
+_symmetry_Int_Tables_number        41
+_refine_ls_R_factor_all            0.125
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z'
+  3	'-x, -y, z'
+  4	'x, y, z'
+  5	'x+1/2, -y, z+1/2'
+  6	'-x+1/2, y, z+1/2'
+  7	'-x, -y+1/2, z+1/2'
+  8	'x, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+H1+	1
+K1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+K1 K1+ 8 b 0.1986(6) 0.9743(8) 0.0062(6) 1. 0 1.2 
+Al1 Al3+ 8 b 0.5092(7) 0.2078(9) 0.2444(7) 1. 0 0.7 
+O1 O2- 8 b 0.0685(16) 0.2824(23) 0.0813(16) 1. 1 1.5 
+O2 O2- 8 b 0.3569(16) 0.3202(23) 0.2483(16) 1. 1 1.4 
+O3 O2- 8 b 0.1199(16) 0.1694(23) 0.3416(16) 1. 1 0.5 
+O4 O2- 4 a 0 0.5 0.3153(23) 1. 0 1.2 
+#Position of 24 Elements of H Are Undetermined.
+#End of data_34026-ICSD
+
+

@@ -1,0 +1,120 @@
+data_92324-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                92324
+_audit_creation_date               2002/10/01
+_chemical_name_systematic
+;
+Tetrathallium Tetracopper Tris(diphosphate(V))
+;
+_chemical_formula_structural       'Tl4 Cu4 (P2 O7)3'
+_chemical_formula_sum              'Cu4 O21 P6 Tl4'
+_publ_section_title
+;
+The compound Tl4 Cu4 (P2 O7)3 , a new three-dimensional structure 
+with interconnected tunnels
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Solid State Sciences' 2000 2 * 587 594 SSSCFJ
+_publ_author_name
+;
+Fakhfakh, M.;Ammar-Merah, S.;Jouini, N.
+;
+_cell_length_a                     20.1710(20)
+_cell_length_b                     10.558(1)
+_cell_length_c                     9.676(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       2060.65
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P c c a'
+_symmetry_Int_Tables_number        54
+_refine_ls_R_factor_all            0.04
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x+1/2, y, z+1/2'
+  3	'x+1/2, y, -z'
+  4	'-x, -y, -z'
+  5	'-x, y, -z+1/2'
+  6	'x+1/2, -y, -z+1/2'
+  7	'-x+1/2, -y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+P5+	5
+Tl1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Tl1 Tl1+ 4 c 0.5 0.4028(1) 0.25 1. 0 
+Tl2 Tl1+ 4 d 0.75 0 0.1794(2) 1. 0 
+Tl3 Tl1+ 8 f 0.89591(4) 0.25712(7) 0.33164(7) 1. 0 
+Cu1 Cu2+ 8 f 0.91495(8) 0.1563(2) -.0291(3) 1. 0 
+Cu2 Cu2+ 8 f 0.32776(8) 0.3441(2) 0.3128(2) 1. 0 
+P1 P5+ 8 f 0.7693(2) 0.2613(4) -.0388(4) 1. 0 
+P2 P5+ 8 f 0.6287(2) 0.5578(4) -.0191(4) 1. 0 
+P3 P5+ 8 f 0.9476(2) -.0883(4) 0.1522(4) 1. 0 
+O1 O2- 8 f 0.7994(5) 0.388(1) 0.029(2) 1. 0 
+O2 O2- 4 c 0 -.013(2) 0.25 1. 0 
+O3 O2- 8 f 0.9032(6) 0.013(2) 0.095(2) 1. 0 
+O4 O2- 8 f 0.3666(5) 0.458(1) 0.175(2) 1. 0 
+O5 O2- 8 f 0.5890(5) 0.184(1) 0.246(2) 1. 0 
+O6 O2- 8 f 0.8184(5) 0.156(1) -.015(2) 1. 0 
+O7 O2- 8 f 0.7434(6) 0.288(2) 0.306(2) 1. 0 
+O8 O2- 8 f 0.9889(4) -.157(2) 0.040(2) 1. 0 
+O9 O2- 8 f 0.7053(5) 0.235(1) 0.039(2) 1. 0 
+O10 O2- 8 f 0.5780(5) 0.653(1) 0.027(2) 1. 0 
+O11 O2- 8 f 0.6184(5) 0.4296(9) 0.046(2) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Tl1 Tl1+ 0.0212(5) 0.0288(6) 0.046(1) 0 -.0089(5) 0
+Tl2 Tl1+ 0.0810(9) 0.0227(6) 0.0266(6) -.0085(6) 0 0
+Tl3 Tl1+ 0.0459(5) 0.0363(5) 0.0314(4) 0.0040(4) 0.0097(4) -.0028(4)
+Cu1 Cu2+ 0.0095(8) 0.019(2) 0.032 0.0029(7) 0.0020(8) 0.0100(9)
+Cu2 Cu2+ 0.0147(9) 0.0161(9) 0.0108(9) -.0030(7) 0.0002(7) 0.0006(8)
+P1 P5+ 0.008(2) 0.014(2) 0.016(2) 0.000(2) 0.003(2) 0.001(2)
+P2 P5+ 0.017(2) 0.012(2) 0.013(2) 0.000(2) -.004(2) 0.003(2)
+P3 P5+ 0.011(2) 0.017(2) 0.019(3) -.001(2) -.001(2) 0.008(2)
+O1 O2- 0.012(5) 0.021(6) 0.013(5) 0.000(5) 0.008(5) -.004(5)
+O2 O2- 0.017(7) 0.003(7) 0.04(1) 0 -.016(8) 0
+O3 O2- 0.021(6) 0.031(7) 0.057(9) -.004(6) -.002(6) 0.029(7)
+O4 O2- 0.022(6) 0.022(6) 0.015(6) -.007(5) -.005(5) 0.008(5)
+O5 O2- 0.016(5) 0.017(6) 0.017(6) 0.001(5) 0.011(5) 0.002(5)
+O6 O2- 0.013(5) 0.024(7) 0.045(8) 0.001(65) 0.003(5) 0.010(6)
+O7 O2- 0.016(6) 0.035(7) 0.014(6) 0.006(5) -.005(5) 0.06(5)
+O8 O2- 0.012(6) 0.052(9) 0.020(7) 0.002(5) 0.005(5) -.003(6)
+O9 O2- 0.019(5) 0.014(6) 0.016(5) -.002(5) 0.007(5) -.001(5)
+O10 O2- 0.023(6) 0.014(6) 0.042(8) 0.002(5) 0.006(6) 0.008(6)
+O11 O2- 0.024(6) 0.011(6) 0.015(6) 0.002(5) -.003(5) 0.007(5)
+#End of data_92324-ICSD
+
+

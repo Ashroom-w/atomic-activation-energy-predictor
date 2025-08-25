@@ -1,0 +1,84 @@
+data_238971-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238971
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Strontium Tin Trioxide'
+_chemical_formula_structural       'Sr Sn O3'
+_chemical_formula_sum              'O3 Sn1 Sr1'
+_publ_section_title
+;
+Low temperature structural studies of Sr Sn O3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Physics: Condensed Matter' 2015 27 36 1 5 JCOMEL
+_publ_author_name
+;
+Kennedy, Brendan J.;Qasim, Ilyas;Knight, Kevin S.
+;
+_cell_length_a                     5.71259(22)
+_cell_length_b                     5.70801(21)
+_cell_length_c                     8.0710(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       263.18
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b n m'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.047
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, z'
+  2	'x, y, -z+1/2'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'x+1/2, -y+1/2, -z'
+  6	'-x, -y, z+1/2'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Sn4+	4
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sr1 Sr2+ 4 c 0.0032(5) 0.47988(22) 0.25 1. 0 0.00928(19) 
+Sn1 Sn4+ 4 a 0 0 0 1. 0 0.00358(16) 
+O1 O2- 4 c -0.0607(5) 0.0112(4) 0.25 1. 0 0 
+O2 O2- 8 d 0.27907(28) 0.21994(28) 0.03234(22) 1. 0 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+O1 O2- 0.0161(14) 0.0107(15) 0.0046(11) -0.0005(8) 0.0000 0.0000
+O2 O2- 0.0111(8) 0.0072(7) 0.0110(7) -0.0037(5) 0.0002(7) 0.0040(7)
+#End of data_238971-ICSD
+
+

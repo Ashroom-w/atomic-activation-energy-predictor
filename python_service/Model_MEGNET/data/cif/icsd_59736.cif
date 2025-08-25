@@ -1,0 +1,82 @@
+data_59736-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                59736
+_audit_creation_date               2005/04/01
+_audit_update_record               2010/02/01
+_chemical_name_systematic
+;
+Calcium Bis(selenato(IV))dioxouranate
+;
+_chemical_formula_structural       'Ca ((U O2) (Se O3)2)'
+_chemical_formula_sum              'Ca1 O8 Se2 U1'
+_publ_section_title
+;
+Variable dimensionality and new uranium oxide topologies in the 
+alkaline-earth metal uranyl selenites AE ((U O2) (Se O3)2) (AE= Ca, 
+Ba) and Sr ((U O2) (Se O3)2) * 2(H2 O)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2002 168 * 358 366 JSSCBI
+_publ_author_name
+;
+Almond, P.M.;Peper, S.M.;Bakker, E.;Albrecht Schmitt, T.E.
+;
+_cell_length_a                     5.5502(6)
+_cell_length_b                     6.6415(7)
+_cell_length_c                     11.013(1)
+_cell_angle_alpha                  104.055(2)
+_cell_angle_beta                   93.342(2)
+_cell_angle_gamma                  110.589(2)
+_cell_volume                       364.01
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0456
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ca2+	2
+O2-	-2
+Se4+	4
+U6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+U1 U6+ 2 i .1670(1) .2596(1) .1671(1) 1. 0 .007(1) 
+Se1 Se4+ 2 i .7377(2) .7045(2) .3516(1) 1. 0 .007(1) 
+Se2 Se4+ 2 i .3126(2) -.1884(2) .1274(1) 1. 0 .009(1) 
+Ca1 Ca2+ 2 i .6688(5) .2496(4) .4402(2) 1. 0 .008(1) 
+O1 O2- 2 i .3322(17) .0231(14) .2560(8) 1. 0 .011(2) 
+O2 O2- 2 i .4429(16) .3475(14) .0931(8) 1. 0 .009(2) 
+O3 O2- 2 i -.1085(17) .1748(14) .2474(8) 1. 0 .009(2) 
+O4 O2- 2 i .6826(17) .9062(14) .4563(8) 1. 0 .010(2) 
+O5 O2- 2 i .9298(17) .6222(14) .4338(9) 1. 0 .012(2) 
+O6 O2- 2 i .4432(17) .4855(14) .3522(8) 1. 0 .011(2) 
+O7 O2- 2 i .1075(17) -.4158(14) .1618(8) 1. 0 .010(2) 
+O8 O2- 2 i .1095(17) -.1272(14) .0315(9) 1. 0 .014(2) 
+
+#End of data_59736-ICSD
+
+

@@ -1,0 +1,83 @@
+data_9359-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                9359
+_audit_creation_date               1980/01/01
+_audit_update_record               2006/04/01
+_chemical_name_systematic
+;
+Potassium Trihydrogen Bis(selenate(IV))
+;
+_chemical_formula_structural       'K H3 (Se O3)2'
+_chemical_formula_sum              'H3 K1 O6 Se2'
+_publ_section_title
+;
+Crystal structures of potassium trihydrogen selenite K H3 (Se O3)2, 
+and sodium trihydrogen selenite, Na H3 (Se O3)2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary Kristallografiya 1971 16 * 899 904 KRISAJ
+2 'Soviet Physics, Crystallography (= Kristallografiya)'
+ 1971 16 * 781 785 SPHCA6
+3 'Golden Book of Phase Transitions, Wroclaw' 2002 1 * 1 123 GBOPT5
+_publ_author_name
+;
+Gorbatyii, L.V.;Ponomarev, V.I.;Kheiker, D.M.
+;
+_cell_length_a                     16.150(2)
+_cell_length_b                     6.252(1)
+_cell_length_c                     6.298(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       635.91
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b c n'
+_symmetry_Int_Tables_number        60
+_refine_ls_R_factor_all            0.082
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x+1/2, y+1/2, z'
+  3	'x+1/2, y+1/2, -z+1/2'
+  4	'-x, -y, -z'
+  5	'-x, y, -z+1/2'
+  6	'x+1/2, -y+1/2, -z'
+  7	'-x+1/2, -y+1/2, z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+K1 K1+ 4 c 0.5 0.1888(9) 0.25 1. 0 1.41 
+Se1 Se4+ 8 d 0.1514(1) 0.1882(2) 0.2125(2) 1. 0 1.25 
+O1 O2- 8 d 0.1096(6) 0.3892(17) 0.0724(19) 1. 1 0.165 
+O2 O2- 8 d 0.0665(6) 0.1108(17) 0.3581(19) 1. 1 1.7 
+O3 O2- 8 d 0.2081(7) 0.3242(2) 0.4088(19) 1. 1 1.86 
+#Position of 12 Elements of H Are Undetermined.
+#End of data_9359-ICSD
+
+

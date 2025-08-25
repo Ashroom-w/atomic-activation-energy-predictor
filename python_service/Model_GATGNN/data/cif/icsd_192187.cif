@@ -1,0 +1,107 @@
+data_192187-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                192187
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Dipotassium Calcium Bis(pentaoxotetrahydroxotetraborate) Octahydrate
+;
+_chemical_formula_structural       'K2 Ca (B4 O5 (O H)4)2 (H2 O)8'
+_chemical_formula_sum              'H24 B8 Ca1 K2 O26'
+_publ_section_title
+;
+Preparation and structure of the non-centrosymmetric hydrated borate: 
+K2 Ca (B4 O5 (O H)4)2 * 8(H2 O)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Asian Journal of Chemistry' 2013 25 13 7346 7350 AJCHEW
+_publ_author_name
+;
+Bi, Ying;Tian, Yan-Wen;Wang, Guo-Sheng
+;
+_cell_length_a                     11.5801(10)
+_cell_length_b                     12.4030(11)
+_cell_length_c                     16.5597(14)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       2378.44
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 21 21 21'
+_symmetry_Int_Tables_number        19
+_refine_ls_R_factor_all            0.049
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z+1/2'
+  2	'x+1/2, -y+1/2, -z'
+  3	'-x+1/2, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Ca2+	2
+H1+	1
+K1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+B1 B3+ 4 a 0.8255(3) 0.4181(3) 0.0747(2) 1. 0 
+B2 B3+ 4 a 0.7137(3) 0.2519(3) 0.0801(2) 1. 0 
+B3 B3+ 4 a 0.2873(3) 0.7128(3) 0.0576(2) 1. 0 
+B4 B3+ 4 a 0.3220(3) 0.2552(3) 0.4313(2) 1. 0 
+B5 B3+ 4 a 0.3234(3) 0.2147(3) 0.0395(2) 1. 0 
+B6 B3+ 4 a 0.5746(3) 0.7827(3) 0.0571(2) 1. 0 
+B7 B3+ 4 a 0.5686(3) 0.9212(3) 0.0508(2) 1. 0 
+B8 B3+ 4 a 0.6132(3) 0.2939(3) -0.0511(2) 1. 0 
+Ca1 Ca2+ 4 a 0.31515(6) 0.22174(6) 0.22155(4) 1. 0 
+K1 K1+ 4 a 0.51272(9) 0.47512(8) 0.12186(6) 1. 0 
+K2 K1+ 4 a 0.50771(8) 0.51546(8) -0.17107(6) 1. 0 
+O1 O2- 4 a 0.5162(2) 0.3013(2) -0.09766(15) 1. 0 
+O2 O2- 4 a 0.3305(2) 0.4165(2) -0.25482(16) 1. 0 
+O3 O2- 4 a 0.7031(2) 0.6213(2) -0.22000(16) 1. 0 
+O4 O2- 4 a 0.4906(2) 0.74079(19) -0.11169(14) 1. 0 
+O5 O2- 4 a 0.5396(2) 0.8918(2) -0.02584(14) 1. 0 
+O6 O2- 4 a 0.5268(2) 0.0159(2) 0.08400(15) 1. 0 
+O7 O2- 4 a 0.6390(3) 0.5127(2) -0.03201(18) 1. 0 
+O8 O2- 4 a 0.3644(3) 0.5008(3) -0.0279(2) 1. 0 
+O9 O2- 4 a 0.3905(2) 0.7007(2) 0.09826(14) 1. 0 
+O10 O2- 4 a 0.28823(19) 0.7303(2) -0.02349(14) 1. 0 
+O11 O2- 4 a 0.1878(2) 0.7080(2) 0.10147(14) 1. 0 
+O12 O2- 4 a 0.6075(2) 0.2754(2) 0.03056(14) 1. 0 
+O13 O2- 4 a 0.7524(2) 0.3539(2) 0.11818(14) 1. 0 
+O14 O2- 4 a 0.80308(19) 0.2107(2) 0.02628(14) 1. 0 
+O15 O2- 4 a 0.6819(2) 0.1775(2) 0.14406(14) 1. 0 
+O16 O2- 4 a 0.8580(2) 0.3919(2) -0.00265(14) 1. 0 
+O17 O2- 4 a 0.8632(2) 0.5118(2) 0.16998(15) 1. 0 
+O18 O2- 4 a 0.3254(3) 0.4149(2) 0.24151(16) 1. 0 
+O19 O2- 4 a 0.4077(2) 0.2499(2) 0.09717(14) 1. 0 
+O20 O2- 4 a 0.2172(2) 0.1996(2) 0.08945(14) 1. 0 
+O21 O2- 4 a 0.5175(2) 0.2514(3) 0.25249(16) 1. 0 
+O22 O2- 4 a 0.1125(3) 0.2171(4) 0.24593(17) 1. 0 
+O23 O2- 4 a 0.3707(2) 0.0332(2) 0.21685(17) 1. 0 
+O24 O2- 4 a 0.3610(2) 0.3611(2) 0.40037(14) 1. 0 
+O25 O2- 4 a 0.3030(2) 0.1842(2) 0.36224(14) 1. 0 
+O26 O2- 4 a 0.40954(18) 0.2125(2) 0.48634(14) 1. 0 
+#Position of  Element of H Is Undetermined.
+#End of data_192187-ICSD
+
+

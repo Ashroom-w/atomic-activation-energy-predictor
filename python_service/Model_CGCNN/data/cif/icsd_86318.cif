@@ -1,0 +1,117 @@
+data_86318-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                86318
+_audit_creation_date               1999/11/30
+_chemical_name_systematic          'Calcium Tecto-dialumodisilicate'
+_chemical_formula_structural       'Ca (Al2 Si2 O8)'
+_chemical_formula_sum              'Al2 Ca1 O8 Si2'
+_chemical_name_mineral             Anorthite
+_publ_section_title
+;
+Structural variation associated with compositional variation and 
+order-disorder behavior in anorthite-rich feldspars
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'American Mineralogist' 1990 75 * 150 162 AMMIAY
+_publ_author_name
+;
+Angel, R.J.;Carpenter, M.A.;Finger, L.W.
+;
+_cell_length_a                     8.1796(5)
+_cell_length_b                     12.8747(8)
+_cell_length_c                     14.172(1)
+_cell_angle_alpha                  93.134(6)
+_cell_angle_beta                   115.885(5)
+_cell_angle_gamma                  91.236(5)
+_cell_volume                       1338.99
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.069
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+Ca2+	2
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ca1 Ca2+ 2 i 0.2659(2) 0.9867(1) 0.0864(1) 1. 0 
+Ca2 Ca2+ 2 i 0.2683(2) 0.0310(1) 0.5432(1) 1. 0 
+Ca3 Ca2+ 2 i 0.7736(2) 0.5353(1) 0.5421(1) 1. 0 
+Ca4 Ca2+ 2 i 0.7639(2) 0.5073(1) 0.0726(1) 1. 0 
+Si1 Si4+ 2 i 0.0094(3) 0.1592(2) 0.1043(2) 1. 0 
+Si2 Si4+ 2 i 0.5064(3) 0.6561(2) 0.6040(2) 1. 0 
+Al1 Al3+ 2 i 0.0069(4) 0.1614(2) 0.6116(2) 1. 0 
+Al2 Al3+ 2 i 0.4987(4) 0.6658(2) 0.1124(2) 1. 0 
+Al3 Al3+ 2 i 0.9918(4) 0.8151(2) 0.1177(2) 1. 0 
+Al4 Al3+ 2 i 0.5073(4) 0.3145(2) 0.6211(2) 1. 0 
+Si3 Si4+ 2 i 0.0056(3) 0.8156(2) 0.6132(2) 1. 0 
+Si4 Si4+ 2 i 0.5048(3) 0.3200(2) 0.1101(2) 1. 0 
+Al5 Al3+ 2 i 0.6855(4) 0.1133(2) 0.1521(2) 1. 0 
+Al6 Al3+ 2 i 0.1909(3) 0.6113(2) 0.6667(2) 1. 0 
+Si5 Si4+ 2 i 0.6817(3) 0.1038(2) 0.6645(2) 1. 0 
+Si6 Si4+ 2 i 0.1710(3) 0.6066(2) 0.1499(2) 1. 0 
+Si7 Si4+ 2 i 0.6739(3) 0.8831(2) 0.1875(2) 1. 0 
+Si8 Si4+ 2 i 0.1768(3) 0.3795(2) 0.6738(2) 1. 0 
+Al7 Al3+ 2 i 0.6813(4) 0.8724(2) 0.6734(2) 1. 0 
+Al8 Al3+ 2 i 0.1864(4) 0.3773(2) 0.1811(2) 1. 0 
+O1 O2- 2 i 0.0242(9) 0.1242(5) -.0051(5) 1. 0 
+O2 O2- 2 i 0.4912(8) 0.6251(4) 0.4870(4) 1. 0 
+O3 O2- 2 i 0.9797(8) 0.1252(4) 0.4832(5) 1. 0 
+O4 O2- 2 i 0.5176(8) 0.6249(4) 0.9968(4) 1. 0 
+O5 O2- 2 i 0.5760(8) 0.9902(4) 0.1426(5) 1. 0 
+O6 O2- 2 i 0.0730(9) 0.4881(5) 0.6345(5) 1. 0 
+O7 O2- 2 i 0.5728(8) 0.9893(5) 0.6373(5) 1. 0 
+O8 O2- 2 i 0.0726(9) 0.4924(5) 0.1391(5) 1. 0 
+O9 O2- 2 i 0.8143(8) 0.1011(4) 0.0803(4) 1. 0 
+O10 O2- 2 i 0.3305(8) 0.5964(4) 0.6034(4) 1. 0 
+O11 O2- 2 i 0.8120(7) 0.0975(4) 0.6058(4) 1. 0 
+O12 O2- 2 i 0.2871(7) 0.6039(4) 0.0811(4) 1. 0 
+O13 O2- 2 i 0.8171(8) 0.8548(4) 0.1424(5) 1. 0 
+O14 O2- 2 i 0.2984(8) 0.3563(4) 0.6116(4) 1. 0 
+O15 O2- 2 i 0.8111(8) 0.8523(4) 0.6041(4) 1. 0 
+O16 O2- 2 i 0.3414(8) 0.3582(5) 0.1323(5) 1. 0 
+O17 O2- 2 i 0.0164(8) 0.2801(4) 0.1368(4) 1. 0 
+O18 O2- 2 i 0.5084(8) 0.7768(4) 0.6364(4) 1. 0 
+O19 O2- 2 i 0.0201(6) 0.2899(3) 0.6477(3) 1. 0 
+O20 O2- 2 i 0.5087(6) 0.7965(3) 0.1499(3) 1. 0 
+O21 O2- 2 i 0.0000(6) 0.6800(3) 0.1038(3) 1. 0 
+O22 O2- 2 i 0.5168(6) 0.1793(3) 0.6104(3) 1. 0 
+O23 O2- 2 i 0.0084(6) 0.6885(3) 0.6006(3) 1. 0 
+O24 O2- 2 i 0.5071(6) 0.1959(3) 0.0976(3) 1. 0 
+O25 O2- 2 i 0.1832(6) 0.1062(3) 0.1922(3) 1. 0 
+O26 O2- 2 i 0.7006(6) 0.6075(3) 0.6783(3) 1. 0 
+O27 O2- 2 i 0.2135(6) 0.1033(5) 0.6835(3) 1. 0 
+O28 O2- 2 i 0.6894(6) 0.6035(3) 0.2005(3) 1. 0 
+O29 O2- 2 i 0.2037(6) 0.8734(3) 0.2098(3) 1. 0 
+O30 O2- 2 i 0.6890(6) 0.3636(3) 0.7327(3) 1. 0 
+O31 O2- 2 i 0.1727(6) 0.8564(3) 0.7192(3) 1. 0 
+O32 O2- 2 i 0.7001(6) 0.3705(3) 0.1968(3) 1. 0 
+
+#End of data_86318-ICSD
+
+

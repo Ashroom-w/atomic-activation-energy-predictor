@@ -1,0 +1,89 @@
+data_168921-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                168921
+_audit_creation_date               2011/02/01
+_audit_update_record               2015/02/01
+_chemical_name_systematic
+;
+Trirubidium Vanadium Dioxide Disulfate
+;
+_chemical_formula_structural       'Rb3 V O2 (S O4)2'
+_chemical_formula_sum              'O10 Rb3 S2 V1'
+_publ_section_title
+;
+Synthesis, structure and properties of M3 V O2 (S O4)2 (M = Rb, Cs)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Russian Journal of Inorganic Chemistry' 2010 55 9 1331 1338 RJICAQ
+2 'Zhurnal Neorganicheskoi Khimii' 2010 55 9 1411 1419 ZNOKAQ
+_publ_author_name
+;
+Krasil'nikov, V.N.;Tyutyunnik, A.P.;Zubkov, V.G.;Berger, 
+I.F.;Perelyaeva, L.A.;Baklanova, I.V.
+;
+_cell_length_a                     11.6487(2)
+_cell_length_b                     8.4469(2)
+_cell_length_c                     12.1110(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   109.483(1)
+_cell_angle_gamma                  90.
+_cell_volume                       1123.43
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 2/c 1'
+_symmetry_Int_Tables_number        13
+_refine_ls_R_factor_all            0.0181
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Rb1+	1
+S6+	6
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 4 g 0.9854(2) 0.2841(3) 0.0484(2) 1. 0 0.022(1) 
+Rb2 Rb1+ 4 g 0.6252(3) 0.8525(3) -0.3560(2) 1. 0 0.033(1) 
+Rb3 Rb1+ 2 f 0.5 0.6921(5) 0.250 1. 0 0.026(2) 
+Rb4 Rb1+ 2 e 0 0.8849(5) 0.250 1. 0 0.029(2) 
+V1 V5+ 4 g 0.6753(5) 0.6716(6) 0.0263(4) 1. 0 0.026(2) 
+S1 S6+ 4 g 0.8176(7) 0.511(1) 0.2136(7) 1. 0 0.025(3) 
+S2 S6+ 4 g 0.7633(6) -0.0203(8) -0.0622(6) 1. 0 0.023(3) 
+O1 O2- 4 g 0.8517(9) 0.349(1) 0.2100(8) 1. 0 0.033(3) 
+O2 O2- 4 g 0.643(1) 0.027(1) -0.133(1) 1. 0 0.062(4) 
+O3 O2- 4 g 0.7615(9) 0.795(1) -0.0531(8) 1. 0 0.043(3) 
+O4 O2- 4 g 0.8610(9) 0.582(1) 0.3224(9) 1. 0 0.038(3) 
+O5 O2- 4 g 0.588(1) 0.567(1) -0.0859(9) 1. 0 0.032(3) 
+O6 O2- 4 g 0.808(1) 0.049(1) 0.052(1) 1. 0 0.048(4) 
+O7 O2- 4 g 0.6790(8) 0.474(1) 0.6595(8) 1. 0 0.017(3) 
+O8 O2- 4 g 0.5947(9) 0.804(1) 0.0564(8) 1. 0 0.037(4) 
+O9 O2- 4 g 0.8536(7) 0.608(1) 0.1244(8) 1. 0 0.022(3) 
+O10 O2- 4 g 0.1477(9) 0.005(1) 0.6289(9) 1. 0 0.026(3) 
+
+#End of data_168921-ICSD
+
+

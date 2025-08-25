@@ -1,0 +1,82 @@
+data_1235-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                1235
+_audit_creation_date               1980/01/01
+_audit_update_record               2011/02/01
+_chemical_name_systematic
+;
+Potassium Borate Hydrate (1/1/1.33)
+;
+_chemical_formula_structural       'K (B O2) (H2 O)1.333'
+_chemical_formula_sum              'H2.666 B1 K1 O3.333'
+_publ_section_title
+;
+Unusual hydrogen bonding in some hydrated borate structures
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1977 33 * 3272 3273 ACBCAR
+_publ_author_name                  'Clark, J.R.;Christ, C.L.'
+_cell_length_a                     7.81
+_cell_length_b                     13.71
+_cell_length_c                     8.8
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       942.26
+_cell_formula_units_Z              12
+_symmetry_space_group_name_H-M     'P n a 21'
+_symmetry_Int_Tables_number        33
+_refine_ls_R_factor_all            0.124
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+H1+	1
+K1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+O1 O2- 4 a 0.057 0.412 0.025 1. 0 
+O2 O2- 4 a 0.266 0.373 0.224 1. 1 
+O3 O2- 4 a 0.32 0.325 -.025 1. 1 
+O4 O2- 4 a 0.332 0.496 0.033 1. 0 
+O5 O2- 4 a 0.325 0.667 -.039 1. 1 
+O6 O2- 4 a 0.267 0.625 0.216 1. 1 
+O7 O2- 4 a 0.063 0.586 0.017 1. 0 
+O8 O2- 4 a -.189 0.497 -.044 1. 0 
+O9 O2- 4 a 0.332 0.339 0.571 1. 2 
+O10 O2- 4 a 0.339 0.657 0.559 1. 2 
+K1 K1+ 4 a 0.568 0.506 0.252 1. 0 
+K2 K1+ 4 a 0.941 0.292 0.262 1. 0 
+K3 K1+ 4 a 0.964 0.716 0.265 1. 0 
+B1 B3+ 4 a 0.242 0.407 0.064 1. 0 
+B2 B3+ 4 a 0.246 0.59 0.058 1. 0 
+B3 B3+ 4 a -.022 0.499 -.007 1. 0 
+#Position of 32 Elements of H Are Undetermined.
+#End of data_1235-ICSD
+
+

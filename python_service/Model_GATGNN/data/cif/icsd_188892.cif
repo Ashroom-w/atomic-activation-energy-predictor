@@ -1,0 +1,70 @@
+data_188892-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                188892
+_audit_creation_date               2014/02/01
+_chemical_name_systematic          'Carbon Dioxide'
+_chemical_formula_structural       'C O2'
+_chemical_formula_sum              'C1 O2'
+_publ_section_title
+;
+Transformation and structure of silicatelike C O2 - V
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physical Review, Serie 3. B - Condensed Matter (18,1978-)'
+ 2013 87 21 214103-1 214103-9 PRBMDO
+_publ_author_name
+;
+Yoo, Choong-Shik;Kim, Minseob;Morgenroth, Wolfgang;Liermann, Peter
+;
+_cell_length_a                     6.266(3)
+_cell_length_b                     4.386(2)
+_cell_length_c                     6.087(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       167.29
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P 21 21 21'
+_symmetry_Int_Tables_number        19
+_refine_ls_R_factor_all            0.008
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z+1/2'
+  2	'x+1/2, -y+1/2, -z'
+  3	'-x+1/2, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C4+	4
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+C1 C4+ 4 a 0.444 0.704 0.164 1. 0 
+C2 C4+ 4 a 0.062 0.578 0.311 1. 0 
+O1 O2- 4 a 0.491 0.127 0.525 1. 0 
+O2 O2- 4 a 0.262 0.527 0.258 1. 0 
+O3 O2- 4 a 0.429 0.963 0.232 1. 0 
+O4 O2- 4 a -0.052 0.432 0.163 1. 0 
+
+#End of data_188892-ICSD
+
+

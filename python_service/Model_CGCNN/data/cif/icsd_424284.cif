@@ -1,0 +1,105 @@
+data_424284-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                424284
+_audit_creation_date               2013/02/01
+_chemical_name_systematic          'Bismuth(III) Iron Triselenate(IV)'
+_chemical_formula_structural       'Bi Fe (Se O3)3'
+_chemical_formula_sum              'Bi1 Fe1 O9 Se3'
+_publ_section_title
+;
+Syntheses, crystal structures and properties of a new lead(II) or 
+bismuth(III) selenites and tellurite
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2012 41 * 9532 9542 DTARAF
+_publ_author_name
+;
+Zhang Suyun;Hu Chunli;Li Peixin;Jiang Hailong;Mao Jianggao
+;
+_cell_length_a                     7.615(3)
+_cell_length_b                     8.702(3)
+_cell_length_c                     12.668(5)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       839.45
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 21 21 21'
+_symmetry_Int_Tables_number        19
+_refine_ls_R_factor_all            0.0343
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z+1/2'
+  2	'x+1/2, -y+1/2, -z'
+  3	'-x+1/2, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Fe3+	3
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 4 a 0.21547(5) 0.20808(5) 0.97248(3) 1 0 0.01419(13) 
+Fe1 Fe3+ 4 a 0.24761(16) 0.77802(16) 1.16986(10) 1 0 0.0090(3) 
+Se1 Se4+ 4 a 0.56447(12) 0.04960(12) 0.82371(8) 1 0 0.0109(2) 
+Se2 Se4+ 4 a 0.42581(12) 0.10010(12) 1.22338(8) 1 0 0.0119(2) 
+Se3 Se4+ 4 a 0.40813(13) 0.59096(12) 0.95611(8) 1 0 0.0124(2) 
+O1 O2- 4 a 0.5350(8) -0.1415(8) 0.8299(6) 1 0 0.0171(17) 
+O2 O2- 4 a 0.3551(9) 0.0983(8) 0.7898(6) 1 0 0.0162(17) 
+O3 O2- 4 a 0.5464(8) 0.1044(8) 0.9543(5) 1 0 0.0154(16) 
+O4 O2- 4 a 0.3231(9) 0.2095(9) 1.1331(6) 1 0 0.0240(18) 
+O5 O2- 4 a 0.6362(8) 0.1643(8) 1.2042(6) 1 0 0.0147(16) 
+O6 O2- 4 a 0.4448(8) -0.0729(8) 1.1655(5) 1 0 0.0138(16) 
+O7 O2- 4 a 0.4140(9) 0.3929(8) 0.9576(6) 1 0 0.0200(18) 
+O8 O2- 4 a 0.6301(8) 0.6084(8) 0.9482(6) 1 0 0.0173(17) 
+O9 O2- 4 a 0.3783(9) 0.6254(9) 1.0829(5) 1 0 0.0187(17) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Bi1 Bi3+ 0.0130(2) 0.0145(2) 0.0151(2) -0.00069(17) -0.00078(16) 
+-0.00236(17)
+Fe1 Fe3+ 0.0095(6) 0.0080(7) 0.0095(7) 0.0000(6) 0.0002(6) -0.0001(6)
+Se1 Se4+ 0.0094(4) 0.0109(5) 0.0123(5) 0.0007(4) 0.0003(4) -0.0006(4)
+Se2 Se4+ 0.0103(5) 0.0135(6) 0.0119(5) -0.0019(4) -0.0009(4) 0.0007(4)
+Se3 Se4+ 0.0118(4) 0.0134(6) 0.0120(5) 0.0010(4) 0.0009(4) 0.0008(4)
+O1 O2- 0.009(3) 0.010(4) 0.033(5) 0.001(3) -0.004(4) -0.005(3)
+O2 O2- 0.019(4) 0.006(4) 0.024(4) 0.001(3) -0.006(3) 0.003(3)
+O3 O2- 0.015(4) 0.019(4) 0.013(4) 0.002(3) -0.001(3) -0.008(3)
+O4 O2- 0.032(4) 0.021(4) 0.019(4) 0.010(4) -0.012(3) 0.004(4)
+O5 O2- 0.010(3) 0.016(4) 0.018(4) -0.007(3) 0.000(3) -0.002(3)
+O6 O2- 0.016(3) 0.006(4) 0.019(4) -0.001(3) 0.004(3) -0.002(3)
+O7 O2- 0.013(3) 0.007(4) 0.041(5) -0.007(3) 0.003(4) -0.001(4)
+O8 O2- 0.005(3) 0.020(4) 0.027(4) 0.000(3) 0.008(3) 0.004(4)
+O9 O2- 0.018(4) 0.022(5) 0.015(4) 0.006(4) 0.000(3) -0.005(3)
+#End of data_424284-ICSD
+
+

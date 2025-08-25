@@ -1,0 +1,101 @@
+data_280759-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                280759
+_audit_creation_date               2002/10/01
+_chemical_name_systematic
+;
+Tricopper Bismuth Bis(selenate(IV)) Dioxide Bromide
+;
+_chemical_formula_structural       'Cu3 Bi (Se O3)2 O2 Br'
+_chemical_formula_sum              'Bi1 Br1 Cu3 O8 Se2'
+_chemical_name_mineral             'Francisite (Br-exchanged)'
+_publ_section_title
+;
+Syntheses, crystal structures and magnetic properties of francisite 
+compounds Cu3 Bi (Se O3)2 O2 X (X = Cl, Br and I)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Materials Chemistry' 2001 11 * 1152 1157 JMACEP
+_publ_author_name
+;
+Millet, P.;Bastide, B.;Pashchenko, V.;Gnatchenko, S.;Gapon, V.;Ksari, 
+Y.;Stepanov, A.
+;
+_cell_length_a                     6.3900(3)
+_cell_length_b                     9.6940(4)
+_cell_length_c                     7.2870(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       451.39
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P m m n Z'
+_symmetry_Int_Tables_number        59
+_refine_ls_R_factor_all            0.031
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y+1/2, -z'
+  2	'-x, y+1/2, -z'
+  3	'x+1/2, -y, -z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y+1/2, z'
+  6	'x, -y+1/2, z'
+  7	'-x+1/2, y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Br1-	-1
+Cu2+	2
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Bi1 Bi3+ 2 a 0.25 0.25 0.24012(4) 1. 0 
+Se1 Se4+ 4 e 0.25 0.55649(6) 0.61157(9) 1. 0 
+Cu1 Cu2+ 4 c 0 0 0 1. 0 
+Cu2 Cu2+ 2 a 0.25 0.25 0.79253(18) 1. 0 
+Br1 Br1- 2 b 0.25 0.75 0.15790(16) 1. 0 
+O1 O2- 4 e 0.25 0.1138(5) 0.9916(6) 1. 0 
+O2 O2- 8 g 0.0410(7) 0.5836(5) 0.7558(5) 1. 0 
+O3 O2- 4 e 0.25 0.1159(5) 0.5897(7) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Bi1 Bi3+ 0.0069(2) 0.00889(18) 0.00956(19) 0 0 0
+Se1 Se4+ 0.0087(3) 0.0109(3) 0.0096(3) 0 0 0.00169(19)
+Cu1 Cu2+ 0.0098(4) 0.0147(4) 0.0137(4) -.0054(3) 0.0017(3) -.0045(3)
+Cu2 Cu2+ 0.0199(6) 0.0097(5) 0.0099(5) 0 0 0
+Br1 Br1- 0.0234(5) 0.0238(5) 0.0201(5) 0 0 0
+O1 O2- 0.007(2) 0.0090(18) 0.011(2) 0 0 -.0009(14)
+O2 O2- 0.0130(19) 0.0203(17) 0.0176(19) 0.0059(14) 0.0039(12) 0.0069(12)
+O3 O2- 0.036(3) 0.012(2) 0.010(2) 0 0 -.0012(18)
+#End of data_280759-ICSD
+
+

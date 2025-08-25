@@ -1,0 +1,75 @@
+data_261033-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                261033
+_audit_creation_date               2011/02/01
+_audit_update_record               2013/08/01
+_chemical_name_systematic          'Dilead Thulium Antimonate - Gamma'
+_chemical_formula_structural       'Pb2 Tm (Sb O6)'
+_chemical_formula_sum              'O6 Pb2 Sb1 Tm1'
+_publ_section_title
+;
+An original polymorph sequence in the high-temperature evolution of 
+the perovskite Pb2 Tm Sb O6
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of the American Chemical Society' 2010 132 41 14470 14480 JACSAT
+_publ_author_name
+;
+Larregola, S.A.;Alonso, J.A.;Sheptyakov, D.;Alguero, M.;Munoz, 
+A.;Pomjakushin, V.;Pedregosa, J.C.
+;
+_cell_length_a                     5.8679(2)
+_cell_length_b                     5.8679(2)
+_cell_length_c                     5.8679(2)
+_cell_angle_alpha                  60.081(2)
+_cell_angle_beta                   60.081(2)
+_cell_angle_gamma                  60.081(2)
+_cell_volume                       143.13
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'R -3 R'
+_symmetry_Int_Tables_number        148
+_refine_ls_R_factor_all            0.223
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-z, -x, -y'
+  2	'-y, -z, -x'
+  3	'-x, -y, -z'
+  4	'z, x, y'
+  5	'y, z, x'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Pb2+	2
+Sb5+	5
+Tm3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Pb1 Pb2+ 2 c 0.249(2) 0.249(2) 0.249(2) 1. 0 3.5(4) 
+Tm1 Tm3+ 1 a 0 0 0 1. 0 2.2(1) 
+Sb1 Sb5+ 1 b 0.5 0.5 0.5 1. 0 1.5(1) 
+O1 O2- 6 f -0.239(3) 0.263(3) -0.287(2) 1. 0 3.9(3) 
+
+#End of data_261033-ICSD
+
+

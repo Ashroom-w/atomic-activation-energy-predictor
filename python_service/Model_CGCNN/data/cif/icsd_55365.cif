@@ -1,0 +1,86 @@
+data_55365-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                55365
+_audit_creation_date               2005/10/01
+_chemical_name_systematic
+;
+Tricesium Disilver Bis(dithioantimonate(III)) Tetrathio- 
+Antimonate(IV)
+;
+_chemical_formula_structural       'Cs3 Ag2 (Sb S2)2 (Sb S4)'
+_chemical_formula_sum              'Ag2 Cs3 S8 Sb3'
+_publ_section_title
+;
+Synthesis and characterization of novel one-dimensional phases from 
+supercritical ammonia: Cs3 Ag2 Sb3 S8, alpha- and beta-(Cs2 Ag Sb S4) 
+and Cs2 Ag As S4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 1996 8 3 721 726 CMATEX
+_publ_author_name
+;
+Wood, P.T.;Schimek, G.L.;Kolis, J.W.
+;
+_cell_length_a                     10.539(3)
+_cell_length_b                     7.234(3)
+_cell_length_c                     12.777(3)
+_cell_angle_alpha                  90
+_cell_angle_beta                   101.96(2)
+_cell_angle_gamma                  90
+_cell_volume                       952.96
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.0377
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ag1+	1
+Cs1+	1
+S2-	-2
+Sb3+	3
+Sb5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cs1 Cs1+ 2 e 0.5434(2) 0.250 0.6608(2) 1. 0 0.037(1) 
+Cs2 Cs1+ 2 e 0.4194(2) 0.250 0.0732(2) 1. 0 0.035(1) 
+Cs3 Cs1+ 2 e 0.8516(2) 0.250 0.4456(2) 1. 0 0.040(1) 
+Sb1 Sb3+ 2 e 0.8650(2) 0.750 0.2128(1) 1. 0 0.018(1) 
+Sb2 Sb3+ 2 e 0.8215(2) 0.250 0.1150(1) 1. 0 0.019(1) 
+Sb3 Sb5+ 2 e 0.2333(2) 0.250 0.3755(2) 1. 0 0.018(1) 
+Ag1 Ag1+ 4 f 0.1278(2) 0.5265(3) 0.1055(1) 1. 0 0.041(1) 
+S1 S2- 2 e -0.0887(7) 0.750 0.0310(5) 1. 0 0.024(3) 
+S2 S2- 4 f 0.6995(5) 0.4981(8) 0.1878(4) 1. 0 0.024(2) 
+S3 S2- 2 e 0.6912(7) 0.250 -0.0615(5) 1. 0 0.021(2) 
+S4 S2- 4 f 0.1246(6) 0.5143(8) 0.2983(4) 1. 0 0.035(2) 
+S5 S2- 2 e 0.4478(8) 0.250 0.3598(6) 1. 0 0.034(3) 
+S6 S2- 2 e 0.2063(9) 0.250 0.5508(6) 1. 0 0.032(3) 
+
+#End of data_55365-ICSD
+
+

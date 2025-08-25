@@ -1,0 +1,101 @@
+data_81999-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                81999
+_audit_creation_date               1999/11/30
+_audit_update_record               2006/04/01
+_chemical_name_systematic
+;
+Barium Aluminium Oxide (2.33/21.33/34.33) - Beta(II) - Supercell
+;
+_chemical_formula_structural       'Ba2.333 Al21.333 O34.333'
+_chemical_formula_sum              'Al21.333 Ba2.333 O34.333'
+_publ_section_title
+;
+Crystal/defect structures and phase stability in Ba hexaaluminates
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 1996 121 * 278 290 JSSCBI
+_publ_author_name                  'Park, J.-G.;Cormack, A.N.'
+_cell_length_a                     9.8835
+_cell_length_b                     9.8835
+_cell_length_c                     22.97009
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       1943.19
+_cell_formula_units_Z              3
+_symmetry_space_group_name_H-M     'P -6 2 m'
+_symmetry_Int_Tables_number        189
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -x+y, -z'
+  2	'x-y, -y, -z'
+  3	'y, x, -z'
+  4	'-x, -x+y, z'
+  5	'x-y, -y, z'
+  6	'y, x, z'
+  7	'-x+y, -x, -z'
+  8	'-y, x-y, -z'
+  9	'x, y, -z'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+Ba2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ba1 Ba2+ 2 c 0.3333 0.6667 0 1. 0 
+Ba2 Ba2+ 3 g 0.3297 0 0.5 1. 0 
+Ba3 Ba2+ 2 e 0 0 0.2336 1. 0 
+Al1 Al3+ 12 l 0.3208 0.4928 0.153 1. 0 
+Al2 Al3+ 12 l 0.1674 0.3328 0.3563 1. 0 
+Al3 Al3+ 6 i 0.4971 0 0.3565 1. 0 
+Al4 Al3+ 6 i 0.3471 0 0.231 1. 0 
+Al5 Al3+ 4 h 0.3333 0.6667 0.2781 1. 0 
+Al6 Al3+ 6 i 0.3626 0 0.0748 1. 0 
+Al7 Al3+ 4 h 0.3333 0.6667 0.4242 1. 0 
+Al8 Al3+ 2 e 0 0 0.4231 1. 0 
+Al9 Al3+ 6 i 0.666 0 0.2528 1. 0 
+Al10 Al3+ 6 i 0.8098 0 0.071 1. 0 
+O1 O2- 12 l 0.3555 0.1762 0.2106 1. 0 
+O2 O2- 6 i 0.5168 0 0.2024 1. 0 
+O3 O2- 12 l 0.6535 0.156 0.3028 1. 0 
+O4 O2- 6 i 0.7953 0 0.3073 1. 0 
+O5 O2- 12 l 0.1694 0.5071 0.1108 1. 0 
+O6 O2- 12 l 0.1654 0.4959 0.3958 1. 0 
+O7 O2- 6 i 0.1719 0 0.3972 1. 0 
+O8 O2- 4 h 0.3333 0.6667 0.1985 1. 0 
+O9 O2- 6 i 0.3346 0 0.3096 1. 0 
+O10 O2- 6 i 0.6661 0 0.116 1. 0 
+O11 O2- 6 i 0.6613 0 0.3914 1. 0 
+O12 O2- 3 f 0.3947 0 0 1. 0 
+O13 O2- 2 d 0.3333 0.6667 0.5 1. 0 
+O14 O2- 1 b 0 0 0.5 1. 0 
+O15 O2- 3 f 0.7658 0 0 1. 0 
+O16 O2- 6 i 0.1743 0 0.0832 1. 0 
+
+#End of data_81999-ICSD
+
+

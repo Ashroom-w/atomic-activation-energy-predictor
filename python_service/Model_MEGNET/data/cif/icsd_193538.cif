@@ -1,0 +1,76 @@
+data_193538-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                193538
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Bismuth Dizinc Vanadate'
+_chemical_formula_structural       'Bi Zn2 V O6'
+_chemical_formula_sum              'Bi1 O6 V1 Zn2'
+_publ_section_title
+;
+Bismuth zinc vanadate, Bi Zn2 V O6: New crystal structure type and 
+electronic structure
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2015 222 * 12 17 JSSCBI
+_publ_author_name
+;
+Nunes, Sayonara Eliziario;Wang, Chun-Hai;So, Karwei;Evans, John 
+S.O.;Evans, Ivana Radosavljevic
+;
+_cell_length_a                     6.88282(8)
+_cell_length_b                     5.72906(6)
+_cell_length_c                     8.9059(1)
+_cell_angle_alpha                  90.989(1)
+_cell_angle_beta                   130.130(1)
+_cell_angle_gamma                  99.548(1)
+_cell_volume                       261.17
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0281
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+O2-	-2
+V5+	5
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Bi1 Bi3+ 2 i 0.01108(31) 0.78508(25) 0.71693(19) 1. 0 1.99(3) 
+Zn1 Zn2+ 2 i 0.99798(98) 0.73601(80) 0.08602(60) 1. 0 1.99(3) 
+Zn2 Zn2+ 2 i 0.44086(89) 0.28142(61) 0.82736(57) 1. 0 1.99(3) 
+V1 V5+ 2 i 0.4240(11) 0.77298(91) 0.61438(82) 1. 0 1.99(3) 
+O1 O2- 2 i 0.7578(30) 0.8569(26) 0.1034(24) 1. 0 2.5(1) 
+O2 O2- 2 i 0.7686(35) 0.8875(28) 0.8081(25) 1. 0 2.5(1) 
+O3 O2- 2 i 0.8200(32) 0.3785(26) 0.0088(22) 1. 0 2.5(1) 
+O4 O2- 2 i 0.6870(31) 0.3357(25) 0.6175(23) 1. 0 2.5(1) 
+O5 O2- 2 i 0.3206(31) 0.0172(27) 0.6223(22) 1. 0 2.5(1) 
+O6 O2- 2 i 0.6887(28) 0.4467(29) 0.3131(23) 1. 0 2.5(1) 
+
+#End of data_193538-ICSD
+
+

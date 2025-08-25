@@ -1,0 +1,87 @@
+data_183802-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                183802
+_audit_creation_date               2012/08/01
+_chemical_name_systematic          'Tricobalt Tellurate'
+_chemical_formula_structural       'Co3 (Te O6)'
+_chemical_formula_sum              'Co3 O6 Te1'
+_publ_section_title
+;
+Temperature-dependent multi-k magnetic structure in multiferroic Co3 
+Te O6
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Research Bulletin' 2012 47 * 63 72 MRBUAC
+_publ_author_name
+;
+Ivanov, S.A.;Tellgren, R.;Ritter, C.;Nordblad, P.;Mathieu, R.;Andre, 
+G.;Golubko, N.v.;Politova, E.D.;Weil, M.
+;
+_cell_length_a                     14.8113(2)
+_cell_length_b                     8.8394(3)
+_cell_length_c                     10.3589(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   94.834(6)
+_cell_angle_gamma                  90.
+_cell_volume                       1351.39
+_cell_formula_units_Z              12
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0134
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Co2+	2
+O2-	-2
+Te6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Co1 Co2+ 4 e 0.5 -0.1848(6) 0.250 1. 0 0.67(3) 
+Co2 Co2+ 8 f 0.8561(5) -0.3556(4) 0.2321(5) 1. 0 0.77(1) 
+Co3 Co2+ 8 f 0.5233(3) -0.6526(4) 0.0419(3) 1. 0 0.54(1) 
+Co4 Co2+ 8 f 0.6651(3) -0.2931(4) 0.0573(5) 1. 0 0.48(1) 
+Co5 Co2+ 8 f 0.8005(3) -0.3621(4) 0.5699(4) 1. 0 0.51(3) 
+Te1 Te6+ 4 b 0 0.5 0.5 1. 0 0.38(3) 
+Te2 Te6+ 8 f 0.6621(3) -0.5011(2) 0.2998(3) 1. 0 0.43(4) 
+O1 O2- 8 f 0.9348(4) -0.3488(6) 0.5703(5) 1. 0 0.97(2) 
+O2 O2- 8 f 0.6014(4) -0.3418(6) 0.1995(5) 1. 0 1.19(2) 
+O3 O2- 8 f 0.5986(4) -0.6612(6) 0.1915(5) 1. 0 0.97(2) 
+O4 O2- 8 f 0.7406(4) -0.5237(6) 0.6618(5) 1. 0 1.19(4) 
+O5 O2- 8 f 0.9314(4) -0.5089(6) 0.3347(5) 1. 0 0.98(5) 
+O6 O2- 8 f 0.5842(4) -0.5137(6) 0.4412(5) 1. 0 1.09(5) 
+O7 O2- 8 f 0.9285(4) -0.6524(6) 0.5651(5) 1. 0 0.92(4) 
+O8 O2- 8 f 0.7407(4) -0.3403(6) 0.3914(5) 1. 0 1.26(5) 
+O9 O2- 8 f 0.7311(4) -0.6588(6) 0.3821(5) 1. 0 1.04(4) 
+
+#End of data_183802-ICSD
+
+

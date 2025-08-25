@@ -1,0 +1,94 @@
+data_238737-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238737
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Lead Dialuminium Disilicate'
+_chemical_formula_structural       'Pb Al2 Si2 O8'
+_chemical_formula_sum              'Al2 O8 Pb1 Si2'
+_publ_section_title
+;
+High-pressure equation of state and phase transition in Pb Al2 Si2 O8 
+feldspar
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'American Mineralogist' 2015 100 7 1568 1577 AMMIAY
+_publ_author_name
+;
+Curetti, Nadia;Benna, Piera;Bruno, Emiliano
+;
+_cell_length_a                     8.086(4)
+_cell_length_b                     12.73(4)
+_cell_length_c                     13.858(6)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   114.90(5)
+_cell_angle_gamma                  90.00
+_cell_volume                       1293.87
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'I 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.1448
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x, -y, z+1/2'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z+1/2'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+O2-	-2
+Pb2+	2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 8 f 0.2675(4) -0.0039(8) 0.07039(19) 1 0 0.062(5) 
+Al1 Al3+ 8 f -0.031(2) 0.186(3) 0.6166(13) 1 0 0.026(4) 
+Si1 Si4+ 8 f 0.0009(14) 0.174(3) 0.1080(8) 1 0 0.004(3) 
+Si2 Si4+ 8 f 0.6910(17) 0.113(3) 0.6719(10) 1 0 0.019(3) 
+Al2 Al3+ 8 f 0.675(2) 0.118(4) 0.1773(14) 1 0 0.035(5) 
+O1 O2- 8 f 0.014(4) 0.146(6) -0.002(2) 1 0 0.025(9) 
+O2 O2- 8 f 0.571(8) -0.004(4) 0.145(5) 1 0 0.08(2) 
+O3 O2- 8 f 0.796(4) 0.097(5) 0.596(2) 1 0 0.015(8) 
+O4 O2- 8 f 0.807(7) 0.152(14) 0.112(5) 1 0 0.09(2) 
+O5 O2- 8 f 0.013(6) 0.315(4) 0.649(4) 1 0 0.056(15) 
+O6 O2- 8 f -0.012(3) 0.303(4) 0.1190(19) 1 0 0.000(6) 
+O7 O2- 8 f 0.188(7) 0.145(11) 0.703(4) 1 0 0.08(2) 
+O8 O2- 8 f 0.164(5) 0.102(6) 0.196(2) 1 0 0.038(11) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.062(2) 0.085(15) 0.0283(14) 0.034(3) 0.0102(12) 0.036(3)
+#End of data_238737-ICSD
+
+

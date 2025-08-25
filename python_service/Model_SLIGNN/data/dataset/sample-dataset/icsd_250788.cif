@@ -1,0 +1,99 @@
+data_250788-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                250788
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Rubidium Gold(III) Tetrakis(iodate(V))
+;
+_chemical_formula_structural       'Rb Au (I O3)4'
+_chemical_formula_sum              'Au1 I4 O12 Rb1'
+_publ_section_title
+;
+Explorations of a series of second order nonlinear optical materials 
+based on monovalent metal gold(III) iodates
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2013 52 19 11551 11562 INOCAJ
+_publ_author_name
+;
+Huang, Chao;Hu, Chun-Li;Xu, Xiang;Yang, Bing-Ping;Mao, Jiang-Gao
+;
+_cell_length_a                     13.538(11)
+_cell_length_b                     5.474(4)
+_cell_length_c                     8.394(6)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   108.993(9)
+_cell_angle_gamma                  90.00
+_cell_volume                       588.18
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'C 1 2 1'
+_symmetry_Int_Tables_number        5
+_refine_ls_R_factor_all            0.0565
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'x, y, z'
+  3	'-x+1/2, y+1/2, -z'
+  4	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Au3+	3
+I5+	5
+O2-	-2
+Rb1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 2 a 0.5000 0.5519(8) 1.0000 1 0 0.0188(7) 
+Au1 Au3+ 2 b 0.0000 0.21743(15) 0.5000 1 0 0.0085(3) 
+I1 I5+ 4 c 0.17766(10) 0.4778(3) 0.83235(15) 1 0 0.0099(4) 
+I2 I5+ 4 c -0.15342(10) 0.5272(3) 0.65481(15) 1 0 0.0112(4) 
+O1 O2- 4 c 0.1012(12) 0.187(4) 0.735(2) 1 0 0.025(4) 
+O2 O2- 4 c 0.2956(11) 0.390(3) 0.803(2) 1 0 0.015(3) 
+O3 O2- 4 c 0.1996(12) 0.354(3) 1.043(2) 1 0 0.017(3) 
+O4 O2- 4 c -0.0317(13) 0.600(3) 0.799(2) 1 0 0.019(4) 
+O5 O2- 4 c -0.1441(13) 0.699(4) 0.481(2) 1 0 0.024(4) 
+O6 O2- 4 c -0.1194(11) 0.218(3) 0.587(2) 1 0 0.015(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Rb1 Rb1+ 0.0212(13) 0.0170(15) 0.0158(15) 0.000 0.0028(11) 0.000
+Au1 Au3+ 0.0144(5) 0.0089(6) 0.0010(5) 0.000 0.0011(3) 0.000
+I1 I5+ 0.0155(6) 0.0114(8) 0.0016(6) 0.0014(4) 0.0013(5) 0.0012(4)
+I2 I5+ 0.0166(6) 0.0129(8) 0.0029(6) 0.0011(5) 0.0017(5) -0.0015(5)
+O1 O2- 0.025(8) 0.033(11) 0.012(7) 0.004(8) 0.000(6) -0.008(9)
+O2 O2- 0.018(7) 0.010(8) 0.016(8) 0.001(6) 0.005(6) -0.006(7)
+O3 O2- 0.019(4) 0.016(4) 0.015(4) 0.000(3) 0.005(3) 0.001(3)
+O4 O2- 0.020(4) 0.019(5) 0.018(5) -0.001(3) 0.005(3) -0.001(3)
+O5 O2- 0.031(5) 0.024(6) 0.016(5) -0.001(5) 0.007(4) 0.003(5)
+O6 O2- 0.018(6) 0.008(7) 0.024(8) -0.004(6) 0.014(6) -0.006(7)
+#End of data_250788-ICSD
+
+

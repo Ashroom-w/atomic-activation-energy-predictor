@@ -1,0 +1,90 @@
+data_85130-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                85130
+_audit_creation_date               1999/06/02
+_audit_update_record               2006/04/01
+_chemical_name_systematic          'Silver Antimony Disulfide'
+_chemical_formula_structural       'Ag Sb S2'
+_chemical_formula_sum              'Ag1 S2 Sb1'
+_chemical_name_mineral             Miargyrite
+_publ_section_title
+;
+Crystal structure refinement of miargyrite, Ag Sb S2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Mineralogical Magazine (1969-)' 1997 61 * 671 675 MNLMBB
+_publ_author_name                  'Smith, J.V.;Pluth, J.J.;Han, S.-X.'
+_cell_length_a                     12.824(1)
+_cell_length_b                     4.4060(3)
+_cell_length_c                     13.193(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   98.567(6)
+_cell_angle_gamma                  90.
+_cell_volume                       737.12
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'C 1 2 1'
+_symmetry_Int_Tables_number        5
+_refine_ls_R_factor_all            0.049
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'x, y, z'
+  3	'-x+1/2, y+1/2, -z'
+  4	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ag1+	1
+S2-	-2
+Sb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ag1 Ag1+ 2 a 0 0 0 1. 0 
+Ag2 Ag1+ 2 b 0 0.9409(3) 0.5 1. 0 
+Ag3 Ag1+ 4 c 0.00047(7) 0.4700(8) 0.24993(7) 1. 0 
+Sb1 Sb3+ 4 c 0.25543(4) 0.9306(7) 0.37660(3) 1. 0 
+Sb2 Sb3+ 4 c 0.74466(4) 0.9998(7) 0.12335(3) 1. 0 
+S1 S2- 4 c 0.14338(13) 0.314(1) 0.44958(11) 1. 0 
+S2 S2- 4 c 0.85659(13) 0.6144(10) 0.05053(11) 1. 0 
+S3 S2- 4 c 0.11168(13) 0.1438(11) 0.16765(13) 1. 0 
+S4 S2- 4 c 0.88833(14) 0.7853(11) 0.33252(13) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ag1 Ag1+ 0.0258(3) 0.0453(11) 0.0331(4) 0 -0.0021(3) 0
+Ag2 Ag1+ 0.0249(3) 0.0474(10) 0.0382(4) 0 0.0008(3) 0
+Ag3 Ag1+ 0.0347(2) 0.0615(3) 0.0408(2) 0.0150(2) 0.0143(2) -0.0113(2)
+Sb1 Sb3+ 0.0236(2) 0.0212(3) 0.0153(2) -0.0010(2) 0.0037(1) -0.0009(2)
+Sb2 Sb3+ 0.0232(2) 0.0196(3) 0.0152(2) 0.0002(2) 0.0035(1) -0.0001(2)
+S1 S2- 0.0184(5) 0.0215(13) 0.0169(5) -0.0019(10) 0.0029(4) 0.0004(10)
+S2 S2- 0.0184(5) 0.0266(12) 0.0164(5) 0.0022(10) 0.0019(4) -0.0008(9)
+S3 S2- 0.0213(6) 0.0227(13) 0.0218(6) -0.0005(10) 0.0075(5) 0.0004(11)
+S4 S2- 0.0219(7) 0.0298(14) 0.0218(6) 0.0032(10) 0.0076(5) 0.0035(11)
+#End of data_85130-ICSD
+
+

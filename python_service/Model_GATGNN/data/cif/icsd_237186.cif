@@ -1,0 +1,78 @@
+data_237186-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                237186
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Distrontium Praseodymium Tetraoxide
+;
+_chemical_formula_structural       'Sr2 Pr O4'
+_chemical_formula_sum              'O4 Pr1 Sr2'
+_publ_section_title
+;
+Thermochemistry of Sr2 Ce1-x Prx O4 (x = 0, 0.2, 0.5, 0.8, and 1): 
+Variable-temperature and -atmosphere in-situ and ex-situ powder X-ray 
+diffraction studies and their physical properties
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2012 51 16 8973 8981 INOCAJ
+_publ_author_name
+;
+Kan, Wang Hay;Thangadurai, Venkataraman
+;
+_cell_length_a                     6.12240(7)
+_cell_length_b                     10.3555(1)
+_cell_length_c                     3.59728(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       228.07
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P b a m'
+_symmetry_Int_Tables_number        55
+_refine_ls_R_factor_all            0.0575
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z'
+  3	'x, y, -z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'x+1/2, -y+1/2, -z'
+  7	'-x, -y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ce4+	4
+O2-	-2
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sr1 Sr2+ 4 h 0.0635(2) 0.6797(2) 0.5 1. 0 0.0029(7) 
+Ce1 Ce4+ 2 a 0 0 0 1. 0 0.0029(7) 
+O1 O2- 4 g 0.854(2) 0.804(1) 0 1. 0 0.002(3) 
+O2 O2- 4 h 0.233(1) -0.0438(9) 0.5 1. 0 0.002(4) 
+
+#End of data_237186-ICSD
+
+

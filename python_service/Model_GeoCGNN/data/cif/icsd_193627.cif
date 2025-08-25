@@ -1,0 +1,98 @@
+data_193627-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                193627
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Calcium Selenate'
+_chemical_formula_structural       'Ca (Se O4)'
+_chemical_formula_sum              'Ca1 O4 Se1'
+_publ_section_title
+;
+Crystal structures of three Ca Se O4 polymorphs and their 
+mineralogical relationships
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Neues Jahrbuch fuer Mineralogie. Abhandlungen (Band-Nr) (1950-)'
+ 2014 191 2 215 223 NJMIAK
+_publ_author_name
+;
+Pristacz, H.;Talla, D.;Preuschl, F.;Giester, G.;Wildner, M.
+;
+_cell_length_a                     7.192(1)
+_cell_length_b                     14.404(2)
+_cell_length_c                     6.398(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       662.79
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'C m c a'
+_symmetry_Int_Tables_number        64
+_refine_ls_R_factor_all            0.02
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y+1/2, z+1/2'
+  2	'-x, y+1/2, -z+1/2'
+  3	'-x, y, z'
+  4	'-x, -y, -z'
+  5	'x, y+1/2, -z+1/2'
+  6	'x, -y+1/2, z+1/2'
+  7	'x, -y, -z'
+  8	'x, y, z'
+  9	'-x+1/2, -y, z+1/2'
+ 10	'-x+1/2, y, -z+1/2'
+ 11	'-x+1/2, y+1/2, z'
+ 12	'-x+1/2, -y+1/2, -z'
+ 13	'x+1/2, y, -z+1/2'
+ 14	'x+1/2, -y, z+1/2'
+ 15	'x+1/2, -y+1/2, -z'
+ 16	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ca2+	2
+O2-	-2
+Se6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ca1 Ca2+ 8 f 0 0.37523(2) 0.38050(5) 1. 0 0.00917(7) 
+Se1 Se6+ 8 f 0 0.123228(10) 0.38410(2) 1. 0 0.00771(6) 
+O1 O2- 8 f 0 0.21804(8) 0.2435(2) 1. 0 0.0153(2) 
+O2 O2- 8 f 0 0.03912(8) 0.21179(19) 1. 0 0.0132(2) 
+O3 O2- 16 g 0.17826(12) 0.11928(5) 0.54271(15) 1. 0 0.01401(16) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ca1 Ca2+ 0.00896(14) 0.01073(13) 0.00781(13) 0. 0. -0.00063(9)
+Se1 Se6+ 0.00810(8) 0.00852(8) 0.00651(8) 0. 0. 0.00004(4)
+O1 O2- 0.0239(6) 0.0099(5) 0.0122(5) 0. 0. 0.0030(4)
+O2 O2- 0.0199(6) 0.0100(4) 0.0097(5) 0. 0. -0.0026(4)
+O3 O2- 0.0093(3) 0.0218(4) 0.0110(3) 0.0000(3) -0.0029(3) -0.0001(3)
+#End of data_193627-ICSD
+
+

@@ -1,0 +1,99 @@
+data_427954-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                427954
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Cesium Pentaborate - Hp'
+_chemical_formula_structural       'Cs B5 O8'
+_chemical_formula_sum              'B5 Cs1 O8'
+_publ_section_title
+;
+HP-CsB5O8: synthesis and characterization of an outstanding borate 
+exhibiting the simultaneous linkage of all structural units of 
+borates
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry - A European Journal' 2014 20 51 17059 17067 CEUJED
+_publ_author_name
+;
+Sohr, Gerhard;Toebbens, Daniel M.;Schmedt auf der Guenne, 
+Joern;Huppertz, Hubert
+;
+_cell_length_a                     7.8969(2)
+_cell_length_b                     9.6119(2)
+_cell_length_c                     8.3634(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       634.81
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0284
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Cs1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cs1 Cs1+ 4 c 0.045881(15) 0.2500 0.287132(17) 1 0 0.01743(5) 
+O1 O2- 4 c 0.85078(16) 0.2500 0.71427(16) 1 0 0.0063(2) 
+O2 O2- 8 d 0.81781(12) 0.53612(12) 0.26338(12) 1 0 0.0105(2) 
+O3 O2- 8 d 0.64213(12) 0.62721(10) 0.47012(12) 1 0 0.0101(2) 
+O4 O2- 4 c 0.60014(15) 0.2500 0.61357(18) 1 0 0.0071(3) 
+O5 O2- 8 d 0.79713(11) 0.41673(10) 0.50315(12) 1 0 0.00897(19) 
+B1 B3+ 4 c 0.5885(2) 0.7500 0.3851(3) 1 0 0.0069(4) 
+B2 B3+ 8 d 0.76922(17) 0.63651(16) 0.14950(19) 1 0 0.0072(3) 
+B3 B3+ 8 d 0.75028(18) 0.52878(16) 0.41456(19) 1 0 0.0080(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cs1 Cs1+ 0.01572(7) 0.02064(9) 0.01593(8) 0.000 0.00081(5) 0.000
+O1 O2- 0.0082(5) 0.0053(6) 0.0053(6) 0.000 -0.0007(5) 0.000
+O2 O2- 0.0167(5) 0.0088(5) 0.0060(4) 0.0049(4) 0.0025(4) 0.0019(4)
+O3 O2- 0.0131(4) 0.0096(5) 0.0076(5) 0.0044(4) 0.0022(4) 0.0025(4)
+O4 O2- 0.0065(5) 0.0053(6) 0.0096(7) 0.000 -0.0004(5) 0.000
+O5 O2- 0.0128(4) 0.0067(5) 0.0074(4) 0.0020(3) 0.0017(4) 0.0036(4)
+B1 B3+ 0.0082(7) 0.0080(10) 0.0043(9) 0.000 0.0008(7) 0.000
+B2 B3+ 0.0089(6) 0.0059(7) 0.0067(6) 0.0015(5) 0.0003(5) -0.0008(5)
+B3 B3+ 0.0090(6) 0.0076(7) 0.0076(7) -0.0018(5) -0.0010(5) -0.0003(6)
+#End of data_427954-ICSD
+
+

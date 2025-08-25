@@ -1,0 +1,99 @@
+data_71055-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                71055
+_audit_creation_date               1993/01/06
+_chemical_name_systematic
+;
+Silver Bismuth(III) Bismuth(V) Oxide (25/2/1/18)
+;
+_chemical_formula_structural       'Ag25 Bi2 Bi O18'
+_chemical_formula_sum              'Ag25 Bi3 O18'
+_publ_section_title
+;
+Ag25Bi3O18, eine potentiell valenzinstabile Bi(III)/ Bi(V) - 
+Verbindung
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Angewandte Chemie (German Edition)' 1991 103 7 841 842 ANCEAD
+_publ_author_name                  'Bortz, M.;Jansen, M.'
+_cell_length_a                     11.5887(2)
+_cell_length_b                     11.5887(2)
+_cell_length_c                     6.2386(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       725.58
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -3'
+_symmetry_Int_Tables_number        147
+_refine_ls_R_factor_all            0.039
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, x, -z'
+  2	'y, -x+y, -z'
+  3	'-x, -y, -z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ag1+	1
+Bi3+	3
+Bi5+	5
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Bi1 Bi3+ 2 d 0.3333 0.6667 0.23926(7) 1. 0 
+Bi2 Bi5+ 1 b 0 0 0.5 1. 0 
+Ag1 Ag1+ 3 e 0.5 0 0 1. 0 
+Ag2 Ag1+ 6 g 0.24912(7) 0.26084(7) 0.14973(12) 1. 0 
+Ag3 Ag1+ 6 g 0.31006(6) 0.25060(7) 0.65559(13) 1. 0 
+Ag4 Ag1+ 6 g 0.48338(7) 0.23058(6) 0.24704(10) 1. 0 
+Ag5 Ag1+ 3 f 0.5 0 0.5 1. 0 
+Ag6 Ag1+ 1 a 0 0 0 1. 0 
+O1 O2- 6 g 0.30748(63) 0.46016(59) 0.06485(96) 1. 0 
+O2 O2- 6 g 0.10065(63) 0.17122(61) 0.6999(11) 1. 0 
+O3 O2- 6 g 0.18582(54) 0.51324(57) 0.45593(92) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Bi1 Bi3+ 0.0113(2) 0.0113(2) 0.0115(2) 0.0057(1) 0 0
+Bi2 Bi5+ 0.0078(2) 0.0078(2) 0.0089(3) 0.0039(1) 0 0
+Ag1 Ag1+ 0.0225(4) 0.0204(4) 0.0197(4) 0.0100(4) -.0013(3) 0.0014(3)
+Ag2 Ag1+ 0.0218(3) 0.0212(3) 0.0312(4) 0.0115(3) 0.0069(3) 0.0104(2)
+Ag3 Ag1+ 0.0143(3) 0.0202(3) 0.0387(4) 0.0063(2) 0.0041(3) 0.0040(3)
+Ag4 Ag1+ 0.0196(3) 0.0217(3) 0.0167(3) 0.0102(2) -.0013(2) -.0025(2)
+Ag5 Ag1+ 0.0190(4) 0.0157(4) 0.0260(5) 0.0059(3) -.0078(3) -.0024(3)
+Ag6 Ag1+ 0.0545(8) 0.0545(8) 0.0124(7) 0.0273(4) 0 0
+O1 O2- 0.0249(31) 0.0181(28) 0.0193(27) 0.0112(25) -.0014(23) -.0016(22)
+O2 O2- 0.0199(29) 0.0171(28) 0.0287(32) 0.0077(24) 0.0004(24) -.0112(25)
+O3 O2- 0.0092(23) 0.0154(26) 0.0217(28) 0.0030(21) 0.0017(20) 0.0037(21)
+#End of data_71055-ICSD
+
+

@@ -1,0 +1,83 @@
+data_248250-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                248250
+_audit_creation_date               2011/02/01
+_chemical_name_systematic          'Bismuth Gallium Oxide (2/4/9)'
+_chemical_formula_structural       'Bi2 Ga4 O9'
+_chemical_formula_sum              'Bi2 Ga4 O9'
+_publ_section_title
+;
+Persistence of the stereochemical activity of the Bi(3+) lone 
+electron pair in Bi2 Ga4 O9 up to 50 GPa and crystal structure of the 
+high-pressure phase
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section B: Structural Science'
+ 2010 66 3 323 337 ASBSDK
+_publ_author_name
+;
+Friedrich, A.;Juarez Arellano, E.A.;Haussuehl, E.;Boehler, 
+R.;Winkler, B.;Wiehl, L.;Morgenroth, W.;Burianek, M.;Muehlberg, M.
+;
+_cell_length_a                     6.7050(10)
+_cell_length_b                     8.107(2)
+_cell_length_c                     11.393(2)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       619.29
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b n m'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0363
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, z'
+  2	'x, y, -z+1/2'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'x+1/2, -y+1/2, -z'
+  6	'-x, -y, z+1/2'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Ga3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 8 d 0.38052(7) 0.16686(6) 0.02679(7) 1 0 0.0042(2) 
+Ga1 Ga3+ 8 d -0.0282(2) 0.01046(19) 0.1241(2) 1 0 0.0036(4) 
+Ga2 Ga3+ 4 c 0.1331(3) 0.3431(3) 0.2500 1 0 0.0041(5) 
+Ga3 Ga3+ 4 c 0.6217(3) 0.2104(3) 0.2500 1 0 0.0040(5) 
+O1 O2- 8 d 0.3268(14) 0.4254(12) 0.0173(12) 1 0 0.003(2) 
+O2 O2- 4 c 0.4034(19) 0.3813(17) 0.2500 1 0 0.005(3) 
+O3 O2- 4 c 0.827(2) 0.073(2) 0.2500 1 0 0.015(4) 
+O4 O2- 8 d 0.0970(13) 0.2202(12) 0.1203(13) 1 0 0.005(2) 
+O5 O2- 8 d 0.6799(14) 0.3123(12) 0.1132(16) 1 0 0.010(2) 
+O6 O2- 4 c 0.076(2) 0.5592(18) 0.2500 1 0 0.012(4) 
+
+#End of data_248250-ICSD
+
+

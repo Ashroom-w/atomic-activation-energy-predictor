@@ -1,0 +1,110 @@
+data_290966-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                290966
+_audit_creation_date               2014/08/01
+_chemical_name_systematic
+;
+Iron Dititanium Tris(orthophosphate)
+;
+_chemical_formula_structural       'Fe0.5 Ti2 (P O4)3'
+_chemical_formula_sum              'Fe0.5 O12 P3 Ti2'
+_publ_section_title
+;
+Iron titanium phosphates as high-specific-capacity electrode 
+materials for lithium ion batteries
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Alloys and Compounds' 2014 585 * 434 441 JALCEU
+_publ_author_name
+;
+Essehli, R.;El Bali, B.;Faik, A.;Naji, M.;Benmokhtar, S.;Zhong, 
+Y.R.;Su, L.W.;Zhou, Z.;Kim, J.;Kang, K.;Dusek, M.
+;
+_cell_length_a                     8.513(3)
+_cell_length_b                     8.513(3)
+_cell_length_c                     21.011(6)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       1318.69
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'R -3 H'
+_symmetry_Int_Tables_number        148
+_refine_ls_R_factor_all            0.0181
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, x, -z'
+  2	'y, -x+y, -z'
+  3	'-x, -y, -z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+  7	'x-y+2/3, x+1/3, -z+1/3'
+  8	'x-y+1/3, x+2/3, -z+2/3'
+  9	'y+2/3, -x+y+1/3, -z+1/3'
+ 10	'y+1/3, -x+y+2/3, -z+2/3'
+ 11	'-x+2/3, -y+1/3, -z+1/3'
+ 12	'-x+1/3, -y+2/3, -z+2/3'
+ 13	'-x+y+2/3, -x+1/3, z+1/3'
+ 14	'-x+y+1/3, -x+2/3, z+2/3'
+ 15	'-y+2/3, x-y+1/3, z+1/3'
+ 16	'-y+1/3, x-y+2/3, z+2/3'
+ 17	'x+2/3, y+1/3, z+1/3'
+ 18	'x+1/3, y+2/3, z+2/3'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Fe2+	2
+O2-	-2
+P5+	5
+Ti4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Fe1 Fe2+ 3 a 0.66667 0.3333 0.3333 1. 0 0.0151(3) 
+Ti1 Ti4+ 6 c 0.66667 0.3333 0.18603(3) 1. 0 0.0045(2) 
+Ti2 Ti4+ 6 c 0.33333 -0.3333 0.30204(3) 1. 0 0.0046(2) 
+P1 P5+ 18 f 0.71545(8) 0.00594(9) 0.25306(3) 1. 0 0.0047(3) 
+O1 O2- 18 f 0.5342(3) -0.1695(3) 0.25211(9) 1. 0 0.0105(7) 
+O2 O2- 18 f 0.6819(2) 0.1684(3) 0.25288(9) 1. 0 0.0083(7) 
+O3 O2- 18 f 0.8494(3) 0.3265(3) 0.14123(9) 1. 0 0.0096(7) 
+O4 O2- 18 f 0.8301(3) 0.0280(3) 0.31078(10) 1. 0 0.0140(8) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Fe1 Fe2+ 0.0189(4) 0.0189(4) 0.0073(4) 0.00946(18) 0. 0.
+Ti1 Ti4+ 0.0052(3) 0.0052(3) 0.0031(3) 0.00258(14) 0. 0.
+Ti2 Ti4+ 0.0045(3) 0.0045(3) 0.0047(4) 0.0227(14) 0. 0.
+P1 P5+ 0.0044(4) 0.0046(3) 0.0054(3) 0.0025(3) 0.0004(2) 0.0012(2)
+O1 O2- 0.0078(8) 0.0091(9) 0.0113(9) 0.0017(8) 0.0030(8) 0.0001(8)
+O2 O2- 0.0129(9) 0.0083(9) 0.0072(8) 0.0079(7) 0.0019(7) 0.0020(7)
+O3 O2- 0.0094(9) 0.0096(9) 0.0101(9) 0.0051(8) 0.0046(7) 0.0011(7)
+O4 O2- 0.0158(11) 0.0169(11) 0.0124(9) 0.0105(8) -0.0054(8) -0.0002(8)
+#End of data_290966-ICSD
+
+

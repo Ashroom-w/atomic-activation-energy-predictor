@@ -1,0 +1,103 @@
+data_109757-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                109757
+_audit_creation_date               2008/02/01
+_chemical_name_systematic
+;
+Hexapotassium Dioxalatotetracosaoxohexamolybdodivanadate Hexahydrate
+;
+_chemical_formula_structural       'K6 (Mo6 V2 O24 (C2 O4)2) (H2 O)6'
+_chemical_formula_sum              'C4 H12 K6 Mo6 O38 V2'
+_publ_section_title
+;
+Synthesis of molybdovanadates coordinated by oxalato ligands. The 
+crystal structure of K6 (Mo6 V2 O24 (C2 O4)2) * 6(H2 O)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Coordination Chemistry' 2002 55 * 705 710 JCCMBQ
+_publ_author_name
+;
+Cindric, M.;Strukan, N.;Vrdoljak, V.;Devcic, M.;Kamenar, B.
+;
+_cell_length_a                     13.8123(17)
+_cell_length_b                     12.1828(11)
+_cell_length_c                     21.147(2)
+_cell_angle_alpha                  90
+_cell_angle_beta                   92.617(9)
+_cell_angle_gamma                  90
+_cell_volume                       3554.75
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'I 1 2/a 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0428
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z'
+  2	'-x, -y, -z'
+  3	'-x+1/2, y, -z'
+  4	'x, y, z'
+  5	'x, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z+1/2'
+  7	'-x, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C3+	3
+H1+	1
+K1+	1
+Mo6+	6
+O2-	-2
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Mo1 Mo6+ 8 f 0.65694(3) 0.82904(4) 0.27700(2) 1. 0 
+Mo2 Mo6+ 8 f 0.77479(4) 0.65789(4) 0.37821(2) 1. 0 
+Mo3 Mo6+ 8 f 0.66644(4) 0.49715(4) 0.27630(2) 1. 0 
+V1 V5+ 8 f 0.82035(7) 0.95095(8) 0.37356(5) 1. 0 
+K1 K1+ 8 f 0.88507(13) 0.31768(13) 0.31709(8) 1. 0 
+K2 K1+ 8 f 0.55034(11) 0.30554(14) 0.38224(8) 1. 0 
+K3 K1+ 8 f 0.53322(14) 0.86521(19) 0.45015(8) 1. 0 
+O1 O2- 8 f 0.6999(3) 0.6765(3) 0.28332(17) 1. 0 
+O2 O2- 8 f 0.5580(3) 0.8302(3) 0.3227(2) 1. 0 
+O3 O2- 8 f 0.7079(3) 0.9700(3) 0.28351(19) 1. 0 
+O4 O2- 8 f 0.6085(3) 0.8260(3) 0.19920(18) 1. 0 
+O5 O2- 8 f 0.6772(3) 0.6567(4) 0.4252(2) 1. 0 
+O6 O2- 8 f 0.8238(3) 1.1152(3) 0.38017(19) 1. 0 
+O7 O2- 8 f 0.7025(3) 0.9828(3) 0.4229(2) 1. 0 
+O8 O2- 8 f 0.5635(3) 0.5131(4) 0.3178(2) 1. 0 
+O9 O2- 8 f 0.7652(3) 0.8160(3) 0.35773(18) 1. 0 
+O10 O2- 8 f 0.7646(3) 0.5132(3) 0.3452(2) 1. 0 
+O11 O2- 8 f 0.6065(3) 0.5368(3) 0.19312(18) 1. 0 
+O12 O2- 8 f 0.8739(3) 0.6540(4) 0.4292(2) 1. 0 
+O13 O2- 8 f 0.6787(4) 0.3581(4) 0.2684(2) 1. 0 
+O14 O2- 8 f 0.8985(3) 0.9214(4) 0.4288(2) 1. 0 
+O15 O2- 8 f 0.7463(3) 1.2635(4) 0.4108(2) 1. 0 
+O16 O2- 8 f 0.6139(3) 1.1160(4) 0.4648(2) 1. 0 
+C1 C3+ 8 f 0.7559(4) 1.1639(6) 0.4076(3) 1. 0 
+C2 C3+ 8 f 0.6821(4) 1.0830(5) 0.4356(3) 1. 0 
+O17 O2- 8 f 0.5741(3) 0.1287(4) 0.3067(2) 1. 0 
+O18 O2- 8 f 0.4694(4) 0.6552(5) 0.4360(3) 1. 0 
+O19 O2- 8 f 0.6428(5) 0.4385(5) 0.4752(3) 1. 0 
+#Position of  Element of H Is Undetermined.
+#End of data_109757-ICSD
+
+

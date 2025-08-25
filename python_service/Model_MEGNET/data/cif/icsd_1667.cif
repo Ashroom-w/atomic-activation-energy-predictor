@@ -1,0 +1,105 @@
+data_1667-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                1667
+_audit_creation_date               1980/01/01
+_audit_update_record               2012/08/01
+_chemical_name_systematic
+;
+Tetracopper Oxide Bis(phosphate(V))
+;
+_chemical_formula_structural       'Cu4 O (P O4)2'
+_chemical_formula_sum              'Cu4 O9 P2'
+_publ_section_title
+;
+The crystal structure of  Cu4 (P O4)2 O
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 1978 25 * 49 57 JSSCBI
+_publ_author_name
+;
+Anderson, J.B.;Shoemaker, G.L.;Kostiner, E.
+;
+_cell_length_a                     7.5393(8)
+_cell_length_b                     8.1021(9)
+_cell_length_c                     6.2764(8)
+_cell_angle_alpha                  113.65(1)
+_cell_angle_beta                   98.42(1)
+_cell_angle_gamma                  74.19(1)
+_cell_volume                       337.6
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.046
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu2+ 2 i 0.6182(1) 0.5864(1) 0.9346(1) 1. 0 
+Cu2 Cu2+ 2 i 0.3314(1) 0.9384(1) 0.7841(1) 1. 0 
+Cu3 Cu2+ 2 i 0.8940(1) 0.7568(1) 0.8716(1) 1. 0 
+Cu4 Cu2+ 2 i 0.8725(1) 0.7629(1) 0.3557(1) 1. 0 
+P1 P5+ 2 i 0.7363(2) 0.1498(2) 0.7790(2) 1. 0 
+P2 P5+ 2 i 0.7845(2) 0.4195(2) 0.4193(2) 1. 0 
+O1 O2- 2 i 0.9274(7) 0.1912(7) 0.8476(8) 1. 0 
+O2 O2- 2 i 0.7013(7) 0.0257(6) 0.8957(8) 1. 0 
+O3 O2- 2 i 0.5845(6) 0.3330(6) 0.8467(8) 1. 0 
+O4 O2- 2 i 0.2739(6) 0.9621(6) 0.4845(7) 1. 0 
+O5 O2- 2 i 0.7806(6) 0.5342(6) 0.6831(8) 1. 0 
+O6 O2- 2 i 0.3768(6) 0.6730(6) 0.6703(8) 1. 0 
+O7 O2- 2 i 0.7953(7) 0.5349(6) 0.2841(8) 1. 0 
+O8 O2- 2 i 0.9677(6) 0.2612(6) 0.3778(7) 1. 0 
+O9 O2- 2 i 0.2735(6) 0.2050(5) 0.9061(7) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_B_11
+_atom_site_aniso_B_22
+_atom_site_aniso_B_33
+_atom_site_aniso_B_12
+_atom_site_aniso_B_13
+_atom_site_aniso_B_23
+Cu1 Cu2+ 0.92(4) 0.56(3) 1.11(3) -.31(2) 0.51(2) -.07(2)
+Cu2 Cu2+ 0.96(4) 0.41(3) 0.77(3) 0.00(2) 0.11(2) 0.18(2)
+Cu3 Cu2+ 0.86(4) 1.00(3) 0.89(3) -.33(2) 0.34(2) 0.80(2)
+Cu4 Cu2+ 1.40(4) 0.64(3) 1.20(4) -.29(2) -.50(2) 0.45(2)
+P1 P5+ 0.55(5) 0.40(5) 0.70(5) 0.05(4) 0.10(4) 0.18(4)
+P2 P5+ 0.46(5) 0.34(5) 0.75(5) -.02(4) 0.11(4) 0.14(4)
+O1 O2- 0.61(20) 1.52(15) 1.18(17) -.04(14) -.01(15) 0.22(13)
+O2 O2- 1.83(20) 0.57(15) 1.18(17) 0.18(14) 0.46(15) 0.47(13)
+O3 O2- 0.55(15) 0.42(14) 1.30(17) 0.11(12) 0.26(9) 0.24(12)
+O4 O2- 1.25(18) 0.66(15) 0.67(15) -.08(13) 0.16(13) 0.04(12)
+O5 O2- 0.95(17) 0.84(15) 0.90(16) -.17(13) 0.48(13) -.09(12)
+O6 O2- 0.44(15) 0.44(14) 1.30(17) 0.07(12) 0.10(13) 0.16(12)
+O7 O2- 1.22(18) 0.86(16) 1.33(18) -.42(14) -.11(13) 0.62(13)
+O8 O2- 0.66(16) 0.69(17) 0.68(15) 0.08(12) 0.17(12) 0.16(12)
+O9 O2- 0.62(15) 0.43(14) 0.89(15) -.12(12) 0.10(12) 0.18(12)
+#End of data_1667-ICSD
+
+

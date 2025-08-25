@@ -1,0 +1,107 @@
+data_1728-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                1728
+_audit_creation_date               1980/01/01
+_audit_update_record               2012/08/01
+_chemical_name_systematic
+;
+Dipotassium Tellurium(IV) Phyllo-tellurate
+;
+_chemical_formula_structural       'K2 Te (Te3 O12)'
+_chemical_formula_sum              'K2 O12 Te4'
+_publ_section_title
+;
+Structure cristalline d un oxotellurate mixte, Te(IV) et Te(VI): K2 
+Te(IV) Te3(VI) O12. Pentacoordination du tellure(IV) par les atomes 
+d'oxygene
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1978 34 * 1782 1786 ACBCAR
+_publ_author_name
+;
+Daniel, F.;Moret, J.;Maurin, M.;Philippot, E.
+;
+_cell_length_a                     12.360(4)
+_cell_length_b                     7.248(2)
+_cell_length_c                     11.967(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   105.68(2)
+_cell_angle_gamma                  90.
+_cell_volume                       1032.17
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.022
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+O2-	-2
+Te4+	4
+Te6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Te1 Te6+ 2 b 0.5 0 0 1. 0 0 
+Te2 Te6+ 2 c 0 0 0.5 1. 0 0 
+Te3 Te6+ 4 e 0.25 0.25 0 1. 0 0 
+Te4 Te6+ 4 f 0.25 0.25 0.5 1. 0 0 
+Te5 Te4+ 4 i 0.7344(5) 0 0.2579(5) 1. 0 0 
+K1 K1+ 4 i 0.5660(3) 0 0.6917(3) 1. 0 0 
+K2 K1+ 4 i 0.9190(2) 0 0.8175(2) 1. 0 0 
+O1 O2- 4 i 0.5833(6) 0 0.1595(6) 1. 0 0.67 
+O2 O2- 4 i 0.7435(6) 0 0.5568(5) 1. 0 0.59 
+O3 O2- 4 i 0.8022(6) 0 0.0196(6) 1. 0 1.23 
+O4 O2- 4 i -.0025(7) 0 0.3490(7) 1. 0 1.62 
+O5 O2- 8 j 0.6666(4) 0.1852(6) 0.3452(4) 1. 0 0.6 
+O6 O2- 8 j 0.2531(4) 0.2425(6) 0.1560(4) 1. 0 0.9 
+O7 O2- 8 j 0.6176(4) 0.2957(7) 0.5448(4) 1. 0 0.93 
+O8 O2- 8 j 0.4112(4) 0.1861(6) 0.0443(7) 1. 0 0.69 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Te1 Te6+ 0.0037(3) 0.0034(4) 0.0058(3) 0 0.0014(3) 0
+Te2 Te6+ 0.0059(3) 0.0065(4) 0.0067(3) 0 0.0018(3) 0
+Te3 Te6+ 0.0050(3) 0.0033(3) 0.0063(2) 0.0008(3) 0.0024(4) -.0013(4)
+Te4 Te6+ 0.0058(3) 0.0040(3) 0.0061(2) -.0010(3) 0.0028(4) 0.0009(4)
+Te5 Te4+ 0.0070(3) 0.0080(3) 0.0066(2) 0 0.0066(3) 0
+K1 K1+ 0.0257(14) 0.0518(18) 0.0261(11) 0 0.0254(12) 0
+K2 K1+ 0.0303(14) 0.0227(13) 0.0264(11) 0 0.0271(11) 0
+#End of data_1728-ICSD
+
+

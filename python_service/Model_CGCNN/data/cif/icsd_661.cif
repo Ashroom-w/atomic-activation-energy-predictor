@@ -1,0 +1,93 @@
+data_661-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                661
+_audit_creation_date               1980/01/01
+_audit_update_record               2009/08/01
+_chemical_name_systematic
+;
+Dipotassium Tetrachlorocobaltate - Low
+;
+_chemical_formula_structural       'K2 (Co Cl4)'
+_chemical_formula_sum              'Cl4 Co1 K2'
+_publ_section_title
+;
+Two modifications of cobalt dipotassium tetrachloride
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1976 32 * 3325 3328 ACBCAR
+2 'Phase Transition' 1992 38 * 127 220 PHTRDP
+_publ_author_name
+;
+Vermin, W.J.;Verschoor, G.C.;Ijdo, D.J.W.
+;
+_cell_length_a                     6.801(1)
+_cell_length_b                     9.569(1)
+_cell_length_c                     12.757(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   107.0(1)
+_cell_angle_gamma                  90.
+_cell_volume                       793.93
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.051
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Co2+	2
+K1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+K1 K1+ 4 e 0.2247(3) 0.8555(1) 0.4935(1) 1. 0 
+K2 K1+ 4 e 0.4036(3) 0.0961(1) 0.1646(1) 1. 0 
+Co1 Co2+ 4 e 0.1169(1) 0.3537(1) 0.3197(1) 1. 0 
+Cl1 Cl1- 4 e 0.2131(3) 0.3997(1) 0.1660(1) 1. 0 
+Cl2 Cl1- 4 e 0.2252(3) 0.6884(1) 0.7210(1) 1. 0 
+Cl3 Cl1- 4 e 0.3011(3) 0.1626(1) 0.3998(2) 1. 0 
+Cl4 Cl1- 4 e 0.2061(3) 0.5403(1) 0.4324(1) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+K1 K1+ 0.0475(9) 0.0356(7) 0.0379(7) 0.0063(13) -0.00495(11) -0.0041(13)
+K2 K1+ 0.0548(10) 0.0364(6) 0.0418(7) -0.00125(13) -0.00715(11) 0.0197(14)
+Co1 Co2+ 0.0297(4) 0.0278(3) 0.0199(3) -0.00135(7) -0.0001(6) 0.00635(6)
+Cl1 Cl1- 0.0389(9) 0.0381(7) 0.0235(6) 0.00135(13) 0.0053(10) 0.0105(12)
+Cl2 Cl1- 0.0303(8) 0.0402(7) 0.0413(8) -0.0037(13) -0.0082(12) 0.0076(14)
+Cl3 Cl1- 0.0478(10) 0.0436(8) 0.0408(8) 0.01025(15) 0.0164(14) 0.0098(15)
+Cl4 Cl1- 0.0731(13) 0.0375(8) 0.0327(7) -0.001425(16 -0.001185(12 
+0.01975(16)
+#End of data_661-ICSD
+
+

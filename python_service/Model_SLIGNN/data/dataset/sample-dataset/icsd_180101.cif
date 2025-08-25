@@ -1,0 +1,85 @@
+data_180101-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                180101
+_audit_creation_date               2011/08/01
+_chemical_name_systematic
+;
+Dilanthanum Manganese Dioxide Diselenide - Beta, Lt
+;
+_chemical_formula_structural       'La2 O2 Mn Se2'
+_chemical_formula_sum              'La2 Mn1 O2 Se2'
+_publ_section_title
+;
+Preparation, characterization and structural phase transitions in a 
+new family of semiconducting transition metal oxachalcogenides beta-
+(La2 O2 M Se2) (M = Mn, Fe)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2010 22 * 6171 6182 CMATEX
+_publ_author_name
+;
+McCabe, E.E.;Free, D.G.;Mendis, B.G.;Higgins, J.S.;Evans, J.S.O.
+;
+_cell_length_a                     17.541460(70
+_cell_length_b                     16.481880(73
+_cell_length_c                     3.995870(15)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       1155.27
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P n a 21'
+_symmetry_Int_Tables_number        33
+_refine_ls_R_factor_all            0.0292
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+La3+	3
+Mn2+	2
+O2-	-2
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Mn1 Mn2+ 4 a 0.25723(51) 0.88817(26) -0.0350(41) 1 0 -0.38(12) 
+Mn2 Mn2+ 4 a 0.77657(23) 0.33525(31) 0.4781(49) 1 0 -0.44(11) 
+La1 La3+ 4 a 0.59101(23) 0.47692(29) 0 1 0 0.268(45) 
+La2 La3+ 4 a 0.58932(23) -0.01836(30) 0.4818(32) 1 0 0.268(45) 
+La3 La3+ 4 a 0.58342(22) 0.17777(30) -0.0033(36) 1 0 0.271(44) 
+La4 La3+ 4 a 0.58707(23) 0.67237(31) 0.5044(39) 1 0 0.271(44) 
+O1 O2- 4 a 0.63624(82) 0.61970(88) 0.0034(89) 1 0 0.097(78) 
+O2 O2- 4 a 0.63731(82) 0.12219(88) 0.5074(81) 1 0 0.097(78) 
+O3 O2- 4 a -0.04730(71) 0.03666(70) 0.0020(85) 1 0 0.014(73) 
+O4 O2- 4 a -0.04327(70) 0.54313(69) 0.4949(92) 1 0 0.014(73) 
+Se1 Se2- 4 a 0.24910(52) 0.51331(17) 0.0082(38) 1 0 0.042(66) 
+Se2 Se2- 4 a 0.57460(27) 0.82875(45) 0.0044(51) 1 0 0.293(53) 
+Se3 Se2- 4 a 0.56327(26) 0.32642(44) 0.4885(53) 1 0 0.293(53) 
+Se4 Se2- 4 a 0.24865(49) 0.25807(15) -0.0082(53) 1 0 0.158(58) 
+
+#End of data_180101-ICSD
+
+

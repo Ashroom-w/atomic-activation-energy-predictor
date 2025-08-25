@@ -1,0 +1,76 @@
+data_238802-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238802
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Lanthanum Tantalate'
+_chemical_formula_structural       'La Ta O4'
+_chemical_formula_sum              'La1 O4 Ta1'
+_publ_section_title
+;
+Structural and dielectric studies of the phase behaviour of the 
+topological ferroelectric La1-x Ndx Ta O4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2015 44 23 10673 10680 DTARAF
+_publ_author_name
+;
+Cordrey, Keith J.;Stanczyk, Magda;Dixon, Charlotte A. L.;Knight, 
+Kevin S.;Gardner, Jonathan;Morrison, Finlay D.;Lightfoot, Philip
+;
+_cell_length_a                     3.94781(4)
+_cell_length_b                     14.68792(20)
+_cell_length_c                     5.67864(8)
+_cell_angle_alpha                  90.0
+_cell_angle_beta                   90.0
+_cell_angle_gamma                  90.0
+_cell_volume                       329.27
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C m c 21'
+_symmetry_Int_Tables_number        36
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, z+1/2'
+  3	'-x, y, z'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, z+1/2'
+  7	'-x+1/2, y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+La3+	3
+O2-	-2
+Ta5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+La1 La3+ 4 a 0.0 0.16834(17) 0.1788(7) 1.0 0 0.0186(6) 
+Ta1 Ta5+ 4 a 0.0 0.41532(15) 0.2174(8) 1.0 0 0.0057(5) 
+O1 O2- 4 a 0.0 0.30139(24) 0.4218(9) 1.0 0 0.0158(9) 
+O2 O2- 4 a 0.0 0.33832(25) 0.9506(8) 1.0 0 0.0114(8) 
+O3 O2- 4 a 0.0 0.46864(23) 0.5592(8) 1.0 0 0.0151(10) 
+O4 O2- 4 a 0.0 0.91459(30) 0.25 1.0 0 0.0236(8) 
+
+#End of data_238802-ICSD
+
+

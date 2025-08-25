@@ -1,0 +1,144 @@
+data_107172-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                107172
+_audit_creation_date               2005/10/01
+_chemical_name_systematic          'Zinc Sulfide'
+_chemical_formula_structural       'Zn S'
+_chemical_formula_sum              'S1 Zn1'
+_publ_section_title
+;
+Polytypism: A controlled thermodynamic phenomenon
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physical Review, Serie 3. B - Condensed Matter (18,1978-)'
+ 1986 33 12 8677 8684 PRBMDO
+2 'Acta Crystallographica, Section C: Crystal Structure Communications'
+ 1986 42 * 518 519 ACSCEE
+_publ_author_name                  'Mardix, S.'
+_cell_length_a                     3.823
+_cell_length_b                     3.823
+_cell_length_c                     124.96
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       1581.65
+_cell_formula_units_Z              40
+_symmetry_space_group_name_H-M     'P 3 m 1'
+_symmetry_Int_Tables_number        156
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, y, z'
+  2	'x, x-y, z'
+  3	'-y, -x, z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+S2-	-2
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Zn1 Zn2+ 1 a 0 0 0 1. 0 
+Zn2 Zn2+ 1 b 0.3333 0.6667 0.025 1. 0 
+Zn3 Zn2+ 1 c 0.6667 0.3333 0.05 1. 0 
+Zn4 Zn2+ 1 a 0 0 0.075 1. 0 
+Zn5 Zn2+ 1 b 0.3333 0.6667 0.1 1. 0 
+Zn6 Zn2+ 1 c 0.6667 0.3333 0.125 1. 0 
+Zn7 Zn2+ 1 a 0 0 0.15 1. 0 
+Zn8 Zn2+ 1 b 0.3333 0.6667 0.175 1. 0 
+Zn9 Zn2+ 1 c 0.6667 0.3333 0.2 1. 0 
+Zn10 Zn2+ 1 a 0 0 0.225 1. 0 
+Zn11 Zn2+ 1 b 0.3333 0.6667 0.25 1. 0 
+Zn12 Zn2+ 1 a 0 0 0.275 1. 0 
+Zn13 Zn2+ 1 c 0.6667 0.3333 0.3 1. 0 
+Zn14 Zn2+ 1 b 0.3333 0.6667 0.325 1. 0 
+Zn15 Zn2+ 1 a 0 0 0.35 1. 0 
+Zn16 Zn2+ 1 c 0.6667 0.3333 0.375 1. 0 
+Zn17 Zn2+ 1 b 0.3333 0.6667 0.4 1. 0 
+Zn18 Zn2+ 1 a 0 0 0.425 1. 0 
+Zn19 Zn2+ 1 c 0.6667 0.3333 0.45 1. 0 
+Zn20 Zn2+ 1 b 0.3333 0.6667 0.475 1. 0 
+Zn21 Zn2+ 1 a 0 0 0.5 1. 0 
+Zn22 Zn2+ 1 c 0.6667 0.3333 0.525 1. 0 
+Zn23 Zn2+ 1 a 0 0 0.55 1. 0 
+Zn24 Zn2+ 1 b 0.3333 0.6667 0.575 1. 0 
+Zn25 Zn2+ 1 c 0.6667 0.3333 0.6 1. 0 
+Zn26 Zn2+ 1 a 0 0 0.625 1. 0 
+Zn27 Zn2+ 1 b 0.3333 0.6667 0.65 1. 0 
+Zn28 Zn2+ 1 c 0.6667 0.3333 0.675 1. 0 
+Zn29 Zn2+ 1 a 0 0 0.7 1. 0 
+Zn30 Zn2+ 1 c 0.6667 0.3333 0.725 1. 0 
+Zn31 Zn2+ 1 b 0.3333 0.6667 0.75 1. 0 
+Zn32 Zn2+ 1 a 0 0 0.775 1. 0 
+Zn33 Zn2+ 1 c 0.6667 0.3333 0.8 1. 0 
+Zn34 Zn2+ 1 a 0 0 0.825 1. 0 
+Zn35 Zn2+ 1 b 0.3333 0.6667 0.85 1. 0 
+Zn36 Zn2+ 1 c 0.6667 0.3333 0.875 1. 0 
+Zn37 Zn2+ 1 a 0 0 0.9 1. 0 
+Zn38 Zn2+ 1 b 0.3333 0.6667 0.925 1. 0 
+Zn39 Zn2+ 1 a 0 0 0.95 1. 0 
+Zn40 Zn2+ 1 c 0.6667 0.3333 0.975 1. 0 
+S1 S2- 1 a 0 0 0.01875 1. 0 
+S2 S2- 1 b 0.3333 0.6667 0.04375 1. 0 
+S3 S2- 1 c 0.6667 0.3333 0.06875 1. 0 
+S4 S2- 1 a 0 0 0.09375 1. 0 
+S5 S2- 1 b 0.3333 0.6667 0.11875 1. 0 
+S6 S2- 1 c 0.6667 0.3333 0.14375 1. 0 
+S7 S2- 1 a 0 0 0.16875 1. 0 
+S8 S2- 1 b 0.3333 0.6667 0.19375 1. 0 
+S9 S2- 1 c 0.6667 0.3333 0.21875 1. 0 
+S10 S2- 1 a 0 0 0.24375 1. 0 
+S11 S2- 1 b 0.3333 0.6667 0.26875 1. 0 
+S12 S2- 1 a 0 0 0.29375 1. 0 
+S13 S2- 1 c 0.6667 0.3333 0.31875 1. 0 
+S14 S2- 1 b 0.3333 0.6667 0.34375 1. 0 
+S15 S2- 1 a 0 0 0.36875 1. 0 
+S16 S2- 1 c 0.6667 0.3333 0.39375 1. 0 
+S17 S2- 1 b 0.3333 0.6667 0.41875 1. 0 
+S18 S2- 1 a 0 0 0.44375 1. 0 
+S19 S2- 1 c 0.6667 0.3333 0.46875 1. 0 
+S20 S2- 1 b 0.3333 0.6667 0.49375 1. 0 
+S21 S2- 1 a 0 0 0.51875 1. 0 
+S22 S2- 1 c 0.6667 0.3333 0.54375 1. 0 
+S23 S2- 1 a 0 0 0.56875 1. 0 
+S24 S2- 1 b 0.3333 0.6667 0.59375 1. 0 
+S25 S2- 1 c 0.6667 0.3333 0.61875 1. 0 
+S26 S2- 1 a 0 0 0.64375 1. 0 
+S27 S2- 1 b 0.3333 0.6667 0.66875 1. 0 
+S28 S2- 1 c 0.6667 0.3333 0.69375 1. 0 
+S29 S2- 1 a 0 0 0.71875 1. 0 
+S30 S2- 1 c 0.6667 0.3333 0.74375 1. 0 
+S31 S2- 1 b 0.3333 0.6667 0.76875 1. 0 
+S32 S2- 1 a 0 0 0.79375 1. 0 
+S33 S2- 1 c 0.6667 0.3333 0.81875 1. 0 
+S34 S2- 1 a 0 0 0.84375 1. 0 
+S35 S2- 1 b 0.3333 0.6667 0.86875 1. 0 
+S36 S2- 1 c 0.6667 0.3333 0.89375 1. 0 
+S37 S2- 1 a 0 0 0.91875 1. 0 
+S38 S2- 1 b 0.3333 0.6667 0.94375 1. 0 
+S39 S2- 1 a 0 0 0.96875 1. 0 
+S40 S2- 1 c 0.6667 0.3333 0.99375 1. 0 
+
+#End of data_107172-ICSD
+
+

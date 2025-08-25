@@ -1,0 +1,83 @@
+data_99431-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                99431
+_audit_creation_date               2005/04/01
+_chemical_name_systematic          'Samarium Dithiocuprate(I)'
+_chemical_formula_structural       'Sm (Cu S2)'
+_chemical_formula_sum              'Cu1 S2 Sm1'
+_publ_section_title
+;
+Sm Cu S2: crystal structure refinement, electrical, optical and 
+magnetic properties
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2004 177 * 1388 1392 JSSCBI
+_publ_author_name
+;
+Llanos, J.;Mujica, C.;Sanchez, V.;Schnelle, W.;Cardoso-Gil, R.
+;
+_cell_length_a                     6.4715(3)
+_cell_length_b                     7.1082(3)
+_cell_length_c                     6.7796(3)
+_cell_angle_alpha                  90
+_cell_angle_beta                   98.353(4)
+_cell_angle_gamma                  90
+_cell_volume                       308.56
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0237
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+S2-	-2
+Sm3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sm1 Sm3+ 4 e 0.30683(3) 0.05142(3) 0.19725(3) 1. 0 0.0057(1) 
+Cu1 Cu1+ 4 e 0.08809(11) 0.65574(11) 0.06171(11) 1. 0 0.0179(2) 
+S1 S2- 4 e 0.57828(17) 0.27193(16) 0.00030(15) 1. 0 0.0056(2) 
+S2 S2- 4 e 0.08924(17) 0.38443(16) 0.28228(16) 1. 0 0.0068(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sm1 Sm3+ .0062(1) .0049(1) .0061(1) -.0007(1) .0010(1) -.0004(1)
+Cu1 Cu1+ .0153(3) .0158(3) .0241(3) -.0038(3) .0087(2) -.0055(3)
+S1 S2- .0059(4) .0053(4) .0054(4) -.0004(3) .0005(3) -.0001(3)
+S2 S2- .0068(4) .0066(4) .0068(4) .0009(4) .0000(3) -.0002(3)
+#End of data_99431-ICSD
+
+

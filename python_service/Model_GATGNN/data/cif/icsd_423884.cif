@@ -1,0 +1,128 @@
+data_423884-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                423884
+_audit_creation_date               2013/02/01
+_chemical_name_systematic
+;
+Cerium(IV) Tetrakis(catena-phosphate(V))
+;
+_chemical_formula_structural       'Ce (P O3)4'
+_chemical_formula_sum              'Ce1 O12 P4'
+_publ_section_title
+;
+Synthesis, crystal structure and optical properties of the catena-
+metaphosphates Ce (P O3)4 and U (P O3)4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie - Crystalline Materials'
+ 2012 227 8 535 539 ZKCMAJ
+_publ_author_name                  'Hoeppe, H.A.;Daub, M.'
+_cell_length_a                     13.7696(3)
+_cell_length_b                     29.7120(7)
+_cell_length_c                     8.9269(2)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.01
+_cell_angle_gamma                  90.00
+_cell_volume                       3652.19
+_cell_formula_units_Z              16
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0575
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ce4+	4
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ce1 Ce4+ 4 e 0.5000 0.56991(2) 0.7500 1 0 0.00630(15) 
+Ce2 Ce4+ 8 f 0.25255(5) 0.318837(12) 0.75025(9) 1 0 0.00694(8) 
+Ce3 Ce4+ 4 e 0.0000 0.56766(2) 0.7500 1 0 0.00737(17) 
+P1 P5+ 8 f 0.89586(12) 0.74056(6) 0.5183(2) 1 0 0.0106(5) 
+P2 P5+ 8 f 0.39251(12) 0.74198(7) 0.5198(2) 1 0 0.0080(5) 
+P3 P5+ 8 f 0.35662(15) 0.49393(7) 0.5161(2) 1 0 0.0062(5) 
+P4 P5+ 8 f 0.85555(16) 0.48852(7) 0.5221(3) 1 0 0.0074(5) 
+P5 P5+ 8 f 0.32616(15) 0.34253(7) 0.1376(3) 1 0 0.0105(5) 
+P6 P5+ 8 f -0.17182(15) 0.34385(7) 0.1356(3) 1 0 0.0061(5) 
+P7 P5+ 8 f 1.07857(15) 0.40535(7) 0.8620(3) 1 0 0.0090(5) 
+P8 P5+ 8 f 0.57614(16) 0.40813(7) 0.8650(3) 1 0 0.0068(5) 
+O1 O2- 8 f 0.00050(15) 0.25626(8) 0.5488(4) 1 0 0.0140(14) 
+O2 O2- 8 f 0.2442(5) 0.67639(14) 0.7455(10) 1 0 0.0111(9) 
+O3 O2- 4 e 0.5000 0.4287(3) 0.7500 1 0 0.017(2) 
+O4 O2- 4 e 0.0000 0.4249(3) 0.7500 1 0 0.012(2) 
+O5 O2- 8 f 0.8462(4) 0.55382(18) 0.1299(6) 1 0 0.0092(11) 
+O6 O2- 8 f 0.3561(4) 0.54863(19) 0.1281(6) 1 0 0.0089(12) 
+O7 O2- 8 f 0.0980(4) 0.30364(18) 0.3747(6) 1 0 0.0099(12) 
+O8 O2- 8 f -0.3950(4) 0.2991(2) 0.3681(7) 1 0 0.0114(13) 
+O9 O2- 8 f 0.2494(4) 0.49047(18) 0.4554(6) 1 0 0.0124(12) 
+O10 O2- 8 f 0.8275(2) 0.73414(11) 0.3889(3) 1 0 0.0096(17) 
+O11 O2- 8 f 0.1279(4) 0.21682(8) 0.4006(4) 1 0 0.0116(16) 
+O12 O2- 8 f 0.3782(2) 0.72330(6) 0.36584(19) 1 0 0.0150(19) 
+O13 O2- 8 f 0.3265(2) 0.77640(10) 0.5828(4) 1 0 0.0117(17) 
+O14 O2- 8 f 0.5778(4) 0.48359(17) 0.1096(6) 1 0 0.0071(10) 
+O15 O2- 8 f 0.6268(4) 0.53540(19) 0.8990(7) 1 0 0.0149(12) 
+O16 O2- 8 f 0.1287(4) 0.47335(17) 0.1363(6) 1 0 0.0107(11) 
+O17 O2- 8 f 0.0762(4) 0.52346(18) 0.9223(6) 1 0 0.0128(12) 
+O18 O2- 8 f 0.2862(4) 0.35334(19) 0.9872(6) 1 0 0.0115(12) 
+O19 O2- 8 f -0.3795(4) 0.3783(2) 0.2821(7) 1 0 0.0170(13) 
+O20 O2- 8 f -0.2227(4) 0.3504(2) 0.9905(7) 1 0 0.0138(13) 
+O21 O2- 8 f 0.1189(4) 0.38234(19) 0.2925(7) 1 0 0.0119(13) 
+O22 O2- 8 f 0.0359(4) 0.60307(19) 0.5159(7) 1 0 0.0136(12) 
+O23 O2- 8 f 0.8690(5) 0.6309(2) 0.2174(8) 1 0 0.0209(14) 
+O24 O2- 8 f 0.5284(4) 0.6005(2) 0.5059(7) 1 0 0.0123(13) 
+O25 O2- 8 f 0.3707(4) 0.6296(2) 0.2087(7) 1 0 0.0102(13) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ce1 Ce4+ 0.0071(3) 0.0061(3) 0.0058(3) 0.000 0.0005(2) 0.000
+Ce2 Ce4+ 0.00686(15) 0.00757(15) 0.00638(15) 0.0005(3) 0.00016(12) 
+0.0008(4)
+Ce3 Ce4+ 0.0081(3) 0.0068(3) 0.0072(4) 0.000 -0.0007(3) 0.000
+P1 P5+ 0.0049(9) 0.0127(9) 0.0143(11) 0.0000(8) 0.0005(8) -0.0041(9)
+P2 P5+ 0.0078(10) 0.0131(10) 0.0032(11) -0.0013(9) 0.0024(8) 0.0015(9)
+P3 P5+ 0.0037(9) 0.0087(9) 0.0063(10) 0.0041(7) 0.0010(7) 0.0014(8)
+P4 P5+ 0.0080(10) 0.0061(9) 0.0081(11) -0.0023(8) 0.0000(8) -0.0001(9)
+P5 P5+ 0.0087(9) 0.0124(10) 0.0104(11) -0.0007(8) -0.0003(8) -0.0012(9)
+P6 P5+ 0.0063(9) 0.0064(9) 0.0056(11) -0.0009(8) 0.0018(8) 0.0003(9)
+P7 P5+ 0.0080(9) 0.0094(9) 0.0096(11) 0.0015(8) -0.0029(8) -0.0030(8)
+P8 P5+ 0.0084(10) 0.0066(10) 0.0053(11) 0.0021(8) 0.0014(8) 0.0002(8)
+#End of data_423884-ICSD
+
+

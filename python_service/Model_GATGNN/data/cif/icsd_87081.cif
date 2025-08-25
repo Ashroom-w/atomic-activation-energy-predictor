@@ -1,0 +1,75 @@
+data_87081-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                87081
+_audit_creation_date               2000/07/15
+_chemical_name_systematic          'Barium Diholmium Zinc Oxide'
+_chemical_formula_structural       'Ba Ho2 Zn O5'
+_chemical_formula_sum              'Ba1 Ho2 O5 Zn1'
+_publ_section_title
+;
+Crystallographic studies of Ba R2 Zn O5 (R = La, Nd, Dy, Ho, Er and 
+Y)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Powder Diffraction' 1998 13 3 144 151 PODIE2
+_publ_author_name                  'Wong-Ng, W.;Toby, B.;Greenwood, W.'
+_cell_length_a                     7.0713(1)
+_cell_length_b                     12.3437(2)
+_cell_length_c                     5.7120(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       498.58
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b n m'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.034
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, z'
+  2	'x, y, -z+1/2'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'x+1/2, -y+1/2, -z'
+  6	'-x, -y, z+1/2'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Ho3+	3
+O2-	-2
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 4 c 0.9228(5) 0.9001(3) 0.25 1. 0 0.0103(9) 
+Ho1 Ho3+ 4 c 0.1206(3) 0.2918(2) 0.25 1. 0 0.0047(5) 
+Ho2 Ho3+ 4 c 0.3988(3) 0.0741(2) 0.25 1. 0 0.0043(5) 
+Zn1 Zn2+ 4 c 0.6904(4) 0.6505(3) 0.25 1. 0 0.0074(6) 
+O1 O2- 8 d 0.1669(3) 0.4347(2) -.0036(4) 1. 0 0.0093(4) 
+O2 O2- 8 d 0.3592(3) 0.2249(2) 0.5020(5) 1. 0 0.0097(5) 
+O3 O2- 4 c 0.0763(5) 0.1005(3) 0.25 1. 0 0.0100(8) 
+
+#End of data_87081-ICSD
+
+

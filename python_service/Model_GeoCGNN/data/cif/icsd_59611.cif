@@ -1,0 +1,90 @@
+data_59611-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                59611
+_audit_creation_date               2005/04/01
+_audit_update_record               2012/08/01
+_chemical_name_systematic
+;
+Tricalcium Cobalt Tetraaluminium Oxide
+;
+_chemical_formula_structural       'Ca3 Co Al4 O10'
+_chemical_formula_sum              'Al4 Ca3 Co1 O10'
+_publ_section_title
+;
+Subsolidus phase equilibria in the system Ca O - Al2 O3 - Co O and 
+the crystal structure of novel Ca3 Co Al4 O10
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2002 166 * 191 196 JSSCBI
+_publ_author_name
+;
+Vazquez, B.;Torres Martinez, L.M.;Alvarez, N.;Vente, J.F.;Quintana, 
+P.
+;
+_cell_length_a                     5.1452(2)
+_cell_length_b                     16.7731(5)
+_cell_length_c                     10.7054(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       923.89
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b c 21'
+_symmetry_Int_Tables_number        29
+_refine_ls_R_factor_all            0.1098
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, z'
+  2	'x, -y+1/2, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+Ca2+	2
+Co2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ca1 Ca2+ 4 a .290(2) -.1106(8) .6545(8) 1. 0 .013(2) 
+Ca2 Ca2+ 4 a .319(2) -.1061(8) 0 1. 0 .013(2) 
+Ca3 Ca2+ 4 a .712(1) .2073(3) .837(2) 1. 0 .013(2) 
+Co1 Co2+ 4 a .126(2) .0750(5) .673(2) 1. 0 .016(1) 
+Al1 Al3+ 4 a -.368(2) .0308(6) .833(2) 1. 0 .017(1) 
+Al2 Al3+ 4 a .749(2) -.1662(6) .825(3) 1. 0 .017(1) 
+Al3 Al3+ 4 a .195(2) .254(2) .578(3) 1. 0 .017(1) 
+Al4 Al3+ 4 a .141(4) .084(1) .973(2) 1. 0 .017(1) 
+O1 O2- 4 a .082(3) .663(1) .321(4) 1. 0 .001(2) 
+O2 O2- 4 a .410(3) .4267(9) .839(3) 1. 0 .001(2) 
+O3 O2- 4 a .955(2) .455(1) .339(1) 1. 0 .001(2) 
+O4 O2- 4 a .405(5) .288(2) .692(2) 1. 0 .001(2) 
+O5 O2- 4 a .025(6) .488(1) .572(2) 1. 0 .001(2) 
+O6 O2- 4 a -.007(6) .325(1) .513(3) 1. 0 .001(2) 
+O7 O2- 4 a .484(4) .427(2) .475(2) 1. 0 .001(2) 
+O8 O2- 4 a .390(5) .278(2) .951(2) 1. 0 .001(2) 
+O9 O2- 4 a -.023(5) .316(1) .135(3) 1. 0 .001(2) 
+O10 O2- 4 a .502(3) .414(1) .213(2) 1. 0 .001(2) 
+
+#End of data_59611-ICSD
+
+

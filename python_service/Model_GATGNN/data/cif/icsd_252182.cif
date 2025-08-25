@@ -1,0 +1,95 @@
+data_252182-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                252182
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Dirubidium Manganese(II) Dodecaoxo-pentasilicate
+;
+_chemical_formula_structural       'Rb2 Mn Si5 O12'
+_chemical_formula_sum              'Mn1 O12 Rb2 Si5'
+_publ_section_title
+;
+Rietveld refinement of the crystal structures of Rb2 X Si5 O12 (X = 
+Ni, Mn)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section E. Structure Reports Online'
+ 2016 72 2 249 252 ACSEBH
+_publ_author_name
+;
+Bell, Anthony M.T.;Henderson, C. Michael B.
+;
+_cell_length_a                     13.4085(10)
+_cell_length_b                     13.6979(11)
+_cell_length_c                     13.5761(10)
+_cell_angle_alpha                  90.00000
+_cell_angle_beta                   90.00000
+_cell_angle_gamma                  90.00000
+_cell_volume                       2493.49
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P b c a'
+_symmetry_Int_Tables_number        61
+_refine_ls_R_factor_all            0.0653
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z+1/2'
+  3	'-x+1/2, y+1/2, z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'x+1/2, -y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mn2+	2
+O2-	-2
+Rb1+	1
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 8 c 0.1311(8) 0.1348(8) 0.1535(6) 1.00000 0 0.0544(19) 
+Rb2 Rb1+ 8 c 0.3811(10) 0.3968(7) 0.3953(7) 1.00000 0 0.0544(19) 
+Mn1 Mn2+ 8 c 0.3707(9) 0.8342(7) 0.9432(6) 1.00000 0 0.00127 
+Si1 Si4+ 8 c 0.1328(11) 0.6601(10) 0.6011(10) 1.00000 0 0.024(2) 
+Si2 Si4+ 8 c 0.5921(11) 0.1146(10) 0.6255(10) 1.00000 0 0.024(2) 
+Si3 Si4+ 8 c 0.6449(10) 0.5993(11) 0.1054(10) 1.00000 0 0.024(2) 
+Si4 Si4+ 8 c 0.9006(10) 0.3583(11) 0.8208(10) 1.00000 0 0.024(2) 
+Si5 Si4+ 8 c 0.8312(11) 0.9317(10) 0.3329(11) 1.00000 0 0.024(2) 
+O1 O2- 8 c 0.4758(12) 0.355(3) 0.1607(19) 1.00000 0 0.00127 
+O2 O2- 8 c 0.083(2) 0.4973(12) 0.399(3) 1.00000 0 0.00127 
+O3 O2- 8 c 0.397(2) 0.150(3) 0.4890(13) 1.00000 0 0.00127 
+O4 O2- 8 c 0.7328(12) 0.4230(19) 0.620(2) 1.00000 0 0.00127 
+O5 O2- 8 c 0.659(2) 0.7326(14) 0.360(2) 1.00000 0 0.00127 
+O6 O2- 8 c 0.363(4) 0.632(2) 0.7605(17) 1.00000 0 0.00127 
+O7 O2- 8 c 0.9822(15) 0.877(3) 0.645(2) 1.00000 0 0.00127 
+O8 O2- 8 c 0.659(3) 0.9530(13) 0.860(3) 1.00000 0 0.00127 
+O9 O2- 8 c 0.893(2) 0.635(2) 0.9119(13) 1.00000 0 0.00127 
+O10 O2- 8 c 0.2099(14) 0.9281(18) 0.135(3) 1.00000 0 0.00127 
+O11 O2- 8 c 0.132(3) 0.1885(12) 0.9545(17) 1.00000 0 0.00127 
+O12 O2- 8 c 0.892(3) 0.139(3) 0.2068(12) 1.00000 0 0.00127 
+
+#End of data_252182-ICSD
+
+

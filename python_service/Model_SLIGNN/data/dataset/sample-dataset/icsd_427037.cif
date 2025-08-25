@@ -1,0 +1,112 @@
+data_427037-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                427037
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Rubidium Tetranickel Tris(phosphate)
+;
+_chemical_formula_structural       'Rb Ni4 (P O4)3'
+_chemical_formula_sum              'Ni4 O12 P3 Rb1'
+_publ_section_title
+;
+Synthesis and characterization of new nickel phosphates, A Ni4(P O4)3 
+(A = K, Rb)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Bulletin of the Korean Chemical Society' 2014 35 4 1225 1228 BKCSDE
+_publ_author_name                  'Im, Yoonmi;Kim, Pilsoo;Yun, Hoseop'
+_cell_length_a                     9.4837(4)
+_cell_length_b                     16.3458(6)
+_cell_length_c                     6.1846(2)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       958.72
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n n m'
+_symmetry_Int_Tables_number        58
+_refine_ls_R_factor_all            0.0346
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z+1/2'
+  2	'-x+1/2, y+1/2, z+1/2'
+  3	'x, y, -z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, y+1/2, -z+1/2'
+  6	'x+1/2, -y+1/2, -z+1/2'
+  7	'-x, -y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ni2+	2
+O2-	-2
+P5+	5
+Rb1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 4 g 0.19631(10) 0.46902(5) 0 1 0 0.0248(3) 
+Ni1 Ni2+ 4 g 0.03267(10) 0.90750(6) 0 1 0 0.0088(2) 
+Ni2 Ni2+ 4 g 0.51455(10) 0.14308(6) 0 1 0 0.0094(2) 
+Ni3 Ni2+ 8 h 0.25357(7) 0.20436(4) 0.25027(10) 1 0 0.0082(2) 
+P1 P5+ 4 g 0.46225(18) 0.33707(11) 0 1 0 0.0065(4) 
+P2 P5+ 4 g 0.04809(19) 0.27866(11) 0 1 0 0.0071(4) 
+P3 P5+ 4 g 0.29560(19) 0.03708(11) 0 1 0 0.0082(4) 
+O1 O2- 4 g 0.6254(5) 0.3245(3) 0 1 0 0.0102(10) 
+O2 O2- 4 g 0.1134(5) 0.7263(3) 0 1 0 0.0111(11) 
+O3 O2- 8 h 0.4162(4) 0.3813(2) 0.2007(6) 1 0 0.0125(8) 
+O4 O2- 4 g 0.1111(5) 0.1892(3) 0 1 0 0.0089(10) 
+O5 O2- 4 g 0.3895(5) 0.2480(3) 0 1 0 0.0080(10) 
+O6 O2- 4 g 0.6332(6) 0.0447(3) 0 1 0 0.0150(11) 
+O7 O2- 8 h 0.3420(4) 0.0913(2) 0.1959(6) 1 0 0.0107(8) 
+O8 O2- 8 h 0.1079(4) 0.3155(2) 0.2084(6) 1 0 0.0104(7) 
+O9 O2- 4 g 0.1359(5) 0.0199(3) 0 1 0 0.0119(11) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Rb1 Rb1+ 0.0367(5) 0.0186(4) 0.0191(4) 0.0086(3) 0 0
+Ni1 Ni2+ 0.0072(5) 0.0094(5) 0.0100(5) -0.0004(3) 0 0
+Ni2 Ni2+ 0.0069(5) 0.0083(4) 0.0132(5) 0.0009(3) 0 0
+Ni3 Ni2+ 0.0052(3) 0.0103(3) 0.0092(4) 0.0001(2) 0.0002(2) -0.0007(3)
+P1 P5+ 0.0042(8) 0.0070(8) 0.0083(9) -0.0018(6) 0 0
+P2 P5+ 0.0039(8) 0.0079(8) 0.0095(9) -0.0005(6) 0 0
+P3 P5+ 0.0050(8) 0.0094(9) 0.0102(9) 0.0004(6) 0 0
+O1 O2- 0.003(2) 0.017(3) 0.011(3) -0.0021(19) 0 0
+O2 O2- 0.004(2) 0.018(3) 0.012(3) 0.0023(19) 0 0
+O3 O2- 0.0099(19) 0.0164(18) 0.0113(18) 0.0001(14) 0.0015(14) -0.0017(16)
+O4 O2- 0.006(2) 0.013(2) 0.007(2) 0.0018(19) 0 0
+O5 O2- 0.003(2) 0.012(2) 0.009(2) 0.0001(18) 0 0
+O6 O2- 0.012(3) 0.010(2) 0.023(3) 0.004(2) 0 0
+O7 O2- 0.0099(18) 0.0077(16) 0.0145(19) -0.0015(13) -0.0026(14) -0.0010(15)
+O8 O2- 0.0071(17) 0.0155(18) 0.0087(17) -0.0004(13) -0.0016(13) -0.0014(15)
+O9 O2- 0.006(2) 0.008(2) 0.022(3) -0.0007(18) 0 0
+#End of data_427037-ICSD
+
+

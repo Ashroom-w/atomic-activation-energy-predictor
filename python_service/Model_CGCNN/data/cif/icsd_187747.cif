@@ -1,0 +1,90 @@
+data_187747-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                187747
+_audit_creation_date               2013/08/01
+_chemical_name_systematic          'Copper Tantalum Trisulfide'
+_chemical_formula_structural       'Cu Ta S3'
+_chemical_formula_sum              'Cu1 S3 Ta1'
+_publ_section_title
+;
+Structure analysis of needle-like copper tantalum trisulfide crystals 
+by XPS and Raman spectroscopy
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemical Research in Chinese universities' 2012 28 2 171 175 CRCUED
+_publ_author_name
+;
+Cheng, Dan;Jin, Hua;Li, Ben-xian;Wang, Xiao-feng;Chu, Qing-xin;Lu, 
+Yang;Liu, Xiao-yang;Zhao, Xu-dong
+;
+_cell_length_a                     9.507(3)
+_cell_length_b                     3.4995(9)
+_cell_length_c                     11.778(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       391.85
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0421
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+S2-	-2
+Ta5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ta1 Ta5+ 4 c 0.39253(5) 0.2500 0.36988(4) 1 0 0.0102(4) 
+Cu1 Cu1+ 4 c 0.27123(16) -0.2500 0.21284(12) 1 0 0.0147(5) 
+S1 S2- 4 c 0.4196(4) 0.2500 0.5964(3) 1 0 0.0098(7) 
+S2 S2- 4 c 0.2212(3) -0.2500 0.4034(3) 1 0 0.0119(8) 
+S3 S2- 4 c 0.4227(4) 0.2500 0.1782(3) 1 0 0.0121(8) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ta1 Ta5+ 0.0108(6) 0.0080(6) 0.0117(6) 0.000 -0.00190(13) 0.000
+Cu1 Cu1+ 0.0141(10) 0.0142(9) 0.0158(8) 0.000 -0.0031(5) 0.000
+S1 S2- 0.0075(14) 0.0089(18) 0.0130(16) 0.000 -0.0002(14) 0.000
+S2 S2- 0.0113(17) 0.0094(16) 0.0151(15) 0.000 -0.0006(12) 0.000
+S3 S2- 0.0114(15) 0.0116(16) 0.0133(17) 0.000 0.0005(12) 0.000
+#End of data_187747-ICSD
+
+

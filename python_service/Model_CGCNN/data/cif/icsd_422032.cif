@@ -1,0 +1,111 @@
+data_422032-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                422032
+_audit_creation_date               2012/02/01
+_chemical_name_systematic          'Dinitrosylium Zinc Tetranitrate'
+_chemical_formula_structural       '(N O)2 (Zn (N O3)4)'
+_chemical_formula_sum              'N6 O14 Zn1'
+_publ_section_title
+;
+Metal oxidation with N2 O5: The nitrosylium nitrates (N O) Cu (N 
+O3)3, (N O)2 [Zn (N O3)4] and (N O)6 [Ni4 (N O3)12] (N O3)2 (H N O3)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'European Journal of Inorganic Chemistry  (online)'
+ 2011 2011 33 5160 5166 EJICFO
+_publ_author_name
+;
+Gagelmann, S.;Riess, K.;Wickleder, M.S.
+;
+_cell_length_a                     15.228(2)
+_cell_length_b                     23.464(3)
+_cell_length_c                     5.9618(7)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       2130.21
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'F d d 2'
+_symmetry_Int_Tables_number        43
+_refine_ls_R_factor_all            0.022
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/4, -y+1/4, z+1/4'
+  2	'-x+1/4, y+1/4, z+1/4'
+  3	'-x, -y, z'
+  4	'x, y, z'
+  5	'x+1/4, -y+3/4, z+3/4'
+  6	'x+3/4, -y+1/4, z+3/4'
+  7	'x+3/4, -y+3/4, z+1/4'
+  8	'-x+1/4, y+3/4, z+3/4'
+  9	'-x+3/4, y+1/4, z+3/4'
+ 10	'-x+3/4, y+3/4, z+1/4'
+ 11	'-x, -y+1/2, z+1/2'
+ 12	'-x+1/2, -y, z+1/2'
+ 13	'-x+1/2, -y+1/2, z'
+ 14	'x, y+1/2, z+1/2'
+ 15	'x+1/2, y, z+1/2'
+ 16	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+N3+	3
+N5+	5
+O2-	-2
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Zn1 Zn2+ 8 a 0.2500 0.2500 0.24429(4) 1 0 0.01869(12) 
+N1 N5+ 16 b 0.15070(16) 0.18700(10) -0.0750(4) 1 0 0.0196(5) 
+O1 O2- 16 b 0.11264(13) 0.23270(9) -0.1031(3) 1 0 0.0262(4) 
+O2 O2- 16 b 0.12527(13) 0.14244(9) -0.1695(3) 1 0 0.0254(4) 
+O3 O2- 16 b 0.21897(14) 0.18346(9) 0.0474(3) 1 0 0.0232(5) 
+N2 N5+ 16 b 0.14782(17) 0.30834(10) 0.5097(5) 1 0 0.0215(5) 
+O4 O2- 16 b 0.22764(15) 0.31847(10) 0.5306(4) 1 0 0.0286(5) 
+O5 O2- 16 b 0.09021(15) 0.33332(10) 0.6089(3) 1 0 0.0356(5) 
+O6 O2- 16 b 0.12809(13) 0.26876(8) 0.3648(3) 1 0 0.0231(4) 
+N3 N3+ 16 b -0.00288(15) 0.17441(11) 0.6326(5) 1 0 0.0269(5) 
+O7 O2- 16 b 0.01810(14) 0.17984(10) 0.4666(4) 1 0 0.0330(6) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Zn1 Zn2+ 0.01512(18) 0.0208(2) 0.02012(18) 0.0002(2) 0.000 0.000
+N1 N5+ 0.0186(11) 0.0213(13) 0.0188(10) 0.0006(10) -0.0001(9) 0.0021(9)
+O1 O2- 0.0268(10) 0.0218(10) 0.0299(10) 0.0074(8) -0.0063(9) -0.0005(8)
+O2 O2- 0.0252(10) 0.0213(10) 0.0298(10) -0.0039(9) -0.0045(8) -0.0054(9)
+O3 O2- 0.0198(9) 0.0249(11) 0.0251(11) 0.0039(8) -0.0078(8) -0.0020(8)
+N2 N5+ 0.0279(12) 0.0180(11) 0.0186(10) 0.0046(9) 0.0007(11) 0.0023(10)
+O4 O2- 0.0291(11) 0.0306(12) 0.0260(11) -0.0088(9) -0.0002(9) -0.0027(9)
+O5 O2- 0.0443(13) 0.0367(12) 0.0258(11) 0.0215(11) 0.0094(10) -0.0033(10)
+O6 O2- 0.0229(9) 0.0213(10) 0.0252(10) -0.0001(8) 0.0008(7) -0.0059(8)
+N3 N3+ 0.0208(12) 0.0216(12) 0.0384(15) 0.0008(10) -0.0058(11) -0.0055(11)
+O7 O2- 0.0349(13) 0.0306(11) 0.0335(14) -0.0108(9) -0.0095(11) 0.0039(11)
+#End of data_422032-ICSD
+
+

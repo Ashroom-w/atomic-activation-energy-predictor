@@ -1,0 +1,101 @@
+data_249957-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                249957
+_audit_creation_date               2010/08/01
+_chemical_name_systematic
+;
+Dicopper(II) Molybdate(VI) Selenate(IV)
+;
+_chemical_formula_structural       'Cu2 (Mo O4) (Se O3)'
+_chemical_formula_sum              'Cu2 Mo1 O7 Se1'
+_publ_section_title
+;
+Syntheses, crystal structures, and properties of five new transition 
+metal molybdenum(VI) selenites and tellurites
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2009 48 24 11809 11820 INOCAJ
+_publ_author_name
+;
+Zhang Suyun;Jiang Hailong;Sun Chuan Fu;Mao Jiang Gao
+;
+_cell_length_a                     8.148(5)
+_cell_length_b                     9.023(5)
+_cell_length_c                     8.392(5)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   104.675(12)
+_cell_angle_gamma                  90.00
+_cell_volume                       596.85
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0279
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Mo6+	6
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cu1 Cu2+ 4 e 0.31351(8) -0.00693(6) 0.38130(7) 1 0 0.00999(16) 
+Cu2 Cu2+ 4 e 0.31612(8) -0.00682(6) 0.02771(7) 1 0 0.01051(16) 
+Mo1 Mo6+ 4 e 0.12193(5) 0.29123(4) 0.15752(5) 1 0 0.00742(12) 
+Se1 Se4+ 4 e 0.31824(6) -0.32792(5) 0.20537(5) 1 0 0.00728(13) 
+O1 O2- 4 e 0.3807(5) -0.1445(4) 0.2197(4) 1 0 0.0105(7) 
+O2 O2- 4 e 0.4346(4) -0.3865(4) 0.3920(4) 1 0 0.0109(7) 
+O3 O2- 4 e 0.4339(4) -0.3919(4) 0.0789(4) 1 0 0.0106(7) 
+O4 O2- 4 e 0.2189(5) 0.1061(4) 0.1805(4) 1 0 0.0115(7) 
+O5 O2- 4 e 0.1753(5) 0.3902(4) -0.0010(4) 1 0 0.0162(8) 
+O6 O2- 4 e -0.0963(5) 0.2712(4) 0.1073(5) 1 0 0.0188(8) 
+O7 O2- 4 e 0.1830(5) 0.3949(4) 0.3387(4) 1 0 0.0188(8) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu2+ 0.0145(4) 0.0126(3) 0.0043(3) 0.0041(2) 0.0050(3) 0.0013(2)
+Cu2 Cu2+ 0.0160(4) 0.0125(3) 0.0047(3) 0.0033(2) 0.0057(3) 0.0005(2)
+Mo1 Mo6+ 0.0082(2) 0.0096(2) 0.0053(2) 0.00009(15) 0.00332(17) 0.00044(14)
+Se1 Se4+ 0.0087(3) 0.0092(2) 0.0050(2) 0.00070(16) 0.0038(2) 0.00015(15)
+O1 O2- 0.0143(19) 0.0111(15) 0.0069(15) -0.0011(14) 0.0040(14) 0.0009(13)
+O2 O2- 0.0127(18) 0.0152(17) 0.0056(15) 0.0018(14) 0.0039(14) 0.0031(13)
+O3 O2- 0.0117(19) 0.0157(17) 0.0050(15) 0.0008(14) 0.0032(14) -0.0013(12)
+O4 O2- 0.0130(19) 0.0147(17) 0.0073(15) 0.0051(14) 0.0036(14) 0.0014(13)
+O5 O2- 0.021(2) 0.0170(18) 0.0148(18) -0.0004(15) 0.0117(16) 0.0019(14)
+O6 O2- 0.011(2) 0.025(2) 0.0201(19) 0.0013(15) 0.0040(16) 0.0080(16)
+O7 O2- 0.025(2) 0.0175(19) 0.0131(18) -0.0025(16) 0.0036(16) -0.0027(15)
+#End of data_249957-ICSD
+
+

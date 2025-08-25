@@ -1,0 +1,106 @@
+data_189153-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                189153
+_audit_creation_date               2014/02/01
+_chemical_name_systematic
+;
+Dilead Niobium Dioxide Diselenate(IV) Chloride
+;
+_chemical_formula_structural       'Pb2 Nb O2 (Se O3)2 Cl'
+_chemical_formula_sum              'Cl1 Nb1 O8 Pb2 Se2'
+_publ_section_title
+;
+Pb2 Ti O F (Se O3)2 Cl and Pb2 Nb O2 (Se O3)2 Cl: small changes in 
+structure induced a very large SHG enhancement
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'ChemComm - Chemical Communications' 2013 49 85 9965 9967 CHCOFS
+_publ_author_name
+;
+Xue-Li Cao;Chun-Li Hu;Xiang Xu;Fang Kong;Jiang-Gao Mao
+;
+_cell_length_a                     8.5110(5)
+_cell_length_b                     5.4148(2)
+_cell_length_c                     10.7300(6)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   111.753(7)
+_cell_angle_gamma                  90.00
+_cell_volume                       459.28
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21 1'
+_symmetry_Int_Tables_number        4
+_refine_ls_R_factor_all            0.0313
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Nb5+	5
+O2-	-2
+Pb2+	2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 2 a 0.18322(6) 0.06158(11) 0.19836(5) 1 0 0.01753(18) 
+Pb2 Pb2+ 2 a 0.69609(6) 0.01954(8) 0.48319(5) 1 0 0.01539(17) 
+Nb1 Nb5+ 2 a 0.34100(12) 0.5163(2) -0.06659(10) 1 0 0.0070(2) 
+Se1 Se4+ 2 a -0.11651(14) 0.5177(3) 0.20184(12) 1 0 0.0093(3) 
+Se2 Se4+ 2 a 0.48524(14) 0.5106(3) 0.27353(12) 1 0 0.0092(3) 
+Cl1 Cl1- 2 a 0.1339(4) -0.0038(7) 0.4528(3) 1 0 0.0203(7) 
+O1 O2- 2 a -0.1740(12) 0.3039(17) 0.0707(11) 1 0 0.014(2) 
+O2 O2- 2 a -0.1236(12) 0.7869(16) 0.1154(10) 1 0 0.014(2) 
+O3 O2- 2 a 0.0914(10) 0.4659(18) 0.2670(9) 1 0 0.016(2) 
+O4 O2- 2 a 0.4400(12) 0.2872(16) 0.3682(10) 1 0 0.010(2) 
+O5 O2- 2 a 0.4209(14) 0.7626(18) 0.3358(11) 1 0 0.019(3) 
+O6 O2- 2 a 0.3194(11) 0.4491(17) 0.1291(9) 1 0 0.013(2) 
+O7 O2- 2 a 0.5321(11) 0.7091(16) 0.0367(9) 1 0 0.013(2) 
+O8 O2- 2 a 0.3281(11) 0.578(2) -0.2322(9) 1 0 0.019(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.0150(3) 0.0196(3) 0.0178(3) -0.0015(2) 0.0060(2) -0.0030(2)
+Pb2 Pb2+ 0.0170(3) 0.0142(3) 0.0143(3) -0.0002(2) 0.0050(2) 0.0013(2)
+Nb1 Nb5+ 0.0073(5) 0.0077(5) 0.0062(5) -0.0002(5) 0.0026(4) -0.0001(5)
+Se1 Se4+ 0.0082(5) 0.0098(6) 0.0104(6) 0.0003(6) 0.0043(5) 0.0003(6)
+Se2 Se4+ 0.0096(6) 0.0118(6) 0.0069(6) -0.0014(6) 0.0040(5) -0.0008(6)
+Cl1 Cl1- 0.0280(17) 0.0162(17) 0.0196(18) 0.0040(16) 0.0121(15) 0.0030(15)
+O1 O2- 0.017(5) 0.014(5) 0.016(6) -0.001(4) 0.011(5) 0.001(4)
+O2 O2- 0.014(3) 0.010(3) 0.017(3) -0.001(2) 0.005(2) 0.003(2)
+O3 O2- 0.003(4) 0.029(6) 0.016(5) 0.003(4) 0.003(4) 0.003(4)
+O4 O2- 0.011(3) 0.011(3) 0.007(3) 0.000(2) 0.004(2) 0.002(2)
+O5 O2- 0.025(6) 0.014(5) 0.016(7) 0.006(4) 0.005(5) -0.006(4)
+O6 O2- 0.018(5) 0.020(5) 0.004(5) -0.004(4) 0.006(4) -0.001(4)
+O7 O2- 0.011(5) 0.014(5) 0.015(6) 0.001(4) 0.006(4) -0.001(4)
+O8 O2- 0.026(5) 0.019(5) 0.014(5) 0.011(5) 0.010(4) 0.007(5)
+#End of data_189153-ICSD
+
+

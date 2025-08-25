@@ -1,0 +1,98 @@
+data_97908-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                97908
+_audit_creation_date               2004/10/01
+_audit_update_record               2008/08/01
+_chemical_name_systematic
+;
+Potassium Berylloborodiphosphate(V) 0.33-hydrate
+;
+_chemical_formula_structural       'K (Be B P2 O8) (H2 O)0.333'
+_chemical_formula_sum              'H0.666 B1 Be1 K1 O8.333 P2'
+_publ_section_title
+;
+Hydrothermal synthesis of new berylloborophosphates M(I) Be B P O 
+(M(I) = K(+), Na(+) and (N H4)(+)) with zeolite ANA framework 
+topology
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Microporous and Mesoporous Materials' 2003 57 * 309 316 MIMMFJ
+_publ_author_name
+;
+Zhang Haoyu;Chen Zhenxia;Weng Linhong;Zhou Yaming;Zhao Dongyuan
+;
+_cell_length_a                     12.427(6)
+_cell_length_b                     12.427(6)
+_cell_length_c                     12.427(6)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       1919.11
+_cell_formula_units_Z              12
+_symmetry_space_group_name_H-M     'P 21 3'
+_symmetry_Int_Tables_number        198
+_refine_ls_R_factor_all            0.0768
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-z+1/2, -x, y+1/2'
+  2	'-y+1/2, -z, x+1/2'
+  3	'-x+1/2, -y, z+1/2'
+  4	'-z, x+1/2, -y+1/2'
+  5	'-y, z+1/2, -x+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'z+1/2, -x+1/2, -y'
+  8	'y+1/2, -z+1/2, -x'
+  9	'x+1/2, -y+1/2, -z'
+ 10	'z, x, y'
+ 11	'y, z, x'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Be2+	2
+H1+	1
+K1+	1
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Be1 Be2+ 12 b 0.6241(13) 0.1833(13) 0.0670(14) 1. 0 0.036(3) 
+B1 B3+ 12 b 0.8744(10) 0.1405(10) 0.8924(9) 1. 0 0.027(2) 
+P1 P5+ 12 b 0.4103(2) 0.1444(2) 0.1617(2) 1. 0 0.022(1) 
+P2 P5+ 12 b 0.8396(2) 0.0882(2) 0.1058(2) 1. 0 0.023(1) 
+K1 K1+ 4 a 0.6006(3) 0.8994(3) 0.1006(3) 1. 0 0.040(1) 
+K2 K1+ 4 a 0.6498(3) 0.1498(3) 0.3502(3) 1. 0 0.042(1) 
+K3 K1+ 4 a 0.1251(3) 0.1251(3) 0.1251(3) 1. 0 0.047(1) 
+O1 O2- 12 b 0.7286(7) 0.1265(9) 0.1203(7) 1. 0 0.051(3) 
+O2 O2- 12 b 0.5205(7) 0.1286(7) 0.1210(9) 1. 0 0.052(3) 
+O3 O2- 12 b 0.9187(7) 0.1221(7) 0.1893(6) 1. 0 0.042(2) 
+O4 O2- 12 b 0.3317(8) 0.0625(8) 0.1290(7) 1. 0 0.044(2) 
+O5 O2- 12 b 0.8282(8) -0.0349(8) 0.1039(10) 1. 0 0.065(3) 
+O6 O2- 12 b 0.4219(9) 0.1437(11) 0.2856(8) 1. 0 0.071(4) 
+O7 O2- 12 b 0.3591(9) 0.2497(8) 0.1245(15) 1. 0 0.087(5) 
+O8 O2- 12 b 0.8912(9) 0.1253(14) 0.0009(8) 1. 0 0.086(5) 
+O9 O2- 4 a 0.1237(19) 0.8763(19) 0.3763(19) 1. 2 0.112(9) 
+#Position of 8 Elements of H Are Undetermined.
+#End of data_97908-ICSD
+
+

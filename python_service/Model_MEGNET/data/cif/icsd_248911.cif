@@ -1,0 +1,91 @@
+data_248911-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                248911
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Potassium Tetrathiostannate(II)'
+_chemical_formula_structural       'K Sn (P S4)'
+_chemical_formula_sum              'K1 P1 S4 Sn1'
+_publ_section_title
+;
+New layered tin(II) thiophosphates ASnPS4 (A = K, Rb, Cs). Synthesis, 
+structure, glass formation, and the modulated CsSnPS4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2012 51 21 11562 11573 INOCAJ
+_publ_author_name
+;
+Banerjee, Santanu;Malliakas, Christos D.;Kanatzidis, Mercouri G.
+;
+_cell_length_a                     6.6763(8)
+_cell_length_b                     11.9806(11)
+_cell_length_c                     10.9970(14)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   127.347(8)
+_cell_angle_gamma                  90.00
+_cell_volume                       699.26
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0199
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+P5+	5
+S2-	-2
+Sn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sn1 Sn2+ 4 e 0.69258(7) 0.36814(2) 0.38519(4) 1 0 0.00491(10) 
+K1 K1+ 4 e 0.10955(18) 0.09781(11) 0.37110(12) 1 0 0.0108(2) 
+P1 P5+ 4 e 0.35589(18) 0.16043(10) 0.12867(13) 1 0 0.0030(2) 
+S1 S2- 4 e 0.5299(2) 0.04645(11) 0.30412(12) 1 0 0.0071(2) 
+S2 S2- 4 e 0.1369(2) 0.42285(10) 0.42367(11) 1 0 0.0050(2) 
+S3 S2- 4 e 0.6242(2) 0.25257(11) 0.14209(12) 1 0 0.0064(3) 
+S4 S2- 4 e 0.1364(2) 0.26423(11) 0.14502(13) 1 0 0.0060(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sn1 Sn2+ 0.00563(17) 0.00416(17) 0.00410(14) 0.00050(11) 0.00251(14) 
+0.00027(12)
+K1 K1+ 0.0108(5) 0.0145(6) 0.0076(5) 0.0013(4) 0.0058(4) 0.0001(4)
+P1 P5+ 0.0033(5) 0.0032(6) 0.0024(5) -0.0009(4) 0.0016(4) -0.0006(5)
+S1 S2- 0.0075(5) 0.0069(7) 0.0029(5) 0.0002(4) 0.0012(4) 0.0008(4)
+S2 S2- 0.0048(5) 0.0076(7) 0.0023(5) -0.0003(4) 0.0019(4) 0.0003(4)
+S3 S2- 0.0055(5) 0.0071(8) 0.0098(7) -0.0028(4) 0.0062(5) -0.0020(5)
+S4 S2- 0.0053(5) 0.0060(7) 0.0098(7) -0.0007(4) 0.0061(5) -0.0022(5)
+#End of data_248911-ICSD
+
+

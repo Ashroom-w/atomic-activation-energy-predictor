@@ -1,0 +1,101 @@
+data_421438-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                421438
+_audit_creation_date               2011/02/01
+_chemical_name_systematic
+;
+Pentapraseodymium Tetraoxide Chloride Bis(arsenate(III))
+;
+_chemical_formula_structural       'Pr5 O4 Cl (As O3)2'
+_chemical_formula_sum              'As2 Cl1 O10 Pr5'
+_publ_section_title
+;
+Condensed [O Pr4](10+) and discrete [As O3](3-) psi1-tetrahedra in 
+Pr5 O4 Cl [As O3]2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 2010 65 5 549 555 ZNBSEN
+_publ_author_name
+;
+Ben Yahia, H.;Villesuzanne, A.;Rodewald, U.C.;Schleid, T.;Poettgen, 
+R.
+;
+_cell_length_a                     12.4943(15)
+_cell_length_b                     5.6884(13)
+_cell_length_c                     9.0776(19)
+_cell_angle_alpha                  90
+_cell_angle_beta                   116.610(14)
+_cell_angle_gamma                  90
+_cell_volume                       576.83
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.0264
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As3+	3
+Cl1-	-1
+O2-	-2
+Pr3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pr1 Pr3+ 2 a 0 0 0 1 0 0.0089(13) 
+Pr2 Pr3+ 4 i 0.25036(7) 0 0.86644(9) 1 0 0.0067(2) 
+Pr3 Pr3+ 4 i 0.50029(5) 0 0.29295(5) 1 0 0.00611(18) 
+Cl1 Cl1- 2 c 0 0 0.5 1 0 0.013(5) 
+As1 As3+ 4 i 0.21599(13) 0 0.39048(14) 1 0 0.0060(4) 
+O1 O2- 8 j 0.1200(4) 0.2529(10) 0.9161(5) 1 0 0.0071(14) 
+O2 O2- 4 i 0.3569(7) 0 0.3961(8) 1 0 0.018(3) 
+O3 O2- 8 j 0.3580(4) 0.2666(10) 0.7523(5) 1 0 0.0088(15) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pr1 Pr3+ 0.0060(14) 0.011(2) 0.0134(19) 0 0.0077(12) 0
+Pr2 Pr3+ 0.0053(3) 0.0074(3) 0.0080(3) 0 0.0036(2) 0
+Pr3 Pr3+ 0.0050(2) 0.0075(3) 0.00537(19) 0 0.00196(19) 0
+Cl1 Cl1- 0.019(8) 0.002(8) 0.004(6) 0 -0.007(4) 0
+As1 As3+ 0.0044(6) 0.0083(6) 0.0032(4) 0 -0.0002(4) 0
+O1 O2- 0.0042(19) 0.008(3) 0.0091(15) -0.0006(17) 0.0026(15) 0.0031(16)
+O2 O2- 0.009(3) 0.031(5) 0.012(3) 0 0.002(3) 0
+O3 O2- 0.009(2) 0.006(2) 0.0070(15) 0.001(2) 0.0002(16) 0.0014(15)
+#End of data_421438-ICSD
+
+

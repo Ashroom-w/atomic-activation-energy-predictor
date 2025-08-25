@@ -1,0 +1,83 @@
+data_185692-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                185692
+_audit_creation_date               2013/02/01
+_chemical_name_systematic
+;
+Dilead Dimanganese(IV) Pentaoxide Chromate
+;
+_chemical_formula_structural       'Pb2 Mn2 O5 (Cr O4)'
+_chemical_formula_sum              'Cr1 Mn2 O9 Pb2'
+_chemical_name_mineral             Reynoldsite
+_publ_section_title
+;
+Reynoldsite, Pb2 Mn(4+)2 O5 (CrO4), a new phyllomanganate-chromate 
+from the Blue Bell claims, California and the Red Lead mine, Tasmania
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'American Mineralogist' 2012 97 7 1187 1192 AMMIAY
+_publ_author_name
+;
+Kampf, A.R.;Mills, S.J.;Housley, R.M.;Bottrill, R.S.;Kolitsch, U.
+;
+_cell_length_a                     5.0278
+_cell_length_b                     7.5865
+_cell_length_c                     10.2808
+_cell_angle_alpha                  91.968
+_cell_angle_beta                   99.405
+_cell_angle_gamma                  109.159
+_cell_volume                       363.81
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.1016
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cr6+	6
+Mn4+	4
+O2-	-2
+Pb2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 2 i 0.1082(5) 0.0396(3) 0.7436(3) 1. 0 0.0161(11) 
+Pb2 Pb2+ 2 i 0.5013(6) 0.6126(4) 0.8184(3) 1. 0 0.0260(12) 
+Mn1 Mn4+ 2 i 0.6008(19) 0.1968(12) 0.5028(10) 1. 0 0.009(2) 
+Mn2 Mn4+ 2 i 0.1950(18) 0.3944(12) 0.4931(10) 1. 0 0.015(3) 
+Cr1 Cr6+ 2 i 0.807(2) 0.2354(14) 0.9544(11) 1. 0 0.015(2) 
+O1 O2- 2 i 0.554(8) 0.325(5) 0.929(4) 1. 0 0.012(10) 
+O2 O2- 2 i 0.053(8) 0.349(5) 0.869(4) 1. 0 0.016(11) 
+O3 O2- 2 i 0.953(9) 0.267(6) 0.114(5) 1. 0 0.026(12) 
+O4 O2- 2 i 0.689(9) 0.009(6) 0.886(5) 1. 0 0.027(13) 
+O5 O2- 2 i 0.830(8) 0.384(5) 0.402(4) 1. 0 0.01500 
+O6 O2- 2 i 0.436(8) 0.588(5) 0.401(4) 1. 0 0.01500 
+O7 O2- 2 i 0.420(9) 0.006(6) 0.605(4) 1. 0 0.023(12) 
+O8 O2- 2 i 0.255(9) 0.218(6) 0.390(4) 1. 0 0.01500 
+O9 O2- 2 i 0.989(8) 0.235(5) 0.597(4) 1. 0 0.011(10) 
+
+#End of data_185692-ICSD
+
+

@@ -1,0 +1,78 @@
+data_41906-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                41906
+_audit_creation_date               2000/07/15
+_audit_update_record               2013/02/01
+_chemical_name_systematic          'Tricopper(I) Tetraselenophosphate'
+_chemical_formula_structural       'Cu3 (P Se4)'
+_chemical_formula_sum              'Cu3 P1 Se4'
+_publ_section_title
+;
+Affinement de la structure cristalline de l'ortho-selenophosphate de 
+cuivre I: Cu3 P Se4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary
+;
+Bulletin de la Societe Francaise de Mineralogie et de 
+Cristallographie (72,1949-100,1977)
+;
+ 1976 99 * 403 405 BUFCAE
+2 'Journal of Solid State Chemistry' 1983 49 * 43 50 JSSCBI
+_publ_author_name
+;
+Toffoli, P.;Rodier, N.;Khodadad, P.
+;
+_cell_length_a                     7.690(4)
+_cell_length_b                     6.688(4)
+_cell_length_c                     6.374(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       327.82
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P m n 21'
+_symmetry_Int_Tables_number        31
+_refine_ls_R_factor_all            0.039
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z+1/2'
+  2	'-x+1/2, -y, z+1/2'
+  3	'-x, y, z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+P5+	5
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu1+ 4 b 0.2553(3) 0.3200(4) 0 1. 0 
+Cu2 Cu1+ 2 a 0 0.8520(7) -.0149(9) 1. 0 
+P1 P5+ 2 a 0 0.176(1) 0.484(2) 1. 0 
+Se1 Se2- 4 b 0.2384(2) 0.3357(3) 0.3746(5) 1. 0 
+Se2 Se2- 2 a 0 0.8631(4) 0.3653(7) 1. 0 
+Se3 Se2- 2 a 0 0.1835(4) 0.8399(5) 1. 0 
+
+#End of data_41906-ICSD
+
+

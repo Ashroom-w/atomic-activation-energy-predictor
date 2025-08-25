@@ -1,0 +1,111 @@
+data_262198-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                262198
+_audit_creation_date               2012/02/01
+_audit_update_record               2014/08/01
+_chemical_name_systematic          'Dibismuth Ditin Heptaoxide - Beta'
+_chemical_formula_structural       'Bi2 Sn2 O7'
+_chemical_formula_sum              'Bi2 O7 Sn2'
+_publ_section_title
+;
+Structure, bonding, and phase relations in Bi2 Sn2 O7 and Bi2 Ti2 O7 
+pyrochlores: new insights from high pressure and high temperature 
+studies
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2011 50 23 11905 11913 INOCAJ
+_publ_author_name
+;
+Salamat, A.;Hector, A.L.;McMillan, P.F.;Ritter, C.
+;
+_cell_length_a                     7.58033
+_cell_length_b                     7.58033
+_cell_length_c                     37.1321(7)
+_cell_angle_alpha                  90.0
+_cell_angle_beta                   90.0
+_cell_angle_gamma                  120.0
+_cell_volume                       1847.81
+_cell_formula_units_Z              12
+_symmetry_space_group_name_H-M     'P 31'
+_symmetry_Int_Tables_number        144
+_refine_ls_R_factor_all            0.0447
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, -x, z+2/3'
+  2	'-y, x-y, z+1/3'
+  3	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+O2-	-2
+Sn4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 3 a 0.641(7) 0.616(5) -0.0132(9) 1.0 0 0.0253(11) 
+Bi2 Bi3+ 3 a 0.866(8) -0.011(7) 0.0745(9) 1.0 0 0.0253(11) 
+Bi3 Bi3+ 3 a 0.791(7) 0.464(7) 0.0732(9) 1.0 0 0.0253(11) 
+Bi4 Bi3+ 3 a 0.343(6) 0.542(7) 0.0750(10) 1.0 0 0.0253(11) 
+Bi5 Bi3+ 3 a 0.623(6) 0.690(6) 0.4883(10) 1.0 0 0.0253(11) 
+Bi6 Bi3+ 3 a 0.788(7) -0.009(6) 0.5770(10) 1.0 0 0.0253(11) 
+Bi7 Bi3+ 3 a 0.881(8) 0.540(7) 0.5684(10) 1.0 0 0.0253(11) 
+Bi8 Bi3+ 3 a 0.327(7) 0.449(7) 0.5668(9) 1.0 0 0.0253(11) 
+Sn1 Sn4+ 3 a 0.163(7) 0.172(7) -0.0117(11) 1.0 0 0.0071(9) 
+Sn2 Sn4+ 3 a 0.670(7) 0.160(8) -0.0132(14) 1.0 0 0.0071(9) 
+Sn3 Sn4+ 3 a 0.170(8) 0.672(6) -0.0156(11) 1.0 0 0.0071(9) 
+Sn4 Sn4+ 3 a 0.338(7) -0.001(8) 0.0720(9) 1.0 0 0.0071(9) 
+Sn5 Sn4+ 3 a 0.172(6) 0.177(7) 0.4874(10) 1.0 0 0.0071(9) 
+Sn6 Sn4+ 3 a 0.674(6) 0.175(7) 0.4871(13) 1.0 0 0.0071(9) 
+Sn7 Sn4+ 3 a 0.150(7) 0.658(6) 0.4864(10) 1.0 0 0.0071(9) 
+Sn8 Sn4+ 3 a 0.341(8) 0.005(8) 0.5720(8) 1.0 0 0.0071(9) 
+O1 O2- 3 a 0.664(8) 0.647(6) 0.0479(11) 1.0 0 0.0132(5) 
+O2 O2- 3 a 0.657(8) 0.665(8) 0.9144(8) 1.0 0 0.0132(5) 
+O3 O2- 3 a 0.663(9) 0.665(8) 0.5507(11) 1.0 0 0.0132(5) 
+O4 O2- 3 a 0.669(8) 0.660(8) 0.4185(8) 1.0 0 0.0132(5) 
+O5 O2- 3 a 0.847(9) 0.475(8) -0.0011(11) 1.0 0 0.0132(5) 
+O6 O2- 3 a 0.863(9) 0.054(9) 0.0012(11) 1.0 0 0.0132(5) 
+O7 O2- 3 a 0.288(9) 0.486(8) 0.0022(12) 1.0 0 0.0132(5) 
+O8 O2- 3 a 0.229(7) 0.734(7) 0.0405(11) 1.0 0 0.0132(5) 
+O9 O2- 3 a 0.597(7) 0.167(8) 0.0406(12) 1.0 0 0.0132(5) 
+O10 O2- 3 a 0.174(8) 0.097(7) 0.0405(11) 1.0 0 0.0132(5) 
+O11 O2- 3 a 0.476(9) 0.268(8) 0.0988(11) 1.0 0 0.0132(5) 
+O12 O2- 3 a 0.065(7) 0.868(8) 0.1007(12) 1.0 0 0.0132(5) 
+O13 O2- 3 a 0.463(9) 0.861(8) 0.1000(12) 1.0 0 0.0132(5) 
+O14 O2- 3 a 0.143(9) 0.203(9) -0.0682(11) 1.0 0 0.0132(5) 
+O15 O2- 3 a 0.733(8) 0.191(9) -0.0668(12) 1.0 0 0.0132(5) 
+O16 O2- 3 a 0.124(8) 0.605(8) -0.0672(13) 1.0 0 0.0132(5) 
+O17 O2- 3 a 0.868(7) 0.466(7) 0.5041(13) 1.0 0 0.0132(5) 
+O18 O2- 3 a 0.859(7) 0.042(8) 0.4971(11) 1.0 0 0.0132(5) 
+O19 O2- 3 a 0.286(8) 0.476(8) 0.4984(13) 1.0 0 0.0132(5) 
+O20 O2- 3 a 0.178(7) 0.738(9) 0.5398(12) 1.0 0 0.0132(5) 
+O21 O2- 3 a 0.589(7) 0.112(7) 0.5389(11) 1.0 0 0.0132(5) 
+O22 O2- 3 a 0.215(7) 0.138(6) 0.5392(12) 1.0 0 0.0132(5) 
+O23 O2- 3 a 0.146(7) 0.611(8) 0.3148(12) 1.0 0 0.0132(5) 
+O24 O2- 3 a 0.797(8) 0.924(7) 0.1430(12) 1.0 0 0.0132(5) 
+O25 O2- 3 a 0.779(7) 0.542(6) 0.1398(12) 1.0 0 0.0132(5) 
+O26 O2- 3 a 0.135(8) 0.183(8) 0.3098(10) 1.0 0 0.0132(5) 
+O27 O2- 3 a 0.407(8) 0.542(8) 0.1426(11) 1.0 0 0.0132(5) 
+O28 O2- 3 a 0.716(7) 0.201(7) 0.3137(12) 1.0 0 0.0132(5) 
+
+#End of data_262198-ICSD
+
+

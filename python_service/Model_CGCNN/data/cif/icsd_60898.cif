@@ -1,0 +1,145 @@
+data_60898-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                60898
+_audit_creation_date               1988/02/22
+_audit_update_record               2008/02/01
+_chemical_name_systematic
+;
+Decapotassium Diaquatetracobalt Bis(phospho(V)nonatungstate) 
+Docosahydrate
+;
+_chemical_formula_structural
+;
+K10 (Co4 (H2 O)2) (P W9 O34)2 (H2 O)22
+;
+_chemical_formula_sum              'H48 Co4 K10 O92 P2 W18'
+_publ_section_title
+;
+X-Ray crystallographic and tungsten - 183 nuclear magnetic resonance 
+structural studies of the M4 (H2 O)2 ((X W9 O34)2)10- 
+heteropolyanions (M= Co(II) or Zn, X= P or As)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary
+;
+Journal of the Chemical Society. Dalton Transactions, Inorganic 
+Chemistry (1972-)
+;
+ 1986 1986 * 2699 2705 JCDTBI
+_publ_author_name
+;
+Evans, H.T.jr.;Tourne, C.M.;Tourne, G.F.;Weakley, T.J.R.
+;
+_cell_length_a                     15.794(2)
+_cell_length_b                     21.360(2)
+_cell_length_c                     12.312(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   91.96
+_cell_angle_gamma                  90.
+_cell_volume                       4151.14
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.084
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Co2+	2
+H1+	1
+K1+	1
+O2-	-2
+P5+	5
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+P1 P5+ 4 e 0.1389(9) 0.0747(6) -.0672(11) 1. 0 
+Co1 Co2+ 4 e -.0249(4) 0.0235(3) 0.2132(5) 1. 0 
+W1 W6+ 4 e 0.2018(1) 0.2386(1) -.0192(2) 1. 0 
+W2 W6+ 4 e 0.1094(1) 0.1100(1) -.3461(2) 1. 0 
+W3 W6+ 4 e 0.0054(1) 0.2022(1) -.1372(2) 1. 0 
+W4 W6+ 4 e 0.0474(1) 0.1704(1) 0.1313(2) 1. 0 
+K1 K1+ 4 e 0.7123(11) 0.0776(7) 0.5882(12) 1. 0 
+K2 K1+ 4 e 0.8483(10) 0.1696(6) 0.3139(14) 1. 0 
+K3 K1+ 4 e 0.2694(9) 0.2147(6) 0.2793(9) 1. 0 
+O1 O2- 4 e 0.387(2) 0.187(1) -.286(2) 1. 0 
+O2 O2- 4 e 0.450(2) 0.138(1) 0.106(2) 1. 0 
+O3 O2- 4 e 0.288(2) -.059(1) -.358(2) 1. 0 
+O4 O2- 4 e 0.354(2) -.111(2) 0.028(3) 1. 0 
+O5 O2- 4 e 0.202(2) 0.033(1) 0.341(2) 1. 0 
+O6 O2- 4 e 0.250(2) 0.210(1) -.150(2) 1. 0 
+O7 O2- 4 e 0.138(2) 0.122(1) 0.196(2) 1. 0 
+O8 O2- 4 e 0.297(2) -.023(1) -.140(2) 1. 0 
+O9 O2- 4 e 0.327(2) 0.062(1) -.283(2) 1. 0 
+O10 O2- 4 e 0.375(2) 0.024(1) 0.044(2) 1. 0 
+O11 O2- 4 e 0.301(2) 0.094(1) 0.193(2) 1. 0 
+O12 O2- 4 e -.008(2) 0.212(1) 0.014(2) 1. 0 
+O13 O2- 4 e 0.178(2) 0.082(1) -.179(2) 1. 0 
+O14 O2- 4 e 0.213(2) 0.053(1) 0.022(2) 1. 0 
+O15 O2- 4 e 0.031(2) 0.053(1) -.305(2) 1. 0 
+O16 O2- 4 e -.060(2) 0.128(1) -.135(2) 1. 0 
+O17 O2- 4 e -.017(2) 0.098(1) 0.102(2) 1. 0 
+O18 O2- 4 e 0.004(2) 0.075(2) 0.360(3) 1. 0 
+O19 O2- 4 e 0.306(2) 0.137(2) 0.453(3) 1. 0 
+O20 O2- 4 e 0.485(3) 0.150(2) 0.512(4) 1. 0 
+O21 O2- 4 e 0.674(2) 0.186(2) 0.193(3) 1. 0 
+O22 O2- 4 e 0.777(3) 0.155(2) 0.761(3) 1. 0 
+O23 O2- 4 e 0.815(4) 0.203(2) 0.062(3) 1. 0 
+Co2 Co2+ 4 e -.0661(4) 0.0574(3) -.0331(5) 1. 0 
+W5 W6+ 4 e 0.3065(1) 0.1457(1) -.2322(2) 1. 0 
+W6 W6+ 4 e 0.3510(1) 0.1102(1) 0.0596(2) 1. 0 
+W7 W6+ 4 e 0.2435(1) -.0079(1) -.2767(2) 1. 0 
+W8 W6+ 4 e 0.2890(1) -.0439(1) 0.0120(2) 1. 0 
+W9 W6+ 4 e 0.1949(1) 0.0411(1) 0.2082(2) 1. 0 
+K4 K1+ 4 e 0.5523(9) 0.1228(7) 0.2914(11) 1. 0 
+K5 K1+ 4 e 0.5214(8) 0.1824(6) 0.8789(11) 1. 0 
+O24 O2- 4 e 0.249(2) 0.311(1) -.008(2) 1. 0 
+O25 O2- 4 e 0.079(2) 0.128(2) -.467(2) 1. 0 
+O26 O2- 4 e -.059(2) 0.257(1) -.192(2) 1. 0 
+O27 O2- 4 e 0.011(2) 0.204(1) 0.243(2) 1. 0 
+O28 O2- 4 e 0.283(2) 0.184(1) 0.060(2) 1. 0 
+O29 O2- 4 e 0.356(2) 0.119(1) -.091(2) 1. 0 
+O30 O2- 4 e 0.062(2) 0.179(1) -.254(2) 1. 0 
+O31 O2- 4 e 0.222(2) 0.155(1) -.334(2) 1. 0 
+O32 O2- 4 e 0.101(2) 0.259(1) -.099(2) 1. 0 
+O33 O2- 4 e 0.147(2) 0.234(2) 0.107(2) 1. 0 
+O34 O2- 4 e 0.189(2) 0.039(1) -.381(2) 1. 0 
+O35 O2- 4 e 0.259(2) -.027(1) 0.162(2) 1. 0 
+O36 O2- 4 e 0.111(2) 0.142(1) -.036(2) 1. 0 
+O37 O2- 4 e 0.066(2) 0.026(1) -.067(2) 1. 0 
+O38 O2- 4 e 0.151(2) -.049(1) -.239(2) 1. 0 
+O39 O2- 4 e 0.186(2) -.079(1) -.010(2) 1. 0 
+O40 O2- 4 e 0.093(2) 0.001(1) 0.161(2) 1. 0 
+O41 O2- 4 e 0.896(2) 0.055(2) 0.526(3) 1. 0 
+O42 O2- 4 e 0.575(4) 0.126(3) 0.685(5) 1. 0 
+O43 O2- 4 e 0.160(3) 0.241(2) 0.430(3) 1. 0 
+O44 O2- 4 e 0.934(2) 0.233(2) 0.485(3) 1. 0 
+O45 O2- 4 e 0.484(4) 0.001(3) 0.807(4) 1. 0 
+#Position of 4 Elements of O Are Undetermined.
+#Position of 96 Elements of H Are Undetermined.
+#End of data_60898-ICSD
+
+

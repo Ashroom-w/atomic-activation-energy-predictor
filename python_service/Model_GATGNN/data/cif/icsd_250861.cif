@@ -1,0 +1,96 @@
+data_250861-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                250861
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Dizinc Vanadate(V) Iodate(V)'
+_chemical_formula_structural       'Zn2 (V O4) (I O3)'
+_chemical_formula_sum              'I1 O7 V1 Zn2'
+_publ_section_title
+;
+Zn2(VO4)(IO3). A novel polar zinc(II) vanadium(V) iodate with a large 
+SHG response
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2013 52 9 5378 5384 INOCAJ
+_publ_author_name
+;
+Yang, Bing-Ping;Hu, Chun-Li;Xu, Xiang;Huang, Chao;Mao, Jiang-Gao
+;
+_cell_length_a                     5.2714(8)
+_cell_length_b                     10.0402(11)
+_cell_length_c                     5.5070(8)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   101.326(10)
+_cell_angle_gamma                  90.00
+_cell_volume                       285.78
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 c 1'
+_symmetry_Int_Tables_number        7
+_refine_ls_R_factor_all            0.0242
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+I5+	5
+O2-	-2
+V5+	5
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Zn1 Zn2+ 2 a 0.2367(2) 0.56306(9) 0.9144(2) 1 0 0.0092(2) 
+Zn2 Zn2+ 2 a 0.60546(19) 0.86617(10) 0.8667(2) 1 0 0.0098(3) 
+V1 V5+ 2 a -0.2590(3) 0.64302(13) 0.3939(3) 1 0 0.0073(3) 
+I1 I5+ 2 a 0.17874(6) 0.86982(5) 1.18467(6) 1 0 0.00721(16) 
+O1 O2- 2 a -0.3755(12) 0.7509(7) 0.5712(14) 1 0 0.0161(14) 
+O2 O2- 2 a -0.1641(11) 0.7337(7) 0.1528(12) 1 0 0.0131(14) 
+O3 O2- 2 a 0.0098(11) 0.5630(7) 0.5594(12) 1 0 0.0100(14) 
+O4 O2- 2 a 0.4961(12) 0.4620(7) 0.7609(11) 1 0 0.0106(13) 
+O5 O2- 2 a 0.2830(11) 0.7577(6) 0.9555(11) 1 0 0.0116(15) 
+O6 O2- 2 a 0.4441(10) 0.9829(6) 1.1368(11) 1 0 0.0073(12) 
+O7 O2- 2 a -0.0519(11) 0.9638(6) 0.9648(12) 1 0 0.0088(13) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Zn1 Zn2+ 0.0120(4) 0.0090(5) 0.0068(5) -0.0004(4) 0.0025(4) -0.0006(4)
+Zn2 Zn2+ 0.0096(5) 0.0121(5) 0.0080(6) -0.0004(4) 0.0021(5) -0.0008(4)
+V1 V5+ 0.0072(7) 0.0082(7) 0.0064(8) 0.0000(6) 0.0010(6) -0.0001(6)
+I1 I5+ 0.0083(3) 0.0086(3) 0.0050(3) 0.0001(2) 0.0019(2) 0.0002(2)
+O1 O2- 0.019(3) 0.014(3) 0.014(3) 0.001(3) -0.001(3) -0.009(3)
+O2 O2- 0.013(3) 0.014(3) 0.012(4) -0.002(2) 0.002(3) -0.002(3)
+O3 O2- 0.008(3) 0.013(4) 0.007(3) 0.003(2) -0.004(3) -0.001(2)
+O4 O2- 0.010(3) 0.016(3) 0.005(3) 0.003(3) -0.002(3) -0.005(3)
+O5 O2- 0.012(3) 0.012(3) 0.013(4) -0.005(3) 0.007(3) -0.003(3)
+O6 O2- 0.009(3) 0.008(3) 0.006(3) -0.002(2) 0.003(2) -0.002(2)
+O7 O2- 0.006(3) 0.012(3) 0.008(3) 0.004(2) 0.000(2) 0.003(3)
+#End of data_250861-ICSD
+
+

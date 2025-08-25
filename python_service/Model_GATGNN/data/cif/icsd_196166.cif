@@ -1,0 +1,100 @@
+data_196166-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                196166
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Pentaholmium Dimolybdenum(IV/V) Dodecaoxide
+;
+_chemical_formula_structural       'Ho5 Mo2 O12'
+_chemical_formula_sum              'Ho5 Mo2 O12'
+_publ_section_title
+;
+High-temperature salt flux crystal growth of new lanthanide 
+molybdenum oxides, Ln5 Mo2 O12 Ln = Eu, Tb, Dy, Ho, and Er: magnetic 
+coupling within mixed valent Mo(IV/V) rutile-like chains
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2015 54 24 11875 11882 INOCAJ
+_publ_author_name
+;
+Cortese, Anthony J.;Abeysinghe, Dileka;Wilkins, Branford;Smith, Mark 
+D.;Morrison, Gregory;zur Loye, Hans-Conrad
+;
+_cell_length_a                     12.2557(7)
+_cell_length_b                     5.7174(3)
+_cell_length_c                     7.4914(4)
+_cell_angle_alpha                  90
+_cell_angle_beta                   107.9137(14)
+_cell_angle_gamma                  90
+_cell_volume                       499.47
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.0432
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ho3+	3
+Mo4.5+	4.5
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ho1 Ho3+ 4 i 0.30653(8) 0.0000 0.63729(13) 1 0 0.0097(2) 
+Ho2 Ho3+ 4 i 0.31453(8) 0.0000 0.17488(15) 1 0 0.0127(2) 
+Ho3 Ho3+ 2 c 0.0000 0.0000 0.5000 1 0 0.0115(2) 
+Mo1 Mo4.5+ 4 g 0.0000 0.2185(2) 0.0000 1 0 0.0103(3) 
+O1 O2- 8 j 0.1637(8) 0.2553(19) 0.0844(15) 1 0 0.0130(17) 
+O2 O2- 8 j 0.3456(8) 0.2497(19) 0.4233(14) 1 0 0.0123(17) 
+O3 O2- 4 i -0.0015(16) 0.0000 0.199(2) 1 0 0.017(2) 
+O4 O2- 4 i 0.5004(15) 0.0000 0.1841(17) 1 0 0.012(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ho1 Ho3+ 0.0118(4) 0.0121(4) 0.0022(3) 0.000 -0.0023(3) 0.000
+Ho2 Ho3+ 0.0119(4) 0.0143(4) 0.0097(4) 0.000 0.0000(3) 0.000
+Ho3 Ho3+ 0.0122(5) 0.0142(5) 0.0086(4) 0.000 0.0042(4) 0.000
+Mo1 Mo4.5+ 0.0108(5) 0.0114(6) 0.0092(5) 0.000 0.0038(6) 0.000
+O1 O2- 0.010(4) 0.014(4) 0.015(4) 0.000(3) 0.004(4) -0.001(4)
+O2 O2- 0.015(4) 0.015(4) 0.009(4) -0.003(3) 0.007(4) -0.001(4)
+O3 O2- 0.013(5) 0.014(5) 0.023(6) 0.000 0.002(7) 0.000
+O4 O2- 0.016(5) 0.014(5) 0.006(5) 0.000 0.004(5) 0.000
+#End of data_196166-ICSD
+
+

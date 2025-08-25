@@ -1,0 +1,96 @@
+data_424918-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                424918
+_audit_creation_date               2013/08/01
+_chemical_name_systematic          'Cerium Bromide Orthomolybdate(VI)'
+_chemical_formula_structural       'Ce Br (Mo O4)'
+_chemical_formula_sum              'Br1 Ce1 Mo1 O4'
+_publ_section_title
+;
+Syntheses, crystal structures, and twinning of the isotypic rare-
+earth metal bromide ortho-oxidomolybdates La Br Mo O4 and Ce Br Mo O4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2013 639 2 347 353 ZAACAB
+_publ_author_name
+;
+Hartenbach, Ingo;Henning, Harald;Schleid, Thomas;Schustereit, 
+Tanja;Strobel, Sabine
+;
+_cell_length_a                     9.7691(4)
+_cell_length_b                     5.8146(2)
+_cell_length_c                     8.0259(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.004(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       455.9
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 c 1'
+_symmetry_Int_Tables_number        7
+_refine_ls_R_factor_all            0.0242
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Br1-	-1
+Ce3+	3
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ce1 Ce3+ 2 a 0.20986(19) 0.0433(4) 0.87517(13) 1 0 0.0109(7) 
+Ce2 Ce3+ 2 a 0.77779(18) 0.4541(3) 0.12488(14) 1 0 0.0093(6) 
+Br1 Br1- 2 a 0.9652(5) 0.0007(8) 0.1268(4) 1 0 0.0131(9) 
+Br2 Br1- 2 a 0.0222(5) 0.4999(9) 0.8713(4) 1 0 0.0138(9) 
+Mo1 Mo6+ 2 a 0.3551(4) 0.5054(2) 0.1605(4) 1 0 0.0081(6) 
+Mo2 Mo6+ 2 a 0.6342(4) 0.0025(3) 0.9097(4) 1 0 0.0084(7) 
+O1 O2- 2 a 0.533(2) 0.505(3) 0.1234(19) 1 0 0.010(5) 
+O2 O2- 2 a 0.3538(15) 0.445(2) 0.8749(9) 1 0 0.004(4) 
+O3 O2- 2 a 0.2655(18) 0.234(2) 0.150(2) 1 0 0.012(4) 
+O4 O2- 2 a 0.2654(18) 0.241(2) 0.5979(19) 1 0 0.010(3) 
+O5 O2- 2 a 0.463(2) 0.982(3) 0.865(2) 1 0 0.015(6) 
+O6 O2- 2 a 0.6535(16) 0.066(2) 0.1254(11) 1 0 0.013(4) 
+O7 O2- 2 a 0.7175(19) 0.265(2) 0.849(2) 1 0 0.008(3) 
+O8 O2- 2 a 0.719(2) 0.275(3) 0.394(2) 1 0 0.018(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ce1 Ce3+ 0.0084(10) 0.0183(14) 0.0060(10) 0.0015(11) -0.0006(3) 0.0008(4)
+Ce2 Ce3+ 0.0098(10) 0.0080(9) 0.0102(11) -0.0002(10) -0.0007(3) 0.0003(4)
+Br1 Br1- 0.0128(18) 0.0143(14) 0.012(2) 0.0013(19) -0.0030(19) 0.000(2)
+Br2 Br1- 0.0073(16) 0.0191(15) 0.015(2) 0.002(2) -0.0031(18) 0.002(2)
+Mo1 Mo6+ 0.0063(15) 0.0085(10) 0.0096(14) -0.0008(4) 0.0025(16) 0.0006(6)
+Mo2 Mo6+ 0.0096(18) 0.0088(10) 0.0069(13) 0.0008(4) 0.0014(16) 0.0010(6)
+#End of data_424918-ICSD
+
+

@@ -1,0 +1,108 @@
+data_261893-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                261893
+_audit_creation_date               2012/02/01
+_chemical_name_systematic
+;
+Potassium Ditin(IV) Tris(phosphate(V))
+;
+_chemical_formula_structural       'K Sn2 (P O4)3'
+_chemical_formula_sum              'K1 O12 P3 Sn2'
+_publ_section_title
+;
+Potassium ditin(IV) tris[phosphate(V)], K Sn2 (P O4)3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section E. Structure Reports Online'
+ 2011 67 10 i51 i51 ACSEBH
+_publ_author_name                  'Zhang Huiju'
+_cell_length_a                     8.33810(10)
+_cell_length_b                     8.33810(10)
+_cell_length_c                     23.5508(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  120.00
+_cell_volume                       1417.98
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'R -3 H'
+_symmetry_Int_Tables_number        148
+_refine_ls_R_factor_all            0.0532
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, x, -z'
+  2	'y, -x+y, -z'
+  3	'-x, -y, -z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+  7	'x-y+2/3, x+1/3, -z+1/3'
+  8	'x-y+1/3, x+2/3, -z+2/3'
+  9	'y+2/3, -x+y+1/3, -z+1/3'
+ 10	'y+1/3, -x+y+2/3, -z+2/3'
+ 11	'-x+2/3, -y+1/3, -z+1/3'
+ 12	'-x+1/3, -y+2/3, -z+2/3'
+ 13	'-x+y+2/3, -x+1/3, z+1/3'
+ 14	'-x+y+1/3, -x+2/3, z+2/3'
+ 15	'-y+2/3, x-y+1/3, z+1/3'
+ 16	'-y+1/3, x-y+2/3, z+2/3'
+ 17	'x+2/3, y+1/3, z+1/3'
+ 18	'x+1/3, y+2/3, z+2/3'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+O2-	-2
+P5+	5
+Sn4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sn1 Sn4+ 6 c 0.0000 0.0000 0.15357(4) 1 0 0.0107(5) 
+Sn2 Sn4+ 6 c 0.3333 0.6667 0.01858(4) 1 0 0.0103(5) 
+K1 K1+ 3 b 0.3333 0.6667 0.1667 1 0 0.0273(12) 
+K2 K1+ 3 a 0.0000 0.0000 0.0000 1 0 0.0378(14) 
+P1 P5+ 18 f -0.0441(3) 0.3326(4) 0.08384(9) 1 0 0.0117(6) 
+O1 O2- 18 f -0.0732(11) 0.1435(9) 0.1006(2) 1 0 0.0174(15) 
+O2 O2- 18 f -0.1043(9) 0.4149(9) 0.1310(2) 1 0 0.0154(14) 
+O3 O2- 18 f -0.1477(9) 0.3069(10) 0.0284(3) 1 0 0.0208(15) 
+O4 O2- 18 f 0.1599(8) 0.4650(8) 0.0738(2) 1 0 0.0140(15) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sn1 Sn4+ 0.0111(6) 0.0111(6) 0.0099(6) 0.0056(3) 0.000 0.000
+Sn2 Sn4+ 0.0108(5) 0.0108(5) 0.0093(6) 0.0054(3) 0.000 0.000
+K1 K1+ 0.0332(17) 0.0332(17) 0.015(2) 0.0166(9) 0.000 0.000
+K2 K1+ 0.050(2) 0.050(2) 0.014(2) 0.0248(11) 0.000 0.000
+P1 P5+ 0.0115(12) 0.0118(11) 0.0109(11) 0.0052(9) 0.0006(9) 0.0003(9)
+O1 O2- 0.024(4) 0.018(4) 0.017(3) 0.015(3) 0.001(3) 0.001(2)
+O2 O2- 0.023(3) 0.009(3) 0.016(3) 0.009(3) 0.006(3) 0.000(3)
+O3 O2- 0.020(4) 0.032(4) 0.011(3) 0.013(3) -0.003(3) 0.002(3)
+O4 O2- 0.016(3) 0.014(3) 0.012(3) 0.006(3) 0.000(2) -0.003(2)
+#End of data_261893-ICSD
+
+

@@ -1,0 +1,102 @@
+data_249514-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                249514
+_audit_creation_date               2008/08/01
+_chemical_name_systematic
+;
+Dilead Tricopper(II) Undecaoxotetraborate
+;
+_chemical_formula_structural       'Pb2 Cu3 B4 O11'
+_chemical_formula_sum              'B4 Cu3 O11 Pb2'
+_publ_section_title
+;
+Structure and magnetic properties of Pb2 Cu3 B4 O11: A new copper 
+borate featuring [Cu3 O8]10- units
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2007 46 10 3851 3855 INOCAJ
+_publ_author_name
+;
+Pan Shilie;Watkins, B.;Smit, J.P.;Marvel, M.R.;Saratovsky, 
+I.;Poeppelmeier, K.R.
+;
+_cell_length_a                     6.8016(15)
+_cell_length_b                     4.7123(10)
+_cell_length_c                     14.614(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   97.089(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       464.82
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 2/n 1'
+_symmetry_Int_Tables_number        13
+_refine_ls_R_factor_all            0.0386
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z+1/2'
+  2	'-x+1/2, y, -z+1/2'
+  3	'-x, -y, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Cu2+	2
+O2-	-2
+Pb2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 4 g -0.01556(5) 0.42876(6) 0.69132(2) 1 0 0.00847(19) 
+Cu1 Cu2+ 2 d 0 0 0.5 1 0 0.0066(3) 
+Cu2 Cu2+ 4 g 0.34927(17) 0.4815(2) 0.55858(8) 1 0 0.0070(3) 
+B1 B3+ 4 g -0.3677(17) -0.0510(19) 0.5945(8) 1 0 0.008(2) 
+B2 B3+ 4 g 0.2957(15) 0.998(2) 0.6604(7) 1 0 0.0080(19) 
+O1 O2- 4 g -0.1880(12) 0.0757(13) 0.5874(5) 1 0 0.0144(16) 
+O2 O2- 2 f 0.25 0.1236(18) 0.75 1 0 0.0081(17) 
+O3 O2- 4 g 0.1784(9) 0.1856(12) 0.5913(4) 1 0 0.0077(12) 
+O4 O2- 4 g 0.2482(10) 0.7058(12) 0.6487(5) 1 0 0.0128(14) 
+O5 O2- 4 g -0.4896(11) 0.0631(11) 0.6574(5) 1 0 0.0092(14) 
+O6 O2- 4 g 0.5724(9) 0.7090(12) 0.5479(4) 1 0 0.0096(12) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.0096(3) 0.0050(2) 0.0109(3) 0.00106(10) 0.00161(15) 0.00003(10)
+Cu1 Cu2+ 0.0074(7) 0.0034(6) 0.0089(8) -0.0008(6) 0.0009(6) -0.0017(6)
+Cu2 Cu2+ 0.0095(6) 0.0028(5) 0.0094(6) -0.0009(4) 0.0031(4) -0.0008(4)
+B1 B3+ 0.009(5) 0.005(4) 0.009(5) -0.002(3) 0.000(4) -0.001(3)
+B2 B3+ 0.009(5) 0.004(4) 0.011(5) 0.001(4) 0.000(4) -0.004(4)
+O1 O2- 0.014(4) 0.016(3) 0.014(4) -0.004(2) 0.005(3) -0.008(2)
+O2 O2- 0.009(4) 0.007(4) 0.009(5) 0.000 0.004(3) 0.000
+O3 O2- 0.008(3) 0.003(2) 0.012(3) -0.001(2) 0.002(2) -0.002(2)
+O4 O2- 0.016(3) 0.005(3) 0.019(4) -0.004(3) 0.009(3) -0.003(3)
+O5 O2- 0.009(3) 0.007(3) 0.012(4) -0.002(2) 0.003(3) -0.003(2)
+O6 O2- 0.011(3) 0.008(3) 0.012(3) -0.004(2) 0.008(2) -0.003(2)
+#End of data_249514-ICSD
+
+

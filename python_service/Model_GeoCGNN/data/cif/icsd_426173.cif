@@ -1,0 +1,123 @@
+data_426173-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                426173
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Dilead Octaoxododecaplumbate Bis(borate) Hexabromide
+;
+_chemical_formula_structural       'Pb2 (O8 Pb12) (B O3)2 Br6'
+_chemical_formula_sum              'B2 Br6 O14 Pb14'
+_publ_section_title
+;
+Special (inf)(1)[OPb2] chains and  (inf)(1)[O2Pb3] ribbons based on 
+OPb4 anion-centered tetrahedra in Pb2(O4Pb8)(BO3)3Br3 and 
+Pb2(O8Pb12)(BO3)2Br6
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2013 52 19 11377 11384 INOCAJ
+_publ_author_name
+;
+Dong, Lingyun;Pan, Shilie;Wang, Ying;Yu, Hongwei;Dong, Xiaoyu;Han, 
+Shujuan;Zhang, Min
+;
+_cell_length_a                     16.197(2)
+_cell_length_b                     8.9284(14)
+_cell_length_c                     21.278(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   97.882(9)
+_cell_angle_gamma                  90.00
+_cell_volume                       3048.01
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0433
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Br1-	-1
+O2-	-2
+Pb2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 8 f 0.30992(4) 0.06470(7) 0.42437(3) 1 0 0.01365(18) 
+Pb2 Pb2+ 8 f 0.53274(4) 0.15227(7) 0.44652(3) 1 0 0.01368(18) 
+Pb3 Pb2+ 8 f 0.38776(4) 0.46024(7) 0.48559(3) 1 0 0.01376(18) 
+Pb4 Pb2+ 8 f 0.22947(4) 0.66545(7) 0.35326(3) 1 0 0.01698(19) 
+Pb5 Pb2+ 8 f 0.53843(4) 0.23868(7) 0.61429(3) 1 0 0.01393(18) 
+Pb6 Pb2+ 8 f 0.38557(4) 0.36536(7) 0.31666(3) 1 0 0.01608(19) 
+Pb7 Pb2+ 8 f 0.13929(4) 0.26533(7) 0.28273(3) 1 0 0.0181(2) 
+B1 B3+ 8 f 0.2835(12) 0.0036(19) 0.2840(9) 1 0 0.011(4) 
+O1 O2- 8 f 0.4340(7) -0.0442(12) 0.4509(5) 1 0 0.010(2) 
+O2 O2- 8 f 0.5158(7) 0.3455(12) 0.5181(6) 1 0 0.014(3) 
+O3 O2- 8 f 0.3101(8) -0.1037(13) 0.3294(6) 1 0 0.019(3) 
+O4 O2- 8 f 0.3572(7) 0.5788(12) 0.3747(5) 1 0 0.013(2) 
+O5 O2- 8 f 0.3976(8) 0.2611(12) 0.4108(6) 1 0 0.017(3) 
+O6 O2- 8 f 0.2664(8) 0.1463(13) 0.3014(6) 1 0 0.019(3) 
+O7 O2- 8 f 0.2714(8) -0.0388(13) 0.2210(6) 1 0 0.020(3) 
+Br1 Br1- 8 f 0.16927(11) 0.35821(19) 0.41698(9) 1 0 0.0192(4) 
+Br2 Br1- 4 e 0.0000 0.5484(4) 0.2500 1 0 0.0535(10) 
+Br3 Br1- 4 c 0.2500 0.7500 0.5000 1 0 0.0213(6) 
+Br4 Br1- 8 f 0.57651(12) 0.4611(2) 0.35051(10) 1 0 0.0240(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.0132(3) 0.0138(3) 0.0149(4) 0.0009(2) 0.0053(3) 0.0012(2)
+Pb2 Pb2+ 0.0134(3) 0.0132(4) 0.0156(4) 0.0012(2) 0.0059(3) 0.0007(3)
+Pb3 Pb2+ 0.0125(3) 0.0129(4) 0.0170(4) 0.0008(2) 0.0061(3) -0.0008(3)
+Pb4 Pb2+ 0.0139(4) 0.0154(4) 0.0221(4) 0.0015(2) 0.0041(3) 0.0000(3)
+Pb5 Pb2+ 0.0142(3) 0.0138(3) 0.0147(4) -0.0003(2) 0.0050(3) 0.0004(2)
+Pb6 Pb2+ 0.0175(4) 0.0167(4) 0.0148(4) 0.0009(3) 0.0049(3) 0.0013(3)
+Pb7 Pb2+ 0.0158(4) 0.0186(4) 0.0201(4) -0.0017(3) 0.0035(3) -0.0016(3)
+B1 B3+ 0.011(4) 0.011(4) 0.011(4) 0.0001(10) 0.0016(11) -0.0002(10)
+O1 O2- 0.010(2) 0.010(2) 0.010(2) -0.0001(10) 0.0016(10) -0.0001(10)
+O2 O2- 0.012(6) 0.014(6) 0.017(6) 0.001(5) 0.007(5) -0.006(5)
+O3 O2- 0.018(7) 0.020(7) 0.022(7) 0.008(5) 0.015(6) 0.011(5)
+O4 O2- 0.013(3) 0.014(3) 0.014(3) 0.0001(10) 0.0021(10) -0.0001(10)
+O5 O2- 0.021(7) 0.009(6) 0.025(7) 0.003(5) 0.010(6) 0.005(5)
+O6 O2- 0.019(3) 0.019(3) 0.019(3) 0.0001(10) 0.0026(11) -0.0005(10)
+O7 O2- 0.021(7) 0.016(7) 0.021(7) 0.001(5) -0.003(6) 0.001(5)
+Br1 Br1- 0.0217(10) 0.0189(9) 0.0178(9) 0.0003(7) 0.0062(7) -0.0009(7)
+Br2 Br1- 0.054(2) 0.0303(19) 0.078(3) 0.000 0.015(2) 0.000
+Br3 Br1- 0.0218(14) 0.0158(13) 0.0274(15) 0.0015(10) 0.0071(11) -0.0003(10)
+Br4 Br1- 0.0234(10) 0.0206(10) 0.0297(11) -0.0006(7) 0.0098(8) 0.0015(8)
+#End of data_426173-ICSD
+
+

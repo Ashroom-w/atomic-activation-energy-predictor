@@ -1,0 +1,98 @@
+data_73259-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                73259
+_audit_creation_date               1994/06/30
+_audit_update_record               2006/04/01
+_chemical_name_systematic
+;
+Dipotassium Catena-dihydroxotetraoxotelluratocuprate Hydrate
+;
+_chemical_formula_structural       'K2 (Cu (Te O4 (O H)2)) (H2 O)'
+_chemical_formula_sum              'H4 Cu1 K2 O7 Te1'
+_publ_section_title
+;
+The crystal structure of K2 (Cu (Te O4 (O H)2)) . H2 O
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie (1979-2010)' 1993 205 * 41 53 ZEKRDZ
+_publ_author_name                  'Effenberger, H.;Tillmanns, E.'
+_cell_length_a                     9.589(2)
+_cell_length_b                     6.235(1)
+_cell_length_c                     12.014(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.44(2)
+_cell_angle_gamma                  90.
+_cell_volume                       718.26
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 c 1'
+_symmetry_Int_Tables_number        9
+_refine_ls_R_factor_all            0.035
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'x, y, z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+H1+	1
+K1+	1
+O2-	-2
+Te6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+K1 K1+ 4 a 0.3253(2) 0.2243(2) 0.3121(2) 1. 0 
+K2 K1+ 4 a 0.7080(2) 0.7643(2) 0.6839(2) 1. 0 
+Cu1 Cu2+ 4 a 0.00012(6) 0.00034(8) 0.99904(15) 1. 0 
+Te1 Te6+ 4 a 0.25 0.24633(4) 0 1. 0 
+O1 O2- 4 a 0.1248(5) 0.1391(5) 0.1093(4) 1. 0 
+O2 O2- 4 a 0.8768(5) 0.8598(5) 0.8934(4) 1. 0 
+O3 O2- 4 a 0.1326(5) 0.1152(5) 0.8946(4) 1. 0 
+O4 O2- 4 a 0.8699(5) 0.8820(5) 0.1074(4) 1. 0 
+O5 O2- 4 a 0.3540(4) -.0263(5) 0.0150(4) 1. 1 
+O6 O2- 4 a 0.6408(5) 0.0210(5) -.0081(5) 1. 1 
+O7 O2- 4 a 0.0276(5) 0.3956(5) 0.2666(4) 1. 2 
+#Position of 16 Elements of H Are Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+K1 K1+ 0.0439(9) 0.0218(3) 0.0246(6) -0.0012(5) -0.0028(6) 0.0041(5)
+K2 K1+ 0.0416(9) 0.0184(3) 0.0219(5) -0.0008(4) -0.0010(5) 0.0004(4)
+Cu1 Cu2+ 0.0114(1) 0.0156(1) 0.0174(1) -0.0052(1) -0.0005(1) 0.0002(1)
+Te1 Te6+ 0.0100(1) 0.0118(1) 0.0145(1) -0.0036(1) 0.0003(1) -0.0006(1)
+O1 O2- 0.0181(16) 0.0185(10) 0.0169(15) -0.0062(10) 0.0010(12) -0.0017(11)
+O2 O2- 0.0122(14) 0.0188(10) 0.0184(16) -0.0054(9) 0.0012(11) 0.0002(11)
+O3 O2- 0.0151(14) 0.0193(10) 0.0140(14) -0.0068(9) 0.0005(11) -0.0004(11)
+O4 O2- 0.0156(15) 0.0192(10) 0.0193(17) -0.0066(9) -0.0025(13) -0.0014(12)
+O5 O2- 0.0138(15) 0.0157(9) 0.0319(22) -0.0021(9) -0.0004(14) 0.0013(12)
+O6 O2- 0.0227(20) 0.0168(9) 0.0254(19) 0.0037(10) -0.0020(14) -0.0017(12)
+O7 O2- 0.0356(23) 0.0229(10) 0.0275(18) -0.0051(11) 0.0059(13) -0.0046(12)
+#End of data_73259-ICSD
+
+

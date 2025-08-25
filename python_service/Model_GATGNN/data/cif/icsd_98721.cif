@@ -1,0 +1,103 @@
+data_98721-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                98721
+_audit_creation_date               2005/04/01
+_audit_update_record               2014/08/01
+_chemical_name_systematic
+;
+Dipotassium Diaquatris(chromato(VI))bis(dioxouranate) Tetrahydrate
+;
+_chemical_formula_structural
+;
+K2 ((U O2)2 (Cr O4)3 (H2 O)2) (H2 O)4
+;
+_chemical_formula_sum              'H12 Cr3 K2 O22 U2'
+_publ_section_title
+;
+Structural topology of potassium uranyl chromates: crystal structures 
+of K8 ((U O2) (Cr O4)4) (N O3)2, K5 ((U O2) (Cr O4)3) (NO3) (H2 O)3, 
+K4 ((U O2)3 (Cr O4)5) (H2 O)8 and K2 ((U O2)2 (Cr O4)3 (H2 O)2) (H2 
+O)4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie (1979-2010)' 2003 218 * 725 732 ZEKRDZ
+_publ_author_name                  'Krivovichev, S.V.;Burns, P.C.'
+_cell_length_a                     10.7417(5)
+_cell_length_b                     14.5290(7)
+_cell_length_c                     14.1387(6)
+_cell_angle_alpha                  90
+_cell_angle_beta                   108.135(1)
+_cell_angle_gamma                  90
+_cell_volume                       2096.96
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.036
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cr6+	6
+H1+	1
+K1+	1
+O2-	-2
+U6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+U1 U6+ 4 e 0.36088(3) 0.271979(19) 0.80469(2) 1. 0 0.0162(1) 
+U2 U6+ 4 e -.08140(3) 0.294654(19) 0.96732(2) 1. 0 0.0151(1) 
+Cr1 Cr6+ 4 e 0.00379(11) 0.22467(8) 0.74177(9) 1. 0 0.0172(2) 
+Cr2 Cr6+ 4 e 0.25852(11) 0.21533(8) 0.03025(9) 1. 0 0.0171(2) 
+Cr3 Cr6+ 4 e 0.62103(11) 0.15349(9) 0.54154(9) 1. 0 0.0181(2) 
+K1 K1+ 4 e 0.8535(2) -.02886(14) 0.61909(15) 1. 0 0.0354(5) 
+K2 K1+ 4 e 0.3230(3) -.04369(16) 0.16070(19) 1. 0 0.0513(6) 
+O1 O2- 4 e -0.0140(5) 0.3033(4) 0.8246(4) 1. 0 0.0216(11) 
+O2 O2- 4 e 0.1616(5) 0.1906(4) 0.7707(4) 1. 0 0.0221(12) 
+O3 O2- 4 e 0.0283(5) 0.3872(4) 0.0172(4) 1. 0 0.0220(12) 
+O4 O2- 4 e 0.2880(5) 0.2819(4) 0.9443(4) 1. 0 0.0256(13) 
+O5 O2- 4 e 0.8040(5) 0.2040(4) 0.9141(4) 1. 0 0.0252(12) 
+O6 O2- 4 e 0.2785(5) 0.3776(4) 0.7652(4) 1. 0 0.0239(12) 
+O7 O2- 4 e -0.0438(5) 0.2701(4) 0.6286(4) 1. 0 0.0242(12) 
+O8 O2- 4 e 0.3149(6) 0.2728(4) 0.1397(4) 1. 0 0.0245(12) 
+O9 O2- 4 e 0.1003(5) 0.1925(4) 0.0010(4) 1. 0 0.0241(12) 
+O10 O2- 4 e 0.7701(5) 0.1374(4) 0.5297(4) 1. 0 0.0209(11) 
+O11 O2- 4 e 0.4463(5) 0.1664(4) 0.8425(4) 1. 0 0.0305(14) 
+O12 O2- 4 e 0.7772(5) 0.4061(4) 0.8409(4) 1. 0 0.0236(12) 
+O13 O2- 4 e 0.5115(5) 0.1434(4) 0.4283(4) 1. 0 0.0288(13) 
+O14 O2- 4 e -0.0854(5) 0.1361(4) 0.7432(4) 1. 0 0.0274(13) 
+O15 O2- 4 e 0.3379(5) 0.1206(4) 0.0393(5) 1. 0 0.0325(14) 
+O16 O2- 4 e 0.6057(6) 0.2546(4) 0.5852(5) 1. 0 0.0368(15) 
+O17 O2- 4 e 0.5965(5) 0.0752(4) 0.6153(4) 1. 0 0.0306(14) 
+O18 O2- 4 e 0.5387(6) 0.3244(5) 0.7408(5) 1. 0 0.0422(18) 
+O19 O2- 4 e 0.6706(6) -0.0420(4) 0.4131(5) 1. 0 0.0386(16) 
+O20 O2- 4 e 0.3871(7) -0.0575(4) 0.9808(5) 1. 0 0.0462(18) 
+O21 O2- 4 e 0.0480(7) 0.0254(5) 0.1021(6) 1. 0 0.0560(20) 
+O22 O2- 4 e 0.8353(8) 0.4956(5) 0.6921(5) 1. 0 0.0520(20) 
+#Position of 48 Elements of H Are Undetermined.
+#End of data_98721-ICSD
+
+

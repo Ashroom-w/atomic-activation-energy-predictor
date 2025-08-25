@@ -1,0 +1,83 @@
+data_245741-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                245741
+_audit_creation_date               2008/08/01
+_audit_update_record               2013/02/01
+_chemical_name_systematic
+;
+Ruthenium Distrontium Gadolinium Dicopper Octaoxide
+;
+_chemical_formula_structural       'Ru Sr2 Gd Cu2 O8'
+_chemical_formula_sum              'Cu2 Gd1 O8 Ru1 Sr2'
+_publ_section_title
+;
+Evolution of the structure, microstructure and physical properties of 
+Ru Sr2 Gd Cu2 O8 as a function of the thermal treatment
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie - New Crystal Structures'
+ 2007 222 9 459 465 ZKNSFT
+2 'Physical Review, Serie 3. B - Condensed Matter (18,1978-)'
+ 1999 60 * 7512 7516 PRBMDO
+_publ_author_name                  'Martinelli, A.;Cimberle, M.R.'
+_cell_length_a                     5.4270(1)
+_cell_length_b                     5.4292(1)
+_cell_length_c                     11.5762(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       341.08
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P b a m'
+_symmetry_Int_Tables_number        55
+_refine_ls_R_factor_all            0.0534
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z'
+  3	'x, y, -z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'x+1/2, -y+1/2, -z'
+  7	'-x, -y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2.5+	2.5
+Gd3+	3
+O2-	-2
+Ru4+	4
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Ru1 Ru4+ 2 a 0 0 0 1. 0 0.54(1) 
+Gd1 Gd3+ 2 d 0 0.5 0.5 1. 0 0.10(1) 
+Sr1 Sr2+ 4 f 0 0.5 0.8090(1) 1. 0 0.10(1) 
+Cu1 Cu2.5+ 4 e 0 0 0.6463(1) 1. 0 0.38(1) 
+O1 O2- 4 e 0 0 0.8315(4) 1. 0 0.18(1) 
+O2 O2- 4 g 0.3111(5) 0.1951(6) 0 1. 0 0.36(2) 
+O3 O2- 8 i 0.25 0.25 0.3730(3) 1. 0 0.76(1) 
+
+#End of data_245741-ICSD
+
+

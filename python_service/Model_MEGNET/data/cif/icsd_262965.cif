@@ -1,0 +1,91 @@
+data_262965-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                262965
+_audit_creation_date               2013/02/01
+_chemical_name_systematic          'Hexabismuth Dimolybdate'
+_chemical_formula_structural       'Bi6 Mo2 O15'
+_chemical_formula_sum              'Bi6 Mo2 O15'
+_publ_section_title
+;
+Structure refinement and superspace description of the system Bi2(n + 
+2)Mo(n) O6(n + 1) (n = 3, 4, 5 and 6)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section B: Structural Science'
+ 2012 68 4 323 340 ASBSDK
+_publ_author_name
+;
+Bereciartua, P.J.;Zuniga, F.J.;Perez-Mato, J.M.;Petricek, V.;Vila, 
+E.;Castro, A.;Rodriguez-Carvajal, J.;Doyle, S.
+;
+_cell_length_a                     29.0708(1)
+_cell_length_b                     5.64841(2)
+_cell_length_c                     8.66155(4)
+_cell_angle_alpha                  90
+_cell_angle_beta                   97.9832(2)
+_cell_angle_gamma                  90
+_cell_volume                       1408.48
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/a 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0705
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x+1/2, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Mo1 Mo6+ 4 e 0.0497(2) 0.2389(8) 0.9614(7) 1 0 0.0161(9) 
+Mo2 Mo6+ 4 e 0.3531(2) 0.2680(8) 0.0909(7) 1 0 0.0161(9) 
+Bi1 Bi3+ 4 e 0.1094(1) 0.2326(4) 0.5786(4) 1 0 0.0129(3) 
+Bi2 Bi3+ 4 e 0.1664(1) 0.2663(4) 0.2321(3) 1 0 0.0129(3) 
+Bi3 Bi3+ 4 e 0.2415(1) 0.2556(4) 0.8152(3) 1 0 0.0129(3) 
+Bi4 Bi3+ 4 e 0.2976(1) 0.3104(4) 0.4625(4) 1 0 0.0129(3) 
+Bi5 Bi3+ 4 e 0.4224(1) 0.2361(5) 0.7102(3) 1 0 0.0129(3) 
+Bi6 Bi3+ 4 e 0.4853(1) 0.2501(5) 0.3649(3) 1 0 0.0129(3) 
+O1 O2- 4 e 0.2271(4) -0.011(2) 0.346(2) 1 0 0.0186(9) 
+O2 O2- 4 e 0.2285(4) 0.464(2) 0.306(1) 1 0 0.0186(9) 
+O3 O2- 4 e 0.1350(5) -0.033(2) 0.416(2) 1 0 0.0186(9) 
+O4 O2- 4 e 0.1316(5) 0.459(2) 0.386(1) 1 0 0.0186(9) 
+O5 O2- 4 e 0.0439(6) 0.019(2) 0.467(2) 1 0 0.0186(9) 
+O6 O2- 4 e 0.0449(5) 0.529(2) 0.465(2) 1 0 0.0186(9) 
+O7 O2- 4 e 0.0727(5) 0.436(2) 0.841(1) 1 0 0.032(2) 
+O8 O2- 4 e 0.0018(4) 0.085(3) 0.858(1) 1 0 0.032(2) 
+O9 O2- 4 e 0.0373(5) 0.390(3) 1.137(1) 1 0 0.032(2) 
+O10 O2- 4 e 0.0933(5) 0.044(3) 1.024(2) 1 0 0.032(2) 
+O11 O2- 4 e 0.3653(4) 0.122(2) -0.080(1) 1 0 0.016(2) 
+O12 O2- 4 e 0.3151(4) 0.514(2) 0.029(1) 1 0 0.016(2) 
+O13 O2- 4 e 0.3142(4) 0.062(2) 0.171(1) 1 0 0.016(2) 
+O14 O2- 4 e 0.3936(4) 0.373(2) 0.266(1) 1 0 0.016(2) 
+O15 O2- 4 e 0.1919(4) 0.169(2) 0.641(1) 1 0 0.0186(9) 
+
+#End of data_262965-ICSD
+
+

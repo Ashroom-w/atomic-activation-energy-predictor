@@ -1,0 +1,95 @@
+data_401689-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                401689
+_audit_creation_date               1996/04/22
+_audit_update_record               2013/02/01
+_chemical_name_systematic          'Dicopper Cadmium Diborate Oxide'
+_chemical_formula_structural       'Cu2 Cd (B2 O5) O'
+_chemical_formula_sum              'B2 Cd1 Cu2 O6'
+_publ_section_title
+;
+Zur Synthese und Kristallstruktur von Kupfercadmiumpyroboratoxid: Cu2 
+Cd (B2 O5) O
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 1995 50 * 1151 1154 ZNBSEN
+_publ_author_name                  'Muenchau, S.;Bluhm, K.'
+_cell_length_a                     3.399(2)
+_cell_length_b                     15.09
+_cell_length_c                     9.269(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   93.185(10)
+_cell_angle_gamma                  90.
+_cell_volume                       474.68
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0787
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Cd2+	2
+Cu2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cu1 Cu2+ 4 e 0.3109(7) 0.5402(1) 0.3664(3) 1. 0 0 
+Cu2 Cu2+ 4 e 0.3146(8) 0.7464(2) 0.8702(3) 1. 0 0 
+Cd1 Cd2+ 4 e 0.2057(5) 0.3683(1) 0.8841(2) 1. 0 0 
+O1 O2- 4 e 0.248(2) 0.270(1) 0.490(1) 1. 0 0 
+O2 O2- 4 e 0.319(2) 0.851(1) 0.765(1) 1. 0 0 
+O3 O2- 4 e 0.331(2) 0.427(1) 0.469(1) 1. 0 0 
+O4 O2- 4 e 0.712(2) 0.377(1) 0.061(7) 1. 0 0 
+O5 O2- 4 e 0.063(2) 0.503(1) 0.784(1) 1. 0 0 
+O6 O2- 4 e 0.004(2) 0.342(1) 0.280(1) 1. 0 0 
+B1 B3+ 4 e 0.169(2) 0.347(1) 0.425(1) 1. 0 0.005(3) 
+B2 B3+ 4 e 0.887(2) 0.411(1) 0.186(1) 1. 0 0.007(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu2+ 0.0157(12) 0.0045(7) 0.0099(10) -.0019(7) -.0022(9) 0.0000(7)
+Cu2 Cu2+ 0.0197(11) 0.0059(7) 0.0110(11) -.0028(7) -.0042(9) 0.0028(7)
+Cd1 Cd2+ 0.0124(6) 0.0118(4) 0.0108(6) 0.0005(5) -.0009(4) 0.0010(5)
+O1 O2- 0.0131(37) 0.0080(32) 0.0122(37) 0.0014(30) -.0017(34) -.002(3)
+O2 O2- 0.0206(37) 0.0150(34) 0.0010(32) 0.0009(33) 0.0033(32) 0.0007(30)
+O3 O2- 0.0088(36) 0.0211(35) 0.0161(37) -.0013(32) -.0064(34) 0.0009(33)
+O4 O2- 0.0134(35) 0.0186(34) 0.0146(35) -.0001(33) -.0084(32) 0.0037(33)
+O5 O2- 0.0060(35) 0.0209(34) 0.0080(35) 0.0019(32) 0.0052(32) -.0001(32)
+O6 O2- 0.0101(35) 0.0108(31) 0.0027(32) -.0005(29) -.0017(31) 0.0003(29)
+#End of data_401689-ICSD
+
+

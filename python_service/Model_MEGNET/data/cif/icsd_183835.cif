@@ -1,0 +1,80 @@
+data_183835-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                183835
+_audit_creation_date               2012/08/01
+_chemical_name_systematic          'Barium Hafnium Trisilicate'
+_chemical_formula_structural       'Ba Hf (Si O3)3'
+_chemical_formula_sum              'Ba1 Hf1 O9 Si3'
+_publ_section_title
+;
+Synthesis, crystal structure and photoluminescence of a novel blue-
+green emitting phosphor: Ba Hf Si3 O9 : Eu(2+)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Materials Chemistry' 2011 21 * 18261 18265 JMACEP
+_publ_author_name
+;
+Wang Deyin;Wu Yunchen;Chen Tengming
+;
+_cell_length_a                     6.7732(1)
+_cell_length_b                     6.7732(1)
+_cell_length_c                     10.0046(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       397.48
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -6 c 2'
+_symmetry_Int_Tables_number        188
+_refine_ls_R_factor_all            0.0779
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, x-y, -z'
+  2	'-x+y, y, -z'
+  3	'-y, -x, -z'
+  4	'x, x-y, z+1/2'
+  5	'-x+y, y, z+1/2'
+  6	'-y, -x, z+1/2'
+  7	'-x+y, -x, -z+1/2'
+  8	'-y, x-y, -z+1/2'
+  9	'x, y, -z+1/2'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Hf4+	4
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 2 e 0.66667 0.33333 0.0 1.0 0 0.0150(14) 
+Hf1 Hf4+ 2 c 0.33333 0.66667 0.0 1.0 0 0.0108(9) 
+Si1 Si4+ 6 k 0.04979 0.27375 0.25 1.0 0 0.0059(17) 
+O1 O2- 6 k 0.25194 0.17981 0.25 1.0 0 0.023(5) 
+O2 O2- 12 l 0.07434 0.42128 0.12342 1.0 0 0.0096(26) 
+
+#End of data_183835-ICSD
+
+

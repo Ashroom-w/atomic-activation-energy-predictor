@@ -1,0 +1,110 @@
+data_238180-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238180
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Discandium Bis(selenate(IV)) Selenate(VI)
+;
+_chemical_formula_structural       'Sc2 (Se O3)2 (Se O4)'
+_chemical_formula_sum              'O10 Sc2 Se3'
+_publ_section_title
+;
+Rich structural chemistry in scandium selenium/tellurium oxides: 
+mixed-valent selenite-selenates, Sc2 (Se O3)2 (Se O4) and Sc2 (Te O3) 
+(Se O3) (Se O4), and ternary tellurite, Sc2 (Te O3)3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2014 53 13 7040 7046 INOCAJ
+_publ_author_name
+;
+Song, Seung Yoon;Lee, Dong Woo;Ok, Kang Min
+;
+_cell_length_a                     6.5294(2)
+_cell_length_b                     10.8557(4)
+_cell_length_c                     12.6281(6)
+_cell_angle_alpha                  90
+_cell_angle_beta                   103.543(3)
+_cell_angle_gamma                  90
+_cell_volume                       870.2
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0489
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Sc3+	3
+Se4+	4
+Se6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Se1 Se4+ 4 e 0.32130(15) 0.47003(8) 0.15108(10) 1 0 0.0157(3) 
+Se2 Se4+ 4 e -0.28898(16) 0.10500(8) -0.04525(10) 1 0 0.0178(3) 
+Se3 Se6+ 4 e 0.13667(17) 0.14843(9) 0.27858(10) 1 0 0.0201(3) 
+Sc1 Sc3+ 4 e -0.1988(3) 0.34259(16) 0.09210(18) 1 0 0.0175(5) 
+Sc2 Sc3+ 4 e 0.2635(3) 0.20668(15) 0.03428(18) 1 0 0.0148(5) 
+O1 O2- 4 e 0.1303(9) 0.3679(5) 0.0896(6) 1 0 0.0192(18) 
+O2 O2- 4 e 0.3096(10) 0.5729(5) 0.0539(6) 1 0 0.028(2) 
+O3 O2- 4 e 0.5135(10) 0.3734(6) 0.1351(6) 1 0 0.031(2) 
+O4 O2- 4 e -0.4160(9) 0.1838(5) 0.0385(6) 1 0 0.0159(17) 
+O5 O2- 4 e -0.0728(9) 0.1955(5) -0.0032(6) 1 0 0.0148(17) 
+O6 O2- 4 e -0.2302(9) -0.0253(5) 0.0254(6) 1 0 0.0226(19) 
+O7 O2- 4 e 0.2881(9) 0.1334(5) 0.1913(6) 1 0 0.0213(18) 
+O8 O2- 4 e -0.0831(9) 0.2205(6) 0.2289(6) 1 0 0.029(2) 
+O9 O2- 4 e 0.2664(10) 0.2296(6) 0.3798(6) 1 0 0.033(2) 
+O10 O2- 4 e 0.0867(10) 0.0105(5) 0.3185(7) 1 0 0.031(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Se1 Se4+ 0.0143(5) 0.0141(5) 0.0188(7) 0.0013(4) 0.0040(5) -0.0013(5)
+Se2 Se4+ 0.0165(5) 0.0150(5) 0.0212(7) -0.0019(4) 0.0026(5) -0.0008(5)
+Se3 Se6+ 0.0209(6) 0.0192(5) 0.0203(8) 0.0008(5) 0.0051(5) 0.0015(5)
+Sc1 Sc3+ 0.0151(10) 0.0137(10) 0.0229(14) 0.0007(8) 0.0031(9) -0.0014(10)
+Sc2 Sc3+ 0.0126(10) 0.0147(10) 0.0189(14) 0.0010(8) 0.0070(9) 0.0010(9)
+O1 O2- 0.012(4) 0.018(4) 0.026(5) -0.006(3) 0.003(3) -0.004(3)
+O2 O2- 0.024(4) 0.028(4) 0.031(6) 0.002(3) 0.000(4) 0.016(4)
+O3 O2- 0.026(4) 0.029(4) 0.046(6) 0.016(3) 0.021(4) 0.011(4)
+O4 O2- 0.012(3) 0.015(4) 0.022(5) 0.000(3) 0.008(3) 0.000(3)
+O5 O2- 0.016(4) 0.008(3) 0.020(5) 0.003(3) 0.002(3) 0.000(3)
+O6 O2- 0.025(4) 0.011(3) 0.030(5) -0.001(3) 0.003(4) 0.004(4)
+O7 O2- 0.024(4) 0.024(4) 0.023(5) 0.010(3) 0.019(4) 0.006(4)
+O8 O2- 0.019(4) 0.039(4) 0.028(6) 0.008(3) 0.001(4) 0.003(4)
+O9 O2- 0.031(4) 0.035(4) 0.037(6) 0.000(3) 0.014(4) -0.022(4)
+O10 O2- 0.034(5) 0.017(4) 0.043(6) -0.004(3) 0.009(4) 0.012(4)
+#End of data_238180-ICSD
+
+

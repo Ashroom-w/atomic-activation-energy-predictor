@@ -1,0 +1,102 @@
+data_57089-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                57089
+_audit_creation_date               2003/10/01
+_audit_update_record               2012/02/01
+_chemical_name_systematic
+;
+Hexasodium Heptaselenidodigermanate
+;
+_chemical_formula_structural       'Na6 (Ge2 Se7)'
+_chemical_formula_sum              'Ge2 Na6 Se7'
+_publ_section_title
+;
+Na6 Ge2 Se7, das erste Selenidosorogermanat(IV)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Revue de Chimie Minerale' 1986 23 * 8 13 RVCMA8
+_publ_author_name
+;
+Eisenmann, B.;Hansa, J.;Schaefer, H.
+;
+_cell_length_a                     9.451(4)
+_cell_length_b                     10.914(4)
+_cell_length_c                     15.874(6)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   104.7(1)
+_cell_angle_gamma                  90.
+_cell_volume                       1583.78
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.068
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ge4+	4
+Na1+	1
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Na1 Na1+ 4 b 0 0.5 0 1. 0 0.0302 
+Na2 Na1+ 8 f 0.1165(8) 0.1422(7) 0.0735(5) 1. 0 0.0274 
+Na3 Na1+ 4 e 0 0.5799(11) 0.25 1. 0 0.0359 
+Na4 Na1+ 8 f 0.2285(10) 0.2775(9) 0.3591(6) 1. 0 0.0409 
+Ge1 Ge4+ 8 f 0.3422(2) 0.4183(2) 0.1395(1) 1. 0 0.0129 
+Se1 Se2- 8 f 0.1275(2) 0.3734(2) 0.1796(1) 1. 0 0.0201 
+Se2 Se2- 8 f 0.3025(2) 0.5661(2) 0.0285(1) 1. 0 0.0168 
+Se3 Se2- 8 f 0.4497(2) 0.2403(2) 0.1048(1) 1. 0 0.0219 
+Se4 Se2- 4 e 0 0.0391(2) 0.25 1. 0 0.0257 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Na1 Na1+ 0.0054(46) 0.0484(72) 0.0367(63) -0.0048(47) -0.0032(43) 
+0.0051(56)
+Na2 Na1+ 0.0320(41) 0.0256(40) 0.0245(39) -0.0036(33) 0.0095(32) 
+-0.0075(32)
+Na3 Na1+ 0.0632(84) 0.0213(58) 0.0232(57) 0 0.0033(56) 0
+Na4 Na1+ 0.0422(52) 0.0436(54) 0.0370(49) -0.0084(43) 0.0041(40) 0.0044(42)
+Ge1 Ge4+ 0.0114(8) 0.0131(9) 0.0143(9) 0.0016(7) 0.0002(7) -0.0003(7)
+Se1 Se2- 0.0155(9) 0.0231(10) 0.0217(9) -0.0015(7) 0.0069(7) 0.0004(7)
+Se2 Se2- 0.0149(8) 0.0170(9) 0.0186(9) -0.0010(7) 0.0006(7) 0.0055(7)
+Se3 Se2- 0.0236(10) 0.0177(9) 0.0245(10) 0.0080(7) 0.0037(7) -0.0004(8)
+Se4 Se2- 0.0315(16) 0.0149(13) 0.0297(15) 0 -0.0194(12) 0
+#End of data_57089-ICSD
+
+

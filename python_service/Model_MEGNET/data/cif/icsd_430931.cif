@@ -1,0 +1,75 @@
+data_430931-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                430931
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Distrontium Dioxide Dibismuth Triselenide
+;
+_chemical_formula_structural       'Sr2 O2 Bi2 Se3'
+_chemical_formula_sum              'Bi2 O2 Se3 Sr2'
+_publ_section_title
+;
+Synthesis and structure of three new oxychalcogenides: A2 O2 Bi2 Se3 
+(A = Sr, Ba) and Sr2 O2 Sb2 Se3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2016 28 3 890 895 CMATEX
+_publ_author_name
+;
+Panella, Jessica R.;Chamorro, Juan;McQueen, Tyrel M.
+;
+_cell_length_a                     9.49954(4)
+_cell_length_b                     4.084794(16)
+_cell_length_c                     13.43734(5)
+_cell_angle_alpha                  90
+_cell_angle_beta                   122.8613(2)
+_cell_angle_gamma                  90
+_cell_volume                       437.98
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0388
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+O2-	-2
+Se2-	-2
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Se1 Se2- 2 b 0.5 0 0 1.0 0 0.0186(6) 
+Se2 Se2- 4 e 0.20942(14) 0.004(2) 0.62571(9) 1.0 0 0.0142(4) 
+Bi1 Bi3+ 4 e 0.63518(7) 0.0071(7) 0.69183(4) 1.0 0 0.01056(2) 
+O1 O2- 4 e 0.1448(6) 0.021(6) 0.3138(4) 1.0 0 0.0142(4) 
+Sr1 Sr2+ 4 e 0.10335(11) 0.9955(19) 0.89461(6) 1.0 0 0.0094(4) 
+
+#End of data_430931-ICSD
+
+

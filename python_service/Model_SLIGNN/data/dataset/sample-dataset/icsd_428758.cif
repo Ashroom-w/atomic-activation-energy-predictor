@@ -1,0 +1,123 @@
+data_428758-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                428758
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Dicalcium Pentaoxodicobaltate'
+_chemical_formula_structural       'Ca2 Co2 O5'
+_chemical_formula_sum              'Ca2 Co2 O5'
+_chemical_name_mineral             Brownmillerite
+_publ_section_title
+;
+Brownmillerite Ca2Co2O5: synthesis, stability, and re-entrant single 
+crystal to single crystal structural transitions
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2014 26 24 7172 7182 CMATEX
+_publ_author_name
+;
+Zhang, Junjie;Zheng, Hong;Malliakas, Christos D.;Allred, Jared 
+M.;Ren, Yang;Li, Qing'an;Han, Tian-Heng;Mitchell, J.F.
+;
+_cell_length_a                     5.30280(10)
+_cell_length_b                     14.7838(3)
+_cell_length_c                     10.9810(2)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.1730(10)
+_cell_angle_gamma                  90.00
+_cell_volume                       860.85
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.0265
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ca2+	2
+Co3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ca1 Ca2+ 4 f 0.02046(13) 0.10786(6) 0.26037(8) 1 0 0.00803(17) 
+Ca2 Ca2+ 4 f 0.02025(14) 0.60780(5) 0.24053(8) 1 0 0.00818(17) 
+Ca3 Ca2+ 4 f 0.48996(14) 0.60809(6) 0.01022(8) 1 0 0.00827(17) 
+Ca4 Ca2+ 4 f 0.48982(13) 0.10778(6) 0.49039(8) 1 0 0.00807(17) 
+Co1 Co3+ 2 e 0.44541(11) 0.2500 0.71906(6) 1 0 0.00712(14) 
+Co2 Co3+ 2 e 0.55479(11) 0.2500 0.21948(6) 1 0 0.00752(14) 
+Co3 Co3+ 2 e 0.04616(11) 0.2500 0.02967(6) 1 0 0.00754(15) 
+Co4 Co3+ 2 e 0.95280(11) 0.2500 0.52993(6) 1 0 0.00747(15) 
+Co5 Co3+ 2 c 0.0000 0.0000 0.5000 1 0 0.00582(17) 
+Co6 Co3+ 2 a 0.0000 0.0000 0.0000 1 0 0.00612(17) 
+Co7 Co3+ 4 f 0.51120(6) 0.00014(2) 0.25026(3) 1 0 0.00556(15) 
+O1 O2- 2 e 0.0878(5) 0.2500 0.6924(3) 1 0 0.0078(6) 
+O2 O2- 2 e 0.9132(5) 0.2500 0.1927(3) 1 0 0.0092(7) 
+O3 O2- 2 e 0.5942(5) 0.2500 0.5597(3) 1 0 0.0081(6) 
+O4 O2- 2 e 0.4056(5) 0.2500 0.0593(3) 1 0 0.0092(7) 
+O5 O2- 4 f 0.0217(5) 0.1394(2) 0.4703(3) 1 0 0.0121(6) 
+O6 O2- 4 f 0.0234(5) 0.6402(2) 0.0308(3) 1 0 0.0110(6) 
+O7 O2- 4 f 0.4971(5) 0.6382(2) 0.2206(3) 1 0 0.0123(6) 
+O8 O2- 4 f 0.4963(5) 0.1386(2) 0.2806(3) 1 0 0.0128(7) 
+O9 O2- 4 f 0.2382(4) 0.00985(15) 0.6263(3) 1 0 0.0088(4) 
+O10 O2- 4 f 0.7639(4) 0.01029(15) 0.1255(3) 1 0 0.0091(4) 
+O11 O2- 4 f 0.2620(4) 0.51459(15) 0.3765(3) 1 0 0.0091(4) 
+O12 O2- 4 f 0.2664(4) 0.01488(15) 0.1255(3) 1 0 0.0080(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ca1 Ca2+ 0.0105(3) 0.0062(4) 0.0074(4) 0.0001(2) -0.0008(2) 0.0001(3)
+Ca2 Ca2+ 0.0112(3) 0.0060(4) 0.0074(4) 0.0005(2) -0.0006(2) 0.0000(3)
+Ca3 Ca2+ 0.0101(3) 0.0066(4) 0.0081(4) -0.0004(3) -0.0004(2) 0.0001(3)
+Ca4 Ca2+ 0.0097(3) 0.0062(4) 0.0083(4) -0.0006(3) -0.0009(2) 0.0005(3)
+Co1 Co3+ 0.0089(3) 0.0053(3) 0.0071(3) 0.000 -0.0002(2) 0.000
+Co2 Co3+ 0.0092(3) 0.0064(3) 0.0069(3) 0.000 -0.0012(2) 0.000
+Co3 Co3+ 0.0096(3) 0.0056(3) 0.0075(3) 0.000 -0.0004(2) 0.000
+Co4 Co3+ 0.0089(3) 0.0059(3) 0.0076(3) 0.000 -0.0008(2) 0.000
+Co5 Co3+ 0.0064(3) 0.0061(4) 0.0050(4) -0.0001(3) -0.0009(2) -0.0007(3)
+Co6 Co3+ 0.0065(3) 0.0067(4) 0.0051(4) 0.0002(3) -0.0007(2) -0.0004(3)
+Co7 Co3+ 0.0058(2) 0.0070(4) 0.0039(4) -0.0002(2) -0.0007(2) 0.0003(3)
+O1 O2- 0.0106(14) 0.0038(16) 0.0088(17) 0.000 -0.0044(11) 0.000
+O2 O2- 0.0086(14) 0.0093(17) 0.0096(18) 0.000 -0.0006(11) 0.000
+O3 O2- 0.0088(14) 0.0054(16) 0.0100(18) 0.000 0.0005(11) 0.000
+O4 O2- 0.0114(14) 0.0094(17) 0.0069(17) 0.000 -0.0017(11) 0.000
+O5 O2- 0.0137(11) 0.0115(16) 0.0110(16) 0.0005(10) -0.0001(9) -0.0023(12)
+O6 O2- 0.0151(11) 0.0096(15) 0.0083(15) 0.0025(10) -0.0004(9) 0.0008(12)
+O7 O2- 0.0160(11) 0.0096(16) 0.0112(16) -0.0026(11) 0.0004(9) -0.0024(13)
+O8 O2- 0.0163(11) 0.0138(17) 0.0081(16) -0.0045(11) -0.0031(9) 0.0042(13)
+O9 O2- 0.0074(9) 0.0111(11) 0.0080(10) -0.0012(10) -0.0012(7) 0.0001(14)
+O10 O2- 0.0094(9) 0.0116(11) 0.0062(10) 0.0024(11) 0.0012(7) -0.0010(15)
+O11 O2- 0.0100(9) 0.0097(11) 0.0076(10) -0.0006(10) 0.0009(7) -0.0022(15)
+O12 O2- 0.0098(9) 0.0085(10) 0.0057(10) 0.0010(10) -0.0023(7) -0.0019(14)
+#End of data_428758-ICSD
+
+

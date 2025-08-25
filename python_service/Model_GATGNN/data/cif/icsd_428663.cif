@@ -1,0 +1,98 @@
+data_428663-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                428663
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Barium Thiooxocobaltate(II)'
+_chemical_formula_structural       'Ba Co S O'
+_chemical_formula_sum              'Ba1 Co1 O1 S1'
+_publ_section_title
+;
+Synthesis and characterization of Ba[CoSO]: magnetic complexity in 
+the presence of chalcogen ordering
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry - A European Journal' 2015 21 30 10821 10828 CEUJED
+_publ_author_name
+;
+Valldor, Martin;Roessler, Ulrich K.;Prots, Yurii;Kuo, Chang-
+Yang;Chiang, Jen-Che;Hu, Zhiwei;Pi, Tun-Wen;Kniep, Ruediger;Tjeng, 
+Liu Hao
+;
+_cell_length_a                     3.98081(3)
+_cell_length_b                     12.72747(7)
+_cell_length_c                     6.09414(3)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       308.76
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C m c m'
+_symmetry_Int_Tables_number        63
+_refine_ls_R_factor_all            0.02
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z+1/2'
+  2	'-x, -y, z+1/2'
+  3	'-x, y, z'
+  4	'-x, -y, -z'
+  5	'x, -y, z+1/2'
+  6	'x, y, -z+1/2'
+  7	'x, -y, -z'
+  8	'x, y, z'
+  9	'-x+1/2, y+1/2, -z+1/2'
+ 10	'-x+1/2, -y+1/2, z+1/2'
+ 11	'-x+1/2, y+1/2, z'
+ 12	'-x+1/2, -y+1/2, -z'
+ 13	'x+1/2, -y+1/2, z+1/2'
+ 14	'x+1/2, y+1/2, -z+1/2'
+ 15	'x+1/2, -y+1/2, -z'
+ 16	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Co2+	2
+O2-	-2
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 4 c 0 0.38642(12) 0.25 1 0 0.0033(3) 
+Co1 Co2+ 4 c 0 0.0949(2) 0.25 1 0 0.0033(8) 
+S1 S2- 4 c 0 0.6911(4) 0.25 1 0 0.0035(14) 
+O1 O2- 4 a 0 0 0 1 0 0.005(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.0015(6) 0.0066(6) 0.0020(5) 0 0 0
+Co1 Co2+ 0.0016(13) 0.0050(16) 0.0034(13) 0 0 0
+S1 S2- 0.002(2) 0.005(3) 0.004(2) 0 0 0
+O1 O2- 0.003(7) 0.005(7) 0.006(7) 0 0 -0.002(5)
+#End of data_428663-ICSD
+
+

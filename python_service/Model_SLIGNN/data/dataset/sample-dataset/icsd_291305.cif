@@ -1,0 +1,110 @@
+data_291305-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                291305
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Barium Dioxouranate Bis(phosphate(V))
+;
+_chemical_formula_structural       'Ba2 (U O2 (P O4)2)'
+_chemical_formula_sum              'Ba2 O10 P2 U1'
+_publ_section_title
+;
+Highly distorted uranyl ion coordination and one/two-dimensional 
+structural relationship in the Ba2 [U O2(T O4)2] (T = P, As) system: 
+an experimental and computational study
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2014 53 14 7650 7660 INOCAJ
+_publ_author_name
+;
+Wu, Shijun;Kowalski, Piotr M.;Yu, Na;Malcherek, Thomas;Depmeier, 
+Wulf;Bosbach, Dirk;Wang, Shuao;Suleimanov, Evgeny V.;Albrecht-
+Schmitt, Thomas E.;Alekseev, Evgeny V.
+;
+_cell_length_a                     6.774(2)
+_cell_length_b                     8.634(3)
+_cell_length_c                     9.030(4)
+_cell_angle_alpha                  104.55(3)
+_cell_angle_beta                   93.87(2)
+_cell_angle_gamma                  112.13(3)
+_cell_volume                       465.73
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0398
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+O2-	-2
+P5+	5
+U6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+U1 U6+ 2 i -0.004423(4) 0.746768(3) 0.780899(4) 1 0 0.01329(1) 
+Ba1 Ba2+ 2 i -0.342537(7) 1.048809(6) 0.762912(6) 1 0 0.01190(1) 
+Ba2 Ba2+ 2 i 0.313868(7) 0.418048(6) 0.703377(7) 1 0 0.01631(1) 
+P1 P5+ 2 i -0.28198(3) 1.31179(3) 0.53297(3) 1 0 0.01028(6) 
+P2 P5+ 2 i -0.30070(3) 0.81680(3) 1.03024(3) 1 0 0.01230(6) 
+O1 O2- 2 i -0.50902(9) 1.18880(9) 0.54110(8) 1 0 0.01789(19) 
+O2 O2- 2 i -0.25556(9) 1.28451(8) 0.35981(8) 1 0 0.01578(17) 
+O3 O2- 2 i -0.26000(9) 1.50422(7) 0.59421(8) 1 0 0.01413(17) 
+O4 O2- 2 i -0.11069(9) 1.28212(8) 0.62335(8) 1 0 0.01838(19) 
+O5 O2- 2 i -0.34610(10) 0.74280(7) 0.85073(8) 1 0 0.01689(18) 
+O6 O2- 2 i -0.29247(9) 1.00532(7) 1.07220(8) 1 0 0.01496(18) 
+O7 O2- 2 i -0.05888(10) 0.87061(8) 0.66692(10) 1 0 0.0235(2) 
+O8 O2- 2 i -0.47693(12) 0.70912(9) 1.10201(9) 1 0 0.0274(2) 
+O9 O2- 2 i 0.06684(11) 0.61682(9) 0.87938(9) 1 0 0.0251(2) 
+O10 O2- 2 i -0.07760(10) 0.82372(10) 1.08107(11) 1 0 0.0397(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+U1 U6+ 0.00990(1) 0.01212(1) 0.01578(1) 0.00439(1) 0.00031(1) 0.00140(1)
+Ba1 Ba2+ 0.01106(2) 0.01305(2) 0.01259(2) 0.00524(1) 0.00086(2) 0.00535(2)
+Ba2 Ba2+ 0.00959(2) 0.01581(2) 0.02620(2) 0.00501(1) 0.00187(2) 0.01139(2)
+P1 P5+ 0.00808(7) 0.01144(7) 0.00800(8) 0.00158(5) 0.00094(6) 0.00125(7)
+P2 P5+ 0.01219(7) 0.01312(7) 0.01076(9) 0.00609(5) 0.00136(7) 0.00090(7)
+O1 O2- 0.0079(2) 0.0234(3) 0.0153(3) 0.00063(19) 0.0028(2) 0.0027(2)
+O2 O2- 0.0188(2) 0.0219(2) 0.0116(2) 0.01116(17) 0.0085(2) 0.0074(2)
+O3 O2- 0.0171(2) 0.0098(2) 0.0135(3) 0.00267(17) 0.0032(2) 0.0044(2)
+O4 O2- 0.0136(2) 0.0228(2) 0.0204(3) 0.00650(17) -0.0003(2) 0.0115(2)
+O5 O2- 0.0257(2) 0.0133(2) 0.0135(3) 0.01063(17) 0.0045(2) 0.0027(2)
+O6 O2- 0.0141(2) 0.0110(2) 0.0161(3) 0.00232(17) -0.0008(2) 0.0033(2)
+O7 O2- 0.0217(2) 0.0161(2) 0.0366(4) 0.01086(17) 0.0029(3) 0.0099(2)
+O8 O2- 0.0466(3) 0.0189(2) 0.0256(3) 0.0178(2) 0.0182(3) 0.0117(2)
+O9 O2- 0.0272(3) 0.0219(3) 0.0173(3) 0.0021(2) 0.0092(3) 0.0022(3)
+O10 O2- 0.0274(3) 0.0443(3) 0.0381(5) 0.0262(2) -0.0174(3) -0.0153(4)
+#End of data_291305-ICSD
+
+

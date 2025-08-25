@@ -1,0 +1,77 @@
+data_68574-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                68574
+_audit_creation_date               1991/07/10
+_chemical_name_systematic          'Diyttrium Barium Copper Oxide'
+_chemical_formula_structural       'Y2 Ba Cu O5'
+_chemical_formula_sum              'Ba1 Cu1 O5 Y2'
+_publ_section_title
+;
+Neutron scattering study of the structure of Y2BaCuO5 at 294K and 77K
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physica C, Superconductivity' 1989 161 * 594 597 PHYCE6
+_publ_author_name
+;
+Hunter, B.A.;Town, S.L.;Davis, R.L.;Russell, G.J.;Taylor, K.N.R.
+;
+_cell_length_a                     7.1343(2)
+_cell_length_b                     12.1820(4)
+_cell_length_c                     5.6607(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       491.97
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b n m'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0376
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, z'
+  2	'x, y, -z+1/2'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'x+1/2, -y+1/2, -z'
+  6	'-x, -y, z+1/2'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cu2+	2
+O2-	-2
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Ba1 Ba2+ 4 c 0.9314(7) 0.9043(4) 0.25 1. 0 0.72(9) 
+Y1 Y3+ 4 c 0.1152(5) 0.2878(2) 0.25 1. 0 0.40(5) 
+Y2 Y3+ 4 c 0.3957(4) 0.0733(3) 0.25 1. 0 0.38(5) 
+Cu1 Cu2+ 4 c 0.7130(4) 0.6593(3) 0.25 1. 0 0.38(5) 
+O1 O2- 8 d 0.1660(3) 0.4322(2) 0 1. 0 0.59(5) 
+O2 O2- 8 d 0.3562(4) 0.2278(2) 0.5075(6) 1. 0 0.48(5) 
+O3 O2- 4 c 0.0813(6) 0.1004(3) 0.25 1. 0 0.72(8) 
+
+#End of data_68574-ICSD
+
+

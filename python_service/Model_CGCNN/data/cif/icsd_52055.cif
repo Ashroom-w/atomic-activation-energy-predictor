@@ -1,0 +1,92 @@
+data_52055-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                52055
+_audit_creation_date               2003/04/01
+_chemical_name_systematic          'Diyttrium Barium Copper Oxide'
+_chemical_formula_structural       'Y2 Ba Cu O5'
+_chemical_formula_sum              'Ba1 Cu1 O5 Y2'
+_publ_section_title
+;
+A synchrotron x-ray study of the electron density in Y2 Ba Cu O5
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section B: Structural Science'
+ 1996 52 * 569 572 ASBSDK
+_publ_author_name                  'Hsu, R.;Maslen, E.N.;Ishizawa, N.'
+_cell_length_a                     12.1793(7)
+_cell_length_b                     5.6591(5)
+_cell_length_c                     7.1323(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       491.59
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.02
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cu2+	2
+O2-	-2
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Y1 Y3+ 4 c 0.57388(2) 0.75 0.10416(3) 1. 0 
+Y2 Y3+ 4 c 0.78823(2) 0.75 0.38365(3) 1. 0 
+Ba1 Ba2+ 4 c 0.90483(1) 0.75 -.06980(2) 1. 0 
+Cu1 Cu2+ 4 c 0.65941(2) 0.75 0.71268(4) 1. 0 
+O1 O2- 8 d 0.5675(1) 0.5072(2) 0.8345(2) 1. 0 
+O2 O2- 8 d 0.7724(1) 0.5044(2) 0.6438(2) 1. 0 
+O3 O2- 4 c 0.6004(1) 0.75 0.4199(2) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Y1 Y3+ 0.00351(6) 0.00408(7) 0.00352(6) 0 -0.00007(5) 0
+Y2 Y3+ 0.00339(6) 0.00393(7) 0.00365(6) 0 -0.00003(5) 0
+Ba1 Ba2+ 0.00599(4) 0.00638(5) 0.00816(5) 0 -0.00088(4) 0
+Cu1 Cu2+ 0.00438(9) 0.0397(9) 0.00442(9) 0 0.00112(7) 0
+O1 O2- 0.00523(36) 0.00510(42) 0.00765(39) -0.00062(30) 0.00066(29) 
+0.00069(31)
+O2 O2- 0.00783(40) 0.00642(44) 0.00748(41) 0.00251(32) 0.00231(31) 
+0.00230(32)
+O3 O2- 0.00529(51) 0.01012(66) 0.00465(50) 0 0.00011(41) 0
+#End of data_52055-ICSD
+
+

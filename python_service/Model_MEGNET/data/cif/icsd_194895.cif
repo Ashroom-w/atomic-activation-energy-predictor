@@ -1,0 +1,115 @@
+data_194895-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                194895
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Disodium Trimanganese Bis(pyrophosphate) (cesium Chloride)
+;
+_chemical_formula_structural       'Na2 Mn3 (P2 O7)2 (Cs Cl)'
+_chemical_formula_sum              'Cl1 Cs1 Mn3 Na2 O14 P4'
+_publ_section_title
+;
+M3 (P2 O7)2 (2-)-type open frameworks featuring (M2 O8) and (M3 O12) 
+multinuclear transition-metal oxide units. Serendipitous synthesis of 
+six polymorphic salt-inclusion magnetic solids: Na2 M3 (P2 O7)2 * A 
+Cl (M = Mn, Fe; A = Rb, Cs) and K2 M3 (P2 O7)2 *
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2015 54 3 1136 1144 INOCAJ
+_publ_author_name
+;
+Gao, Jianhua;Li, Jian;Sulejmanovic, Dino;Hwu, Shiou-Jyh
+;
+_cell_length_a                     21.201(4)
+_cell_length_b                     5.2811(11)
+_cell_length_c                     13.913(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   119.07(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       1361.52
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0267
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Cs1+	1
+Mn2+	2
+Na1+	1
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cs1 Cs1+ 4 b 0.5000 0.0000 0.0000 1 0 0.02010(15) 
+Mn1 Mn2+ 8 f 0.34240(2) 0.01585(7) 0.15401(4) 1 0 0.01084(16) 
+Mn2 Mn2+ 4 e 0.5000 0.44455(12) 0.2500 1 0 0.01369(18) 
+Na1 Na1+ 8 f 0.72061(7) 0.9760(2) 0.15284(11) 1 0 0.0182(3) 
+Cl1 Cl1- 4 e 0.5000 -0.04249(18) 0.2500 1 0 0.0205(2) 
+P1 P5+ 8 f 0.34239(4) 0.51645(11) 0.00654(6) 1 0 0.00875(19) 
+P2 P5+ 8 f 0.62018(4) 0.49582(10) 0.17330(6) 1 0 0.0088(2) 
+O1 O2- 8 f 0.54306(12) 0.4924(3) 0.15007(19) 1 0 0.0138(5) 
+O2 O2- 8 f 0.39136(11) 0.4622(4) -0.05067(17) 1 0 0.0145(4) 
+O3 O2- 8 f 0.34057(10) 0.2459(4) 0.28517(16) 1 0 0.0154(4) 
+O4 O2- 8 f 0.38193(9) 0.3688(3) 0.11389(14) 1 0 0.0138(4) 
+O5 O2- 8 f 0.34223(11) -0.1995(3) 0.02354(15) 1 0 0.0168(4) 
+O6 O2- 8 f 0.66464(10) 0.7178(4) 0.24238(16) 1 0 0.0156(4) 
+O7 O2- 8 f 0.73075(9) 0.5910(4) 0.07136(15) 1 0 0.0171(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cs1 Cs1+ 0.0247(2) 0.0154(2) 0.0155(2) 0.00237(8) 0.00610(15) -0.00049(7)
+Mn1 Mn2+ 0.0123(3) 0.0106(3) 0.0107(3) -0.00024(12) 0.0064(2) -0.00050(12)
+Mn2 Mn2+ 0.0142(3) 0.0159(3) 0.0150(3) 0.000 0.0103(2) 0.000
+Na1 Na1+ 0.0179(6) 0.0172(6) 0.0197(6) 0.0012(4) 0.0092(5) -0.0013(4)
+Cl1 Cl1- 0.0286(5) 0.0130(4) 0.0203(5) 0.000 0.0122(4) 0.000
+P1 P5+ 0.0091(3) 0.0103(4) 0.0079(4) 0.0004(2) 0.0049(3) 0.0001(2)
+P2 P5+ 0.0092(4) 0.0092(4) 0.0088(4) 0.00033(19) 0.0049(3) 0.00034(19)
+O1 O2- 0.0087(10) 0.0224(11) 0.0123(10) 0.0003(6) 0.0066(9) 0.0005(6)
+O2 O2- 0.0138(9) 0.0202(9) 0.0123(10) 0.0056(7) 0.0085(8) 0.0039(7)
+O3 O2- 0.0200(8) 0.0130(9) 0.0164(9) -0.0049(8) 0.0112(7) -0.0040(7)
+O4 O2- 0.0157(8) 0.0153(9) 0.0103(8) -0.0006(7) 0.0061(7) 0.0024(7)
+O5 O2- 0.0238(9) 0.0121(9) 0.0157(9) 0.0009(7) 0.0105(8) -0.0003(7)
+O6 O2- 0.0176(9) 0.0127(9) 0.0190(9) -0.0044(7) 0.0110(8) -0.0046(7)
+O7 O2- 0.0114(8) 0.0192(10) 0.0176(9) -0.0015(8) 0.0045(7) -0.0035(8)
+#End of data_194895-ICSD
+
+

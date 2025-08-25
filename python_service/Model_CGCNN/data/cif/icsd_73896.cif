@@ -1,0 +1,106 @@
+data_73896-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                73896
+_audit_creation_date               1995/01/10
+_audit_update_record               2012/08/01
+_chemical_name_systematic
+;
+Yttrium Barium Copper Oxide (1/2/3/6.5)
+;
+_chemical_formula_structural       'Y Ba2 Cu3 O6.5'
+_chemical_formula_sum              'Ba2 Cu3 O6.5 Y1'
+_publ_section_title
+;
+Single crystal X-ray structure analysis of YBa2Cu3O6.5
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 1993 106 * 128 133 JSSCBI
+_publ_author_name
+;
+Simon, A.;Truebenbach, K.;Borrmann, H.
+;
+_cell_length_a                     7.655(5)
+_cell_length_b                     3.873(3)
+_cell_length_c                     11.735(9)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       347.92
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P m m m'
+_symmetry_Int_Tables_number        47
+_refine_ls_R_factor_all            0.085
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z'
+  2	'-x, y, z'
+  3	'x, y, -z'
+  4	'-x, -y, -z'
+  5	'-x, y, -z'
+  6	'x, -y, -z'
+  7	'-x, -y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cu2+	2
+O2-	-2
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Y1 Y3+ 2 l 0.2535(2) 0.5 0.5 1. 0 
+Ba1 Ba2+ 4 x 0.2413(1) 0.5 0.1887(3) 1. 0 
+Cu1 Cu2+ 1 a 0 0 0 1. 0 
+Cu2 Cu2+ 1 b 0.5 0 0 1. 0 
+Cu3 Cu2+ 2 q 0 0 0.3594(5) 1. 0 
+Cu4 Cu2+ 2 s 0.5 0 0.3518(5) 1. 0 
+O1 O2- 2 q 0 0 0.166(1) 1. 0 
+O2 O2- 2 s 0.5 0 0.151(2) 1. 0 
+O3 O2- 4 w 0.249(2) 0 0.389(4) 1. 0 
+O4 O2- 2 r 0 0.5 0.385(2) 1. 0 
+O5 O2- 2 t 0.5 0.5 0.383(3) 1. 0 
+O6 O2- 1 e 0 0.5 0 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Y1 Y3+ 0.010(3) 0.012(7) 0.013(8) 0 0 0
+Ba1 Ba2+ 0.003(1) 0.001(1) 0.002(1) 0 0.0001(2) 0
+Cu1 Cu2+ 0.005(1) 0.003(2) 0.007(2) 0 0 0
+Cu2 Cu2+ 0.013(2) 0.012(4) 0.022(3) 0 0 0
+Cu3 Cu2+ 0.028(2) 0.028(3) 0.021(3) 0 0 0
+Cu4 Cu2+ 0.027(2) 0.029(3) 0.020(3) 0 0 0
+O1 O2- 0.010(5) 0.010(7) 0.01(1) 0 0 0
+O2 O2- 0.010(5) 0.02(1) 0.03(2) 0 0 0
+O3 O2- 0.04(3) 0.02(6) 0.01(5) 0 0.005(5) 0
+O4 O2- 0.028(9) 0.01(1) 0.02(2) 0 0 0
+O5 O2- 0.010(2) 0.03(2) 0.02(2) 0 0 0
+O6 O2- 0.01(1) 0.01(1) 0.01(1) 0 0 0
+#End of data_73896-ICSD
+
+

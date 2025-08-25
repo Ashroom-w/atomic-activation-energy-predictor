@@ -1,0 +1,92 @@
+data_74945-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                74945
+_audit_creation_date               1995/10/17
+_audit_update_record               2005/10/01
+_chemical_name_systematic
+;
+Copper Yttrium Ditungsten Oxide - Ht
+;
+_chemical_formula_structural       'Cu Y W2 O8'
+_chemical_formula_sum              'Cu1 O8 W2 Y1'
+_publ_section_title
+;
+Zur Kristallchemie der Kupfer-Lanthanoid-Oxowolframate: (I)triklin-
+alpha-Cu Tb W2 O8, (II)monoklin-Cu In W2 O8 und (III)monoklin-Cu Y W2 
+O8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1994 620 * 642 646 ZAACAB
+_publ_author_name                  'Mueller Buschbaum, H.;Szillat, H.'
+_cell_length_a                     10.0504(11)
+_cell_length_b                     5.8214(9)
+_cell_length_c                     5.0224(10)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   94.23
+_cell_angle_gamma                  90.
+_cell_volume                       293.05
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 2/n 1'
+_symmetry_Int_Tables_number        13
+_refine_ls_R_factor_all            0.047
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z+1/2'
+  2	'-x+1/2, y, -z+1/2'
+  3	'-x, -y, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+W5.5+	5.5
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+W1 W5.5+ 4 g 0.0158(1) 0.1801(1) 0.2525(1) 1. 0 
+Y1 Y3+ 2 e 0.25 0.7018(4) 0.25 1. 0 
+Cu1 Cu2+ 2 f 0.25 0.2676(5) 0.75 1. 0 
+O1 O2- 4 g 0.8934(6) 0.3708(7) 0.1019(7) 1. 0 
+O2 O2- 4 g 0.4073(6) 0.8882(7) 0.0517(7) 1. 0 
+O3 O2- 4 g 0.8874(6) 0.9249(7) 0.0195(7) 1. 0 
+O4 O2- 4 g 0.3629(6) 0.3744(7) 0.0961(7) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+W1 W5.5+ 0.0072(2) 0.0103(2) 0.0088(2) -.0004(2) -.0011(2) -.0001(2)
+Y1 Y3+ 0.0062(5) 0.0145(6) 0.0172(6) 0.0033(7) 0.0013(5) 0.0135(7)
+Cu1 Cu2+ 0.0168(6) 0.0414(7) 0.0216(7) 0.0018(7) -.0023(6) 0.0212(7)
+O1 O2- 0.0155(7) 0.0156(7) 0.0152(7) 0.0026(7) -.0083(7) 0.0012(7)
+O2 O2- 0.0118(7) 0.0083(7) 0.0184(7) 0.0012(7) 0.0044(7) -.0001(7)
+O3 O2- 0.0183(7) 0.0142(7) 0.0165(7) -.0056(7) 0.0010(7) -.0028(7)
+O4 O2- 0.0115(7) 0.0148(7) 0.0178(7) 0.0044(7) -.0059(7) -.0012(7)
+#End of data_74945-ICSD
+
+

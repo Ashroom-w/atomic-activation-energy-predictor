@@ -1,0 +1,99 @@
+data_39412-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                39412
+_audit_creation_date               1992/01/20
+_chemical_name_systematic
+;
+Tripotassium Zirconium Hydroxide Tris(sulfate) Dihydrate
+;
+_chemical_formula_structural       'K3 Zr O H (S O4)3 (H2 O)2'
+_chemical_formula_sum              'H5 K3 O15 S3 Zr1'
+_publ_section_title
+;
+Crystal structure of K3ZrOH(SO4)3*2H2O
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary Kristallografiya 1991 36 * 596 599 KRISAJ
+2 'Soviet Physics, Crystallography (= Kristallografiya)'
+ 1991 36 * 328 329 SPHCA6
+_publ_author_name
+;
+Kuznetsov, V.Ya.;Rogachev, D.L.;Gusev, A.I.;Chuklanova, E.B.
+;
+_cell_length_a                     11.668
+_cell_length_b                     16.58
+_cell_length_c                     14.79
+_cell_angle_alpha                  90.
+_cell_angle_beta                   82.66
+_cell_angle_gamma                  90.
+_cell_volume                       2837.76
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.047
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+O2-	-2
+S6+	6
+Zr4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Zr1 Zr4+ 8 f 0.1502(1) 0.2131(1) 0.7222(1) 1. 0 0.012 
+S1 S6+ 8 f 0.2896(4) 0.1319(3) 0.3453(3) 1. 0 0.015 
+S2 S6+ 8 f 0.1507(4) 0.2945(3) 0.1826(3) 1. 0 0.016 
+S3 S6+ 8 f 0.3030(4) 0.4467(3) 0.3474(4) 1. 0 0.017 
+K1 K1+ 4 e 0.5 0.0(4) 0.75 1. 0 0.026 
+K2 K1+ 4 e 0.5 0.4044(4) 0.75 1. 0 0.025 
+K3 K1+ 8 f 0.0665(4) 0.3391(3) 0.4584(3) 1. 0 0.033 
+K4 K1+ 8 f 0.1938(4) 0.0547(3) 0.9371(3) 1. 0 0.032 
+O1 O2- 8 f 0.207 0.288 0.599 1. 0 0.017 
+O2 O2- 8 f 0.328 0.398 0.64 1. 0 0.022 
+O3 O2- 8 f 0.136 0.426 0.61 1. 0 0.021 
+O4 O2- 8 f 0.163 0.347 0.739 1. 0 0.008 
+O5 O2- 8 f 0.091 0.225 0.152 1. 0 0.024 
+O6 O2- 8 f 0.102 0.37 0.157 1. 0 0.018 
+O7 O2- 8 f 0.222 0.209 0.855 1. 0 0.021 
+O8 O2- 8 f 0.341 0.21 0.718 1. 0 0.016 
+O9 O2- 8 f 0.38 0.503 0.382 1. 0 0.029 
+O10 O2- 8 f 0.199 0.133 0.603 1. 0 0.017 
+O11 O2- 8 f 0.186 0.478 0.352 1. 0 0.028 
+O12 O2- 8 f 0.155 0.079 0.744 1. 0 0.018 
+O13 O2- 8 f 0.491 0.284 0.171 1. 0 0.02 
+O14 O2- 8 f 0.339 0.133 0.053 1. 0 0.032 
+O15 O2- 8 f 0.009 0.164 0.003 1. 0 0.038 
+#Position of 40 Elements of H Are Undetermined.
+#End of data_39412-ICSD
+
+

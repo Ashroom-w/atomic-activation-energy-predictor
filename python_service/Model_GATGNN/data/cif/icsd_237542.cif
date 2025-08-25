@@ -1,0 +1,85 @@
+data_237542-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                237542
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Barium Iron Yttrium Oxide (1/1/1/4)
+;
+_chemical_formula_structural       'Ba Fe Y O4'
+_chemical_formula_sum              'Ba1 Fe1 O4 Y1'
+_publ_section_title
+;
+Antiferromagnetic spin correlations between corner-shared [Fe O5]7- 
+and [Fe O6]9- units, in the novel iron-based compound: Ba Y Fe O4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2013 52 5 2671 2677 INOCAJ
+_publ_author_name
+;
+Wrobel, Friederike;Kemei, Moureen C.;Derakhshan, Shahab
+;
+_cell_length_a                     13.144551(13
+_cell_length_b                     5.694960(5)
+_cell_length_c                     10.247630(9)
+_cell_angle_alpha                  90.0
+_cell_angle_beta                   90.0
+_cell_angle_gamma                  90.0
+_cell_volume                       767.11
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0663
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Fe3+	3
+O2-	-2
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 4 c 0.211605(34) 0.25 0.67391(4) 1.0 0 0.00914(10) 
+Ba2 Ba2+ 4 c 0.414683(35) 0.25 0.39585(4) 1.0 0 0.00947(10) 
+Y1 Y3+ 4 c 0.41455(5) 0.25 0.01514(5) 1.0 0 0.00292(12) 
+Y2 Y3+ 4 c 0.14337(4) 0.25 0.30917(6) 1.0 0 0.00288(12) 
+Fe1 Fe3+ 4 c 0.46936(7) 0.25 0.71623(9) 1.0 0 0.00258(21) 
+Fe2 Fe3+ 4 c 0.18979(8) 0.25 0.02204(9) 1.0 0 0.00257(21) 
+O1 O2- 4 c 0.5819(4) 0.25 0.6144(4) 1.0 0 0.015 
+O2 O2- 4 c 0.2914(4) 0.25 0.1822(4) 1.0 0 0.015 
+O3 O2- 8 d 0.00477(25) 0.5087(6) 0.35778(29) 1.0 0 0.015 
+O4 O2- 8 d 0.21736(24) 0.5089(6) 0.44038(31) 1.0 0 0.015 
+O5 O2- 8 d 0.11071(26) -0.0023(7) 0.13216(31) 1.0 0 0.015 
+
+#End of data_237542-ICSD
+
+

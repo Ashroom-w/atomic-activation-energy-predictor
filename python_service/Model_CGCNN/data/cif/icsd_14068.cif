@@ -1,0 +1,107 @@
+data_14068-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                14068
+_audit_creation_date               1980/12/31
+_chemical_name_systematic
+;
+Potassium Catena-di-mue-fluoro-fluorotetraoxodi-mue-sulfato-diura Ate 
+Dihydrate
+;
+_chemical_formula_structural       'K2 (U F2 O2) (S O4) H2 O'
+_chemical_formula_sum              'H2 F2 K2 O7 S1 U1'
+_publ_section_title
+;
+Structure of Potassium catena-di-mue-fluoro-difluorotetraoxodi-mue-
+sulfato- diuranate(VI) hydrate
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1980 36 * 687 690 ACBCAR
+_publ_author_name
+;
+Alcock, N.W.;Roberts, M.M.;Chakravorti, M.C.
+;
+_cell_length_a                     9.2634(18)
+_cell_length_b                     8.6722(18)
+_cell_length_c                     11.0195(15)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   101.60(1)
+_cell_angle_gamma                  90.
+_cell_volume                       867.16
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.039
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+F1-	-1
+H1+	1
+K1+	1
+O2-	-2
+S6+	6
+U6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+U1 U6+ 4 e 0.19205(4) 0.10520(4) 0.01151(3) 1. 0 0 
+S1 S6+ 4 e 0.4296(3) -.2247(3) -.0058(2) 1. 0 0 
+O1 O2- 4 e 0.2321(11) 0.0459(9) 0.1684(8) 1. 0 0 
+O2 O2- 4 e 0.1505(10) 0.1586(9) -.1473(7) 1. 0 0 
+O3 O2- 4 e 0.3438(9) -.0864(9) -.0583(8) 1. 0 0 
+O4 O2- 4 e 0.3538(10) -.363(1) -.0584(9) 1. 0 0 
+O5 O2- 4 e 0.5718(9) -.2151(10) -.0488(9) 1. 0 0 
+O6 O2- 4 e 0.4546(13) -.2234(12) 0.1285(8) 1. 0 0 
+O7 O2- 4 e 0.8444(11) 0.1815(13) 0.2924(10) 1. 2 0.043 
+F1 F1- 4 e -.0560(8) 0.1250(8) 0.0287(8) 1. 0 0 
+F2 F1- 4 e 0.1551(8) 0.3481(8) 0.0553(7) 1. 0 0 
+K1 K1+ 4 e 0.4170(3) 0.4738(3) 0.1958(2) 1. 0 0 
+K2 K1+ 4 e -.0708(3) 0.4616(4) 0.1458(2) 1. 0 0 
+#Position of 8 Elements of H Are Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+U1 U6+ 0.0115(3) 0.0151(3) 0.0182(3) -.0005(2) 0.0019(2) -.0002(2)
+S1 S6+ 0.0172(14) 0.0168(14) 0.0222(15) -.0012(12) 0.0012(12) -.0027(12)
+O1 O2- 0.0421(63) 0.0176(47) 0.0308(54) -.0031(46) 0.0106(47) 0.0089(43)
+O2 O2- 0.0372(59) 0.0204(49) 0.0275(52) 0.0001(44) 0.0005(45) 0.0085(41)
+O3 O2- 0.0244(50) 0.0225(49) 0.0323(53) 0.0091(43) 0.0078(42) -.0005(42)
+O4 O2- 0.0286(56) 0.0288(56) 0.0416(63) -.0124(47) 0.0066(48) -.0117(48)
+O5 O2- 0.0208(52) 0.0274(55) 0.051(7) -.0028(45) 0.0066(48) -.0119(51)
+O6 O2- 0.0661(92) 0.0383(68) 0.0238(55) -.0044(67) -.0005(57) 0.0032(50)
+F1 F1- 0.0216(43) 0.0223(43) 0.0631(66) -.0042(35) 0.0180(43) -.0163(43)
+F2 F1- 0.0255(44) 0.0208(40) 0.0429(51) -.0013(35) 0.0059(39) -.0039(37)
+K1 K1+ 0.0438(20) 0.0246(16) 0.0282(16) 0.0062(15) 0.0025(14) -.0002(13)
+K2 K1+ 0.0231(15) 0.0472(20) 0.0290(16) 0.0006(15) 0.0044(13) 0.0048(15)
+#End of data_14068-ICSD
+
+

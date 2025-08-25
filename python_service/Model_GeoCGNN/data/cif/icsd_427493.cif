@@ -1,0 +1,95 @@
+data_427493-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                427493
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Barium Diytterbiate'
+_chemical_formula_structural       'Ba Yb2 O4'
+_chemical_formula_sum              'Ba1 O4 Yb2'
+_publ_section_title
+;
+Single crystal synthesis and magnetism of the Ba Ln2 O4 family 
+(Ln=lanthanide)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Progress in Solid State Chemistry' 2014 42 3 23 36 PSSTAW
+_publ_author_name
+;
+Besara, Tiglet;Lundberg, Matthew S.;Sun, Jifeng;Ramirez, Daniel;Dong, 
+Lianyang;Whalen, Jeffrey B.;Vasquez, Rafael;Herrera, Felix;Allen, 
+John R.;Davidson, Michael W.;Siegrist, Theo
+;
+_cell_length_a                     10.2482(6)
+_cell_length_b                     3.3941(2)
+_cell_length_c                     11.9254(6)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       414.8
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0938
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+O2-	-2
+Yb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 4 c 0.24622(12) 0.2500 0.64950(9) 1.0000 0 0.0107 
+Yb1 Yb3+ 4 c 0.07813(7) 0.2500 0.39137(7) 1.0000 0 0.0078 
+Yb2 Yb3+ 4 c 0.57274(7) 0.2500 0.61116(7) 1.0000 0 0.0081 
+O1 O2- 4 c 0.2906(12) 0.2500 0.3426(12) 1.0000 0 0.0135 
+O2 O2- 4 c 0.3834(15) 0.2500 0.0184(11) 1.0000 0 0.0118 
+O3 O2- 4 c 0.4832(15) 0.2500 0.7833(14) 1.0000 0 0.0136 
+O4 O2- 4 c 0.0706(14) 0.2500 0.0770(11) 1.0000 0 0.0109 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.0106(3) 0.0107(3) 0.0108(3) 0.0000 0.0001(3) 0.0000
+Yb1 Yb3+ 0.0079(3) 0.0074(3) 0.0080(3) 0.0000 0.0000(2) 0.0000
+Yb2 Yb3+ 0.0092(3) 0.0073(3) 0.0079(2) 0.0000 -0.0004(2) 0.0000
+O1 O2- 0.003(4) 0.027(8) 0.010(5) 0.0000 0.002(3) 0.0000
+O2 O2- 0.015(5) 0.018(6) 0.003(3) 0.0000 0.000(3) 0.0000
+O3 O2- 0.012(5) 0.014(6) 0.014(6) 0.0000 0.004(4) 0.0000
+O4 O2- 0.012(5) 0.015(5) 0.005(4) 0.0000 -0.003(4) 0.0000
+#End of data_427493-ICSD
+
+

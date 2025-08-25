@@ -1,0 +1,83 @@
+data_192938-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                192938
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Magnesium Strontium Pentanitridodioxotriphosphate
+;
+_chemical_formula_structural       'Mg Sr (P3 N5 O2)'
+_chemical_formula_sum              'Mg1 N5 O2 P3 Sr1'
+_publ_section_title
+;
+Mg Sr P3 N5 O2 - a novel oxonitridophosphate
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2014 640 14 2708 2713 ZAACAB
+_publ_author_name
+;
+Pucher, Florian J.;Schnick, Wolfgang
+;
+_cell_length_a                     6.9448(1)
+_cell_length_b                     6.6159(1)
+_cell_length_c                     13.9536(2)
+_cell_angle_alpha                  90
+_cell_angle_beta                   118.474(1)
+_cell_angle_gamma                  90
+_cell_volume                       563.56
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0465
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mg2+	2
+N3-	-3
+O2-	-2
+P5+	5
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+P1 P5+ 4 e 0.0658(11) 0.5156(12) 0.3809(6) 1.000 0 0.006(2) 
+P2 P5+ 4 e 0.2570(9) 0.7794(13) 0.0884(4) 1.000 0 0.011(2) 
+P3 P5+ 4 e 0.2771(8) 0.2567(15) 0.2892(4) 1.000 0 0.0152(19) 
+Mg1 Mg2+ 4 e 0.0143(16) 0.0106(14) 0.3847(8) 1.000 0 0.019(3) 
+O1 O2- 4 e 0.226(2) 0.549(2) 0.0511(12) 1.000 0 0.014(3) 
+O2 O2- 4 e 0.286(2) 0.0975(19) 0.3685(11) 1.000 0 0.014(3) 
+N1 N3- 4 e 0.053(2) 0.798(2) 0.1084(11) 1.000 0 0.017(3) 
+N2 N3- 4 e 0.114(2) 0.204(3) 0.1661(11) 1.000 0 0.017(3) 
+N3 N3- 4 e 0.184(3) 0.471(3) 0.3115(14) 1.000 0 0.017(3) 
+N4 N3- 4 e 0.512(2) 0.296(3) 0.2961(11) 1.000 0 0.017(3) 
+N5 N3- 4 e 0.741(3) 0.097(2) 0.0005(15) 1.000 0 0.017(3) 
+Sr1 Sr2+ 4 e 0.4826(4) 0.2460(5) 0.1076(2) 1.000 0 0.0180(9) 
+
+#End of data_192938-ICSD
+
+

@@ -1,0 +1,92 @@
+data_251694-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                251694
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Niobium(III/IV) Oxide Fluoride (2/2/3)
+;
+_chemical_formula_structural       'Nb2 O2 F3'
+_chemical_formula_sum              'F3 Nb2 O2'
+_publ_section_title
+;
+Nb2O2F3: a reduced niobium (III/IV) oxyfluoride with a complex 
+structural, magnetic, and electronic phase transition
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of the American Chemical Society' 2015 137 2 636 639 JACSAT
+_publ_author_name
+;
+Tran, T. Thao;Gooch, Melissa;Lorenz, Bernd;Litvinchuk, Alexander 
+P.;Sorolla, Maurice G.;Brgoch, Jakoah;Chu, Paul C.W.;Guloy, Arnold M.
+;
+_cell_length_a                     5.70480(10)
+_cell_length_b                     5.16100(10)
+_cell_length_c                     12.2285(2)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   95.7510(10)
+_cell_angle_gamma                  90.00
+_cell_volume                       358.22
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'I 1 2/a 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0121
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z'
+  2	'-x, -y, -z'
+  3	'-x+1/2, y, -z'
+  4	'x, y, z'
+  5	'x, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z+1/2'
+  7	'-x, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+F1-	-1
+Nb3.5+	3.5
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Nb1 Nb3.5+ 8 f 0.653583(15) 0.254545(14) 0.340725(7) 1 0 0.00421(5) 
+F1 F1- 8 f 0.36734(12) 0.05085(15) 0.39729(6) 1 0 0.01000(12) 
+F2 F1- 4 e 0.7500 0.3935(2) 0.5000 1 0 0.01046(17) 
+O1 O2- 8 f 0.56002(13) 0.04300(16) 0.20093(6) 1 0 0.00708(12) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Nb1 Nb3.5+ 0.00402(6) 0.00451(6) 0.00411(6) -0.00010(2) 0.00052(3) 
+0.00002(2)
+F1 F1- 0.0105(3) 0.0105(3) 0.0094(3) -0.0053(2) 0.0031(2) -0.0020(2)
+F2 F1- 0.0143(4) 0.0118(4) 0.0050(3) 0.000 -0.0007(3) 0.000
+O1 O2- 0.0066(3) 0.0077(3) 0.0070(3) -0.0026(2) 0.0011(2) -0.0018(2)
+#End of data_251694-ICSD
+
+

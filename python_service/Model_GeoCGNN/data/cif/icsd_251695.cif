@@ -1,0 +1,91 @@
+data_251695-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                251695
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Niobium(III/IV) Oxide Fluoride (2/2/3)
+;
+_chemical_formula_structural       'Nb2 O2 F3'
+_chemical_formula_sum              'F3 Nb2 O2'
+_publ_section_title
+;
+Nb2O2F3: a reduced niobium (III/IV) oxyfluoride with a complex 
+structural, magnetic, and electronic phase transition
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of the American Chemical Society' 2015 137 2 636 639 JACSAT
+_publ_author_name
+;
+Tran, T. Thao;Gooch, Melissa;Lorenz, Bernd;Litvinchuk, Alexander 
+P.;Sorolla, Maurice G.;Brgoch, Jakoah;Chu, Paul C.W.;Guloy, Arnold M.
+;
+_cell_length_a                     5.1791(5)
+_cell_length_b                     5.7043(6)
+_cell_length_c                     6.8911(7)
+_cell_angle_alpha                  108.669(3)
+_cell_angle_beta                   109.922(2)
+_cell_angle_gamma                  90.332(3)
+_cell_volume                       179.81
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0367
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+F1-	-1
+Nb3.5+	3.5
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Nb1 Nb3.5+ 2 i 0.58000(9) 0.68111(8) 0.67621(7) 1 0 0.0036(3) 
+Nb2 Nb3.5+ 2 i 0.92495(9) 0.80700(8) 0.31351(7) 1 0 0.0037(3) 
+F1 F1- 2 i 0.8866(6) 0.7472(5) 0.9920(5) 1 0 0.0064(6) 
+F2 F1- 2 i 0.4284(6) 1.0280(5) 0.7853(5) 1 0 0.0065(6) 
+F3 F1- 2 i 0.3357(6) 0.5294(5) 0.8037(4) 1 0 0.0066(6) 
+O1 O2- 2 i 0.7617(7) 0.3583(6) 0.6050(5) 1 0 0.0053(7) 
+O2 O2- 2 i 0.8454(7) 0.8597(6) 0.5928(6) 1 0 0.0055(7) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Nb1 Nb3.5+ 0.0062(4) 0.0017(4) 0.0022(4) 0.0005(2) 0.0007(2) 0.0006(2)
+Nb2 Nb3.5+ 0.0061(4) 0.0020(4) 0.0023(4) 0.0005(2) 0.0006(2) 0.0009(2)
+F1 F1- 0.0093(13) 0.0045(13) 0.0033(13) 0.0005(10) 0.0008(11) 0.0002(10)
+F2 F1- 0.0083(13) 0.0053(13) 0.0051(13) 0.0023(10) 0.0019(11) 0.0012(11)
+F3 F1- 0.0105(14) 0.0052(13) 0.0027(13) -0.0012(11) 0.0018(11) 0.0001(11)
+O1 O2- 0.0083(16) 0.0033(16) 0.0029(16) 0.0006(12) 0.0009(13) 0.0004(13)
+O2 O2- 0.0097(16) 0.0044(15) 0.0026(15) 0.0001(12) 0.0025(13) 0.0012(12)
+#End of data_251695-ICSD
+
+

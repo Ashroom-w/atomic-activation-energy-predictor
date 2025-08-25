@@ -1,0 +1,120 @@
+data_190958-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                190958
+_audit_creation_date               2014/08/01
+_chemical_name_systematic          'Barium Hexaytterbium Heptasilicate'
+_chemical_formula_structural       'Ba Yb6 (Si2 O7)2 (Si3 O10)'
+_chemical_formula_sum              'Ba1 O24 Si7 Yb6'
+_publ_section_title
+;
+Ba Yb6 (Si2 O7)2 (Si3 O10) - the first silicate containing both Si2 
+O7 and Si3 O10 groups: synthesis, crystal chemistry and topology
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'European Journal of Mineralogy' 2013 25 4 509 517 EJMIER
+_publ_author_name
+;
+Wierzbicka-Wieczorek, Maria;Kolitsch, Uwe
+;
+_cell_length_a                     5.5173(11)
+_cell_length_b                     27.260(6)
+_cell_length_c                     6.8150(14)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   106.73(3)
+_cell_angle_gamma                  90.
+_cell_volume                       981.6
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.025
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+O2-	-2
+Si4+	4
+Yb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Yb1 Yb3+ 4 f 0.87543(5) 0.684277(11) 0.22918(4) 1. 0 0.00507(10) 
+Yb2 Yb3+ 4 f 0.21851(5) 0.598846(11) 0.58985(4) 1. 0 0.00513(10) 
+Yb3 Yb3+ 4 f 0.81728(5) 0.542559(11) 0.81920(4) 1. 0 0.00526(10) 
+Ba1 Ba2+ 2 e 0.27860(11) 0.750 0.89394(9) 1. 0 0.00921(14) 
+Si1 Si4+ 4 f 0.2782(3) 0.47419(7) 0.7001(3) 1. 0 0.0047(3) 
+Si2 Si4+ 4 f 0.3207(3) 0.61194(7) 0.1138(3) 1. 0 0.0050(4) 
+Si3 Si4+ 4 f 0.7497(4) 0.66780(7) 0.7023(3) 1. 0 0.0048(3) 
+Si4 Si4+ 2 e 0.4558(5) 0.750 0.4257(4) 1. 0 0.0048(5) 
+O1 O2- 4 f 0.1096(9) 0.45207(18) 0.4847(7) 1. 0 0.0051(9) 
+O2 O2- 4 f 0.4131(9) 0.52557(18) 0.6737(8) 1. 0 0.0078(10) 
+O3 O2- 4 f 0.5084(11) 0.4360(2) 0.7960(9) 1. 0 0.0182(12) 
+O4 O2- 4 f 0.1101(10) 0.48108(19) 0.8590(8) 1. 0 0.0097(10) 
+O5 O2- 4 f 0.4910(10) 0.6588(2) 0.1014(8) 1. 0 0.0130(11) 
+O6 O2- 4 f 0.1398(9) 0.59528(19) -0.1096(8) 1. 0 0.0071(10) 
+O7 O2- 4 f 0.1508(9) 0.62316(19) 0.2705(8) 1. 0 0.0088(10) 
+O8 O2- 4 f 0.8810(10) 0.69510(19) 0.9155(8) 1. 0 0.0107(10) 
+O9 O2- 4 f 0.6221(9) 0.61575(19) 0.7256(8) 1. 0 0.0080(10) 
+O10 O2- 4 f 0.9452(9) 0.66496(19) 0.5629(8) 1. 0 0.0078(10) 
+O11 O2- 4 f 0.4995(10) 0.70217(19) 0.5776(8) 1. 0 0.0088(10) 
+O12 O2- 2 e 0.6501(13) 0.750 0.2900(11) 1. 0 0.0052(13) 
+O13 O2- 2 e 0.1605(13) 0.750 0.2875(11) 1. 0 0.0065(13) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Yb1 Yb3+ 0.00519(15) 0.00531(15) 0.00453(16) 0.00036(10) 0.00114(11) 
+0.00008(10)
+Yb2 Yb3+ 0.00416(15) 0.00614(15) 0.00471(16) 0.00017(10) 0.00070(11) 
+0.00071(10)
+Yb3 Yb3+ 0.00458(15) 0.00635(15) 0.00459(16) 0.00045(10) 0.00093(11) 
+0.00123(11)
+Ba1 Ba2+ 0.0084(3) 0.0115(3) 0.0079(3) 0. 0.0027(2) 0.
+Si1 Si4+ 0.0027(8) 0.0064(8) 0.0042(8) 0.0006(7) -0.0003(7) -0.0006(7)
+Si2 Si4+ 0.0048(8) 0.0061(8) 0.0038(9) 0.0014(7) 0.0007(7) -0.0004(7)
+Si3 Si4+ 0.0049(8) 0.0052(8) 0.0037(8) 0.0004(7) 0.0001(7) 0.0004(7)
+Si4 Si4+ 0.0039(12) 0.0065(12) 0.0042(12) 0. 0.0015(10) 0.
+O1 O2- 0.004(2) 0.007(2) 0.003(2) -0.0026(18) -0.0014(18) 0.0004(18)
+O2 O2- 0.008(2) 0.005(2) 0.011(3) -0.0024(19) 0.004(2) -0.001(2)
+O4 O2- 0.010(2) 0.007(2) 0.013(3) 0.000(2) 0.005(2) -0.001(2)
+O5 O2- 0.008(2) 0.019(3) 0.011(3) -0.004(2) 0.001(2) -0.003(2)
+O6 O2- 0.005(2) 0.010(2) 0.007(2) -0.0019(18) 0.0013(19) -0.0018(19)
+O7 O2- 0.007(2) 0.013(3) 0.008(2) 0.0052(19) 0.0049(19) 0.000(2)
+O8 O2- 0.013(3) 0.008(2) 0.011(3) -0.003(2) 0.003(2) 0.000(2)
+O9 O2- 0.004(2) 0.006(2) 0.012(3) -0.0008(18) -0.0009(19) -0.001(2)
+O10 O2- 0.006(2) 0.012(2) 0.007(2) 0.0048(19) 0.0035(19) 0.000(2)
+O11 O2- 0.008(2) 0.011(2) 0.006(2) 0.0031(19) 0.0006(19) 0.004(2)
+O12 O2- 0.006(3) 0.003(3) 0.009(3) 0. 0.005(3) 0.
+O13 O2- 0.005(3) 0.005(3) 0.009(3) 0. 0.001(3) 0.
+#End of data_190958-ICSD
+
+

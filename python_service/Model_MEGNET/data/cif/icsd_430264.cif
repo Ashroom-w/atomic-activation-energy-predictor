@@ -1,0 +1,103 @@
+data_430264-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                430264
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Manganese Octaiododibismuthate Octahydrate
+;
+_chemical_formula_structural       'Mn Bi2 I8 (H2 O)8'
+_chemical_formula_sum              'H16 Bi2 I8 Mn1 O8'
+_publ_section_title
+;
+Iodobismuthates containing one-dimensional Bi I4- anions as 
+prospective light-harvesting materials: synthesis, crystal and 
+electronic structure, and optical properties
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2016 55 9 4132 4140 INOCAJ
+_publ_author_name
+;
+Yelovik, Natalie A.;Mironov, Andrei V.;Bykov, Mikhail A.;Kuznetsov, 
+Alexey N.;Grigorieva, Anastasia V.;Wei, Zheng;Dikarev, Evgeny 
+V.;Shevelkov, Andrei V.
+;
+_cell_length_a                     7.606(3)
+_cell_length_b                     13.137(3)
+_cell_length_c                     14.026(5)
+_cell_angle_alpha                  90.000
+_cell_angle_beta                   97.14(3)
+_cell_angle_gamma                  90.000
+_cell_volume                       1390.61
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.065
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+H1+	1
+I1-	-1
+Mn2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 4 e 0.2326(1) 0.0170(1) 0.4129(1) 1.000 0 0.0417(3) 
+I1 I1- 4 e 0.0936(3) -0.1447(2) 0.5654(2) 1.000 0 0.0589(7) 
+I2 I1- 4 e 0.4395(3) 0.1194(2) 0.6020(1) 1.000 0 0.0528(7) 
+I3 I1- 4 e 0.3663(3) 0.1801(2) 0.3000(1) 1.000 0 0.0591(7) 
+I4 I1- 4 e 0.0507(3) -0.0973(2) 0.2470(2) 1.000 0 0.0714(9) 
+Mn1 Mn2+ 2 b 0.5000 0.0000 0.0000 1.000 0 0.069(3) 
+O1 O2- 4 e 0.607(4) 0.011(2) 0.1527(19) 1.000 0 0.100(13) 
+O2 O2- 4 e 0.306(5) 0.124(2) 0.002(3) 1.000 0 0.130(16) 
+O3 O2- 4 e 0.298(6) -0.106(3) 0.026(3) 1.000 0 0.16(2) 
+O4 O2- 4 e 0.001(3) 0.141(3) 0.102(2) 1.000 0 0.114(14) 
+#Position of  Element of H Is Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Bi1 Bi3+ 0.0436(5) 0.0459(5) 0.0382(5) 0.0028(5) 0.0148(4) 0.0029(4)
+I1 I1- 0.0567(12) 0.0527(12) 0.0730(14) 0.0134(10) 0.0311(10) 0.0183(10)
+I2 I1- 0.0587(12) 0.0563(12) 0.0451(10) 0.0141(10) 0.0135(9) -0.0117(9)
+I3 I1- 0.0683(13) 0.0570(12) 0.0566(11) 0.0016(11) 0.0261(10) 0.0165(10)
+I4 I1- 0.0714(15) 0.0849(18) 0.0577(12) -0.0134(13) 0.0072(11) -0.0196(12)
+Mn1 Mn2+ 0.085(5) 0.068(5) 0.060(4) -0.011(4) 0.033(4) 0.006(3)
+O1 O2- 0.13(3) 0.09(2) 0.078(18) 0.018(18) 0.021(18) -0.019(14)
+O2 O2- 0.15(3) 0.08(2) 0.17(3) 0.03(2) 0.08(3) 0.01(2)
+O3 O2- 0.21(4) 0.11(3) 0.17(4) -0.04(3) 0.04(3) 0.07(3)
+O4 O2- 0.067(16) 0.16(3) 0.11(2) -0.05(2) -0.015(16) 0.02(2)
+#End of data_430264-ICSD
+
+

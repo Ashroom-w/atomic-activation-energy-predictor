@@ -1,0 +1,77 @@
+data_193986-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                193986
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Dicopper Manganese Tetrathiosilicate
+;
+_chemical_formula_structural       'Cu2 Mn (Si S4)'
+_chemical_formula_sum              'Cu2 Mn1 S4 Si1'
+_publ_section_title
+;
+X-ray diffraction analysis of stannite, wurtz-stannite and pseudo-
+cubic quaternary compounds by Rietveld method
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Revista Mexicana de Fisico' 2014 60 2 168 175 RMXFAT
+_publ_author_name
+;
+Quintero, M.;Marquina, J.;Quintero, E.;Moreno, E.;Alvarez, S.;Rincon, 
+C.;Grima, P.;Bocaranda, P.;Rivero, D.;Henao, J.A.;Macias, M.A.
+;
+_cell_length_a                     7.5362(9)
+_cell_length_b                     6.4416(4)
+_cell_length_c                     6.1866(9)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       300.33
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P m n 21'
+_symmetry_Int_Tables_number        31
+_refine_ls_R_factor_all            0.0272
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y, z+1/2'
+  2	'-x+1/2, -y, z+1/2'
+  3	'-x, y, z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Mn2+	2
+S2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Cu1 Cu1+ 4 b 0.747(3) 0.677(2) 0.166(9) 1. 0 1.57(4) 
+Mn1 Mn2+ 2 a 0 0.842(3) 0.667(9) 1. 0 1.28(4) 
+Si1 Si4+ 2 a 0 0.173(6) 0.162(9) 1. 0 0.79(4) 
+S1 S2- 2 a 0 0.856(6) 0.0635 1. 0 0.97(4) 
+S2 S2- 4 b 0.730(3) 0.663(3) 0.538(6) 1. 0 0.96(5) 
+S3 S2- 2 a 0 0.172(6) 0.496(9) 1. 0 0.98(5) 
+
+#End of data_193986-ICSD
+
+

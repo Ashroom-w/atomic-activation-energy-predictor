@@ -1,0 +1,91 @@
+data_261175-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                261175
+_audit_creation_date               2011/02/01
+_chemical_name_systematic
+;
+Digallium Tris(tellurite(IV)) - Beta
+;
+_chemical_formula_structural       'Ga2 (Te O3)3'
+_chemical_formula_sum              'Ga2 O9 Te3'
+_publ_section_title
+;
+A series of new ternary and quaternary compounds in the Li(I)-Ga(III)-
+Te(IV)-O System
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2010 49 24 11573 11580 INOCAJ
+_publ_author_name                  'Kong Fang;Xu Xiang;Mao Jiang Gao'
+_cell_length_a                     9.2291(18)
+_cell_length_b                     9.2291(18)
+_cell_length_c                     7.488(2)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  120.00
+_cell_volume                       552.35
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 63/m'
+_symmetry_Int_Tables_number        176
+_refine_ls_R_factor_all            0.0544
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, -x, -z+1/2'
+  2	'-y, x-y, -z+1/2'
+  3	'x, y, -z+1/2'
+  4	'x-y, x, -z'
+  5	'y, -x+y, -z'
+  6	'-x, -y, -z'
+  7	'x-y, x, z+1/2'
+  8	'y, -x+y, z+1/2'
+  9	'-x, -y, z+1/2'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ga3+	3
+O2-	-2
+Te4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ga1 Ga3+ 4 f 1.3333 0.6667 0.0649(4) 1 0 0.0220(7) 
+Te1 Te4+ 6 h 0.96039(14) 0.45661(14) 0.2500 1 0 0.0108(5) 
+O1 O2- 6 h 1.1655(15) 0.6624(15) 0.2500 1 0 0.012(2) 
+O2 O2- 12 i 0.8558(11) 0.5120(11) 0.0672(13) 1 0 0.0159(19) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ga1 Ga3+ 0.0222(9) 0.0222(9) 0.0216(14) 0.0111(4) 0.000 0.000
+Te1 Te4+ 0.0084(6) 0.0109(6) 0.0122(6) 0.0042(5) 0.000 0.000
+O1 O2- 0.006(5) 0.010(6) 0.014(6) -0.001(5) 0.000 0.000
+O2 O2- 0.018(4) 0.016(4) 0.016(4) 0.010(4) -0.010(4) -0.006(4)
+#End of data_261175-ICSD
+
+

@@ -1,0 +1,99 @@
+data_59315-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                59315
+_audit_creation_date               1999/06/02
+_audit_update_record               2005/10/01
+_chemical_name_systematic          'Zinc Cobalt Diphosphate(V)'
+_chemical_formula_structural       'Zn Co (P2 O7)'
+_chemical_formula_sum              'Co1 O7 P2 Zn1'
+_publ_section_title
+;
+A mixed zinc-cobalt diphosphate, Zn Co P2 O7
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section C: Crystal Structure Communications'
+ 1998 54 * 1059 1062 ACSCEE
+_publ_author_name
+;
+Bettach, M.;Benkhouja, K.;Zahir, M.;Rissouli, K.;Sadel, A.;Giorgi, 
+M.;Pierrot, M.
+;
+_cell_length_a                     6.981(2)
+_cell_length_b                     8.334(1)
+_cell_length_c                     8.924(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   112.32(2)
+_cell_angle_gamma                  90.
+_cell_volume                       480.3
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.041
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Co2+	2
+O2-	-2
+P5+	5
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Co1 Co2+ 4 e 0.8777(1) 0.43017(8) 0.11013(9) 1. 0 
+Zn1 Zn2+ 4 e 0.8755(1) 0.05820(9) 0.17464(9) 1. 0 
+P1 P5+ 4 e 0.4370(2) 0.2269(2) -.0318(2) 1. 0 
+P2 P5+ 4 e 1.3187(2) 0.2331(2) 0.2597(2) 1. 0 
+O1 O2- 4 e 1.0840(6) 0.2408(5) 0.2029(5) 1. 0 
+O2 O2- 4 e 0.3532(6) 0.1750(5) 0.1020(5) 1. 0 
+O3 O2- 4 e 1.0773(7) -.1103(5) 0.1847(6) 1. 0 
+O4 O2- 4 e 0.6726(6) 0.2359(5) 0.0480(5) 1. 0 
+O5 O2- 4 e 0.9062(6) 0.4021(5) -.1180(5) 1. 0 
+O6 O2- 4 e 0.8646(6) 0.4096(5) 0.3467(5) 1. 0 
+O7 O2- 4 e 0.6551(6) 0.6128(5) 0.1038(5) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Co1 Co2+ 0.0043(2) 0.0038(2) 0.0035(2) -.0006(2) 0.0018(2) 0.0003(2)
+Zn1 Zn2+ 0.0096(2) 0.0095(3) 0.0130(3) 0.0001(2) 0.0040(2) 0.0001(2)
+P1 P5+ 0.0047(4) 0.0045(5) 0.0026(4) 0.0001(4) 0.0008(3) 0.0003(4)
+P2 P5+ 0.0039(4) 0.0052(5) 0.0040(4) 0.0005(4) 0.0018(3) 0.0010(4)
+O1 O2- 0.006(1) 0.007(2) 0.008(1) 0.000(1) 0.000(1) 0.000(1)
+O2 O2- 0.005(1) 0.008(2) 0.009(1) 0.000(1) 0.0036(9) -.001(1)
+O3 O2- 0.012(1) 0.012(2) 0.007(1) 0.001(1) 0.006(1) 0.003(1)
+O4 O2- 0.010(1) 0.007(2) 0.018(2) 0.003(1) 0.003(1) -.001(2)
+O5 O2- 0.009(1) 0.009(2) 0.006(1) -.003(1) 0.004(1) -.001(1)
+O6 O2- 0.007(1) 0.006(1) 0.007(1) 0.004(1) 0.003(1) 0.001(1)
+O7 O2- 0.011(1) 0.009(2) 0.005(1) 0.001(1) 0.003(1) 0.003(1)
+#End of data_59315-ICSD
+
+

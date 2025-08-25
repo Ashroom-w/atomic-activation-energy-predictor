@@ -1,0 +1,77 @@
+data_150298-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                150298
+_audit_creation_date               2006/04/01
+_chemical_name_systematic          'Tricesium Dicopper(I) Iodide'
+_chemical_formula_structural       'Cs3 Cu2 I5'
+_chemical_formula_sum              'Cs3 Cu2 I5'
+_publ_section_title
+;
+Crystal structures and ionic conductivities of ternary derivatives of 
+the silver and copper monohalides - II: ordered phases within the (Ag 
+X)x - (MX)1-x and (CuX)x - (MX)1-x (M = K, Rb and Cs; X = Cl, Br and 
+I) systems
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2004 177 * 3156 3173 JSSCBI
+_publ_author_name                  'Hull, S.;Berastegui, P.'
+_cell_length_a                     10.1743(1)
+_cell_length_b                     11.6532(2)
+_cell_length_c                     14.3621(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1702.82
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0709
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cs1+	1
+Cu1+	1
+I1-	-1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Cs1 Cs1+ 4 c 0.5948(5) 0.250 0.5506(4) 1. 0 2.5(1) 
+Cs2 Cs1+ 8 d 0.0524(4) 0.9897(4) 0.6783(2) 1. 0 3.9(1) 
+Cu1 Cu1+ 4 c 0.2409(11) 0.250 0.3701(8) 1. 0 6.9(4) 
+Cu2 Cu1+ 4 c 0.2125(9) 0.250 0.5473(7) 1. 0 3.6(3) 
+I1 I1- 8 d 0.6918(3) 0.5609(3) 0.5516(3) 1. 0 2.5(1) 
+I2 I1- 4 c 0.1574(5) 0.250 0.2069(4) 1. 0 3.9(2) 
+I3 I1- 4 c 0.9682(5) 0.250 0.5108(4) 1. 0 2.7(2) 
+I4 I1- 4 c 0.3012(6) 0.250 0.7163(4) 1. 0 3.1(2) 
+
+#End of data_150298-ICSD
+
+

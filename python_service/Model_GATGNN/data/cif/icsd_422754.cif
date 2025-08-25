@@ -1,0 +1,129 @@
+data_422754-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                422754
+_audit_creation_date               2011/08/01
+_chemical_name_systematic          'Cesium Pentairon Heptamolybdate'
+_chemical_formula_structural       'Cs Fe5 Mo7 O28'
+_chemical_formula_sum              'Cs1 Fe5 Mo7 O28'
+_publ_section_title
+;
+Orthomolybdates in the Cs-Fe(II,III)-Mo-O system: Cs4 Fe (Mo O4)3, 
+Cs2 Fe2 (Mo O4)3 and Cs Fe5 (Mo O4)7
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'European Journal of Inorganic Chemistry  (online)'
+ 2011 2011 18 2832 2841 EJICFO
+_publ_author_name
+;
+Namsaraeva, T.;Bazarov, B.;Mikhailova, D.;Kuratieva, N.;Sarapulova, 
+A.;Senyshyn, A.;Ehrenberg, H.
+;
+_cell_length_a                     6.9239(6)
+_cell_length_b                     21.4477(19)
+_cell_length_c                     8.6374(8)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   101.667(2)
+_cell_angle_gamma                  90.00
+_cell_volume                       1256.17
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.0212
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cs1+	1
+Fe2.6+	2.6
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cs1 Cs1+ 2 e 0.50338(4) 0.2500 0.03046(4) 1 0 0.02452(7) 
+Mo1 Mo6+ 4 f 0.01243(3) 0.142087(11) 0.03242(3) 1 0 0.01209(6) 
+Fe1 Fe2.6+ 4 f 0.35239(5) 0.099757(19) 0.34087(5) 1 0 0.00996(8) 
+Mo2 Mo6+ 4 f 0.88086(3) 0.107538(11) 0.44898(3) 1 0 0.00993(6) 
+Fe2 Fe2.6+ 2 e 0.95405(8) 0.2500 0.68836(7) 1 0 0.00921(11) 
+Mo3 Mo6+ 2 e 0.41472(5) 0.2500 0.56331(4) 1 0 0.01068(7) 
+Fe3 Fe2.6+ 4 f 0.02621(6) 0.502639(18) 0.18821(5) 1 0 0.01014(8) 
+Mo4 Mo6+ 4 f 0.52933(3) 0.542663(11) 0.24695(3) 1 0 0.01060(6) 
+O1 O2- 4 f 0.2613(3) 0.14571(10) 0.1401(3) 1 0 0.0173(4) 
+O2 O2- 4 f -0.0021(4) 0.18389(11) -0.1436(3) 1 0 0.0270(5) 
+O3 O2- 4 f -0.0428(3) 0.06018(9) -0.0058(2) 1 0 0.0142(4) 
+O4 O2- 4 f -0.1389(3) 0.17534(12) 0.1425(3) 1 0 0.0274(5) 
+O5 O2- 4 f 0.6373(3) 0.09861(11) 0.3444(3) 1 0 0.0208(5) 
+O6 O2- 4 f 0.9261(3) 0.18403(10) 0.5123(3) 1 0 0.0179(4) 
+O7 O2- 4 f 0.9083(3) 0.06171(11) 0.6181(3) 1 0 0.0218(5) 
+O8 O2- 4 f 1.0554(3) 0.07873(9) 0.3321(2) 1 0 0.0138(4) 
+O9 O2- 2 e 0.6561(4) 0.2500 0.6740(4) 1 0 0.0211(7) 
+O10 O2- 2 e 0.2530(4) 0.2500 0.6957(4) 1 0 0.0187(6) 
+O11 O2- 4 f 0.3721(3) 0.31728(11) 0.4445(3) 1 0 0.0262(5) 
+O12 O2- 4 f 0.3294(3) 0.48420(9) 0.2230(2) 1 0 0.0121(4) 
+O13 O2- 4 f 0.7367(3) 0.51692(11) 0.1761(3) 1 0 0.0230(5) 
+O14 O2- 4 f 0.4430(4) 0.60967(11) 0.1525(3) 1 0 0.0292(6) 
+O15 O2- 4 f 0.6050(3) 0.55925(12) 0.4498(3) 1 0 0.0227(5) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cs1 Cs1+ 0.01608(13) 0.02356(15) 0.03285(17) 0.000 0.00242(11) 0.000
+Mo1 Mo6+ 0.01317(11) 0.00748(11) 0.01448(12) 0.00069(8) 0.00012(9) 
+0.00107(9)
+Fe1 Fe2.6+ 0.00706(16) 0.01052(19) 0.01210(19) -0.00037(14) 0.00147(14) 
+-0.00012(15)
+Mo2 Mo6+ 0.00646(10) 0.00964(11) 0.01401(12) -0.00013(8) 0.00284(8) 
+-0.00257(8)
+Fe2 Fe2.6+ 0.0081(2) 0.0087(3) 0.0106(3) 0.000 0.00145(19) 0.000
+Mo3 Mo6+ 0.01016(14) 0.00882(15) 0.01324(16) 0.000 0.00280(12) 0.000
+Fe3 Fe2.6+ 0.00901(17) 0.00963(19) 0.01198(19) 0.00042(14) 0.00259(14) 
+0.00078(14)
+Mo4 Mo6+ 0.00767(10) 0.01216(12) 0.01207(11) -0.00178(8) 0.00222(8) 
+-0.00074(9)
+O1 O2- 0.0149(9) 0.0173(11) 0.0187(11) -0.0021(8) 0.0008(8) 0.0046(9)
+O2 O2- 0.0343(13) 0.0190(12) 0.0239(12) -0.0039(10) -0.0034(10) 0.0077(10)
+O3 O2- 0.0138(9) 0.0108(10) 0.0175(10) -0.0005(8) 0.0020(8) -0.0003(8)
+O4 O2- 0.0238(12) 0.0249(13) 0.0331(14) 0.0106(10) 0.0046(10) -0.0065(11)
+O5 O2- 0.0078(9) 0.0309(13) 0.0239(12) -0.0026(8) 0.0036(8) -0.0056(10)
+O6 O2- 0.0216(10) 0.0128(10) 0.0194(11) -0.0015(8) 0.0047(8) -0.0038(9)
+O7 O2- 0.0230(11) 0.0199(12) 0.0239(12) -0.0001(9) 0.0078(9) 0.0044(9)
+O8 O2- 0.0095(8) 0.0133(10) 0.0192(11) 0.0009(7) 0.0044(8) -0.0031(8)
+O9 O2- 0.0138(14) 0.0265(18) 0.0225(17) 0.000 0.0024(12) 0.000
+O10 O2- 0.0114(13) 0.0271(17) 0.0180(15) 0.000 0.0038(11) 0.000
+O11 O2- 0.0295(12) 0.0198(12) 0.0287(13) -0.0004(10) 0.0041(10) 0.0096(10)
+O12 O2- 0.0088(8) 0.0113(9) 0.0161(10) -0.0008(7) 0.0024(7) 0.0011(8)
+O13 O2- 0.0149(10) 0.0284(13) 0.0286(12) -0.0035(9) 0.0112(9) -0.0065(10)
+O14 O2- 0.0255(12) 0.0199(12) 0.0393(15) -0.0032(10) -0.0005(11) 0.0096(11)
+O15 O2- 0.0206(10) 0.0326(14) 0.0139(11) -0.0054(10) 0.0015(8) -0.0073(9)
+#End of data_422754-ICSD
+
+

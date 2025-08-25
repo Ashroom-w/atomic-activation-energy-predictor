@@ -1,0 +1,83 @@
+data_169016-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                169016
+_audit_creation_date               2011/02/01
+_chemical_name_systematic          'Terbium Chromate'
+_chemical_formula_structural       'Tb (Cr O4)'
+_chemical_formula_sum              'Cr1 O4 Tb1'
+_publ_section_title
+;
+Zircon to scheelite phase transition induced by pressure and 
+magnetism in Tb Cr O4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physical Review, Serie 3. B - Condensed Matter (18,1978-)'
+ 2010 81 * 174419-1 174419-7 PRBMDO
+_publ_author_name
+;
+Climent Pascual, E.;Gallardo Amores, J.M.;Saez Puche, R.;Castro, 
+M.;Taira, N.;Romero de Paz, J.;Chapon, L.C.
+;
+_cell_length_a                     5.03038(6)
+_cell_length_b                     5.03038(6)
+_cell_length_c                     11.3705(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       287.73
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'I 41/a Z'
+_symmetry_Int_Tables_number        88
+_refine_ls_R_factor_all            0.0179
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y+3/4, x+3/4, -z+3/4'
+  2	'y+1/4, -x+3/4, -z+3/4'
+  3	'x, y+1/2, -z'
+  4	'-x, -y, -z'
+  5	'y+1/4, -x+1/4, z+1/4'
+  6	'-y+3/4, x+1/4, z+1/4'
+  7	'-x, -y+1/2, z'
+  8	'x, y, z'
+  9	'-y+1/4, x+1/4, -z+1/4'
+ 10	'y+3/4, -x+1/4, -z+1/4'
+ 11	'x+1/2, y, -z+1/2'
+ 12	'-x+1/2, -y+1/2, -z+1/2'
+ 13	'y+3/4, -x+3/4, z+3/4'
+ 14	'-y+1/4, x+3/4, z+3/4'
+ 15	'-x+1/2, -y, z+1/2'
+ 16	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cr5+	5
+O2-	-2
+Tb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Tb1 Tb3+ 4 b 0 0.250 0.625 1. 0 0.0221(10) 
+Cr1 Cr5+ 4 a 0 0.250 0.125 1. 0 0.0221(10) 
+O1 O2- 16 f 0.2405 0.61158 0.54751 1. 0 0.0221(10) 
+
+#End of data_169016-ICSD
+
+

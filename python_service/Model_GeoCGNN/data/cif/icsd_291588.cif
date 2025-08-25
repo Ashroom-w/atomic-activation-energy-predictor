@@ -1,0 +1,90 @@
+data_291588-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                291588
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Sodium Tetrabarium Bis(gallium Tetraborate) Trichloride
+;
+_chemical_formula_structural       'Na Ba4 (Ga B4 O9)2 Cl3'
+_chemical_formula_sum              'B8 Ba4 Cl3 Ga2 Na1 O18'
+_publ_section_title
+;
+Na Ba4 (Ga B4 O9)2 X3 (X = Cl, Br) with NLO-active Ga O4 tetrahedral 
+unit: experimental and ab initio studies
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Physical Chemistry C' 2016 120 11 6190 6197 JPCCCK
+_publ_author_name
+;
+Wen, Ming;Su, Xin;Wu, Hongping;Lu, Juanjuan;Yang, Zhihua;Pan, Shilie
+;
+_cell_length_a                     12.1033(10)
+_cell_length_b                     12.1033(10)
+_cell_length_c                     6.8329(12)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1000.95
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 42 n m'
+_symmetry_Int_Tables_number        102
+_refine_ls_R_factor_all            0.0286
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y+1/2, x+1/2, z+1/2'
+  2	'y+1/2, -x+1/2, z+1/2'
+  3	'-y, -x, z'
+  4	'y, x, z'
+  5	'-x+1/2, y+1/2, z+1/2'
+  6	'x+1/2, -y+1/2, z+1/2'
+  7	'-x, -y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Ba2+	2
+Cl1-	-1
+Ga3+	3
+Na1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 8 d 0.2286(1) 0.4850(1) 0.1681(2) 1. 0 0.017(1) 
+Ga1 Ga3+ 4 c 0.1998(1) 0.8002(1) 0.1742(2) 1. 0 0.008(1) 
+Na1 Na1+ 2 a 0.5 0.5 0.5080(20) 1. 0 0.095(4) 
+B1 B3+ 8 d 0.2655(7) 0.5389(7) 0.7092(13) 1. 0 0.017(2) 
+B2 B3+ 4 c 0.2628(7) 0.7372(7) 0.8000(20) 1. 0 0.006(2) 
+B3 B3+ 4 c 0.3147(7) 0.6853(7) 0.4707(15) 1. 0 0.012(2) 
+Cl1 Cl1- 4 b 0 0.5 0.4375(13) 1. 0 0.083(2) 
+Cl2 Cl1- 2 a 0.5 0.5 0.1035(8) 1. 0 0.034(1) 
+O1 O2- 4 c 0.3008(4) 0.6992(4) 0.2667(9) 1. 0 0.011(1) 
+O2 O2- 8 d 0.2947(4) 0.5656(4) 0.5223(8) 1. 0 0.014(1) 
+O3 O2- 4 c 0.1928(4) 0.8072(4) 0.9085(9) 1. 0 0.011(1) 
+O4 O2- 8 d 0.2404(4) 0.6198(4) 0.8434(7) 1. 0 0.020(1) 
+O5 O2- 8 d 0.2407(5) 0.9331(4) 0.2767(8) 1. 0 0.023(1) 
+O6 O2- 4 c 0.2436(5) 0.7564(5) 0.5907(12) 1. 0 0.009(2) 
+
+#End of data_291588-ICSD
+
+

@@ -1,0 +1,77 @@
+data_100383-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                100383
+_audit_creation_date               1980/01/01
+_audit_update_record               2016/02/01
+_chemical_name_systematic
+;
+Tetrapotassium Di-mue-oxo-bis(trioxohydroxoiodate(VII)) Octahydrate
+;
+_chemical_formula_structural       'K4 (H2 I2 O10) (H2 O)8'
+_chemical_formula_sum              'H18 I2 K4 O18'
+_publ_section_title
+;
+Crystal Structure of K4 (H2 J2 O10) (H2 O)8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Research Bulletin' 1977 12 * 489 496 MRBUAC
+2 'Acta Crystallographica (1,1948-23,1967)' 1965 19 * 629 629 ACCRA9
+_publ_author_name                  'Mikhail, I.'
+_cell_length_a                     7.161(2)
+_cell_length_b                     10.553(5)
+_cell_length_c                     7.081(2)
+_cell_angle_alpha                  98.02
+_cell_angle_beta                   117.13
+_cell_angle_gamma                  90.1
+_cell_volume                       470.28
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.066
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+I7+	7
+K1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+I1 I7+ 2 i 0.4502(12) 0.6246(11) 0.3989(11) 1. 0 
+K1 K1+ 2 i 0.2392(21) 0.3813(1) 0.8978(2) 1. 0 
+K2 K1+ 2 i 0.1444(10) 0.0074(1) 0.8437(2) 1. 0 
+O1 O2- 2 i -.4109(3) 0.5355(1) 0.6492(5) 1. 0 
+O2 O2- 2 i 0.5382(15) 0.7255(3) 0.2692(8) 1. 1 
+O3 O2- 2 i 0.4022(4) 0.8066(2) 0.4959(15) 1. 0 
+O4 O2- 2 i 0.1267(12) 0.5356(3) 0.1956(7) 1. 0 
+O5 O2- 2 i 0.2626(4) 0.3802(2) 0.4120(6) 1. 0 
+O6 O2- 2 i 0.0019(3) 0.1686(2) 0.0259(6) 1. 2 
+O7 O2- 2 i 0.4493(6) 0.7947(13) 0.9408(17) 1. 2 
+O8 O2- 2 i 0.2688(5) 0.0006(2) 0.3301(8) 1. 2 
+O9 O2- 2 i 0.4812(4) 0.5251(1) 0.8636(7) 1. 2 
+#Position of 18 Elements of H Are Undetermined.
+#End of data_100383-ICSD
+
+

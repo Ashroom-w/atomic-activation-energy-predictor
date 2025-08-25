@@ -1,0 +1,85 @@
+data_252681-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                252681
+_audit_creation_date               2016/08/01
+_chemical_name_systematic          'Boron Oxide'
+_chemical_formula_structural       'B2 O3'
+_chemical_formula_sum              'B2 O3'
+_publ_section_title
+;
+High-pressure synthesis, long-term stability of single crystals of 
+diboron trioxide, B2 O3, and an empirical electronic polarizability 
+of [3]B3+
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physics and Chemistry of Minerals' 2016 43 7 527 534 PCMIDU
+_publ_author_name
+;
+Burianek, Manfred;Birkenstock, Johannes;Mair, Philipp;Kahlenberg, 
+Volker;Medenbach, Olaf;Shannon, Robert D.;Fischer, Reinhard X.
+;
+_cell_length_a                     4.3351(2)
+_cell_length_b                     4.3351(2)
+_cell_length_c                     8.3414(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  120.00
+_cell_volume                       135.76
+_cell_formula_units_Z              3
+_symmetry_space_group_name_H-M     'P 31 2 1'
+_symmetry_Int_Tables_number        152
+_refine_ls_R_factor_all            0.0228
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, -y, -z+2/3'
+  2	'-x, -x+y, -z+1/3'
+  3	'y, x, -z'
+  4	'-x+y, -x, z+2/3'
+  5	'-y, x-y, z+1/3'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+B1 B3+ 6 c 0.39673(15) 0.23081(12) 0.22508(5) 1 0 0.00756(13) 
+O1 O2- 6 c 0.59965(11) 0.14739(10) 0.12816(4) 1 0 0.00939(13) 
+O2 O2- 3 a 0.15708(12) 0.0000 0.3333 1 0 0.00849(13) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+B1 B3+ 0.0080(2) 0.00625(19) 0.0092(2) 0.00411(14) 0.00148(13) 0.00076(13)
+O1 O2- 0.01128(18) 0.00659(16) 0.01198(18) 0.00573(11) 0.00367(11) 
+0.00096(10)
+O2 O2- 0.00859(17) 0.0075(2) 0.0090(2) 0.00373(10) 0.00144(6) 0.00287(13)
+#End of data_252681-ICSD
+
+

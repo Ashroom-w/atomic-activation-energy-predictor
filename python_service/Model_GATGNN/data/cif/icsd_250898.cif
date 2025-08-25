@@ -1,0 +1,74 @@
+data_250898-ICSD
+#?2016 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                250898
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Lithium Manganese(II) Sulfate'
+_chemical_formula_structural       'Li2 Mn (S O4)2'
+_chemical_formula_sum              'Li2 Mn1 O8 S2'
+_publ_section_title
+;
+Marinite Li2 M (S O4)2 (M = Co, Fe, Mn) and Li1 Fe (S O4)2: Model 
+Compounds for Super-Super-Exchange Magnetic Interactions
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2013 52 18 10456 10466 INOCAJ
+_publ_author_name
+;
+Reynaud, Marine;Rousse, Gwenaelle;Chotard, Jean-Noel;Rodriguez-
+Carvajal, Juan;Tarascon, Jean-Marie
+;
+_cell_length_a                     4.9811(1)
+_cell_length_b                     8.3140(2)
+_cell_length_c                     8.8382(2)
+_cell_angle_alpha                  90.00000
+_cell_angle_beta                   121.250(5)
+_cell_angle_gamma                  90.00000
+_cell_volume                       312.91
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            .0338
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+.5, z+.5'
+  2	'-x, -y, -z'
+  3	'-x, y+.5, -z+.5'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Li1+	1
+Mn2+	2
+O2-	-2
+S6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Mn1 Mn2+ 2 a 0 0 0 1. 0 
+Li1 Li1+ 4 e 0.0175(16) 0.6299(8) 0.1044(9) 1. 0 
+S1 S6+ 4 e 0.3286(10) 0.3026(6) 0.2975(6) 1. 0 
+O1 O2- 4 e 0.1756(6) 0.4145(3) 0.1497(3) 1. 0 
+O2 O2- 4 e 0.1928(5) 0.1391(3) 0.2449(3) 1. 0 
+O3 O2- 4 e 0.2886(6) 0.3533(3) 0.4448(3) 1. 0 
+O4 O2- 4 e 0.6711(6) 0.2980(3) 0.3630(3) 1. 0 
+
+#End of data_250898-ICSD
+
+

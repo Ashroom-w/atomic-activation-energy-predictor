@@ -1,0 +1,81 @@
+data_69990-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                69990
+_audit_creation_date               1993/01/06
+_audit_update_record               2012/02/01
+_chemical_name_systematic          'Dilanthanum Copper Tin(IV) Oxide'
+_chemical_formula_structural       'La2 Cu Sn O6'
+_chemical_formula_sum              'Cu1 La2 O6 Sn1'
+_publ_section_title
+;
+La2 Cu Sn O6: a new perovskite-related compound with an unusual 
+arrangement of B cations
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 1991 3 * 476 482 CMATEX
+_publ_author_name                  'Anderson, M.T.;Poeppelmeier, K.R.'
+_cell_length_a                     8.510(1)
+_cell_length_b                     7.815(1)
+_cell_length_c                     7.817(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   91.15(1)
+_cell_angle_gamma                  90.
+_cell_volume                       519.77
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.018
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+La3+	3
+O2-	-2
+Sn4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+La1 La3+ 2 e 0.2118(3) 0.25 0.2792(4) 1. 0 0.56(5) 
+La2 La3+ 2 e 0.1978(3) 0.25 0.7711(3) 1. 0 0.50(4) 
+La3 La3+ 2 e 0.7574(2) 0.25 0.7855(3) 1. 0 0.42(5) 
+La4 La3+ 2 e 0.7715(3) 0.25 0.2761(4) 1. 0 0.81(5) 
+Cu1 Cu2+ 2 a 0 0 0 1. 0 0.45(5) 
+Cu2 Cu2+ 2 c 0 0 0.5 1. 0 0.43(5) 
+Sn1 Sn4+ 2 b 0.5 0 0 1. 0 0.31(5) 
+Sn2 Sn4+ 2 d 0.5 0 0.5 1. 0 0.24(6) 
+O1 O2- 4 f 0.0363(2) -.0329(3) 0.2498(3) 1. 0 0.44(4) 
+O2 O2- 4 f 0.2699(2) -.0505(3) -.0476(3) 1. 0 0.53(4) 
+O3 O2- 4 f 0.2737(2) 0.0509(3) 0.5560(3) 1. 0 0.65(4) 
+O4 O2- 4 f 0.4298(2) 0.0450(3) 0.2495(3) 1. 0 0.68(4) 
+O5 O2- 2 e 0.0274(4) 0.25 0.0337(5) 1. 0 0.64(6) 
+O6 O2- 2 e 0.4599(4) 0.25 -.0757(4) 1. 0 0.73(6) 
+O7 O2- 2 e 0.5826(4) 0.25 0.5237(4) 1. 0 0.32(5) 
+O8 O2- 2 e -.0157(4) 0.25 0.4706(4) 1. 0 0.21(5) 
+
+#End of data_69990-ICSD
+
+

@@ -1,0 +1,88 @@
+data_62611-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                62611
+_audit_creation_date               1988/02/22
+_audit_update_record               2012/08/01
+_chemical_name_systematic
+;
+Barium Copper Dineodymium Pentaoxide
+;
+_chemical_formula_structural       'Ba Cu Nd2 O5'
+_chemical_formula_sum              'Ba1 Cu1 Nd2 O5'
+_publ_section_title
+;
+Zwei neue Oxopalladate: Ba Pd Nd2 O5 und Ba Pd Sm2 O5 mit planar 
+koordinierten Pd2+ - Ionen.
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Monatshefte fuer Chemie' 1986 117 * 465 470 MOCMB7
+_publ_author_name
+;
+Schiffler, S.;Mueller Buschbaum, H.
+;
+_cell_length_a                     6.7027(5)
+_cell_length_b                     6.7027(5)
+_cell_length_c                     5.8194(40)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       261.44
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 4/m b m'
+_symmetry_Int_Tables_number        127
+_refine_ls_R_factor_all            0.052
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'y+1/2, x+1/2, -z'
+  2	'-y+1/2, -x+1/2, -z'
+  3	'-y, x, -z'
+  4	'y, -x, -z'
+  5	'x+1/2, -y+1/2, -z'
+  6	'-x+1/2, y+1/2, -z'
+  7	'x, y, -z'
+  8	'-x, -y, -z'
+  9	'-y+1/2, -x+1/2, z'
+ 10	'y+1/2, x+1/2, z'
+ 11	'y, -x, z'
+ 12	'-y, x, z'
+ 13	'-x+1/2, y+1/2, z'
+ 14	'x+1/2, -y+1/2, z'
+ 15	'-x, -y, z'
+ 16	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cu2+	2
+Nd3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Ba1 Ba2+ 2 a 0 0 0 1. 0 0.55(6) 
+Cu1 Cu2+ 2 d 0 0.5 0 1. 0 0.21(9) 
+Nd1 Nd3+ 4 h 0.1739(2) 0.6739(2) 0.5 1. 0 0.21(3) 
+O1 O2- 8 k 0.362(2) 0.862(2) 0.763(3) 1. 0 0.42(28) 
+O2 O2- 2 b 0 0 0.5 1. 0 0.10(46) 
+
+#End of data_62611-ICSD
+
+

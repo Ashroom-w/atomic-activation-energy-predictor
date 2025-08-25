@@ -1,0 +1,88 @@
+data_40058-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                40058
+_audit_creation_date               1998/06/26
+_audit_update_record               2007/08/01
+_chemical_name_systematic          'Silver Lead Oxide (5/2/6)'
+_chemical_formula_structural       'Ag5 Pb2 O6'
+_chemical_formula_sum              'Ag5 O6 Pb2'
+_publ_section_title                'Ag5 Pb2 O6, ein subvalentes Oxid'
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of the Less-Common Metals' 1990 161 * 17 24 JCOMAH
+_publ_author_name
+;
+Jansen, M.;Bortz, M.;Heidebrecht, K.
+;
+_cell_length_a                     5.9324(3)
+_cell_length_b                     5.9324(3)
+_cell_length_c                     6.4105(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       195.38
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -3 1 m'
+_symmetry_Int_Tables_number        162
+_refine_ls_R_factor_all            0.017
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, y, -z'
+  2	'x, x-y, -z'
+  3	'-y, -x, -z'
+  4	'x-y, x, -z'
+  5	'y, -x+y, -z'
+  6	'-x, -y, -z'
+  7	'x-y, -y, z'
+  8	'-x, -x+y, z'
+  9	'y, x, z'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ag1+	1
+Ag2+	2
+O2-	-2
+Pb2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ag1 Ag1+ 2 e 0 0 0.2413(1) 1. 0 
+Ag2 Ag2+ 3 f 0.5 0 0 1. 0 
+Pb1 Pb2+ 2 d 0.6667 0.3333 0.5 1. 0 
+O1 O2- 6 k 0.6222(6) 0 0.6889(5) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ag1 Ag1+ 0.0177(1) 0.0177(1) 0.0355(3) 0.0089(1) 0 0
+Ag2 Ag2+ 0.0336(4) 0.0151(1) 0.0117(2) 0.0168(2) 0.0042(2) 0.0021(1)
+Pb1 Pb2+ 0.0089(1) 0.0089(1) 0.0093(1) 0.0073(5) 0 0
+O1 O2- 0.0152(8) 0.0146(11) 0.0130(11) 0.0073(5) -.0016(8) 0
+#End of data_40058-ICSD
+
+

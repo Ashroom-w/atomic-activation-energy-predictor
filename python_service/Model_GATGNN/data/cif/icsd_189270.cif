@@ -1,0 +1,106 @@
+data_189270-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                189270
+_audit_creation_date               2014/02/01
+_chemical_name_systematic          'Dipotassium Tetragermanate'
+_chemical_formula_structural       'K2 (Ge4 O9)'
+_chemical_formula_sum              'Ge4 K2 O9'
+_publ_section_title
+;
+The tetragermanates A2 Ge4 O9 (A = Na, K and Rb)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section C: Crystal Structure Communications'
+ 2013 69 9 995 1001 ACSCEE
+_publ_author_name
+;
+Redhammer, Guenther J.;Tippelt, Gerold
+;
+_cell_length_a                     11.8461(4)
+_cell_length_b                     11.8461(4)
+_cell_length_c                     9.8009(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       1191.1
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'P -3 c 1'
+_symmetry_Int_Tables_number        165
+_refine_ls_R_factor_all            0.0143
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, -y, -z+1/2'
+  2	'-x, -x+y, -z+1/2'
+  3	'y, x, -z+1/2'
+  4	'x-y, x, -z'
+  5	'y, -x+y, -z'
+  6	'-x, -y, -z'
+  7	'-x+y, y, z+1/2'
+  8	'x, x-y, z+1/2'
+  9	'-y, -x, z+1/2'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ge4+	4
+K1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+K1 K1+ 12 g 0.33657(4) 0.33480(4) 0.57196(4) 1 0 0.01681(10) 
+Ge1 Ge4+ 2 b 0 0 0.5 1 0 0.00634(10) 
+Ge2 Ge4+ 6 f 0.17619(2) 0.17619(2) 0.25 1 0 0.00681(8) 
+Ge3 Ge4+ 12 g 0.486079(17) 0.335234(16) 0.285931(18) 1 0 0.00685(7) 
+Ge4 Ge4+ 4 d 0.6667 0.3333 0.03798(3) 1 0 0.00632(8) 
+O1 O2- 12 g 0.06988(12) 0.14984(12) 0.38487(12) 1 0 0.0097(2) 
+O2 O2- 12 g 0.32552(11) 0.21187(12) 0.33163(12) 1 0 0.0103(2) 
+O3 O2- 12 g 0.51615(12) 0.26357(12) 0.14830(12) 1 0 0.0118(2) 
+O4 O2- 12 g 0.58170(12) 0.39769(12) 0.43018(12) 1 0 0.0104(2) 
+O5 O2- 6 f 0.47618(14) 0.47618(14) 0.25 1 0 0.0123(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+K1 K1+ 0.01542(19) 0.0153(2) 0.01793(19) 0.00635(15) 0.00248(15) 
+-0.00298(15)
+Ge1 Ge4+ 0.00647(13) 0.00647(13) 0.00609(19) 0.00323(6) 0 0
+Ge2 Ge4+ 0.00662(10) 0.00662(10) 0.00681(13) 0.00302(9) 0.00038(4) 
+-0.00038(4)
+Ge3 Ge4+ 0.00664(10) 0.00724(10) 0.00699(11) 0.00371(7) -0.00026(6) 
+-0.00011(6)
+Ge4 Ge4+ 0.00655(10) 0.00655(10) 0.00585(15) 0.00328(5) 0 0
+O1 O2- 0.0113(6) 0.0086(6) 0.0094(5) 0.0050(5) 0.0036(5) 0.0017(5)
+O2 O2- 0.0062(5) 0.0113(6) 0.0109(6) 0.0025(5) 0.0002(4) 0.0025(5)
+O3 O2- 0.0107(6) 0.0115(6) 0.0107(5) 0.0037(5) 0.0038(5) -0.0019(5)
+O4 O2- 0.0124(6) 0.0112(6) 0.0091(5) 0.0071(5) -0.0031(5) -0.0005(4)
+O5 O2- 0.0093(6) 0.0093(6) 0.0194(9) 0.0053(7) -0.0019(3) 0.0019(3)
+#End of data_189270-ICSD
+
+

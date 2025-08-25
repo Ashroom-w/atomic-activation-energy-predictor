@@ -1,0 +1,68 @@
+data_39439-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                39439
+_audit_creation_date               1992/01/20
+_audit_update_record               2010/02/01
+_chemical_name_systematic          'Copper Molybdate - Iii'
+_chemical_formula_structural       'Cu (Mo O4)'
+_chemical_formula_sum              'Cu1 Mo1 O4'
+_publ_section_title                'Crystal structure of Cu Mo O4-III'
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zhurnal Neorganicheskoi Khimii' 1991 36 * 1642 1644 ZNOKAQ
+2 'Russian Journal of Inorganic Chemistry' 1991 36 * 927 928 RJICAQ
+_publ_author_name
+;
+Tali, R.;Tabachenko, V.V.;Kovba, L.M.;Dem'yanets, L.N.
+;
+_cell_length_a                     4.7366(4)
+_cell_length_b                     4.8720(5)
+_cell_length_c                     5.8637(8)
+_cell_angle_alpha                  88.967(8)
+_cell_angle_beta                   99.016(9)
+_cell_angle_gamma                  92.553(6)
+_cell_volume                       133.5
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.026
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Mo1 Mo6+ 2 i 0.03598(5) 0.25649(5) 0.32487(4) 1. 0 0.330(3) 
+Cu1 Cu2+ 2 i 0.48962(8) 0.24404(7) 0.84441(7) 1. 0 0.524(5) 
+O1 O2- 2 i 0.7872(5) 0.5738(4) 0.3783(4) 1. 0 0.51(3) 
+O2 O2- 2 i 0.2496(5) 0.4282(5) 0.1465(4) 1. 0 0.62(3) 
+O3 O2- 2 i 0.2202(5) 0.9530(4) 0.4055(4) 1. 0 0.59(3) 
+O4 O2- 2 i 0.7348(5) 0.1009(4) 0.1212(4) 1. 0 0.53(3) 
+
+#End of data_39439-ICSD
+
+

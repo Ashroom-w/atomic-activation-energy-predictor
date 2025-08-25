@@ -1,0 +1,103 @@
+data_192529-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                192529
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Neodymium Divanadate Iodate(V)'
+_chemical_formula_structural       'Nd (V O3)2 (I O3)'
+_chemical_formula_sum              'I1 Nd1 O9 V2'
+_publ_section_title
+;
+Th (V O3)2 (Se O3) and Ln (V O3)2 (I O3) (LN = Ce, Pr, Nd, Sm, and 
+Eu): unusual cases of aliovalent substitution
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'ChemComm - Chemical Communications' 2014 50 28 3668 3670 CHCOFS
+_publ_author_name
+;
+Eaton, Teresa;Lin, Jian;Cross, Justin N.;Stritzinger, Jared 
+T.;Albrecht-Schmitt, Thomas E.
+;
+_cell_length_a                     6.9863(11)
+_cell_length_b                     14.422(2)
+_cell_length_c                     7.2237(11)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       727.83
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b c m'
+_symmetry_Int_Tables_number        57
+_refine_ls_R_factor_all            0.02
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, y+1/2, z'
+  3	'x, y, -z+1/2'
+  4	'-x, -y, -z'
+  5	'-x, y+1/2, -z+1/2'
+  6	'x, -y+1/2, -z'
+  7	'-x, -y, z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+I5+	5
+Nd3+	3
+O2-	-2
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Nd1 Nd3+ 4 d 0.85187(4) 0.04691(2) 0.2500 1 0 0.00383(9) 
+I1 I5+ 4 d 1.29850(5) -0.05525(2) 0.2500 1 0 0.00468(10) 
+V1 V5+ 4 c 0.46266(13) -0.2500 0.0000 1 0 0.00402(19) 
+V2 V5+ 4 d 0.81800(13) -0.22794(7) 0.2500 1 0 0.0044(2) 
+O1 O2- 8 e 1.1744(4) 0.01084(19) 0.0703(4) 1 0 0.0057(6) 
+O2 O2- 4 d 1.5264(6) -0.0002(3) 0.2500 1 0 0.0108(9) 
+O3 O2- 8 e 0.3273(4) -0.1583(2) -0.0470(4) 1 0 0.0075(6) 
+O4 O2- 4 d 0.5294(6) -0.2817(3) -0.2500 1 0 0.0065(8) 
+O5 O2- 4 c 0.7391(5) -0.2500 0.0000 1 0 0.0065(8) 
+O6 O2- 4 d 0.9884(6) -0.3060(3) 0.2500 1 0 0.0077(8) 
+O7 O2- 4 d 0.9193(6) -0.1242(3) 0.2500 1 0 0.0064(8) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Nd1 Nd3+ 0.00427(16) 0.00390(15) 0.00332(15) 0.00042(11) 0.000 0.000
+I1 I5+ 0.00443(18) 0.00610(18) 0.00351(18) 0.00048(13) 0.000 0.000
+V1 V5+ 0.0044(4) 0.0047(4) 0.0030(4) 0.000 0.000 0.0000(4)
+V2 V5+ 0.0043(5) 0.0045(4) 0.0044(5) 0.0001(3) 0.000 0.000
+O1 O2- 0.0061(14) 0.0072(13) 0.0038(13) 0.0035(11) -0.0013(11) 0.0014(11)
+O2 O2- 0.006(2) 0.016(2) 0.011(2) -0.0027(17) 0.000 0.000
+O3 O2- 0.0105(14) 0.0073(13) 0.0047(14) 0.0024(11) 0.0004(11) -0.0010(11)
+O4 O2- 0.009(2) 0.0072(19) 0.0032(19) -0.0004(16) 0.000 0.000
+O5 O2- 0.0076(19) 0.011(2) 0.0014(18) 0.000 0.000 -0.0010(16)
+O6 O2- 0.006(2) 0.010(2) 0.0069(19) 0.0010(16) 0.000 0.000
+O7 O2- 0.009(2) 0.0050(19) 0.0055(19) 0.0000(16) 0.000 0.000
+#End of data_192529-ICSD
+
+

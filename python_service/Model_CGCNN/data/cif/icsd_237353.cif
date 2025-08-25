@@ -1,0 +1,79 @@
+data_237353-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                237353
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Scandium Rhodium Trioxide'
+_chemical_formula_structural       'Sc Rh O3'
+_chemical_formula_sum              'O3 Rh1 Sc1'
+_publ_section_title
+;
+High-pressure synthesis, crystal structures, and properties of Sc Rh 
+O3 and In Rh O3 perovskites
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2013 52 20 12005 12011 INOCAJ
+_publ_author_name
+;
+Belik, Alexei A.;Matsushita, Yoshitaka;Tanaka, Masahiko;Takayama-
+Muromachi, Eiji
+;
+_cell_length_a                     7.45257(1)
+_cell_length_b                     7.43103(1)
+_cell_length_c                     7.51929(1)
+_cell_angle_alpha                  90
+_cell_angle_beta                   93.2603(1)
+_cell_angle_gamma                  90
+_cell_volume                       415.75
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0379
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Rh3+	3
+Sc3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Sc1 Sc3+ 4 e 0.20653(17) 0.24274(37) 0.77532(17) 1. 0 0.217(30) 
+Sc2 Sc3+ 4 e 0.22442(17) 0.23158(27) 0.28824(17) 1. 0 0.054(30) 
+Rh1 Rh3+ 2 a 0 0 0 1. 0 0.095(27) 
+Rh2 Rh3+ 2 b 0 0 0.5 1. 0 0.034(24) 
+Rh3 Rh3+ 2 c 0.5 0 0.5 1. 0 0.161(27) 
+Rh4 Rh3+ 2 d 0.5 0 0 1. 0 0.099(25) 
+O1 O2- 4 e 0.46455(42) 0.24845(115) 0.88923(38) 1. 0 0.103(59) 
+O2 O2- 4 e 0.10965(38) 0.25275(96) 0.03486(37) 1. 0 -228(55) 
+O3 O2- 4 e 0.60180(54) 0.54704(56) 0.75434(55) 1. 0 0.058(86) 
+O4 O2- 4 e 0.03845(59) 0.59913(56) 0.25245(63) 1. 0 0.019(85) 
+O5 O2- 4 e 0.25832(54) 0.46117(60) 0.60722(51) 1. 0 0.062(84) 
+O6 O2- 4 e 0.75288(62) 0.40190(56) 0.04658(56) 1. 0 0.364(93) 
+
+#End of data_237353-ICSD
+
+

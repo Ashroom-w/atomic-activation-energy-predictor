@@ -1,0 +1,80 @@
+data_261429-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                261429
+_audit_creation_date               2011/08/01
+_audit_update_record               2012/08/01
+_chemical_name_systematic          'Tantalum(V) Vanadate(V)'
+_chemical_formula_structural       'Ta V O5'
+_chemical_formula_sum              'O5 Ta1 V1'
+_publ_section_title
+;
+Phase transformation and negative thermal expansion in Ta V O5
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2011 50 6 2685 2690 INOCAJ
+_publ_author_name
+;
+Wang Xiaowei;Huang Qingzhen;Deng Jinxia;Yu Ranbo;Chen Jun;Xing 
+Xianran
+;
+_cell_length_a                     13.7349(4)
+_cell_length_b                     5.4964(1)
+_cell_length_c                     13.8196(4)
+_cell_angle_alpha                  90
+_cell_angle_beta                   120.083(2)
+_cell_angle_gamma                  90
+_cell_volume                       902.75
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0706
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Ta5+	5
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ta1 Ta5+ 4 e 0.43996(42) 0.25481(125) 0.29650(39) 1. 0 
+Ta2 Ta5+ 4 e 0.94163(31) 0.25306(88) 0.14292(32) 1. 0 
+V1 V5+ 4 e 0.14956(59) 0.21601(293) 0.05124(66) 1. 0 
+V2 V5+ 4 e 0.65688(58) 0.26470(473) 0.09231(65) 1. 0 
+O1 O2- 4 e -0.00511(48) -0.03039(125 0.23400(42) 1. 0 
+O2 O2- 4 e 0.50804(53) 0.46981(88) 0.24778(49) 1. 0 
+O3 O2- 4 e 0.87725(51) 0.03338(146) 0.00396(47) 1. 0 
+O4 O2- 4 e 0.88065(54) 0.53648(120) 0.03507(47) 1. 0 
+O5 O2- 4 e 0.38239(49) 0.53661(151) 0.35274(56) 1. 0 
+O6 O2- 4 e 0.36903(36) 0.02672(95) 0.36543(43) 1. 0 
+O7 O2- 4 e 0.79426(38) 0.24454(93) 0.13297(38) 1. 0 
+O8 O2- 4 e 0.29655(46) 0.26090(182) 0.15926(50) 1. 0 
+O9 O2- 4 e 0.57454(40) 0.25381(132) 0.44707(42) 1. 0 
+O10 O2- 4 e 0.07860(41) 0.28546(116) 0.12604(54) 1. 0 
+
+#End of data_261429-ICSD
+
+

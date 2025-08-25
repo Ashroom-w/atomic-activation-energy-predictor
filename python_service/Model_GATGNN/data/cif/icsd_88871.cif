@@ -1,0 +1,94 @@
+data_88871-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                88871
+_audit_creation_date               2001/07/16
+_audit_update_record               2012/02/01
+_chemical_name_systematic
+;
+Dipotassium Dibarium Decavanadate Octahydrate
+;
+_chemical_formula_structural       'K2 Ba2 (V10 O28) (H2 O)8'
+_chemical_formula_sum              'H16 Ba2 K2 O36 V10'
+_publ_section_title
+;
+Crystal structure of new potasium-barium decavanadate
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary Kristallografiya 1999 44 6 1027 1028 KRISAJ
+2 'Crystallography Reports' 1999 44 * 958 959 CYSTE3
+_publ_author_name                  'Rastsvetaeva, R.K.'
+_cell_length_a                     11.081(3)
+_cell_length_b                     10.559(3)
+_cell_length_c                     17.265(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  127.68(2)
+_cell_volume                       1598.77
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 1 21/a'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.027
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'-x, -y, -z'
+  3	'-x+1/2, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+H1+	1
+K1+	1
+O2-	-2
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Ba1 Ba2+ 4 e 0.8388(1) 0.7782(1) 0.1348(1) 1. 0 2.25(2) 
+K1 K1+ 4 e 0.0174(1) 0.2869(1) 0.0816(1) 1. 0 1.82(3) 
+V1 V5+ 4 e 0.5974(1) 0.9905(1) 0.0680(1) 1. 0 0.87(1) 
+V2 V5+ 4 e 0.6226(1) 0.3031(1) 0.0452(1) 1. 0 1.00(2) 
+V3 V5+ 4 e 0.4486(1) 0.0758(1) 0.1869(1) 1. 0 1.24(2) 
+V4 V5+ 4 e 0.2391(1) 0.7818(1) 0.0782(1) 1. 0 1.05(2) 
+V5 V5+ 4 e 0.2653(1) 0.0917(1) 0.0593(1) 1. 0 1.13(2) 
+O1 O2- 4 e 0.7353(3) 0.2130(3) 0.0370(1) 1. 0 1.17(8) 
+O2 O2- 4 e 0.1386(3) 0.8675(3) 0.0660(1) 1. 0 1.43(8) 
+O3 O2- 4 e 0.4385(2) 0.0366(3) 0.0534(1) 1. 0 1.06(8) 
+O4 O2- 4 e 0.7248(3) 0.9523(3) 0.0558(1) 1. 0 1.26(8) 
+O5 O2- 4 e 0.5979(3) 0.0261(3) 0.1643(1) 1. 0 1.32(8) 
+O6 O2- 4 e 0.6135(3) 0.2826(3) 0.1503(1) 1. 0 1.44(8) 
+O7 O2- 4 e 0.3009(3) 0.8550(3) 0.1787(1) 1. 0 1.35(9) 
+O8 O2- 4 e 0.4505(3) 0.2924(3) 0.0378(1) 1. 0 1.30(8) 
+O9 O2- 4 e 0.4150(2) 0.7756(3) 0.0659(1) 1. 0 1.17(8) 
+O10 O2- 4 e 0.3117(3) 0.1129(3) 0.1630(1) 1. 0 1.44(8) 
+O11 O2- 4 e 0.7567(3) 0.4908(3) 0.0307(1) 1. 0 1.8(1) 
+O12 O2- 4 e 0.9697(4) 0.1028(4) 0.2204(1) 1. 0 2.1(1) 
+O13 O2- 4 e 0.1013(3) 0.5939(3) 0.0912(1) 1. 0 1.8(1) 
+O14 O2- 4 e 0.1434(3) 0.1286(4) 0.0531(1) 1. 0 1.9(1) 
+O15 O2- 4 e 0.8730(4) 0.3601(4) 0.2339(2) 1. 2 2.7(1) 
+O16 O2- 4 e 0.2007(4) 0.4952(5) 0.2249(2) 1. 2 3.4(1) 
+O17 O2- 4 e 0.5451(4) 0.7599(4) 0.2428(2) 1. 2 2.4(1) 
+O18 O2- 4 e 0.4712(6) 0.5344(5) 0.1088(2) 1. 2 3.8(2) 
+#Position of 32 Elements of H Are Undetermined.
+#End of data_88871-ICSD
+
+

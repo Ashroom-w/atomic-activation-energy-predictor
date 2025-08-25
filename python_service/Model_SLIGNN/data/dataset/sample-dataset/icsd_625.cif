@@ -1,0 +1,96 @@
+data_625-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                625
+_audit_creation_date               1980/01/01
+_audit_update_record               2011/08/01
+_chemical_name_systematic
+;
+Copper Magnesium Manganese Oxide (1/0.5/1.5/4)
+;
+_chemical_formula_structural       'Cu Mg0.5 Mn1.5 O4'
+_chemical_formula_sum              'Cu1 Mg0.5 Mn1.5 O4'
+_publ_section_title
+;
+Neutron diffraction study of the cation ordering in Cu1.5 Mn1.5 O4 
+and Cu Mg0.5 Mn1.5 O4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1976 32 * 2796 2798 ACBCAR
+_publ_author_name
+;
+Salmon, R.;Parent, C.;le Flem, G.;Vlasse, M.
+;
+_cell_length_a                     8.29
+_cell_length_b                     8.29
+_cell_length_c                     8.29
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       569.72
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P 43 3 2'
+_symmetry_Int_Tables_number        212
+_refine_ls_R_factor_all            0.04
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'z+1/4, y+3/4, -x+3/4'
+  2	'-z+3/4, y+1/4, x+3/4'
+  3	'y+1/4, x+3/4, -z+3/4'
+  4	'-y+3/4, x+1/4, z+3/4'
+  5	'x+1/4, z+3/4, -y+3/4'
+  6	'-x+3/4, z+1/4, y+3/4'
+  7	'z+3/4, -y+3/4, x+1/4'
+  8	'-z+1/4, -y+1/4, -x+1/4'
+  9	'y+3/4, -x+3/4, z+1/4'
+ 10	'-y+1/4, -x+1/4, -z+1/4'
+ 11	'x+3/4, -z+3/4, y+1/4'
+ 12	'-x+1/4, -z+1/4, -y+1/4'
+ 13	'-y+1/2, -z, x+1/2'
+ 14	'-y, z+1/2, -x+1/2'
+ 15	'y+1/2, -z+1/2, -x'
+ 16	'y, z, x'
+ 17	'z+1/2, -x+1/2, -y'
+ 18	'-z+1/2, -x, y+1/2'
+ 19	'-z, x+1/2, -y+1/2'
+ 20	'z, x, y'
+ 21	'-x+1/2, -y, z+1/2'
+ 22	'-x, y+1/2, -z+1/2'
+ 23	'x+1/2, -y+1/2, -z'
+ 24	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Mg2+	2
+Mn4+	4
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Cu1 Cu1+ 8 c 0.008(2) 0.008(2) 0.008(2) 1. 0 1.1 
+Mg1 Mg2+ 4 b 0.625 0.625 0.625 1. 0 1.1 
+Mn1 Mn4+ 12 d 0.125 0.380(1) -.130(1) 1. 0 1.1 
+O1 O2- 24 e 0.152(1) 0.858(1) 0.126(1) 1. 0 1.5 
+O2 O2- 8 c 0.382(2) 0.382(2) 0.382(2) 1. 0 1.1 
+
+#End of data_625-ICSD
+
+

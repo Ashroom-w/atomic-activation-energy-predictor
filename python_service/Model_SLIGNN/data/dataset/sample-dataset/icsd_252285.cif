@@ -1,0 +1,91 @@
+data_252285-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                252285
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Calcium Hexaoxotrimanganate(III,IV)
+;
+_chemical_formula_structural       'Ca Mn3 O6'
+_chemical_formula_sum              'Ca1 Mn3 O6'
+_publ_section_title
+;
+Tuning the Mn valence state in new Ca0.66 Mn2-x Alx O4 (x <= 0.4) 
+oxides: impact on magnetic and redox properties
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2016 45 11 4647 4658 DTARAF
+_publ_author_name
+;
+Lesturgez, Stephanie;Goglio, Graziella;Weill, Francois;N'Guyen, 
+Olivier;Toulemonde, Olivier;Durand, Etienne;Hernandez, 
+Julien;Demourgues, Alain
+;
+_cell_length_a                     10.6879(1)
+_cell_length_b                     11.3311(1)
+_cell_length_c                     8.4868(1)
+_cell_angle_alpha                  90
+_cell_angle_beta                   122.341
+_cell_angle_gamma                  90
+_cell_volume                       868.36
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P 1 21/a 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.202
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x+1/2, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ca2+	2
+Mn3.333+	3.333
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Ca1 Ca2+ 4 e 0.2476(6) 0.3337(6) 0.5585(7) 1. 0 1.72(7) 
+Ca2 Ca2+ 4 e 0.2429(6) 0.3353(6) 0.9361(7) 1. 0 1.72(7) 
+Mn1 Mn3.333+ 4 e 0.0517(5) 0.1150(4) 0.4619(7) 1. 0 0.37(3) 
+Mn2 Mn3.333+ 4 e 0.4225(6) 0.6143(4) 0.8683(8) 1. 0 0.37(3) 
+Mn3 Mn3.333+ 4 e 0.0871(6) 0.5967(4) 0.4737(7) 1. 0 0.37(3) 
+Mn4 Mn3.333+ 4 e 0.4058(6) 0.0938(5) 0.8582(7) 1. 0 0.37(3) 
+Mn5 Mn3.333+ 4 e 0.0708(6) 0.1036(4) 0.7982(8) 1. 0 0.37(3) 
+Mn6 Mn3.333+ 4 e 0.0788(5) 0.5939(5) 0.8022(8) 1. 0 0.37(3) 
+O1 O2- 4 e 0.301(1) 0.642(1) 0.599(1) 1. 0 0.61(5) 
+O2 O2- 4 e 0.196(1) 0.161(1) 0.714(2) 1. 0 0.61(5) 
+O3 O2- 4 e 0.385(2) 0.977(1) 0.677(3) 1. 0 0.61(5) 
+O4 O2- 4 e 0.104(1) 0.472(1) 0.666(2) 1. 0 0.61(5) 
+O5 O2- 4 e 0.455(1) 0.1986(1) 0.720(3) 1. 0 0.61(5) 
+O6 O2- 4 e 0.002(1) 0.691(1) 0.589(2) 1. 0 0.61(5) 
+O7 O2- 4 e 0.077(2) 0.910(1) 0.486(2) 1. 0 0.61(5) 
+O8 O2- 4 e 0.426(2) 0.417(1) 0.862(3) 1. 0 0.61(5) 
+O9 O2- 4 e 0.266(1) 0.644(1) 0.926(2) 1. 0 0.61(5) 
+O10 O2- 4 e 0.372(1) 0.991(1) 0.005(3) 1. 0 0.61(5) 
+O11 O2- 4 e 0.465(2) 0.203(1) 0.072(3) 1. 0 0.61(5) 
+O12 O2- 4 e 0.071(2) 0.909(1) 0.819(3) 1. 0 0.61(5) 
+
+#End of data_252285-ICSD
+
+

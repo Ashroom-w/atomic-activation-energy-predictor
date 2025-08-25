@@ -1,0 +1,76 @@
+data_427716-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                427716
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Dilead Orthophosphate Iodide'
+_chemical_formula_structural       'Pb2 (P O4) I'
+_chemical_formula_sum              'I1 O4 P1 Pb2'
+_publ_section_title
+;
+Ba2PO4I, Sr2PO4I, and Pb2PO4I - a new structure type and three of its 
+representatives
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2014 640 15 3153 3158 ZAACAB
+_publ_author_name
+;
+Haberkorn, Robert;Bauer, Jessica;Kickelbick, Guido
+;
+_cell_length_a                     9.045109(44)
+_cell_length_b                     8.759256(50)
+_cell_length_c                     8.574028(49)
+_cell_angle_alpha                  90
+_cell_angle_beta                   111.12751(39
+_cell_angle_gamma                  90
+_cell_volume                       633.64
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.064
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+I1-	-1
+O2-	-2
+P5+	5
+Pb2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Pb1 Pb2+ 4 e 0.15935(10) 0.30003(14) 0.54978(16) 1 0 1.608(29) 
+Pb2 Pb2+ 4 e 0.73194(10) 0.32460(14) 0.02857(14) 1 0 1.456(28) 
+I1 I1- 4 e 0.50257(24) 0.93747(24) 0.24390(28) 1 0 2.047(44) 
+P1 P5+ 4 e 0.96397(76) 0.04710(79) 0.27147(98) 1 0 0.56(15) 
+O1 O2- 4 e 0.1487(14) 0.0781(17) 0.3590(19) 1 0 0.85(17) 
+O2 O2- 4 e 0.0943(15) 0.1234(15) 0.7214(19) 1 0 0.85(17) 
+O3 O2- 4 e 0.1354(13) 0.6673(17) 0.1616(17) 1 0 0.85(17) 
+O4 O2- 4 e 0.9026(15) 0.4233(16) 0.5701(19) 1 0 0.85(17) 
+
+#End of data_427716-ICSD
+
+

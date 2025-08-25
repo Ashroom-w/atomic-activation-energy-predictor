@@ -1,0 +1,112 @@
+data_155232-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                155232
+_audit_creation_date               2007/04/01
+_chemical_name_systematic
+;
+Hexapotassium Tecto-hexaalumohexasilicate Octahydrate
+;
+_chemical_formula_structural       'K6 (Al6 Si6 O24) (H2 O)8'
+_chemical_formula_sum              'H16 Al6 K6 O32 Si6'
+_chemical_name_mineral             'Hydrosodalite, (K-exchanged)'
+_publ_section_title                'The structure of K-hydrosodalite'
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Microporous and Mesoporous Materials' 2006 96 * 276 286 MIMMFJ
+_publ_author_name                  'Gualtieri, A.F.;Aprea, P.'
+_cell_length_a                     9.1982(4)
+_cell_length_b                     9.1937(3)
+_cell_length_c                     9.2035(3)
+_cell_angle_alpha                  89.709(3)
+_cell_angle_beta                   90.380(2)
+_cell_angle_gamma                  89.857(2)
+_cell_volume                       778.27
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P 1'
+_symmetry_Int_Tables_number        1
+_refine_ls_R_factor_all            0.1064
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+H1+	1
+K1+	1
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Al1 Al3+ 1 a 0.2441(3) 0.0137(3) 0.4680(3) 1. 0 0.0038(9) 
+Al2 Al3+ 1 a 0.7416(3) 0.0138(3) 0.4711(2) 1. 0 0.003(2) 
+Al3 Al3+ 1 a 0.4965(3) 0.2678(4) -0.0347(3) 1. 0 0.006(3) 
+Al4 Al3+ 1 a 0.4937(3) 0.7665(3) 0.9694(3) 1. 0 0.003(2) 
+Al5 Al3+ 1 a 0.0022(3) 0.5077(3) 0.7161(3) 1. 0 0.005(1) 
+Al6 Al3+ 1 a -0.0021(3) 0.5116(4) 0.2192(3) 1. 0 0.005(1) 
+Si1 Si4+ 1 a 0.2459(3) 0.5117(2) -0.0275(2) 1. 0 0.012(4) 
+Si2 Si4+ 1 a 0.7416(2) 0.5132(4) 0.9676(3) 1. 0 0.011(4) 
+Si3 Si4+ 1 a 0.0000(2) 0.2658(3) 0.4688(3) 1. 0 0.011(3) 
+Si4 Si4+ 1 a -0.0023(4) 0.7640(3) 0.4674(3) 1. 0 0.024(9) 
+Si5 Si4+ 1 a 0.4996(3) 0.0125(3) 0.7187(4) 1. 0 0.015(5) 
+Si6 Si4+ 1 a 0.4950(2) 0.0175(3) 0.2141(3) 1. 0 0.007(6) 
+O1 O2- 1 a 0.1413(6) 0.1666(5) 0.4430(7) 1. 0 0.010(8) 
+O2 O2- 1 a 0.8478(5) 0.8566(5) 0.4558(7) 1. 0 0.003(1) 
+O3 O2- 1 a 0.3467(6) 0.6544(6) 0.9891(8) 1. 0 0.014(6) 
+O4 O2- 1 a 0.6511(7) 0.3687(6) 0.0099(7) 1. 0 0.013(3) 
+O5 O2- 1 a 0.3396(5) 0.3650(5) 0.9462(7) 1. 0 0.004(1) 
+O6 O2- 1 a 0.6444(6) 0.6574(5) -0.0504(7) 1. 0 0.005(2) 
+O7 O2- 1 a 0.3471(4) 0.0048(7) 0.3121(4) 1. 0 0.003(1) 
+O8 O2- 1 a 0.6570(4) -0.0184(6) 0.6423(4) 1. 0 0.008(2) 
+O9 O2- 1 a 0.1422(7) 0.8606(6) 0.5014(7) 1. 0 0.013(4) 
+O10 O2- 1 a 0.8638(6) 0.1578(7) 0.4780(8) 1. 0 0.017(3) 
+O11 O2- 1 a 0.3611(5) 0.0382(6) 0.6164(5) 1. 0 0.003(2) 
+O12 O2- 1 a 0.6268(5) 0.0566(5) 0.3272(5) 1. 0 0.003(1) 
+O13 O2- 1 a 0.0429(6) 0.3506(4) 0.6188(5) 1. 0 0.004(1) 
+O14 O2- 1 a 0.0386(5) 0.6611(5) 0.3314(5) 1. 0 0.005(1) 
+O15 O2- 1 a -0.0207(7) 0.3498(6) 0.3178(5) 1. 0 0.009(3) 
+O16 O2- 1 a 0.0204(7) 0.6278(5) 0.5777(6) 1. 0 0.026(1) 
+O17 O2- 1 a 0.5220(6) 0.1165(5) 0.0732(5) 1. 0 0.023(1) 
+O18 O2- 1 a 0.4778(7) 0.8650(7) 0.8122(5) 1. 0 0.005(1) 
+O19 O2- 1 a 0.1616(4) 0.4795(7) 0.1246(4) 1. 0 0.010(2) 
+O20 O2- 1 a 0.8449(4) 0.5147(8) 0.8250(4) 1. 0 0.003(1) 
+O21 O2- 1 a 0.8491(6) 0.5217(6) 0.1076(6) 1. 0 0.016(1) 
+O22 O2- 1 a 0.1435(5) 0.5538(6) 0.8367(5) 1. 0 0.003(1) 
+O23 O2- 1 a 0.5366(6) 0.8681(5) 0.1303(5) 1. 0 0.005(2) 
+O24 O2- 1 a 0.5188(6) 0.1592(5) 0.8159(5) 1. 0 0.004(1) 
+K1 K1+ 1 a 0.3616(3) 0.6713(3) 0.3693(2) 1. 0 0.013(6) 
+K2 K1+ 1 a 0.3479(2) 0.3483(2) 0.6399(3) 1. 0 0.014(5) 
+K3 K1+ 1 a 0.6650(3) 0.3535(3) 0.3043(3) 1. 0 0.020(7) 
+K4 K1+ 1 a 0.8307(4) 0.1818(3) 0.8245(2) 1. 0 0.063(7) 
+K5 K1+ 1 a 0.1547(3) 0.8647(3) 0.8093(2) 1. 0 0.017(6) 
+K6 K1+ 1 a 0.8320(2) 0.8502(3) 0.1341(3) 1. 0 0.017(8) 
+O25 O2- 1 a 0.8902(6) 0.1421(7) 0.1155(5) 1. 2 0.014(1) 
+O26 O2- 1 a 0.6560(8) 0.4442(8) 0.5752(7) 1. 2 0.04(1) 
+O27 O2- 1 a 0.1640(7) 0.9446(9) 0.0695(8) 1. 2 0.055(8) 
+O28 O2- 1 a 0.6628(7) 0.7057(6) 0.6107(6) 1. 2 0.013(8) 
+O29 O2- 1 a 0.3663(3) 0.3913(8) 0.3312(8) 1. 2 0.016(6) 
+O30 O2- 1 a 0.1628(7) 0.1779(7) 0.1141(7) 1. 2 0.012(5) 
+O31 O2- 1 a 0.3687(5) 0.6888(6) 0.6431(5) 1. 2 0.015(6) 
+O32 O2- 1 a 0.1135(8) 0.1488(8) 0.8423(8) 1. 2 0.04(1) 
+#Position of  Element of H Is Undetermined.
+#End of data_155232-ICSD
+
+

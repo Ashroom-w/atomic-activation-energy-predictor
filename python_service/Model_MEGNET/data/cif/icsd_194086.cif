@@ -1,0 +1,98 @@
+data_194086-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                194086
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Yttrium Vanadium Diselenium(IV) Octaoxide
+;
+_chemical_formula_structural       'Y V Se2 O8'
+_chemical_formula_sum              'O8 Se2 V1 Y1'
+_publ_section_title
+;
+Noncentrosymmetric Y V Se2 O8 and centrosymmetric Y V Te2 O8: 
+macroscopic centricities influenced by the size of lone pair cation 
+linkers
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2014 53 2 1250 1256 INOCAJ
+_publ_author_name
+;
+Kim, Yeong Hun;Lee, Dong Woo;Ok, Kang Min
+;
+_cell_length_a                     10.4036(4)
+_cell_length_b                     7.5904(3)
+_cell_length_c                     7.8341(3)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       618.63
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'A b m 2'
+_symmetry_Int_Tables_number        39
+_refine_ls_R_factor_all            0.0463
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, y+1/2, z'
+  3	'-x, -y, z'
+  4	'x, y, z'
+  5	'x, -y, z+1/2'
+  6	'-x, y, z+1/2'
+  7	'-x, -y+1/2, z+1/2'
+  8	'x, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Se4+	4
+V5+	5
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Y1 Y3+ 4 b 0.5 0.5 0.8418(2) 1 0 0.0080(4) 
+Se1 Se4+ 4 c 0.22449(18) 0.75 0.6964(2) 1 0 0.0112(5) 
+Se2 Se4+ 4 c 0.29861(18) 0.25 0.6559(2) 1 0 0.0108(5) 
+V1 V5+ 4 a 0 0.5 0.8566(6) 1 0 0.0375(12) 
+O1 O2- 8 d 0.1745(8) 0.5718(11) 0.8152(11) 1 0 0.0146(18) 
+O2 O2- 4 a 0 0.5 1.0628(17) 1 0 0.016(3) 
+O3 O2- 4 c 0.0464(12) 0.25 0.8271(18) 1 0 0.019(3) 
+O4 O2- 4 c 0.3793(12) 0.75 0.7619(16) 1 0 0.010(2) 
+O5 O2- 4 c 0.3648(11) 0.25 0.8576(16) 1 0 0.009(2) 
+O6 O2- 8 d 0.3887(8) 0.0761(10) 0.5885(12) 1 0 0.0124(17) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Y1 Y3+ 0.0094(8) 0.0067(7) 0.0080(8) 0.0000(6) 0 0
+Se1 Se4+ 0.0112(9) 0.0149(10) 0.0074(11) 0 -0.0010(8) 0
+Se2 Se4+ 0.0124(9) 0.0105(9) 0.0094(10) 0 0.0001(7) 0
+V1 V5+ 0.0111(18) 0.091(3) 0.010(2) -0.021(2) 0 0
+#End of data_194086-ICSD
+
+

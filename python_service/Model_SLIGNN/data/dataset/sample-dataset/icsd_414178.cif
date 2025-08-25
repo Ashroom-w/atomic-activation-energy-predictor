@@ -1,0 +1,108 @@
+data_414178-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                414178
+_audit_creation_date               2005/10/01
+_chemical_name_systematic          'Tetrasilver Trimanganate - Beta'
+_chemical_formula_structural       'Ag4 Mn3 O8'
+_chemical_formula_sum              'Ag4 Mn3 O8'
+_publ_section_title
+;
+The crystal structures of the high temperature phases of Ag4 Mn3 O8
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2005 631 * 90 98 ZAACAB
+_publ_author_name
+;
+Ahlert, S.;Dinnebier, R.;Jansen, M.
+;
+_cell_length_a                     12.68145
+_cell_length_b                     12.68145
+_cell_length_c                     15.34087(8)
+_cell_angle_alpha                  90.0
+_cell_angle_beta                   90.0
+_cell_angle_gamma                  120.0
+_cell_volume                       2136.58
+_cell_formula_units_Z              12
+_symmetry_space_group_name_H-M     'R 3 2 H'
+_symmetry_Int_Tables_number        155
+_refine_ls_R_factor_all            0.0513
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -x+y, -z'
+  2	'x-y, -y, -z'
+  3	'y, x, -z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+  7	'-x+2/3, -x+y+1/3, -z+1/3'
+  8	'-x+1/3, -x+y+2/3, -z+2/3'
+  9	'x-y+2/3, -y+1/3, -z+1/3'
+ 10	'x-y+1/3, -y+2/3, -z+2/3'
+ 11	'y+2/3, x+1/3, -z+1/3'
+ 12	'y+1/3, x+2/3, -z+2/3'
+ 13	'-x+y+2/3, -x+1/3, z+1/3'
+ 14	'-x+y+1/3, -x+2/3, z+2/3'
+ 15	'-y+2/3, x-y+1/3, z+1/3'
+ 16	'-y+1/3, x-y+2/3, z+2/3'
+ 17	'x+2/3, y+1/3, z+1/3'
+ 18	'x+1/3, y+2/3, z+2/3'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ag1+	1
+Mn4+	4
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ag1 Ag1+ 9 d .3300(3) .3333 .3333 1.0 0 0.07916 
+Ag2 Ag1+ 18 f 0.72459(24) 0.87272(20) 0.47471(12) 1.0 0 0.08218 
+Ag3 Ag1+ 18 f 0.88426(22) 0.04079(21) 0.90195(16) 1.0 0 0.08901 
+Ag4 Ag1+ 3 b 0.0 0.0 0.5 1.0 0 0.08808 
+Mn1 Mn4+ 18 f 0.0565(4) 0.15252(34) 0.69315(21) 1.0 0 0.0072(6) 
+Mn2 Mn4+ 9 d 0.9603(4) 0.3333 0.3333 1.0 0 0.0072(6) 
+Mn3 Mn4+ 9 e 0.4616(4) 0.0 0.5 1.0 0 0.0072(6) 
+O1 O2- 18 f 0.7206(12) 0.8298(13) 0.6144(7) 1.0 0 0.0166(14) 
+O2 O2- 18 f 0.5918(13) 0.6835(11) 0.4231(10) 1.0 0 0.0166(14) 
+O3 O2- 18 f 0.8798(13) 0.3779(9) 0.4134(9) 1.0 0 0.0166(14) 
+O4 O2- 6 c 0.0 0.0 0.7589(14) 1.0 0 0.0166(14) 
+O5 O2- 18 f 0.9461(13) 0.8582(13) 0.6356(6) 1.0 0 0.0166(14) 
+O6 O2- 18 f 0.7610(14) 0.9343(14) 0.7715(8) 1.0 0 0.0166(14) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ag1 Ag1+ 0.0855(28) 0.0134(25) 0.115(4) 0.0067(13) -0.0144(11) -0.0288(22)
+Ag2 Ag1+ 0.1196(29) 0.0222(19) 0.0396(15) -0.0134(19) 0.0267(15) 
+-0.0136(17)
+Ag3 Ag1+ 0.0682(25) 0.0344(22) 0.1050(23) -0.0190(17) 0.0110(20) 
+-0.0370(23)
+Ag4 Ag1+ 0.126(5) 0.126(5) 0.013(4) 0.0628(25) 0.0 0.0
+#End of data_414178-ICSD
+
+

@@ -1,0 +1,82 @@
+data_182753-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                182753
+_audit_creation_date               2012/08/01
+_chemical_name_systematic          'Copper Tungstate'
+_chemical_formula_structural       'Cu (W O4)'
+_chemical_formula_sum              'Cu1 O4 W1'
+_publ_section_title
+;
+Structure solution of the high-pressure phase of Cu (W O4) and 
+evolution of the Jahn-Teller distortion
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2011 23 * 4220 4226 CMATEX
+_publ_author_name
+;
+Ruiz Fuertes, J.;Friedrich, A.;Pellicer Porres, J.;Errandonea, 
+D.;Segura, A.;Morgenroth, W.;Haussuehl, E.;Tu, C.-Y.;Polian, A.
+;
+_cell_length_a                     4.7080(10)
+_cell_length_b                     5.8400(10)
+_cell_length_c                     4.8840(10)
+_cell_angle_alpha                  91.77(3)
+_cell_angle_beta                   92.47(3)
+_cell_angle_gamma                  82.81(3)
+_cell_volume                       133.06
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0256
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+W1 W6+ 2 i 0.02117(11) 0.17347(9) 0.25421(10) 1 0 0.0038(3) 
+Cu1 Cu2+ 2 i 0.4953(3) 0.6601(3) 0.2453(3) 1 0 0.0062(4) 
+O1 O2- 2 i 0.249(2) 0.3519(16) 0.4239(19) 1 0 0.0067(19) 
+O2 O2- 2 i 0.2162(19) 0.8811(16) 0.4276(18) 1 0 0.0049(19) 
+O3 O2- 2 i 0.7362(19) 0.3801(16) 0.0970(19) 1 0 0.0058(19) 
+O4 O2- 2 i 0.779(2) 0.9073(16) 0.0502(19) 1 0 0.008(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+W1 W6+ 0.0046(4) 0.0018(4) 0.0047(4) 0.00062(19) -0.0003(2) -0.0005(2)
+Cu1 Cu2+ 0.0069(8) 0.0039(8) 0.0067(9) 0.0032(6) -0.0005(6) -0.0025(6)
+#End of data_182753-ICSD
+
+

@@ -1,0 +1,106 @@
+data_162992-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                162992
+_audit_creation_date               2009/08/01
+_chemical_name_systematic
+;
+Potassium Yttrium Dioxalate Tetrahydrate
+;
+_chemical_formula_structural       'K Y (C2 O4)2 (H2 O)4'
+_chemical_formula_sum              'C4 H8 K1 O12 Y1'
+_publ_section_title
+;
+Lanthanide-alkali metals-oxalates coordination polymers: synthesis 
+and structures of (Nd (C2 O4)1.5 (H2 O)3) * 2(H2 O), Nd (C2 O4) (C H3 
+C O O) (H2 O), K Ln (C2 O4)2 (H2 O)4 (Ln= Y, Tb)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganica Chimica Acta' 2009 362 * 1058 1064 ICHAA3
+_publ_author_name
+;
+Zhang Xingjing;Xing Yongheng;Wang Chunguang;Han Jing;Li Jing;Ge 
+Maofa;Zeng Xiaoqing;Niu Shuyun
+;
+_cell_length_a                     11.4734(16)
+_cell_length_b                     11.4734(16)
+_cell_length_c                     8.9206(18)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1174.3
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'I 41/a Z'
+_symmetry_Int_Tables_number        88
+_refine_ls_R_factor_all            0.0525
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y+3/4, x+3/4, -z+3/4'
+  2	'y+1/4, -x+3/4, -z+3/4'
+  3	'x, y+1/2, -z'
+  4	'-x, -y, -z'
+  5	'y+1/4, -x+1/4, z+1/4'
+  6	'-y+3/4, x+1/4, z+1/4'
+  7	'-x, -y+1/2, z'
+  8	'x, y, z'
+  9	'-y+1/4, x+1/4, -z+1/4'
+ 10	'y+3/4, -x+1/4, -z+1/4'
+ 11	'x+1/2, y, -z+1/2'
+ 12	'-x+1/2, -y+1/2, -z+1/2'
+ 13	'y+3/4, -x+3/4, z+3/4'
+ 14	'-y+1/4, x+3/4, z+3/4'
+ 15	'-x+1/2, -y, z+1/2'
+ 16	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C3+	3
+H1+	1
+K1+	1
+O2-	-2
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Y1 Y3+ 4 a 0.0000 0.2500 1.1250 1 0 0.0097(4) 
+K1 K1+ 4 b 0.0000 0.2500 0.6250 1 0 0.0295(8) 
+C1 C3+ 16 f 0.0021(6) 0.4764(5) 0.9201(7) 1 0 0.0160(12) 
+O1 O2- 16 f 0.0047(5) 0.3682(4) 0.9052(5) 1 0 0.0240(11) 
+O2 O2- 16 f 0.0033(5) 0.5518(4) 0.8163(5) 1 0 0.0246(11) 
+O3 O2- 16 f -0.1432(10) 0.0452(8) 0.5813(10) 1 1 0.075(3) 
+#Position of  Element of H Is Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Y1 Y3+ 0.0090(4) 0.0090(4) 0.0111(6) 0.000 0.000 0.000
+K1 K1+ 0.0347(11) 0.0347(11) 0.0190(15) 0.000 0.000 0.000
+C1 C3+ 0.024(3) 0.012(3) 0.012(3) 0.002(2) 0.000(2) 0.000(2)
+O1 O2- 0.048(3) 0.011(2) 0.014(2) 0.000(2) 0.002(2) -0.0006(17)
+O2 O2- 0.047(3) 0.013(2) 0.014(2) 0.001(2) 0.004(2) 0.0008(18)
+O3 O2- 0.108(8) 0.062(6) 0.054(5) 0.006(5) -0.018(5) 0.002(4)
+#End of data_162992-ICSD
+
+

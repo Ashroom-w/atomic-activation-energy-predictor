@@ -1,0 +1,73 @@
+data_86841-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                86841
+_audit_creation_date               2000/07/15
+_audit_update_record               2006/04/01
+_chemical_name_systematic          'Tetraneodymium Dicopper(I) Oxide'
+_chemical_formula_structural       'Nd4 Cu2 O7'
+_chemical_formula_sum              'Cu2 Nd4 O7'
+_publ_section_title                'Crystal structure of Nd4 Cu2 O7'
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Science Forum' 1998 278 * 756 761 MSFOEP
+2 'Journal of Solid State Chemistry' 1998 136 * 137 140 JSSCBI
+_publ_author_name                  'Pederzolli, D.R.;Attfield, J.P.'
+_cell_length_a                     8.4493(2)
+_cell_length_b                     3.7591(1)
+_cell_length_c                     12.6006(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   109.576(4)
+_cell_angle_gamma                  90.
+_cell_volume                       377.08
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'A 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.016
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z'
+  2	'-x, -y, -z'
+  3	'-x, y, -z'
+  4	'x, y, z'
+  5	'x, -y+1/2, z+1/2'
+  6	'-x, -y+1/2, -z+1/2'
+  7	'-x, y+1/2, -z+1/2'
+  8	'x, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Nd3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Nd1 Nd3+ 4 i 0.1668(2) 0 0.3586(1) 1. 0 0.00044(14) 
+Nd2 Nd3+ 4 i 0.3180(2) 0.5 0.1589(1) 1. 0 0.00044(14) 
+Cu1 Cu1+ 2 a 0 0 0 1. 0 0.00044(14) 
+Cu2 Cu1+ 2 d 0.5 0 0 1. 0 0.00044(14) 
+O1 O2- 2 b 0 0.5 0 1. 0 0.00256(18) 
+O2 O2- 4 i 0.2887(2) 0 0.0098(2) 1. 0 0.00256(18) 
+O3 O2- 4 i 0.1214(4) 0 0.7492(1) 1. 0 0.00256(18) 
+O4 O2- 4 i 0.3845(4) 0 0.2755(1) 1. 0 0.00256(18) 
+
+#End of data_86841-ICSD
+
+

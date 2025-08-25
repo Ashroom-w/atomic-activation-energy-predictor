@@ -1,0 +1,102 @@
+data_23830-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                23830
+_audit_creation_date               1980/01/01
+_audit_update_record               2012/02/01
+_chemical_name_systematic
+;
+Potassium Di-mue-oxo-bis(hydrogeniodate(VII)) Octahydrate
+;
+_chemical_formula_structural       'K4 (O2 (H I O4)2) (H2 O)8'
+_chemical_formula_sum              'H18 I2 K4 O18'
+_publ_section_title
+;
+The crystal structure of tetrapotassium 
+dihydrogendecaoxodiiodate(VII) octahydrate
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica (1,1948-23,1967)' 1965 19 * 629 636 ACCRA9
+2 'Gazzetta Chimica Italiana' 1962 92 * 17 21 GCITA9
+_publ_author_name
+;
+Ferrari, A.;Braibanti, A.;Tiripicchio, A.
+;
+_cell_length_a                     7.06(1)
+_cell_length_b                     10.57(1)
+_cell_length_c                     7.56(1)
+_cell_angle_alpha                  97.78
+_cell_angle_beta                   121.5
+_cell_angle_gamma                  81.92
+_cell_volume                       474.97
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.099
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+I7+	7
+K1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+I1 I7+ 2 i 0.0503(1) 0.1261(1) 0.4512(2) 1. 0 
+K1 K1+ 2 i 0.6699(6) 0.1117(4) 0.7654(7) 1. 0 
+K2 K1+ 2 i 0.6957(6) 0.4931(4) 0.8454(7) 1. 0 
+O1 O2- 2 i 0.8300(23) 0.0721(14) 0.1601(22) 1. 1 
+O2 O2- 2 i 0.8424(14) 0.0611(6) 0.5147(18) 1. 0 
+O3 O2- 2 i 0.2436(22) 0.1445(11) 0.3722(22) 1. 0 
+O4 O2- 2 i 0.2373(17) 0.1558(10) 0.7238(23) 1. 0 
+O5 O2- 2 i 0.8976(21) 0.2833(8) 0.4025(25) 1. 0 
+O6 O2- 2 i 0.0433(23) 0.2637(14) 0.9733(29) 1. 2 
+O7 O2- 2 i 0.5404(21) 0.3341(11) 0.9953(27) 1. 2 
+O8 O2- 2 i 0.0120(23) 0.4967(11) 0.7319(28) 1. 2 
+O9 O2- 2 i 0.5414(22) 0.3302(12) 0.4844(33) 1. 2 
+#Position of 18 Elements of H Are Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_B_11
+_atom_site_aniso_B_22
+_atom_site_aniso_B_33
+_atom_site_aniso_B_12
+_atom_site_aniso_B_13
+_atom_site_aniso_B_23
+I1 I7+ 1.302(19) 1.006(19) 1.418(19) -.112(19) 0.488(19) 0.137(19)
+K1 K1+ 1.848(20) 2.195(20) 1.827(20) 0.092(20) 0.552(20) 0.195(20)
+K2 K1+ 2.457(20) 1.94(2) 2.714(20) -.138(20) 1.024(20) 0.195(20)
+O1 O2- 3.092(31) 3.236(31) 2.035(31) -.923(31) 0.210(31) 0.840(31)
+O2 O2- 1.496(31) 1.387(31) 2.343(31) 0.010(31) 0.236(31) 0.434(31)
+O3 O2- 2.191(31) 1.400(31) 2.480(31) -.759(31) 0.703(31) -.429(31)
+O4 O2- 2.228(31) 1.727(31) 3.255(31) 0.120(31) 0.946(31) 0.730(31)
+O5 O2- 3.254(31) 1.231(31) 3.277(31) -.931(31) 1.484(31) 0.186(31)
+O6 O2- 2.355(31) 2.505(31) 3.469(31) 0.146(31) 0.867(31) 0.148(31)
+O7 O2- 2.825(31) 1.798(31) 3.697(31) -.269(31) 1.326(31) 0.521(31)
+O8 O2- 4.977(31) 2.582(31) 4.869(31) -.410(31) 2.428(31) -.219(31)
+O9 O2- 2.093(31) 2.718(31) 3.442(31) 0.587(31) 0.543(31) 0.898(31)
+#End of data_23830-ICSD
+
+

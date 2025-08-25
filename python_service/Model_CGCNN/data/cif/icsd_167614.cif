@@ -1,0 +1,99 @@
+data_167614-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                167614
+_audit_creation_date               2011/02/01
+_audit_update_record               2013/08/01
+_chemical_name_systematic          'Barium Digadolinium Trisilicate'
+_chemical_formula_structural       'Ba Gd2 (Si3 O10)'
+_chemical_formula_sum              'Ba1 Gd2 O10 Si3'
+_publ_section_title
+;
+Synthesis and structural study of five new trisilicates, Ba REE2 Si3 
+O10 (REE = Gd, Er, Yb, Sc) and Sr Y2 Si3 O10, including a review on 
+the geometry of the Si3 O10 unit
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'European Journal of Mineralogy' 2010 22 * 245 258 EJMIER
+_publ_author_name
+;
+Wierzbicka Wieczorek, M.;Kolitsch, U.;Tillmanns, E.
+;
+_cell_length_a                     5.435(1)
+_cell_length_b                     12.241(2)
+_cell_length_c                     6.932(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   106.26(3)
+_cell_angle_gamma                  90.
+_cell_volume                       442.74
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.0203
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Gd3+	3
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 2 e 0.76309(5) 0.250 0.01950(4) 1. 0 0.01043(6) 
+Gd1 Gd3+ 4 f 0.16111(2) 0.097282(11) 0.68786(2) 1. 0 0.00711(5) 
+Si1 Si4+ 2 e 0.5857(2) 0.250 0.49058(17) 1. 0 0.00606(18) 
+Si2 Si4+ 4 f 0.30424(14) 0.06480(7) 0.21522(12) 1. 0 0.00630(13) 
+O1 O2- 2 e 0.3802(5) 0.250 0.6184(5) 1. 0 0.0084(5) 
+O2 O2- 2 e 0.8778(5) 0.250 0.6341(5) 1. 0 0.0072(5) 
+O3 O2- 4 f 0.5502(4) 0.1427(2) 0.3423(3) 1. 0 0.0114(4) 
+O4 O2- 4 f 0.4235(4) -0.05280(19) 0.1889(3) 1. 0 0.0123(4) 
+O5 O2- 4 f 0.1715(4) 0.1272(2) 0.0083(3) 1. 0 0.0119(4) 
+O6 O2- 4 f 0.0993(4) 0.0557(2) 0.3489(3) 1. 0 0.0103(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.01082(11) 0.01265(11) 0.00833(11) 0. 0.00353(8) 0.
+Gd1 Gd3+ 0.00864(7) 0.00756(8) 0.00498(7) -0.00145(4) 0.00171(5) 
+-0.00072(4)
+Si1 Si4+ 0.0053(4) 0.0089(4) 0.0041(4) 0. 0.0015(3) 0.
+Si2 Si4+ 0.0072(3) 0.0073(3) 0.0046(3) 0.0006(2) 0.0018(2) 0.0004(2)
+O1 O2- 0.0087(11) 0.0069(12) 0.0106(13) 0. 0.0044(10) 0.
+O2 O2- 0.004(1) 0.0073(12) 0.0075(12) 0. -0.0028(9) 0.
+O3 O2- 0.0086(8) 0.0148(10) 0.0112(9) -0.0029(7) 0.0034(7) -0.0055(8)
+O4 O2- 0.0123(9) 0.0097(9) 0.0138(10) 0.0031(7) 0.0019(7) -0.0009(7)
+O5 O2- 0.0149(9) 0.0148(10) 0.0062(9) 0.0042(8) 0.0033(7) 0.0015(8)
+O6 O2- 0.0099(8) 0.0146(10) 0.0072(9) -0.0037(7) 0.0038(7) -0.0027(7)
+#End of data_167614-ICSD
+
+

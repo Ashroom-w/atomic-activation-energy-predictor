@@ -1,0 +1,100 @@
+data_202386-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                202386
+_audit_creation_date               1988/05/17
+_audit_update_record               1997/05/13
+_chemical_name_systematic
+;
+Barium Copper Diselenite - Modification I
+;
+_chemical_formula_structural       'Ba Cu (Se O3)2'
+_chemical_formula_sum              'Ba1 Cu1 O6 Se2'
+_publ_section_title
+;
+Three modifications of Ba Cu (Se O3)2 and the compound Sr Cu (Se 
+O3)2: Preparation and crystal structure determination
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 1987 70 * 303 312 JSSCBI
+_publ_author_name                  'Effenberger, H.'
+_cell_length_a                     5.247(1)
+_cell_length_b                     13.353(2)
+_cell_length_c                     8.981(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       629.24
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m 21'
+_symmetry_Int_Tables_number        31
+_refine_ls_R_factor_all            0.032
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, z+1/2'
+  2	'-x, -y+1/2, z+1/2'
+  3	'x, -y, z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cu2+	2
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ba1 Ba2+ 4 b -.0016(1) 0.20084(3) 0.25 1. 0 
+Cu1 Cu2+ 4 b 0.4572(2) 0.13138(7) 0.5463(1) 1. 0 
+Se1 Se4+ 2 a 0.5231(3) 0 0.2299(1) 1. 0 
+Se2 Se4+ 2 a 0.9170(2) 0 0.6613(2) 1. 0 
+Se3 Se4+ 4 b 0.5058(2) 0.14297(6) 0.9171(1) 1. 0 
+O1 O2- 4 b 0.458(1) 0.1035(4) 0.3345(7) 1. 0 
+O2 O2- 2 a 0.840(2) 0 0.2207(13) 1. 0 
+O3 O2- 4 b 0.027(1) 0.1022(4) 0.5728(9) 1. 0 
+O4 O2- 2 a 0.596(2) 0 0.6006(11) 1. 0 
+O5 O2- 4 b 0.527(1) 0.1874(4) 0.7413(8) 1. 0 
+O6 O2- 4 b 0.689(1) 0.2326(4) 0.0029(7) 1. 0 
+O7 O2- 4 b 0.211(1) 0.1768(6) 0.9665(8) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ba1 Ba2+ 0.0148(2) 0.0143(2) 0.0143(2) 0.0001(2) -.0015(2) -.0011(2)
+Cu1 Cu2+ 0.0171(5) 0.0088(4) 0.0105(4) 0.0015(3) -.0008(4) -.0006(3)
+Se1 Se4+ 0.0202(6) 0.0099(4) 0.0106(5) 0 0.0008(5) 0
+Se2 Se4+ 0.0136(5) 0.0122(4) 0.0199(5) 0 -.0024(4) 0
+Se3 Se4+ 0.0153(3) 0.0093(3) 0.0119(3) 0.0005(3) 0.0002(3) 0.0011(2)
+O1 O2- 0.033(4) 0.013(2) 0.012(2) 0.009(3) -.002(3) -.001(2)
+O2 O2- 0.025(5) 0.022(4) 0.047(7) 0 0.015(5) 0
+O3 O2- 0.024(3) 0.010(2) 0.043(4) -.010(3) 0.002(3) 0.002(3)
+O4 O2- 0.018(4) 0.006(3) 0.028(4) 0 -.003(4) 0
+O5 O2- 0.028(3) 0.020(3) 0.011(2) 0.000(3) 0.000(3) -.002(2)
+O6 O2- 0.017(3) 0.015(3) 0.015(2) 0.002(2) -.006(2) 0.005(2)
+O7 O2- 0.009(3) 0.036(4) 0.024(3) 0.001(3) 0.005(2) 0.004(3)
+#End of data_202386-ICSD
+
+

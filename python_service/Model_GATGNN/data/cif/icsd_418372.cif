@@ -1,0 +1,82 @@
+data_418372-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                418372
+_audit_creation_date               2009/02/01
+_chemical_name_systematic          'Tricopper(I) Vanadate(V)'
+_chemical_formula_structural       'Cu3 (V O4)'
+_chemical_formula_sum              'Cu3 O4 V1'
+_publ_section_title
+;
+Example of an unusual tetrahedral coordination of Cu(I) in oxides: 
+Cu3 V O4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Solid State Sciences' 2008 10 2 137 140 SSSCFJ
+_publ_author_name
+;
+Barrier, N.;Hervieu, M.;Nguyen, N.;Raveau, B.
+;
+_cell_length_a                     4.57531(9)
+_cell_length_b                     4.57531(9)
+_cell_length_c                     8.9918(3)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       188.23
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'I -4 2 m'
+_symmetry_Int_Tables_number        121
+_refine_ls_R_factor_all            0.027
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y, -x, z'
+  2	'y, x, z'
+  3	'y, -x, -z'
+  4	'-y, x, -z'
+  5	'x, -y, -z'
+  6	'-x, y, -z'
+  7	'-x, -y, z'
+  8	'x, y, z'
+  9	'-y+1/2, -x+1/2, z+1/2'
+ 10	'y+1/2, x+1/2, z+1/2'
+ 11	'y+1/2, -x+1/2, -z+1/2'
+ 12	'-y+1/2, x+1/2, -z+1/2'
+ 13	'x+1/2, -y+1/2, -z+1/2'
+ 14	'-x+1/2, y+1/2, -z+1/2'
+ 15	'-x+1/2, -y+1/2, z+1/2'
+ 16	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+O2-	-2
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cu1 Cu1+ 4 d 0.50000 0.00000 0.25000 1. 0 0.026(2) 
+Cu2 Cu1+ 2 b 0.50000 0.50000 0.00000 1. 0 0.021(4) 
+V1 V5+ 2 a 1.00000 0.00000 0.00000 1. 0 0.024(5) 
+O1 O2- 8 i 0.275(3) 0.275(3) 0.398(1) 1. 0 0.0049(32) 
+
+#End of data_418372-ICSD
+
+

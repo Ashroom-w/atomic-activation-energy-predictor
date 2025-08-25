@@ -1,0 +1,79 @@
+data_195213-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                195213
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Didysprosium Pentaoxotitanate'
+_chemical_formula_structural       'Dy2 (Ti O5)'
+_chemical_formula_sum              'Dy2 O5 Ti1'
+_publ_section_title
+;
+Crystal chemistry of the orthorhombic Ln2 Ti O5 compounds with Ln = 
+La, Pr, Nd, Sm, Gd, Tb and Dy
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2015 227 * 60 67 JSSCBI
+_publ_author_name
+;
+Aughterson, Robert D.;Lumpkin, Gregory R.;Thorogood, Gordon J.;Zhang, 
+Zhaoming;Gault, Baptiste;Cairney, Julie M.
+;
+_cell_length_a                     10.36718(9)
+_cell_length_b                     3.71741(3)
+_cell_length_c                     11.23068(9)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       432.82
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0288
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Dy3+	3
+O2-	-2
+Ti4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Dy1 Dy3+ 4 c 0.1358(1) 0.250 0.05770(7) 1. 0 0.0088(2) 
+Dy2 Dy3+ 4 c 0.38628(9) 0.750 0.22271(7) 1. 0 0.0104(2) 
+Ti1 Ti4+ 4 c 0.1746(3) 0.250 0.3812(4) 1. 0 0.0072(7) 
+O1 O2- 4 c 0.226(1) 0.250 0.526(1) 1. 0 0.056(5) 
+O2 O2- 4 c 0.4984(9) 0.250 0.606(1) 1. 0 0.009(2) 
+O3 O2- 4 c 0.2648(9) 0.250 0.889(1) 1. 0 0.011(1) 
+O4 O2- 4 c 0.0145(8) 0.250 0.3433(8) 1. 0 0.004(3) 
+O5 O2- 4 c 0.2590(9) 0.250 0.2319(9) 1. 0 0.002(3) 
+
+#End of data_195213-ICSD
+
+

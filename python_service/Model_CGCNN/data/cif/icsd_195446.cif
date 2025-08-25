@@ -1,0 +1,81 @@
+data_195446-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                195446
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Yttrium Trioxomanganate(III)'
+_chemical_formula_structural       'Y (Mn O3)'
+_chemical_formula_sum              'Mn1 O3 Y1'
+_publ_section_title
+;
+Spin reorientation behavior in Y Mn1-x Mx O3 (M = Ti, Fe, Ga; x = 0, 
+0.1)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Magnetism and Magnetic Materials' 2013 348 * 120 127 JMMMDC
+_publ_author_name
+;
+Sharma, Neetika;Das, A.;Prajapat, C.L.;Meena, S.S.
+;
+_cell_length_a                     6.1212(4)
+_cell_length_b                     6.1212(4)
+_cell_length_c                     11.4002(9)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  120.00
+_cell_volume                       369.93
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'P 63 c m'
+_symmetry_Int_Tables_number        185
+_refine_ls_R_factor_all            0.066
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, x-y, z+1/2'
+  2	'-x+y, y, z+1/2'
+  3	'-y, -x, z+1/2'
+  4	'x-y, x, z+1/2'
+  5	'y, -x+y, z+1/2'
+  6	'-x, -y, z+1/2'
+  7	'-x, -x+y, z'
+  8	'x-y, -y, z'
+  9	'y, x, z'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mn3+	3
+O2-	-2
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Y1 Y3+ 2 a 0.00000 0.00000 0.281(2) 1. 0 0.00419 
+Y2 Y3+ 4 b 0.33333 0.66666 0.236(2) 1. 0 0.00419 
+Mn1 Mn3+ 6 c 0.33884 0.00000 0.00000 1. 0 0.00338 
+O1 O2- 6 c 0.3075(14) 0.00000 0.165(2) 1. 0 0.00550 
+O2 O2- 6 c 0.6409(14) 0.00000 0.337(3) 1. 0 0.00550 
+O3 O2- 2 a 0.00000 0.00000 0.484(3) 1. 0 0.00448 
+O4 O2- 4 b 0.33333 0.66666 0.021(2) 1. 0 0.00448 
+
+#End of data_195446-ICSD
+
+

@@ -1,0 +1,124 @@
+data_78879-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                78879
+_audit_creation_date               1997/11/10
+_audit_update_record               1998/06/26
+_chemical_name_systematic          'Neodymium Copper Oxide (12/6/25)'
+_chemical_formula_structural       'Nd12 Cu6 O25'
+_chemical_formula_sum              'Cu6 Nd12 O25'
+_publ_section_title
+;
+Ein sauerstoffreiches Neodymcuprat: Hochdrucksynthese und 
+Kristallstruktur von Nd12 Cu6 O25 ("Nd2 Cu O4.17")
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1996 622 * 1314 1318 ZAACAB
+_publ_author_name
+;
+Steiner, C.;Andratschke, M.;Range, K.J.
+;
+_cell_length_a                     17.1280(60)
+_cell_length_b                     3.7288(6)
+_cell_length_c                     18.364(6)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   111.22(1)
+_cell_angle_gamma                  90.
+_cell_volume                       1093.33
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.0767
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2.33+	2.33
+Nd3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Nd1 Nd3+ 4 i 0.05285(1) 0.5 0.92838(1) 1. 0 
+Nd2 Nd3+ 4 i 0.26142(1) 0.5 0.09680(1) 1. 0 
+Nd3 Nd3+ 4 i 0.15124(1) 0.5 0.23416(1) 1. 0 
+Nd4 Nd3+ 4 i 0.46823(1) 0.5 0.26355(1) 1. 0 
+Nd5 Nd3+ 4 i 0.35576(1) 0.5 0.39759(1) 1. 0 
+Nd6 Nd3+ 4 i 0.16953(1) 0 0.42096(1) 1. 0 
+Cu1 Cu2.33+ 4 i 0.10383(3) 0 0.08076(3) 1. 0 
+Cu2 Cu2.33+ 4 i 0.31023(3) 0 0.24826(3) 1. 0 
+Cu3 Cu2.33+ 4 i 0.01639(3) 0.5 0.42478(3) 1. 0 
+O1 O2- 2 a 0 0 0 1. 0 
+O2 O2- 4 i 0.2104(2) 0 0.1575(2) 1. 0 
+O3 O2- 4 i 0.1031(2) 0.5 0.0812(7) 1. 0 
+O4 O2- 4 i 0.3294(2) 0.5 0.0117(2) 1. 0 
+O5 O2- 4 i 0.5285(2) 0.5 0.1678(2) 1. 0 
+O6 O2- 4 i 0.3122(2) 0.5 0.2470(2) 1. 0 
+O7 O2- 4 i 0.4139(2) 0 0.3361(2) 1. 0 
+O8 O2- 4 i 0.2231(2) 0 0.3156(2) 1. 0 
+O9 O2- 4 i 0.3783(2) 0 0.1581(2) 1. 0 
+O10 O2- 4 i 0.1127(2) 0.5 0.5116(2) 1. 0 
+O11 O2- 4 i 0.0168(2) 0 0.4122(2) 1. 0 
+O12 O2- 4 i 0.5715(2) 0 0.3117(2) 1. 0 
+O13 O2- 4 i 0.2519(2) 0.5 0.4430(2) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Nd1 Nd3+ 0.00562(7) 0.00684(10) 0.00574(8) 0 0.02331(6) 0
+Nd2 Nd3+ 0.00568(7) 0.00628(10) 0.00587(8) 0 0.00281(6) 0
+Nd3 Nd3+ 0.00529(7) 0.00493(9) 0.00489(8) 0 0.00151(6) 0
+Nd4 Nd3+ 0.00416(7) 0.00539(9) 0.00495(8) 0 0.00139(6) 0
+Nd5 Nd3+ 0.00924(7) 0.00524(9) 0.00826(8) 0 0.00546(6) 0
+Nd6 Nd3+ 0.00425(7) 0.00522(9) 0.00473(8) 0 0.00028(6) 0
+Cu1 Cu2.33+ 0.00314(15) 0.00198(18) 0.00463(17) 0 -.00199(13) 0
+Cu2 Cu2.33+ 0.00305(15) 0.00223(19) 0.00435(17) 0 -.00128(13) 0
+Cu3 Cu2.33+ 0.00401(17) 0.00282(21) 0.00534(18) 0 -.00096(14) 0
+O1 O2- 0.0040(14) 0.0083(20) 0.0175(19) 0 0.0034(13) 0
+O2 O2- 0.0057(11) 0.0108(15) 0.0052(12) 0 -0.0089(10) 0
+O3 O2- 0.0115(11) 0.0000(11) 0.0187(13) 0 0.0013(10) 0
+O4 O2- 0.0167(12) 0.0385(24) 0.0125(13) 0 0.01108(98) 0
+O5 O2- 0.0126(11) 0.0144(17) 0.0168(13) 0 0.01009(96) 0
+O6 O2- 0.0107(11) 0.0000(12) 0.0083(12) 0 -0.0063(10) 0
+O7 O2- 0.00001(98) 0.0048(13) 0.0118(13) 0 -.00754(96) 0
+O8 O2- 0.0123(12) 0.0138(16) 0.0057(12) 0 0.00017(97) 0
+O9 O2- 0.0108(11) 0.0118(16) 0.0162(14) 0 0.0071(10) 0
+O10 O2- 0.0088(12) 0.0200(18) 0.0050(13) 0 -0.0069(10) 0
+O11 O2- 0.0228(14) 0.0037(14) 0.0176(15) 0 0.0083(12) 0
+O12 O2- 0.0123(11) 0.0143(16) 0.0053(11) 0 0.00751(82) 0
+O13 O2- 0.0070(10) 0.0048(13) 0.0052(12) 0 -.00166(89) 0
+#End of data_78879-ICSD
+
+

@@ -1,0 +1,108 @@
+data_422492-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                422492
+_audit_creation_date               2013/02/01
+_chemical_name_systematic
+;
+Dipotassium Tin Tris(disulfate(VI))
+;
+_chemical_formula_structural       'K2 (Sn (S2 O7)3)'
+_chemical_formula_sum              'K2 O21 S6 Sn1'
+_publ_section_title
+;
+New compounds bearing [M (S2 O7)3](2-) anions (M = Si, Ge, Sn): 
+Syntheses and characterization of A2 [Si (S2 O7)3] (A = Na, K, Rb), 
+A2 [Ge (S2 O7)3] (A = Li, Na, K, Rb, Cs), A2 [Sn (S2 O7)3] (A = Na, 
+K), and the unique germanate Hg2 [Ge (S2 O7)3] Cl2 with
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2012 638 12-13 2053 2061 ZAACAB
+_publ_author_name
+;
+Logemann, C.;Witt, J.;Gunzelmann, D.;Senker, J.;Wickleder, M.S.
+;
+_cell_length_a                     9.81860(10)
+_cell_length_b                     9.81860(10)
+_cell_length_c                     10.6685(2)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  120.00
+_cell_volume                       890.7
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -3'
+_symmetry_Int_Tables_number        147
+_refine_ls_R_factor_all            0.0158
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, x, -z'
+  2	'y, -x+y, -z'
+  3	'-x, -y, -z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+K1+	1
+O2-	-2
+S6+	6
+Sn4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sn1 Sn4+ 2 c 0.0000 0.0000 0.740570(8) 1 0 0.01078(2) 
+K1 K1+ 2 d 0.3333 0.6667 0.94013(3) 1 0 0.01950(5) 
+K2 K1+ 2 d 0.6667 0.3333 0.63583(3) 1 0 0.01761(5) 
+S1 S6+ 6 g -0.27940(2) 0.05803(2) 0.843768(18) 1 0 0.01473(3) 
+O1 O2- 6 g 0.06380(8) 0.18925(7) 0.62882(6) 1 0 0.01894(11) 
+O2 O2- 6 g -0.13057(8) 0.05266(9) 0.85549(6) 1 0 0.02048(12) 
+S2 S6+ 6 g 0.19184(2) 0.35794(2) 0.645957(19) 1 0 0.01640(4) 
+O3 O2- 6 g -0.33782(7) -0.00217(7) 0.70084(6) 1 0 0.01615(9) 
+O4 O2- 6 g -0.24920(11) 0.21525(10) 0.83840(8) 1 0 0.03213(18) 
+O5 O2- 6 g 0.24898(10) 0.42817(9) 0.52721(7) 1 0 0.02874(15) 
+O6 O2- 6 g -0.39408(10) -0.04767(12) 0.92822(8) 1 0 0.0367(2) 
+O7 O2- 6 g 0.15201(10) 0.43652(9) 0.73818(8) 1 0 0.02834(15) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sn1 Sn4+ 0.00984(2) 0.00984(2) 0.01266(4) 0.00492(1) 0.000 0.000
+K1 K1+ 0.02083(8) 0.02083(8) 0.01683(12) 0.01042(4) 0.000 0.000
+K2 K1+ 0.02035(7) 0.02035(7) 0.01213(10) 0.01017(4) 0.000 0.000
+S1 S6+ 0.01532(7) 0.02012(8) 0.01272(7) 0.01183(6) 0.00029(5) -0.00141(6)
+O1 O2- 0.0214(3) 0.0129(2) 0.0193(3) 0.00617(19) -0.0078(2) 0.00197(18)
+O2 O2- 0.0212(3) 0.0318(3) 0.0175(3) 0.0200(2) -0.0066(2) -0.0105(2)
+S2 S6+ 0.02192(8) 0.01123(7) 0.01561(8) 0.00796(6) -0.00215(6) 0.00124(5)
+O3 O2- 0.0168(2) 0.0200(2) 0.0131(2) 0.0103(2) -0.00234(17) -0.00100(18)
+O4 O2- 0.0506(5) 0.0303(3) 0.0324(4) 0.0328(4) -0.0171(3) -0.0126(3)
+O5 O2- 0.0383(4) 0.0217(3) 0.0198(3) 0.0102(3) -0.0017(3) 0.0097(2)
+O6 O2- 0.0237(3) 0.0508(5) 0.0171(3) 0.0049(3) 0.0073(2) 0.0024(3)
+O7 O2- 0.0343(4) 0.0259(3) 0.0323(4) 0.0206(3) -0.0041(3) -0.0088(3)
+#End of data_422492-ICSD
+
+

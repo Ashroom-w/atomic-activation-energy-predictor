@@ -1,0 +1,78 @@
+data_95065-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                95065
+_audit_creation_date               2003/10/01
+_chemical_name_systematic          'Hexasodium Tetrathiomanganate'
+_chemical_formula_structural       'Na6 (Mn S4)'
+_chemical_formula_sum              'Mn1 Na6 S4'
+_publ_section_title
+;
+Magnetic properties of the ternary sulfide Na6 Mn S4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Alloys and Compounds' 2002 338 * 116 120 JALCEU
+_publ_author_name
+;
+Bronger, W.;Boehmer, M.;Mueller, P.
+;
+_cell_length_a                     8.996(1)
+_cell_length_b                     8.996(1)
+_cell_length_c                     6.951(1)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  120
+_cell_volume                       487.17
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 63 m c'
+_symmetry_Int_Tables_number        186
+_refine_ls_R_factor_all            0.03
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -x+y, z+1/2'
+  2	'x-y, -y, z+1/2'
+  3	'y, x, z+1/2'
+  4	'x-y, x, z+1/2'
+  5	'y, -x+y, z+1/2'
+  6	'-x, -y, z+1/2'
+  7	'x, x-y, z'
+  8	'-x+y, y, z'
+  9	'-y, -x, z'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mn2+	2
+Na1+	1
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Na1 Na1+ 6 c 0.145(2) 0.855(2) 0.542(4) 1. 0 1.2(7) 
+Na2 Na1+ 6 c 0.533(1) 0.467(1) 0.378(4) 1. 0 0.3(4) 
+Mn1 Mn2+ 2 b 0.3333 0.6667 0.250 1. 0 2.1(8) 
+S1 S2- 2 b 0.3333 0.6667 0.601(4) 1. 0 2.5(9) 
+S2 S2- 6 c 0.184(1) 0.816(1) 0.147(4) 1. 0 0.1(5) 
+
+#End of data_95065-ICSD
+
+

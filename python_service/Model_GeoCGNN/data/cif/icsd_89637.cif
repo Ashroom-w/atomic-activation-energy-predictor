@@ -1,0 +1,99 @@
+data_89637-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                89637
+_audit_creation_date               2002/04/01
+_audit_update_record               2003/04/01
+_chemical_name_systematic
+;
+Pentacopper Dioxide Bis(selenate(IV)) Dichloride
+;
+_chemical_formula_structural       'Cu5 O2 (Se O3)2 Cl2'
+_chemical_formula_sum              'Cl2 Cu5 O8 Se2'
+_chemical_name_mineral             Georgbokiite
+_publ_section_title
+;
+Crystal chemistry of inorganic compounds based on chains of 
+oxocentered tetrahedra. III. Crystal structure of georgbokiite, Cu5 
+O2 (Se O3)2 Cl2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie (1979-2010)' 1999 214 * 135 138 ZEKRDZ
+_publ_author_name
+;
+Krivovichev, S.V.;Shuvalov, R.R.;Semenova, T.F.;Filatov, S.K.
+;
+_cell_length_a                     6.030(1)
+_cell_length_b                     13.744(3)
+_cell_length_c                     5.562(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   95.75(1)
+_cell_angle_gamma                  90.
+_cell_volume                       458.64
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.043
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Cu2+	2
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu2+ 4 e 0.4304(2) 0.18954(8) 0.5552(2) 1. 0 
+Cu2 Cu2+ 2 b 0.5 0 0 1. 0 
+Cu3 Cu2+ 4 e 0.2593(2) 0.99640(8) 0.4868(2) 1. 0 
+Se1 Se4+ 4 e 0.0620(1) 0.13521(6) 0.8999(1) 1. 0 
+O1 O2- 4 e 0.5030(1) 0.0618(5) 0.6805(9) 1. 0 
+O2 O2- 4 e 0.2234(9) 0.0596(5) 0.0767(10) 1. 0 
+O3 O2- 4 e 0.027(1) 0.0728(5) 0.6330(9) 1. 0 
+O4 O2- 4 e 0.2469(10) 0.2216(4) 0.8163(10) 1. 0 
+Cl1 Cl1- 4 e 0.6712(4) 0.1750(2) 0.2657(3) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu2+ 0.0200(6) 0.0171(5) 0.0167(4) 0.0020(4) 0.0054(3) 0.0016(4)
+Cu2 Cu2+ 0.0155(7) 0.0206(8) 0.0130(5) 0.0030(6) 0.0028(4) 0.0025(5)
+Cu3 Cu2+ 0.0126(5) 0.0191(5) 0.0164(4) 0.0005(4) 0.0017(3) -0.0026(3)
+Se1 Se4+ 0.0134(4) 0.0174(4) 0.0143(3) 0.0009(3) 0.0024(2) 0.0003(3)
+O1 O2- 0.015(3) 0.020(3) 0.015(2) -0.002(2) 0.003(2) 0.000(2)
+O2 O2- 0.012(3) 0.026(3) 0.018(2) 0.002(2) 0.002(2) 0.003(2)
+O3 O2- 0.017(3) 0.017(3) 0.017(2) -0.002(2) 0.001(2) -0.003(2)
+O4 O2- 0.021(3) 0.019(3) 0.016(2) -0.003(3) 0.004(2) 0.003(2)
+Cl1 Cl1- 0.0208(11) 0.0239(10) 0.0187(8) 0.0027(8) 0.0053(7) 0.0025(7)
+#End of data_89637-ICSD
+
+

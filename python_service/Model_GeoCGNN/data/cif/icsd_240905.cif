@@ -1,0 +1,101 @@
+data_240905-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                240905
+_audit_creation_date               2008/08/01
+_chemical_name_systematic
+;
+Dilanthanum Copper Indium Pentaselenide
+;
+_chemical_formula_structural       'Cu In La2 Se5'
+_chemical_formula_sum              'Cu1 In1 La2 Se5'
+_publ_section_title
+;
+Dilanthanum copper indium pentaselenide, La2 Cu In Se5
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section E. Structure Reports Online'
+ 2007 63 10 i182 i182 ACSEBH
+_publ_author_name
+;
+Gulay, L.D.;Daszkiewicz, M.;Huch, M.R.;Pietraszko, A.
+;
+_cell_length_a                     12.051(2)
+_cell_length_b                     4.1223(8)
+_cell_length_c                     17.580(4)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       873.34
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.02
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+In3+	3
+La3+	3
+Se2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+La1 La3+ 4 c 0.47993(3) 0.2500 0.67902(2) 1 0 0.00840(10) 
+La2 La3+ 4 c 0.13680(3) 0.2500 0.59252(2) 1 0 0.00889(10) 
+In1 In3+ 4 c 0.19371(4) 0.2500 0.35994(3) 1 0 0.01362(12) 
+Cu1 Cu1+ 4 c 0.58400(8) 0.2500 0.50300(5) 1 0 0.0222(2) 
+Se1 Se2- 4 c 0.39751(5) 0.2500 0.42335(4) 1 0 0.00954(15) 
+Se2 Se2- 4 c 0.24095(5) 0.2500 0.77082(4) 1 0 0.01086(15) 
+Se3 Se2- 4 c 0.38864(5) 0.2500 0.96206(4) 1 0 0.00997(15) 
+Se4 Se2- 4 c 0.48589(5) 0.2500 0.19359(4) 1 0 0.00883(15) 
+Se5 Se2- 4 c 0.18170(5) 0.2500 0.11544(4) 1 0 0.00930(15) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+La1 La3+ 0.00886(19) 0.00760(19) 0.00873(19) 0.000 -0.00046(13) 0.000
+La2 La3+ 0.00796(19) 0.00757(19) 0.0111(2) 0.000 0.00015(14) 0.000
+In1 In3+ 0.0104(2) 0.0147(2) 0.0158(3) 0.000 -0.00293(18) 0.000
+Cu1 Cu1+ 0.0312(6) 0.0196(5) 0.0159(5) 0.000 0.0037(4) 0.000
+Se1 Se2- 0.0082(3) 0.0098(3) 0.0106(3) 0.000 -0.0007(2) 0.000
+Se2 Se2- 0.0107(3) 0.0117(3) 0.0101(3) 0.000 -0.0002(2) 0.000
+Se3 Se2- 0.0104(3) 0.0102(3) 0.0093(3) 0.000 0.0010(2) 0.000
+Se4 Se2- 0.0093(3) 0.0090(3) 0.0082(3) 0.000 -0.0004(2) 0.000
+Se5 Se2- 0.0074(3) 0.0088(3) 0.0118(3) 0.000 0.0009(2) 0.000
+#End of data_240905-ICSD
+
+

@@ -1,0 +1,89 @@
+data_5468-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                5468
+_audit_creation_date               2016/08/01
+_chemical_name_systematic
+;
+Disodium Calcium Dicarbonate - Beta-n
+;
+_chemical_formula_structural       'Na2 Ca (C O3)2'
+_chemical_formula_sum              'C2 Ca1 Na2 O6'
+_chemical_name_mineral             Nyerereite
+_publ_section_title
+;
+Hydrothermal synthesis and structure solution of Na2Ca(CO3)2: 
+"Synthetic analogue" of mineral nyerereite
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Crystal Growth and Design' 2016 16 4 1893 1902 CGDEFU
+_publ_author_name
+;
+Gavryushkin, Pavel N.;Thomas, Victor G.;Bolotina, Nadezhda 
+B.;Bakakin, Vladimir V.;Golovin, Alexander V.;Seryotkin, Yurii 
+V.;Fursenko, Dmitry A.;Litasov, Konstantin D.
+;
+_cell_length_a                     5.0356
+_cell_length_b                     8.722
+_cell_length_c                     12.246
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       537.85
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C m c m'
+_symmetry_Int_Tables_number        63
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z+1/2'
+  2	'-x, -y, z+1/2'
+  3	'-x, y, z'
+  4	'-x, -y, -z'
+  5	'x, -y, z+1/2'
+  6	'x, y, -z+1/2'
+  7	'x, -y, -z'
+  8	'x, y, z'
+  9	'-x+1/2, y+1/2, -z+1/2'
+ 10	'-x+1/2, -y+1/2, z+1/2'
+ 11	'-x+1/2, y+1/2, z'
+ 12	'-x+1/2, -y+1/2, -z'
+ 13	'x+1/2, -y+1/2, z+1/2'
+ 14	'x+1/2, y+1/2, -z+1/2'
+ 15	'x+1/2, -y+1/2, -z'
+ 16	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C4+	4
+Ca2+	2
+Na1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ca1 Ca2+ 4 c 0 .95521 .25 1 0 
+Na1 Na1+ 8 f .5 .80919 .09731 1 0 
+C1 C4+ 4 c .5 .12068 .25 1 0 
+C2 C4+ 4 a .5 .5 0 1 0 
+O1 O2- 8 g .22096 .69485 .25 1 0 
+O2 O2- 4 c 0.5 .97558 .25 1 0 
+#Position of  Element of O Is Undetermined.
+#End of data_5468-ICSD
+
+

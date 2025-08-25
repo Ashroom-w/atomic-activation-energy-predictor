@@ -1,0 +1,98 @@
+data_61049-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                61049
+_audit_creation_date               1986/12/03
+_audit_update_record               2004/10/01
+_chemical_name_systematic          'Hexacopper(I) Pentamolybdate'
+_chemical_formula_structural       'Cu6 (Mo5 O18)'
+_chemical_formula_sum              'Cu6 Mo5 O18'
+_publ_section_title
+;
+Synthese und Kristallstruktur von Cu6 Mo5 O18
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1985 531 * 140 146 ZAACAB
+_publ_author_name                  'Koop, M.;Mueller Buschbaum, H.'
+_cell_length_a                     18.884(19)
+_cell_length_b                     6.273(7)
+_cell_length_c                     15.259(23)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   130.40(5)
+_cell_angle_gamma                  90.
+_cell_volume                       1376.53
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.07
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Cu1 Cu1+ 8 f 0.2143(1) 0.1201(2) 0.3453(1) 1. 0 0 
+Cu2 Cu1+ 8 f 0.4970(1) 0.1964(3) 0.5889(1) 1. 0 0 
+Cu3 Cu1+ 8 f 0.3885(1) 0.1477(2) 0.3507(1) 1. 0 0 
+Mo1 Mo6+ 8 f 0.339 0.0820(1) 0.0968(1) 1. 0 0 
+Mo2 Mo6+ 8 f 0.1587(1) 0.1358(1) 0.0875(1) 1. 0 0 
+Mo3 Mo6+ 4 e 0 0.0677(1) 0.75 1. 0 0 
+O1 O2- 8 f 0.2456(4) 0.1328(10) 0.2390(5) 1. 0 0.95(7) 
+O2 O2- 8 f 0.2556(4) 0.0745(9) 0.5908(5) 1. 0 0.74(6) 
+O3 O2- 8 f 0.0951(4) 0.1526(8) 0.9084(4) 1. 0 0.60(5) 
+O4 O2- 8 f 0.0925(4) 0.0937(10) 0.5572(5) 1. 0 0.85(6) 
+O5 O2- 8 f 0.4115(4) 0.1508(10) 0.9306(5) 1. 0 0.95(7) 
+O6 O2- 8 f 0.2594(3) 0.1638(8) 0.9301(4) 1. 0 0.51(5) 
+O7 O2- 8 f 0.0647(4) 0.1035(10) 0.2352(5) 1. 0 0.96(7) 
+O8 O2- 8 f 0.4008(4) 0.1068(10) 0.5905(5) 1. 0 0.95(7) 
+O9 O2- 8 f 0.4203(4) 0.1660(9) 0.2484(5) 1. 0 0.69(6) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu1+ 0.0258(5) 0.0120(4) 0.0239(5) 0.0023(4) 0.0201(5) 0.0035(4)
+Cu2 Cu1+ 0.0154(4) 0.0329(7) 0.0219(5) -.0023(4) 0.0158(4) -.0002(5)
+Cu3 Cu1+ 0.0197(5) 0.0264(6) 0.0162(5) -.0029(4) 0.0123(4) -.0048(4)
+Mo1 Mo6+ 0.0049(2) 0.0055(2) 0.0062(2) 0.0005(1) 0.0041(1) 0.0009(1)
+Mo2 Mo6+ 0.0064(2) 0.0081(2) 0.0067(2) 0.0001(1) 0.0057(2) 0.0001(2)
+Mo3 Mo6+ 0.0052(2) 0.0071(3) 0.0047(2) 0 0.0030(2) 0
+#End of data_61049-ICSD
+
+

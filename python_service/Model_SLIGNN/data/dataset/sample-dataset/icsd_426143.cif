@@ -1,0 +1,95 @@
+data_426143-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                426143
+_audit_creation_date               2014/02/01
+_chemical_name_systematic          'Silicon Dioxide'
+_chemical_formula_structural       'Si O2'
+_chemical_formula_sum              'O2 Si1'
+_chemical_name_mineral             'Zeolite ITQ-50'
+_publ_section_title
+;
+Synthesis of a novel zeolite through a pressure-induced 
+reconstructive phase transition process
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Angewandte Chemie. International Edition' 2013 52 40 10458 10462 ACIEF5
+_publ_author_name
+;
+Jorda, Jose L.;Rey, Fernando;Sastre, German;Valencia, 
+Susana;Palomino, Miguel;Corma, Avelino;Segura, Alfredo;Errandonea, 
+Daniel;Lacomba, Raul;Manjon, Francisco J.;Gomis, Oscar;Kleppe, 
+Annette K.;Jephcoat, Andrew P.;Amboage, Monica;Rodriguez-Velamazan, 
+J.
+;
+_cell_length_a                     15.3423(10)
+_cell_length_b                     15.3423(10)
+_cell_length_c                     11.8106(8)
+_cell_angle_alpha                  90.00000
+_cell_angle_beta                   90.00000
+_cell_angle_gamma                  90.00000
+_cell_volume                       2780.05
+_cell_formula_units_Z              48
+_symmetry_space_group_name_H-M     'P 4/m b m'
+_symmetry_Int_Tables_number        127
+_refine_ls_R_factor_all            0.116
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'y+1/2, x+1/2, -z'
+  2	'-y+1/2, -x+1/2, -z'
+  3	'-y, x, -z'
+  4	'y, -x, -z'
+  5	'x+1/2, -y+1/2, -z'
+  6	'-x+1/2, y+1/2, -z'
+  7	'x, y, -z'
+  8	'-x, -y, -z'
+  9	'-y+1/2, -x+1/2, z'
+ 10	'y+1/2, x+1/2, z'
+ 11	'y, -x, z'
+ 12	'-y, x, z'
+ 13	'-x+1/2, y+1/2, z'
+ 14	'x+1/2, -y+1/2, z'
+ 15	'-x, -y, z'
+ 16	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Si1 Si4+ 16 l 0.0915(3) 0.7324(3) 0.1924(4) 1.00000 0 0.0620(14) 
+Si2 Si4+ 8 i 0.0315(3) 0.3244(3) 0.00000 1.00000 0 0.0620(14) 
+Si3 Si4+ 8 i 0.1743(3) 0.1836(4) 0.00000 1.00000 0 0.0620(14) 
+Si4 Si4+ 16 l 0.0246(3) 0.8604(3) 0.3702(4) 1.00000 0 0.0620(14) 
+O1 O2- 16 l 0.1301(6) 0.8072(6) 0.1099(6) 1.00000 0 0.0347(19) 
+O2 O2- 16 l 0.0444(7) 0.7755(6) 0.3024(8) 1.00000 0 0.0347(19) 
+O3 O2- 8 k 0.1762(7) 0.6762(7) 0.2181(13) 1.00000 0 0.0347(19) 
+O4 O2- 16 l 0.0278(6) 0.6721(6) 0.1166(7) 1.00000 0 0.0347(19) 
+O5 O2- 8 i 0.0830(7) 0.2308(7) 0.00000 1.00000 0 0.0347(19) 
+O6 O2- 4 g 0.0915(10) 0.4085(10) 0.00000 1.00000 0 0.0347(19) 
+O7 O2- 4 g 0.2393(11) 0.2607(11) 0.00000 1.00000 0 0.0347(19) 
+O8 O2- 16 l 0.0943(6) 0.9342(6) 0.3483(8) 1.00000 0 0.0347(19) 
+O9 O2- 8 j 0.0303(10) 0.8278(10) 0.50000 1.00000 0 0.0347(19) 
+
+#End of data_426143-ICSD
+
+

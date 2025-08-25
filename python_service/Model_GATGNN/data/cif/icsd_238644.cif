@@ -1,0 +1,85 @@
+data_238644-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238644
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Arsenic(III) Oxide - Alpha'
+_chemical_formula_structural       'As2 O3'
+_chemical_formula_sum              'As2 O3'
+_chemical_name_mineral             'Claudetite II - alpha'
+_publ_section_title
+;
+Cascade of high-pressure transitions of claudetite II and the first 
+polar phase of arsenic(III) oxide
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Crystal Growth and Design' 2015 15 8 3950 3954 CGDEFU
+_publ_author_name
+;
+Gunka, Piotr A.;Dranka, Maciej;Hanfland, Michael;Dziubek, Kamil 
+F.;Katrusiak, Andrzej;Zachara, Janusz
+;
+_cell_length_a                     7.9216(2)
+_cell_length_b                     4.50673(7)
+_cell_length_c                     8.7646(14)
+_cell_angle_alpha                  90
+_cell_angle_beta                   102.548(7)
+_cell_angle_gamma                  90
+_cell_volume                       305.42
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0431
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+As1 As3+ 4 e 0.68180(10) 0.22068(16) 0.1220(2) 1 0 0.0190(9) 
+As2 As3+ 4 e 0.38636(10) 0.18032(14) 0.3055(2) 1 0 0.0173(9) 
+O1 O2- 4 e 0.7243(10) 0.3740(16) 0.316(2) 1 0 0.036(8) 
+O2 O2- 4 e 0.4642(8) 0.1509(15) 0.1294(18) 1 0 0.032(7) 
+O3 O2- 4 e 0.1737(6) 0.0620(10) 0.2099(14) 1 0 0.0138(9) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+As1 As3+ 0.0144(4) 0.0196(4) 0.024(3) -0.0024(2) 0.0051(7) 0.0029(4)
+As2 As3+ 0.0156(4) 0.0120(3) 0.025(3) 0.0015(2) 0.0057(7) 0.0000(3)
+O1 O2- 0.043(4) 0.039(3) 0.03(3) -0.022(3) 0.010(8) -0.005(5)
+O2 O2- 0.011(2) 0.044(3) 0.04(2) 0.001(2) 0.006(6) -0.007(5)
+#End of data_238644-ICSD
+
+

@@ -1,0 +1,107 @@
+data_239023-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                239023
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Calcium Aluminium Catena-alumosilicate
+;
+_chemical_formula_structural       'Ca Al (Al Si) O6'
+_chemical_formula_sum              'Al2 Ca1 O6 Si1'
+_publ_section_title
+;
+Aluminum environments in synthetic Ca-Tschermak clinopyroxene (Ca Al 
+Al Si O6) from Rietveld refinement, 27Al NMR, and first-principles 
+calculations
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'American Mineralogist' 2015 100 10 2219 2230 AMMIAY
+_publ_author_name
+;
+Flemming, Roberta L.;Terskikh, Victor V.;Ye, Eric
+;
+_cell_length_a                     9.6146
+_cell_length_b                     8.6547
+_cell_length_c                     5.2761
+_cell_angle_alpha                  90.0000
+_cell_angle_beta                   106.0801
+_cell_angle_gamma                  90.0000
+_cell_volume                       421.85
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1'
+_symmetry_Int_Tables_number        1
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+Ca2+	2
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Al1 Al3+ 1 a 0.28740 0.09783 0.21375 1.00 0 0.00325 
+O1 O2- 1 a 0.10450 0.08223 0.12475 1.00 0 0.00186 
+O2 O2- 1 a 0.36433 0.26783 0.31116 1.00 0 0.00232 
+O3 O2- 1 a 0.35279 0.01979 0.97765 1.00 0 0.00467 
+Al2 Al3+ 1 a 0.78740 0.59783 0.21375 1.00 0 0.00325 
+O4 O2- 1 a 0.60450 0.58223 0.12475 1.00 0 0.00186 
+O5 O2- 1 a 0.86433 0.76783 0.31116 1.00 0 0.00232 
+O6 O2- 1 a 0.85279 0.51979 0.97765 1.00 0 0.00467 
+Al3 Al3+ 1 a 0.71260 0.09783 0.28625 1.00 0 0.00325 
+O7 O2- 1 a 0.89550 0.08223 0.37525 1.00 0 0.00186 
+O8 O2- 1 a 0.63567 0.26783 0.18884 1.00 0 0.00232 
+O9 O2- 1 a 0.64721 0.01979 0.52235 1.00 0 0.00467 
+Si1 Si4+ 1 a 0.21260 0.59783 0.28625 1.00 0 0.00325 
+O10 O2- 1 a 0.39550 0.58223 0.37525 1.00 0 0.00186 
+O11 O2- 1 a 0.13567 0.76783 0.18884 1.00 0 0.00232 
+O12 O2- 1 a 0.14721 0.51979 0.52235 1.00 0 0.00467 
+Si2 Si4+ 1 a 0.71260 0.90217 0.78625 1.00 0 0.00325 
+O13 O2- 1 a 0.89550 0.91777 0.87525 1.00 0 0.00186 
+O14 O2- 1 a 0.63567 0.73217 0.68884 1.00 0 0.00232 
+O15 O2- 1 a 0.64721 0.98021 0.02235 1.00 0 0.00467 
+Al4 Al3+ 1 a 0.21260 0.40217 0.78625 1.00 0 0.00325 
+O16 O2- 1 a 0.39550 0.41777 0.87525 1.00 0 0.00186 
+O17 O2- 1 a 0.13567 0.23217 0.68884 1.00 0 0.00232 
+O18 O2- 1 a 0.14721 0.48021 0.02235 1.00 0 0.00467 
+Si3 Si4+ 1 a 0.28740 0.90217 0.71375 1.00 0 0.00325 
+O19 O2- 1 a 0.10450 0.91777 0.62475 1.00 0 0.00186 
+O20 O2- 1 a 0.36433 0.73217 0.81116 1.00 0 0.00232 
+O21 O2- 1 a 0.35279 0.98021 0.47765 1.00 0 0.00467 
+Si4 Si4+ 1 a 0.78740 0.40217 0.71375 1.00 0 0.00325 
+O22 O2- 1 a 0.60450 0.41777 0.62475 1.00 0 0.00186 
+O23 O2- 1 a 0.86433 0.23217 0.81116 1.00 0 0.00232 
+O24 O2- 1 a 0.85279 0.48021 0.47765 1.00 0 0.00467 
+Al5 Al3+ 1 a 0.00000 0.90961 0.25000 1.00 0 0.00029 
+Ca1 Ca2+ 1 a 0.00000 0.31084 0.25000 1.00 0 0.00739 
+Al6 Al3+ 1 a 0.50000 0.40961 0.25000 1.00 0 0.00029 
+Ca2 Ca2+ 1 a 0.50000 0.81084 0.25000 1.00 0 0.00739 
+Al7 Al3+ 1 a 0.00000 0.09039 0.75000 1.00 0 0.00029 
+Ca3 Ca2+ 1 a 0.00000 0.68916 0.75000 1.00 0 0.00739 
+Al8 Al3+ 1 a 0.50000 0.59039 0.75000 1.00 0 0.00029 
+Ca4 Ca2+ 1 a 0.50000 0.18916 0.75000 1.00 0 0.00739 
+
+#End of data_239023-ICSD
+
+

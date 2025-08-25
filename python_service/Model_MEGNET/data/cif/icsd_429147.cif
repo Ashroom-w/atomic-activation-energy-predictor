@@ -1,0 +1,97 @@
+data_429147-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                429147
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Tetrarubidium Pentathiodialuminate'
+_chemical_formula_structural       'Rb4 (Al2 S5)'
+_chemical_formula_sum              'Al2 Rb4 S5'
+_publ_section_title
+;
+Synthesis and crystal structures of Rb4 Al2 S5 and Cs4 In2 S5
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2015 641 3-4 549 556 ZAACAB
+_publ_author_name
+;
+Winkler, Verena;Schlosser, Marc;Pfitzner, Arno
+;
+_cell_length_a                     11.4450(5)
+_cell_length_b                     11.4605(6)
+_cell_length_c                     9.5727(4)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       1255.6
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n a 21'
+_symmetry_Int_Tables_number        33
+_refine_ls_R_factor_all            0.0335
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z+1/2'
+  3	'-x, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+Rb1+	1
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+S1 S2- 4 a 0.00795(14) 0.24554(19) 0.40448(18) 1.000 0 0.0139(6) 
+S2 S2- 4 a 0.08959(15) 0.12420(17) 0.04931(18) 1.000 0 0.0112(6) 
+S3 S2- 4 a 0.20761(16) 0.38897(18) 0.14294(18) 1.000 0 0.0103(5) 
+S4 S2- 4 a 0.23710(15) 0.78610(19) 0.27922(18) 1.000 0 0.0109(5) 
+S5 S2- 4 a 0.39793(15) 0.11906(17) 0.07217(18) 1.000 0 0.0118(6) 
+Al1 Al3+ 4 a 0.03985(17) 0.2799(2) 0.1809(2) 1.000 0 0.0092(6) 
+Al2 Al3+ 4 a 0.25036(16) 0.2369(2) 0.0000(2) 1.000 0 0.0083(7) 
+Rb1 Rb1+ 4 a 0.01859(6) 0.60890(7) 0.23521(7) 1.000 0 0.0176(2) 
+Rb2 Rb1+ 4 a 0.05309(6) 0.07676(7) 0.71373(8) 1.000 0 0.0180(2) 
+Rb3 Rb1+ 4 a 0.25394(6) 0.07407(7) 0.36700(8) 1.000 0 0.0153(3) 
+Rb4 Rb1+ 4 a 0.25637(5) 0.38895(6) 0.47462(7) 1.000 0 0.0104(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+S1 S2- 0.0116(8) 0.0243(14) 0.0059(9) -0.0030(9) -0.0002(7) 0.0009(8)
+S2 S2- 0.0116(9) 0.0096(11) 0.0124(9) -0.0019(8) 0.0028(7) -0.0023(8)
+S3 S2- 0.0132(9) 0.0103(11) 0.0075(8) -0.0021(8) 0.0020(7) -0.0020(8)
+S4 S2- 0.0125(9) 0.0131(11) 0.0071(8) -0.0008(8) 0.0001(7) 0.0021(9)
+S5 S2- 0.0106(9) 0.0131(11) 0.0118(9) -0.0002(8) -0.0045(7) 0.0022(8)
+Al1 Al3+ 0.0109(10) 0.0098(13) 0.0070(10) 0.0006(9) 0.0001(8) 0.0005(9)
+Al2 Al3+ 0.0085(11) 0.0105(13) 0.0059(12) -0.0009(9) 0.0005(8) 0.0009(10)
+Rb1 Rb1+ 0.0125(3) 0.0170(4) 0.0232(4) -0.0009(3) -0.0038(3) -0.0049(4)
+Rb2 Rb1+ 0.0172(4) 0.0212(4) 0.0156(4) -0.0020(3) -0.0050(4) -0.0036(4)
+Rb3 Rb1+ 0.0186(4) 0.0160(5) 0.0113(4) 0.0025(3) 0.0017(3) 0.0014(4)
+Rb4 Rb1+ 0.0113(4) 0.0135(4) 0.0065(3) 0.0000(3) 0.0000(3) 0.0001(4)
+#End of data_429147-ICSD
+
+

@@ -1,0 +1,81 @@
+data_29275-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                29275
+_audit_creation_date               1980/01/01
+_audit_update_record               2012/08/01
+_chemical_name_systematic          'Dicopper Diindium Oxide'
+_chemical_formula_structural       'Cu2 In2 O5'
+_chemical_formula_sum              'Cu2 In2 O5'
+_publ_section_title
+;
+Die Kristallstruktur des Kupfer - Indium - Oxids, Cu2 In2 O5
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1968 24 * 388 391 ACBCAR
+_publ_author_name                  'Bergerhoff, G.;Kasper, H.'
+_cell_length_a                     13.4
+_cell_length_b                     13.4
+_cell_length_c                     3.28
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  133.
+_cell_volume                       430.74
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 1 2'
+_symmetry_Int_Tables_number        3
+_refine_ls_R_factor_all            0.092
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+In3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+In1 In3+ 2 e 0.5047(3) 0.6736(4) 0.1383 1. 0 0.78 
+In2 In3+ 2 e 0.0051(2) 0.1684(3) 0.0451(7) 1. 0 0.46 
+In3 In3+ 2 e 0.6701(2) 0.0066(3) 0.626(1) 1. 0 0.35 
+In4 In3+ 2 e 0.1705(2) 0.5036(3) 0.557(1) 1. 0 0.31 
+Cu1 Cu2+ 2 e 0.3918(4) 0.8390(7) 0.202(2) 1. 0 0.51 
+Cu2 Cu2+ 2 e 0.8943(4) 0.3409(6) 0.044(2) 1. 0 0.42 
+Cu3 Cu2+ 2 e 0.8420(5) 0.8908(6) 0.501(2) 1. 0 0.27 
+Cu4 Cu2+ 2 e 0.3395(5) 0.3962(6) 0.694(2) 1. 0 0.29 
+O1 O2- 2 e 0.741(2) 0.141(3) 0.122(9) 1. 0 0.2 
+O2 O2- 2 e 0.248(1) 0.651(2) 0.072(8) 1. 0 0.1 
+O3 O2- 2 e 0.643(1) 0.733(2) 0.662(7) 1. 0 0.5 
+O4 O2- 2 e 0.149(2) 0.260(3) 0.551(9) 1. 0 0.7 
+O5 O2- 2 e 0.552(1) 0.862(2) 0.123(7) 1. 0 0.1 
+O6 O2- 2 e 0.058(3) 0.362(4) 0.066(12) 1. 0 0.7 
+O7 O2- 2 e 0.856(1) 0.056(2) 0.583(7) 1. 0 0.3 
+O8 O2- 2 e 0.349(2) 0.534(3) 0.611(10) 1. 0 0.7 
+O9 O2- 1 b 0.5 0 0.561(21) 1. 0 0.6 
+O10 O2- 1 c 0 0.5 0.608(20) 1. 0 0.5 
+O11 O2- 1 d 0.5 0.5 0.101(29) 1. 0 0.3 
+O12 O2- 1 a 0 0 0.141(8) 1. 0 0.1 
+
+#End of data_29275-ICSD
+
+

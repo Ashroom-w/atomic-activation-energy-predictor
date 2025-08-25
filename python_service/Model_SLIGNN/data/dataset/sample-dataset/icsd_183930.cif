@@ -1,0 +1,82 @@
+data_183930-ICSD
+#?2016 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                183930
+_audit_creation_date               2012/08/01
+_audit_update_record               2016/02/01
+_chemical_name_systematic          'Dilithium Tetraborate'
+_chemical_formula_structural       'Li2 (B4 O7)'
+_chemical_formula_sum              'B4 Li2 O7'
+_publ_section_title
+;
+Study of glass-nanocomposite and glass-ceramic containing 
+ferroelectric phase
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Chemistry and Physics' 2012 133 69 77 MCHPDR
+_publ_author_name
+;
+Abdel Khalek, E.K.;Mohamed, E.A.;Salem, S.M.;Ebrahim, F.M.;Kashif, I.
+;
+_cell_length_a                     9.4608
+_cell_length_b                     9.4608
+_cell_length_c                     10.2768
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       919.84
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'I 41 c d'
+_symmetry_Int_Tables_number        110
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y, -x+.5, z+.75'
+  2	'-y, x+.5, z+.25'
+  3	'x, -y, z+.5'
+  4	'-x, -y, z'
+  5	'y, x+.5, z+.75'
+  6	'y, -x+.5, z+.25'
+  7	'-x, y, z+.5'
+  8	'x, y, z'
+  9	'-y+.5, -x, z+.25'
+ 10	'-y+.5, x, z+.75'
+ 11	'x+.5, -y+.5, z'
+ 12	'-x+.5, -y+.5, z+.5'
+ 13	'y+.5, x, z+.25'
+ 14	'y+.5, -x, z+.75'
+ 15	'-x+.5, y+.5, z'
+ 16	'x+.5, y+.5, z+.5'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Li1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Li1 Li1+ 16 b 0.21102 0.26737 0.85901 1. 0 
+B1 B3+ 16 b 0.08663 0.16475 0.22896 1. 0 
+B2 B3+ 16 b 0.18005 -0.06861 0.11834 1. 0 
+O1 O2- 16 b 0.14193 0.28504 0.25570 1. 0 
+O2 O2- 16 b 0.17140 0.01104 0.14720 1. 0 
+O3 O2- 16 b -0.06105 0.15917 0.18006 1. 0 
+#Position of  Element of O Is Undetermined.
+#End of data_183930-ICSD
+
+

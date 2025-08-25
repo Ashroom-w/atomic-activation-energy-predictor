@@ -1,0 +1,106 @@
+data_61032-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                61032
+_audit_creation_date               1986/12/03
+_audit_update_record               2012/08/01
+_chemical_name_systematic          'Tetracopper(I) Pentamolybdate'
+_chemical_formula_structural       'Cu4 (Mo5 O17)'
+_chemical_formula_sum              'Cu4 Mo5 O17'
+_publ_section_title
+;
+Zur Kenntnis eines neuen Kupfermolybdats: Cu4 Mo5 O17
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1985 530 * 7 15 ZAACAB
+_publ_author_name                  'Koop, M.;Mueller Buschbaum, H.'
+_cell_length_a                     6.782(2)
+_cell_length_b                     9.573(3)
+_cell_length_c                     10.948(3)
+_cell_angle_alpha                  107.03(4)
+_cell_angle_beta                   88.40(9)
+_cell_angle_gamma                  111.02(4)
+_cell_volume                       632.02
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.064
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Cu1 Cu1+ 2 i 0.5443(3) 0.2898(2) 0.0787(2) 1. 0 0 
+Cu2 Cu1+ 2 i 0.6867(3) 0.9009(2) 0.2949(2) 1. 0 0 
+Cu3 Cu1+ 2 i 0.3018(3) 0.2224(2) 0.4444(2) 1. 0 0 
+Cu4 Cu1+ 2 i 0.7732(3) 0.4573(2) 0.3804(2) 1. 0 0 
+Mo1 Mo6+ 2 i 0.9830(1) 0.2087(1) 0.1995(1) 1. 0 0 
+Mo2 Mo6+ 2 i 0.2421(1) 0.9605(1) 0.1485(1) 1. 0 0 
+Mo3 Mo6+ 2 i 0.3499(1) 0.5574(1) 0.3279(1) 1. 0 0 
+Mo4 Mo6+ 2 i 0.1277(1) 0.8104(1) 0.3877(1) 1. 0 0 
+Mo5 Mo6+ 2 i 0.8662(1) 0.6230(1) 0.0271(1) 1. 0 0 
+O1 O2- 2 i 0.920(1) 0.014(1) 0.206(1) 1. 0 1.01(10) 
+O2 O2- 2 i 0.883(1) 0.830(1) 0.412(1) 1. 0 1.33(12) 
+O3 O2- 2 i 0.291(1) 0.150(1) 0.130(1) 1. 0 0.69(9) 
+O4 O2- 2 i 0.947(1) 0.164(1) 0.011(1) 1. 0 0.63(9) 
+O5 O2- 2 i 0.274(1) 0.005(1) 0.328(1) 1. 0 0.92(9) 
+O6 O2- 2 i 0.735(1) 0.099(1) 0.463(1) 1. 0 1.13(10) 
+O7 O2- 2 i 0.755(1) 0.247(1) 0.234(1) 1. 0 0.97(10) 
+O8 O2- 2 i 0.458(1) 0.919(1) 0.098(1) 1. 0 1.43(12) 
+O9 O2- 2 i 0.163(1) 0.331(1) 0.346(1) 1. 0 0.83(9) 
+O10 O2- 2 i 0.642(1) 0.662(1) 0.067(1) 1. 0 1.33(12) 
+O11 O2- 2 i 0.161(1) 0.417(1) 0.156(1) 1. 0 0.64(9) 
+O12 O2- 2 i 0.810(1) 0.431(1) 0.037(1) 1. 0 0.71(9) 
+O13 O2- 2 i 0.404(1) 0.746(1) 0.301(1) 1. 0 1.09(10) 
+O14 O2- 2 i 0.557(1) 0.500(1) 0.268(1) 1. 0 1.18(11) 
+O15 O2- 2 i 0.054(1) 0.598(1) 0.369(1) 1. 0 0.98(10) 
+O16 O2- 2 i 0.052(1) 0.749(1) 0.176(1) 1. 0 0.75(9) 
+O17 O2- 2 i 0.413(1) 0.615(1) 0.497(1) 1. 0 0.76(9) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu1+ 0.0172(7) 0.0233(8) 0.0592(13) 0.0173(8) 0.0186(8) 0.0067(6)
+Cu2 Cu1+ 0.0168(6) 0.0188(7) 0.0364(9) 0.0155(7) 0.0083(6) 0.0013(5)
+Cu3 Cu1+ 0.0263(7) 0.0154(6) 0.0150(6) 0.0039(5) -.0013(5) 0.0002(5)
+Cu4 Cu1+ 0.0190(7) 0.0210(7) 0.0368(9) 0.0146(7) 0.0152(6) 0.0065(6)
+Mo1 Mo6+ 0.0084(3) 0.0066(3) 0.0058(3) 0.0027(2) 0.0003(2) 0.0017(2)
+Mo2 Mo6+ 0.0077(3) 0.0062(3) 0.0062(3) 0.0023(2) 0.0000(2) 0.0013(2)
+Mo3 Mo6+ 0.0073(3) 0.0068(3) 0.0069(3) 0.0022(2) -.0004(2) 0.0015(2)
+Mo4 Mo6+ 0.0102(3) 0.0077(3) 0.0060(3) 0.0025(2) 0.0011(2) 0.0036(2)
+Mo5 Mo6+ 0.0075(3) 0.0057(3) 0.0052(3) 0.0023(2) -.0006(2) 0.0007(2)
+#End of data_61032-ICSD
+
+

@@ -1,0 +1,111 @@
+data_289992-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                289992
+_audit_creation_date               2013/08/01
+_chemical_name_systematic
+;
+Decacalcium Hexakis(phosphate(V)) Carbonate
+;
+_chemical_formula_structural       'Ca10 (P O4)6 (C O3)'
+_chemical_formula_sum              'C1 Ca10 O27 P6'
+_chemical_name_mineral             'Hydroxylapatite, carbonated'
+_publ_section_title
+;
+Periodic ab initio bulk investigation of hydroxylapatite and type A 
+carbonated apatite with both pseudopotential and all-electron basis 
+sets for calcium atoms
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'American Mineralogist' 2013 98 2-3 410 416 AMMIAY
+_publ_author_name
+;
+Ulian, G.;Valdre, G.;Corno, G.M.;Ugliengo, P.
+;
+_cell_length_a                     9.5816(0)
+_cell_length_b                     9.7640(0)
+_cell_length_c                     6.8769(0)
+_cell_angle_alpha                  89.2844(0)
+_cell_angle_beta                   89.8315(0)
+_cell_angle_gamma                  121.9209(0)
+_cell_volume                       546
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P 1'
+_symmetry_Int_Tables_number        1
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C4+	4
+Ca2+	2
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+C1 C4+ 1 a 0.9972 0.9964 0.4892 1.0000 0 
+Ca1 Ca2+ 1 a 0.3451 0.6621 0.0225 1.0000 0 
+Ca2 Ca2+ 1 a 0.6667 0.3227 0.4905 1.0000 0 
+Ca3 Ca2+ 1 a 0.6423 0.3223 0.9894 1.0000 0 
+Ca4 Ca2+ 1 a 0.3306 0.6699 0.5165 1.0000 0 
+Ca5 Ca2+ 1 a 0.2320 0.9804 0.2421 1.0000 0 
+Ca6 Ca2+ 1 a 0.7426 0.0182 0.7633 1.0000 0 
+Ca7 Ca2+ 1 a 0.0031 0.2803 0.2524 1.0000 0 
+Ca8 Ca2+ 1 a 0.7471 0.7527 0.2595 1.0000 0 
+Ca9 Ca2+ 1 a 0.2565 0.2579 0.7574 1.0000 0 
+Ca10 Ca2+ 1 a 0.9836 0.7153 0.7637 1.0000 0 
+O1 O2- 1 a 0.3288 0.4750 0.2553 1.0000 0 
+O2 O2- 1 a 0.6795 0.5306 0.7640 1.0000 0 
+O3 O2- 1 a 0.5234 0.8409 0.2670 1.0000 0 
+O4 O2- 1 a 0.1609 0.6576 0.2520 1.0000 0 
+O5 O2- 1 a 0.8419 0.3275 0.7587 1.0000 0 
+O6 O2- 1 a 0.4856 0.1595 0.7375 1.0000 0 
+O7 O2- 1 a 0.5901 0.4652 0.2503 1.0000 0 
+O8 O2- 1 a 0.4181 0.5403 0.7737 1.0000 0 
+O9 O2- 1 a 0.5196 0.1031 0.2158 1.0000 0 
+O10 O2- 1 a 0.8731 0.4192 0.1782 1.0000 0 
+O11 O2- 1 a 0.1257 0.5889 0.8031 1.0000 0 
+O12 O2- 1 a 0.4594 0.8895 0.8165 1.0000 0 
+O13 O2- 1 a 0.3419 0.2523 0.0752 1.0000 0 
+O14 O2- 1 a 0.6543 0.7487 0.5748 1.0000 0 
+O15 O2- 1 a 0.7554 0.0828 0.0874 1.0000 0 
+O16 O2- 1 a 0.9470 0.7097 0.1257 1.0000 0 
+O17 O2- 1 a 0.0999 0.3915 0.5619 1.0000 0 
+O18 O2- 1 a 0.2996 0.9009 0.5451 1.0000 0 
+O19 O2- 1 a 0.6760 0.7594 0.9353 1.0000 0 
+O20 O2- 1 a 0.3435 0.2512 0.4385 1.0000 0 
+O21 O2- 1 a 0.2244 0.9376 0.8881 1.0000 0 
+O22 O2- 1 a 0.0796 0.3226 0.9193 1.0000 0 
+O23 O2- 1 a 0.9074 0.5777 0.4647 1.0000 0 
+O24 O2- 1 a 0.7219 0.1057 0.4438 1.0000 0 
+O25 O2- 1 a 0.0096 0.8729 0.4995 1.0000 0 
+O26 O2- 1 a 0.9927 0.0649 0.6456 1.0000 0 
+O27 O2- 1 a 0.9883 0.0420 0.3136 1.0000 0 
+P1 P5+ 1 a 0.3976 0.3627 0.2560 1.0000 0 
+P2 P5+ 1 a 0.6098 0.6428 0.7612 1.0000 0 
+P3 P5+ 1 a 0.6270 0.0284 0.2528 1.0000 0 
+P4 P5+ 1 a 0.9739 0.5942 0.2567 1.0000 0 
+P5 P5+ 1 a 0.0310 0.4039 0.7605 1.0000 0 
+P6 P5+ 1 a 0.3663 0.9728 0.7462 1.0000 0 
+
+#End of data_289992-ICSD
+
+

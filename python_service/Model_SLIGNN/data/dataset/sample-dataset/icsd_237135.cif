@@ -1,0 +1,117 @@
+data_237135-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                237135
+_audit_creation_date               2015/02/01
+_chemical_name_systematic
+;
+Tetraaluminium Diiron Pentasilicate
+;
+_chemical_formula_structural       'Al4 Fe2 Si5 O18'
+_chemical_formula_sum              'Al4 Fe2 O18 Si5'
+_chemical_name_mineral             'Cordierite, ferroan'
+_publ_section_title
+;
+Structural investigations of the two polymorphs of synthetic Fe-
+cordierite and Raman spectroscopy of hexagonal Fe-cordierite
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Mineralogy and Petrology' 2014 108 4 469 478 MIPEE9
+_publ_author_name
+;
+Haefeker, Udo;Kaindl, Reinhard;Tropper, Peter;Krueger, 
+Hannes;Kahlenberg, Volker;Orlova, Maria
+;
+_cell_length_a                     17.2306(2)
+_cell_length_b                     9.82390(10)
+_cell_length_c                     9.28920(10)
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       1572.39
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C c c m'
+_symmetry_Int_Tables_number        66
+_refine_ls_R_factor_all            0.0448
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, z+1/2'
+  2	'x, -y, z+1/2'
+  3	'x, y, -z'
+  4	'-x, -y, -z'
+  5	'x, -y, -z+1/2'
+  6	'-x, y, -z+1/2'
+  7	'-x, -y, z'
+  8	'x, y, z'
+  9	'-x+1/2, y+1/2, z+1/2'
+ 10	'x+1/2, -y+1/2, z+1/2'
+ 11	'x+1/2, y+1/2, -z'
+ 12	'-x+1/2, -y+1/2, -z'
+ 13	'x+1/2, -y+1/2, -z+1/2'
+ 14	'-x+1/2, y+1/2, -z+1/2'
+ 15	'-x+1/2, -y+1/2, z'
+ 16	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+Fe2+	2
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Fe1 Fe2+ 8 g 0.16316(11) 0.5 0.25 1 0 0.0135(4) 
+Si1 Si4+ 8 l 0.63450(19) 0.7350(3) 0 1 0 0.0111(8) 
+Si2 Si4+ 8 l 0.69041(18) 0.5781(3) 0.5 1 0 0.0123(8) 
+Al1 Al3+ 8 l 0.0488(2) 0.6934(3) 0 1 0 0.0107(8) 
+Si3 Si4+ 4 b 0 0.5 0.25 1 0 0.0130(13) 
+Al2 Al3+ 8 k 0.75 0.75 0.2497(5) 1 0 0.0119(9) 
+O1 O2- 16 m 0.7443(3) 0.6050(6) 0.3597(6) 1 0 0.0149(15) 
+O2 O2- 16 m 0.6734(3) 0.8056(6) 0.1434(7) 1 0 0.0180(18) 
+O3 O2- 16 m 0.0611(3) 0.5866(5) 0.1518(6) 1 0 0.0130(14) 
+O4 O2- 8 l 0.5423(5) 0.7476(7) 0 1 0 0.0146(19) 
+O5 O2- 8 l 0.6621(4) 0.5739(9) 0 1 0 0.017(2) 
+O6 O2- 8 l 0.6221(5) 0.6865(9) 0.5 1 0 0.024(3) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Fe1 Fe2+ 0.0115(7) 0.0132(7) 0.0158(4) 0 0 -0.0003(6)
+Si1 Si4+ 0.0164(14) 0.0077(12) 0.0092(15) 0.0009(10) 0 0
+Si2 Si4+ 0.0112(12) 0.0116(13) 0.0142(15) -0.0018(10) 0 0
+Al1 Al3+ 0.0145(15) 0.0101(13) 0.0076(14) -0.0006(10) 0 0
+Si3 Si4+ 0.0115(19) 0.017(2) 0.010(2) 0 0 0
+Al2 Al3+ 0.0128(15) 0.0108(16) 0.0121(13) 0.0006(12) 0 0
+O1 O2- 0.016(2) 0.015(3) 0.014(3) 0.0017(19) -0.002(2) -0.001(2)
+O2 O2- 0.013(3) 0.018(3) 0.023(3) 0.007(2) -0.003(2) -0.001(2)
+O3 O2- 0.015(2) 0.018(3) 0.007(2) 0.004(2) 0.0003(18) 0.0027(18)
+O4 O2- 0.013(3) 0.014(3) 0.017(4) -0.003(2) 0 0
+O5 O2- 0.013(3) 0.021(4) 0.016(4) -0.008(3) 0 0
+O6 O2- 0.013(4) 0.019(4) 0.039(6) 0.005(3) 0 0
+#End of data_237135-ICSD
+
+

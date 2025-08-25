@@ -1,0 +1,99 @@
+data_420328-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                420328
+_audit_creation_date               2011/08/01
+_chemical_name_systematic          'Pentarubidium Tetraaoxogallate'
+_chemical_formula_structural       'Rb5 (Ga O4)'
+_chemical_formula_sum              'Ga1 O4 Rb5'
+_publ_section_title
+;
+Crystal structures of new alkali metal-rich oxometallates: Rubidium 
+aluminate tetrahydroxide, Rb9 (Al O4) (O H)4, rubidium orthogallate, 
+Rb5 Ga O4, cesium bis-chromate(IV) oxide, Cs10 (Cr O4)2 O, and cesium 
+diindate, Cs8 In2 O7
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Naturforschung, B: Chemical Sciences'
+ 2010 65 12 1416 1426 ZNBSEN
+_publ_author_name                  'Bender, J.;Wohlfart, A.;Hoch, C.'
+_cell_length_a                     6.9318(5)
+_cell_length_b                     21.309(2)
+_cell_length_c                     11.7402(14)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       1734.14
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P b c a'
+_symmetry_Int_Tables_number        61
+_refine_ls_R_factor_all            0.0423
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z+1/2'
+  3	'-x+1/2, y+1/2, z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'x+1/2, -y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ga3+	3
+O2-	-2
+Rb1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 8 c 0.07368(17) 0.37004(6) 0.20344(10) 1 0 0.0192(3) 
+Rb2 Rb1+ 8 c 0.07714(19) 0.00375(6) 0.13911(11) 1 0 0.0244(3) 
+Rb3 Rb1+ 8 c 0.08460(18) 0.06608(5) 0.42801(10) 1 0 0.0188(3) 
+Rb4 Rb1+ 8 c 0.37989(19) 0.25538(6) 0.08804(10) 1 0 0.0234(3) 
+Rb5 Rb1+ 8 c 0.38857(18) 0.17814(5) 0.32859(9) 1 0 0.0193(3) 
+Ga1 Ga3+ 8 c 0.17778(18) 0.12479(6) -0.03134(10) 1 0 0.0078(3) 
+O1 O2- 8 c 0.2479(12) 0.1300(4) 0.1225(6) 1 0 0.0149(17) 
+O2 O2- 8 c 0.2572(12) 0.3018(4) 0.3908(6) 1 0 0.0130(17) 
+O3 O2- 8 c 0.2889(11) 0.4453(4) 0.3996(7) 1 0 0.0135(18) 
+O4 O2- 8 c 0.4077(12) 0.3835(4) 0.0411(7) 1 0 0.0141(18) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Rb1 Rb1+ 0.0150(6) 0.0237(6) 0.0188(6) -0.0014(5) -0.0035(5) 0.0013(5)
+Rb2 Rb1+ 0.0227(7) 0.0199(6) 0.0306(6) -0.0064(5) -0.0006(5) -0.0056(5)
+Rb3 Rb1+ 0.0116(6) 0.0156(5) 0.0292(6) 0.0014(5) -0.0004(5) -0.0024(5)
+Rb4 Rb1+ 0.0298(8) 0.0195(6) 0.0210(6) -0.0116(5) -0.0045(5) 0.0043(5)
+Rb5 Rb1+ 0.0224(7) 0.0201(6) 0.0153(6) 0.0055(5) -0.0041(5) 0.0002(5)
+Ga1 Ga3+ 0.0067(6) 0.0077(6) 0.0091(6) -0.0008(5) -0.0006(4) -0.0008(5)
+O1 O2- 0.020(5) 0.017(4) 0.007(4) -0.008(4) -0.004(3) 0.006(3)
+O2 O2- 0.018(5) 0.009(4) 0.012(4) 0.002(3) -0.003(3) 0.000(3)
+O3 O2- 0.010(5) 0.011(4) 0.020(5) -0.003(3) 0.002(3) -0.003(4)
+O4 O2- 0.007(4) 0.021(5) 0.014(4) -0.005(3) 0.008(3) -0.003(3)
+#End of data_420328-ICSD
+
+

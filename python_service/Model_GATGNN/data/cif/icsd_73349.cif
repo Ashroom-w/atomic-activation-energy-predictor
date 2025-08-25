@@ -1,0 +1,106 @@
+data_73349-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                73349
+_audit_creation_date               1994/06/30
+_chemical_name_systematic
+;
+Hexaaquacobalt Dipotassium 
+Hexaarsenato(III)cobaltato(II)hexamolybdate
+;
+_chemical_formula_structural       '(Co (H2 O)6) K2 (As6 Co Mo6 O30)'
+_chemical_formula_sum              'H12 As6 Co2 K2 Mo6 O36'
+_publ_section_title
+;
+Synthesis and X-ray structures of two unprecedented 
+heteropolymetalates (As3M3O15)(3-) (M=Mo,W) and (As6CoMo6O30)(4-). 
+First examples of linear triarsenate (III) and cyclic 
+triarsenate(III)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 1991 30 19 3635 3639 INOCAJ
+_publ_author_name
+;
+Martin-Frere, J.;Jeannin, Y.P.;Robert, F.;Vaissermann, J.
+;
+_cell_length_a                     14.890(1)
+_cell_length_b                     14.890(1)
+_cell_length_c                     14.890(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       3301.29
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P a -3'
+_symmetry_Int_Tables_number        205
+_refine_ls_R_factor_all            0.032
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-z+1/2, x+1/2, y'
+  2	'z+1/2, x, -y+1/2'
+  3	'z, -x+1/2, y+1/2'
+  4	'-z, -x, -y'
+  5	'y, -z+1/2, x+1/2'
+  6	'-y+1/2, z+1/2, x'
+  7	'y+1/2, z, -x+1/2'
+  8	'-y, -z, -x'
+  9	'x+1/2, y, -z+1/2'
+ 10	'x, -y+1/2, z+1/2'
+ 11	'-x+1/2, y+1/2, z'
+ 12	'-x, -y, -z'
+ 13	'z+1/2, -x+1/2, -y'
+ 14	'-z+1/2, -x, y+1/2'
+ 15	'-z, x+1/2, -y+1/2'
+ 16	'z, x, y'
+ 17	'-y, z+1/2, -x+1/2'
+ 18	'y+1/2, -z+1/2, -x'
+ 19	'-y+1/2, -z, x+1/2'
+ 20	'y, z, x'
+ 21	'-x+1/2, -y, z+1/2'
+ 22	'-x, y+1/2, -z+1/2'
+ 23	'x+1/2, -y+1/2, -z'
+ 24	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As3+	3
+Co2+	2
+H1+	1
+K1+	1
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Co1 Co2+ 4 a 0 0 0 1. 0 0.0063 
+Mo1 Mo6+ 24 d 0.00300(6) 0.84105(6) 0.15710(5) 1. 0 0.013 
+As1 As3+ 24 d 0.84212(8) 0.82947(6) 0.99138(7) 1. 0 0.0205 
+O1 O2- 24 d -.0881(4) -.0930(4) 0.0519(4) 1. 0 0.01 
+O2 O2- 24 d 0.0844(4) 0.8246(5) 0.2356(4) 1. 0 0.0211 
+O3 O2- 24 d -.0529(5) -.0570(4) 0.2139(4) 1. 0 0.0168 
+O4 O2- 24 d -.0758(4) 0.7602(5) 0.1772(5) 1. 0 0.0204 
+O5 O2- 24 d 0.7850(5) -.0907(5) -.0797(5) 1. 0 0.0243 
+Co2 Co2+ 4 b 0 0.5 0 1. 0 0.0234 
+O6 O2- 24 d 0.0521(8) 0.4142(6) 0.0980(6) 1. 0 0.0443 
+K1 K1+ 8 c 0.2527(2) 0.7473(2) 0.2473(2) 1. 0 0.0253 
+#Position of 48 Elements of H Are Undetermined.
+#End of data_73349-ICSD
+
+

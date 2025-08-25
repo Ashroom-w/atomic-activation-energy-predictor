@@ -1,0 +1,90 @@
+data_152395-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                152395
+_audit_creation_date               2006/10/01
+_audit_update_record               2014/08/01
+_chemical_name_systematic
+;
+Strontium Dicopper Bis(phosphate(V))
+;
+_chemical_formula_structural       'Sr Cu2 (P O4)2'
+_chemical_formula_sum              'Cu2 O8 P2 Sr1'
+_publ_section_title
+;
+Investigation of the crystal structure and the structural and 
+magnetic properties of Sr Cu2 (P O4)2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2005 44 * 6632 6640 INOCAJ
+_publ_author_name
+;
+Belik, A.A.;Azuma, M.;Matsuo, A.;Whangbo Myunghwan;Koo Hyun-
+Joo;Kikuchi, J.;Kaji, T.;Okubo, S.;Ohta, H.;Kindo, K.;Takano, M.
+;
+_cell_length_a                     7.94217(8)
+_cell_length_b                     15.36918(14)
+_cell_length_c                     10.37036(10)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1265.85
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P c c n'
+_symmetry_Int_Tables_number        56
+_refine_ls_R_factor_all            0.0115
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x+1/2, y, z+1/2'
+  3	'x+1/2, y+1/2, -z'
+  4	'-x, -y, -z'
+  5	'-x, y+1/2, -z+1/2'
+  6	'x+1/2, -y, -z+1/2'
+  7	'-x+1/2, -y+1/2, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+P5+	5
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Sr1 Sr2+ 8 e 0.02427(11) -0.12422(7) -0.08783(11) 1. 0 1.22(3) 
+Cu1 Cu2+ 8 e 0.42917(15) 0.16572(8) -0.05072(11) 1. 0 0.95(3) 
+Cu2 Cu2+ 8 e 0.91599(15) 0.08222(8) -0.28762(11) 1. 0 1.58(3) 
+P1 P5+ 4 d 0.750 0.250 -0.1718(4) 1. 0 0.54(8) 
+P2 P5+ 8 e 0.2052(3) -0.00920(15) -0.4284(3) 1. 0 0.37(6) 
+P3 P5+ 4 c 0.250 0.250 0.2074(4) 1. 0 1.50(10) 
+O1 O2- 8 e 0.7444(6) 0.1682(3) -0.2563(6) 1. 0 0.42(15) 
+O2 O2- 8 e 0.5889(6) 0.2564(3) -0.0887(5) 1. 0 0.10(12) 
+O3 O2- 8 e 0.8842(6) 0.0327(3) -0.1152(5) 1. 0 0.5 
+O4 O2- 8 e 0.6490(6) 0.0807(4) 0.0223(5) 1. 0 0.14(12) 
+O5 O2- 8 e 0.0884(7) -0.0057(3) -0.3112(5) 1. 0 0.42(13) 
+O6 O2- 8 e 0.2287(5) 0.0781(4) -0.4998(5) 1. 0 0.37(14) 
+O7 O2- 8 e 0.3986(10) 0.2208(4) 0.1224(6) 1. 0 3.2(2) 
+O8 O2- 8 e 0.3151(6) 0.3287(3) 0.2835(6) 1. 0 0.84(14) 
+
+#End of data_152395-ICSD
+
+

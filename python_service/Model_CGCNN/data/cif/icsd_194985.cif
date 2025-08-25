@@ -1,0 +1,93 @@
+data_194985-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                194985
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Barium Dineodymium Decaoxotrititanate
+;
+_chemical_formula_structural       'Ba Nd2 (Ti3 O10)'
+_chemical_formula_sum              'Ba1 Nd2 O10 Ti3'
+_publ_section_title
+;
+Crystal structure, Raman spectroscopy and microwave dielectric 
+properties of layered-perovskite Ba A2 Ti3 O10 (A=La, Nd and Sm) 
+compounds
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Chemistry and Physics' 2015 160 * 187 193 MCHPDR
+_publ_author_name
+;
+Singh, Santosh Kumar;Murthy, V.R.K.
+;
+_cell_length_a                     7.7345(6)
+_cell_length_b                     7.6310(6)
+_cell_length_c                     14.2515(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   97.828(2)
+_cell_angle_gamma                  90.
+_cell_volume                       833.31
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.045
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Nd3+	3
+O2-	-2
+Ti4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Nd1 Nd3+ 2 e 0.2157 0.250 0.8470 1. 0 
+Nd2 Nd3+ 2 e 0.2819 0.250 0.1536 1. 0 
+Nd3 Nd3+ 2 e 0.7133 0.250 0.8496 1. 0 
+Nd4 Nd3+ 2 e 0.7960 0.250 0.1578 1. 0 
+Ba1 Ba2+ 2 e 0.3852 0.750 0.4784 1. 0 
+Ba2 Ba2+ 2 e 0.8674 0.750 0.4798 1. 0 
+Ti1 Ti4+ 2 a 0 0 0 1. 0 
+Ti2 Ti4+ 2 b 0.5 0 0 1. 0 
+Ti3 Ti4+ 4 f 0.4252 0.0126 0.7046 1. 0 
+Ti4 Ti4+ 4 f 0.9233 -0.0066 0.7076 1. 0 
+O1 O2- 4 f 0.4618 -0.0684 0.8533 1. 0 
+O2 O2- 4 f 0.3882 0.0373 0.5633 1. 0 
+O3 O2- 4 f 0.6734 -0.0014 0.7211 1. 0 
+O4 O2- 2 e 0.4499 0.250 0.7498 1. 0 
+O5 O2- 2 e 0.4256 0.750 0.7073 1. 0 
+O6 O2- 2 e 0.4887 0.250 0.9566 1. 0 
+O7 O2- 4 f 0.2721 -0.0078 -0.0344 1. 0 
+O8 O2- 4 f 0.0227 -0.0046 0.8509 1. 0 
+O9 O2- 4 f 0.8894 0.0311 0.5678 1. 0 
+O10 O2- 4 f 0.1902 0.0189 0.7155 1. 0 
+O11 O2- 2 e -0.0488 0.250 0.7366 1. 0 
+O12 O2- 2 e 0.9451 0.750 0.7048 1. 0 
+O13 O2- 2 e 0.0506 0.250 0.9970 1. 0 
+
+#End of data_194985-ICSD
+
+

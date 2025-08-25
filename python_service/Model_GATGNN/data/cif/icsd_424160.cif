@@ -1,0 +1,117 @@
+data_424160-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                424160
+_audit_creation_date               2013/08/01
+_chemical_name_systematic
+;
+Iron Phosphate Antimony Oxide Chloride (7/3/3/6/3)
+;
+_chemical_formula_structural       'Fe7 (P O4)3 Sb3 O6 Cl3'
+_chemical_formula_sum              'Cl3 Fe7 O18 P3 Sb3'
+_publ_section_title
+;
+Crystalline iron oxohalide nanotube pea pods
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'European Journal of Inorganic Chemistry  (online)'
+ 2012 2012 25 3971 3974 EJICFO
+_publ_author_name
+;
+Zimmermann, I.;Johnsson, M.;Lidin, S.
+;
+_cell_length_a                     5.18521(13)
+_cell_length_b                     14.8848(4)
+_cell_length_c                     25.7599(7)
+_cell_angle_alpha                  90.0
+_cell_angle_beta                   90.0
+_cell_angle_gamma                  90.0
+_cell_volume                       1988.17
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n m a'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.0498
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Fe2.14+	2.14
+O2-	-2
+P5+	5
+Sb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sb1 Sb3+ 8 d 0.25001(13) -0.55904(9) -0.47950(8) 1 0 0.0084(4) 
+Sb2 Sb3+ 4 c 0.2266(2) -0.25 -0.79220(9) 1 0 0.0067(5) 
+Fe1 Fe2.14+ 8 d 0.6917(4) -0.6452(2) -0.57169(11) 1 0 0.0121(7) 
+Fe2 Fe2.14+ 8 d 0.6971(4) -0.0697(2) -0.78607(12) 1 0 0.0131(7) 
+Fe3 Fe2.14+ 8 d -0.1920(4) -0.0348(2) 0.60827(11) 1 0 0.0129(7) 
+Fe4 Fe2.14+ 4 c 0.0927(3) -0.25 -0.24985(16) 1 0 0.0097(7) 
+Cl1 Cl1- 8 d -0.1239(7) -0.8755(2) -0.37475(16) 1 0 0.0259(13) 
+Cl2 Cl1- 4 c -0.1101(10) -0.25 -0.9996(2) 1 0 0.0239(19) 
+O1 O2- 8 d 0.5516(15) -0.4717(7) -0.4532(4) 1 0 0.013(2) 
+O2 O2- 8 d -0.0303(15) -0.1690(8) -0.7528(4) 1 0 0.018(3) 
+O3 O2- 8 d 0.0525(15) -0.4443(7) -0.4635(3) 1 0 0.009(2) 
+P1 P5+ 4 c 0.3167(9) -0.25 -0.12534(18) 1 0 0.0080(6) 
+O4 O2- 4 c 0.335(2) -0.25 -0.1863(3) 1 0 0.0126(14) 
+O5 O2- 8 d 0.1650(13) -0.1678(2) -0.1089(3) 1 0 0.0155(18) 
+O6 O2- 4 c 0.5907(16) -0.25 -0.1016(4) 1 0 0.0112(13) 
+P2 P5+ 8 d 0.1814(5) 0.0649(2) -0.81175(12) 1 0 0.0080(5) 
+O7 O2- 8 d -0.0924(15) 0.0257(5) -0.8252(2) 1 0 0.0126(14) 
+O8 O2- 8 d 0.3256(13) -0.0044(4) -0.77993(18) 1 0 0.0155(18) 
+O9 O2- 8 d 0.3279(13) 0.0782(4) -0.86202(18) 1 0 0.0130(18) 
+O10 O2- 8 d 0.1511(18) 0.1544(5) -0.78181(19) 1 0 0.0112(13) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Sb1 Sb3+ 0.0067(4) 0.0083(8) 0.0103(9) 0.0005(3) 0.0003(3) -0.0005(6)
+Sb2 Sb3+ 0.0091(7) 0.0043(10) 0.0068(10) 0 -0.0032(5) 0
+Fe1 Fe2.14+ 0.0197(10) 0.0111(13) 0.0054(12) 0.0029(12) -0.0002(12) 
+-0.0002(10)
+Fe2 Fe2.14+ 0.0283(11) 0.0037(13) 0.0074(13) -0.0036(12) 0.0035(12) 
+0.0011(10)
+Fe3 Fe2.14+ 0.0174(10) 0.0108(13) 0.0106(13) -0.0036(12) -0.0029(12) 
+-0.0009(11)
+Fe4 Fe2.14+ 0.0128(8) 0.0084(14) 0.0080(14) 0 -0.0002(12) 0
+Cl1 Cl1- 0.049(2) 0.011(2) 0.018(2) -0.0043(16) 0.002(2) 0.0037(15)
+Cl2 Cl1- 0.025(3) 0.027(4) 0.020(3) 0 -0.010(2) 0
+P1 P5+ 0.0056(11) 0.0051(8) 0.0132(13) 0 -0.0015(8) 0
+P2 P5+ 0.0127(12) 0.0059(9) 0.0054(6) 0.0021(7) 0.0013(4) 0.0004(6)
+#End of data_424160-ICSD
+
+

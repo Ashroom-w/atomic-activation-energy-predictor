@@ -1,0 +1,95 @@
+data_56825-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                56825
+_audit_creation_date               2003/04/01
+_audit_update_record               2008/02/01
+_chemical_name_systematic
+;
+Tripotassium Hydrogentrialumotetrasilicate *
+;
+_chemical_formula_structural       'K3 (H Al2 Si4 O13)'
+_chemical_formula_sum              'H1 Al2 K3 O13 Si4'
+_chemical_name_mineral             Lithosite
+_publ_section_title
+;
+Crystal structure of lithosite K3 (H Al2 Si4 O13)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Doklady Akademii Nauk SSSR' 1986 291 * 1370 1373 DANKAS
+2 'Soviet Physics, Doklady (see: Doklady Akademii Nauk SSR)'
+ 1986 31 * 941 942 SPHDA9
+_publ_author_name
+;
+Pudovkina, Z.V.;Solov'eva, L.P.;Pyatenko, Yu.A.
+;
+_cell_length_a                     15.197(4)
+_cell_length_b                     10.233(2)
+_cell_length_c                     8.435(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.31(3)
+_cell_angle_gamma                  90.
+_cell_volume                       1311.72
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/a 1'
+_symmetry_Int_Tables_number        14
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x+1/2, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+	3
+H1+	1
+K1+	1
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+K1 K1+ 4 e 0.448 0.054 0.752 1. 0 1.42 
+K2 K1+ 4 e 0.172 0.054 0.752 1. 0 1.88 
+K3 K1+ 4 e 0.883 0.06 0.747 1. 0 2.02 
+Si1 Si4+ 4 e 0.013 0.221 0.441 1. 0 0.75 
+Si2 Si4+ 4 e 0.008 0.22 0.062 1. 0 0.53 
+Si3 Si4+ 4 e 0.311 0.192 0.056 1. 0 0.87 
+Si4 Si4+ 4 e 0.664 0.112 0.56 1. 0 0.8 
+Al1 Al3+ 4 e 0.66 0.109 0.933 1. 0 0.64 
+Al2 Al3+ 4 e 0.319 0.185 0.443 1. 0 0.77 
+O1 O2- 4 e 0 0.184 0.248 1. 0 1.26 
+O2 O2- 4 e 0.742 0.223 0.948 1. 0 1.41 
+O3 O2- 4 e 0.756 0.72 0.444 1. 0 1.22 
+O4 O2- 4 e 0.044 0.099 0.967 1. 0 1.14 
+O5 O2- 4 e 0.301 0.028 0.998 1. 0 1.18 
+O6 O2- 4 e 0.301 0.039 0.507 1. 0 1.23 
+O7 O2- 4 e 0.451 0.595 0.463 1. 1 1.14 
+O8 O2- 4 e 0.297 0.212 0.243 1. 0 1.5 
+O9 O2- 4 e 0.579 0.155 0.447 1. 0 1.26 
+O10 O2- 4 e 0.567 0.149 0.042 1. 0 1.03 
+O11 O2- 4 e 0.873 0.6 0.26 1. 0 1.37 
+O12 O2- 4 e 0.918 0.264 0.503 1. 0 1.35 
+O13 O2- 4 e 0.91 0.255 0.001 1. 0 1.43 
+#Position of 4 Elements of H Are Undetermined.
+#End of data_56825-ICSD
+
+

@@ -1,0 +1,102 @@
+data_54021-ICSD
+#?2010 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                54021
+_audit_creation_date               1999/01/19
+_audit_update_record               2003/04/01
+_chemical_name_systematic
+;
+Octalithium Dibismuth Heptakis(molybdate)
+;
+_chemical_formula_structural       'Li8 Bi2 (Mo O4)7'
+_chemical_formula_sum              'Bi2 Li8 Mo7 O28'
+_publ_section_title
+;
+Synthesis and crystal structure of the binary molybdate Li8 Bi2 (Mo 
+O4)7
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zhurnal Strukturnoi Khimii (Issue-No. from 1981)'
+ 1997 38 111 119 ZSTKAI
+2 'Journal of Structural Chemistry (USSR) (= Zhurnal Strukturnoi Khimii)'
+ 1997 38 89 95 JSTCAM
+_publ_author_name
+;
+Klevtsova, R.F.;Solodovnikov, S.F.;Glinskaya, L.A.;Alekseev, 
+V.I.;Khal'baeva, K.M.;Khaikina, E.G.
+;
+_cell_length_a                     21.130(3)
+_cell_length_b                     21.130(3)
+_cell_length_c                     5.287(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       2360.52
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'I -4'
+_symmetry_Int_Tables_number        82
+_refine_ls_R_factor_all            .051
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y, x, -z'
+  2	'y, -x, -z'
+  3	'-x, -y, z'
+  4	'x, y, z'
+  5	'-y+.5, x+.5, -z+.5'
+  6	'y+.5, -x+.5, -z+.5'
+  7	'-x+.5, -y+.5, z+.5'
+  8	'x+.5, y+.5, z+.5'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Li1+	1
+Mo6+	6
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 8 g 0.14125(1) -.00005(2) 0.0012(1) 1. 0 0.011(1) 
+Mo1 Mo6+ 2 b 0 0 0.5 1. 0 0.009(1) 
+Mo2 Mo6+ 8 g 0.13179(3) 0.13074(3) 0.4997(3) 1. 0 0.010(1) 
+Mo3 Mo6+ 8 g 0.28368(3) 0.09558(4) 0.0147(2) 1. 0 0.010(1) 
+Mo4 Mo6+ 8 g 0.09502(3) 0.28412(4) 0.0152(2) 1. 0 0.009(1) 
+Mo5 Mo6+ 2 c 0.5 0 0.75 1. 0 0.011(1) 
+Li1 Li1+ 8 g 0.2480(11) 0.2481(11) 0.330(4) 1. 0 0.020(4) 
+Li2 Li1+ 8 g 0.2426(8) 0.0019(8) 0.494(6) 1. 0 0.019(3) 
+Li3 Li1+ 8 g 0.3755(8) 0.0691(8) 0.496(6) 1. 0 0.017(3) 
+Li4 Li1+ 8 g 0.4295(8) 0.1259(8) -.009(5) 1. 0 0.016(3) 
+O1 O2- 8 g 0.0468(4) 0.0462(4) 0.297(2) 1. 0 0.017(2) 
+O2 O2- 8 g 0.0949(3) 0.0941(4) 0.772(2) 1. 0 0.013(1) 
+O3 O2- 8 g 0.1730(4) 0.0717(4) 0.320(2) 1. 0 0.020(2) 
+O4 O2- 8 g 0.0734(4) 0.1712(4) 0.317(2) 1. 0 0.018(2) 
+O5 O2- 8 g 0.1874(4) 0.1865(4) 0.585(2) 1. 0 0.017(2) 
+O6 O2- 8 g 0.3033(4) 0.0529(4) 0.289(2) 1. 0 0.015(2) 
+O7 O2- 8 g 0.3519(4) 0.0972(4) -.171(2) 1. 0 0.017(2) 
+O8 O2- 8 g 0.2227(4) 0.0550(4) -.172(2) 1. 0 0.012(2) 
+O9 O2- 8 g 0.2647(4) 0.1738(4) 0.086(2) 1. 0 0.017(2) 
+O10 O2- 8 g 0.0549(3) 0.2231(3) -.171(2) 1. 0 0.012(2) 
+O11 O2- 8 g 0.0540(4) 0.3007(4) 0.295(2) 1. 0 0.017(2) 
+O12 O2- 8 g 0.0931(4) 0.3533(4) -.166(2) 1. 0 0.015(2) 
+O13 O2- 8 g 0.1736(4) 0.2669(4) 0.077(2) 1. 0 0.020(2) 
+O14 O2- 8 g 0.4988(4) 0.0679(3) 0.943(2) 1. 0 0.017(2) 
+
+#End of data_54021-ICSD
+
+

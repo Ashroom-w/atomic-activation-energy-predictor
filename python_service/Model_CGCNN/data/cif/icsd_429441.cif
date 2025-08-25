@@ -1,0 +1,100 @@
+data_429441-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                429441
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Mercury Copper(II) Bis(selenate(IV))
+;
+_chemical_formula_structural       'Hg Cu (Se O3)2'
+_chemical_formula_sum              'Cu1 Hg1 O6 Se2'
+_publ_section_title
+;
+Structural and magnetic studies on three new mixed metal copper(II) 
+selenites and tellurites
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2015 44 25 11420 11428 DTARAF
+_publ_author_name
+;
+Cao, Xue-Li;Kong, Fang;He, Zhang-Zhen;Mao, Jiang-Gao
+;
+_cell_length_a                     7.5825(6)
+_cell_length_b                     10.3667(7)
+_cell_length_c                     7.4127(6)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   95.011(6)
+_cell_angle_gamma                  90.00
+_cell_volume                       580.45
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0229
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Hg2+	2
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Hg1 Hg2+ 4 e 0.26022(3) 0.44500(2) -0.00908(3) 1 0 0.01371(11) 
+Cu1 Cu2+ 4 e 0.31685(10) 0.41798(7) 0.51939(9) 1 0 0.00919(17) 
+Se1 Se4+ 4 e 0.04854(8) 0.60863(5) 0.30948(8) 1 0 0.00920(15) 
+Se2 Se4+ 4 e 0.56817(7) 0.28146(5) 0.24440(7) 1 0 0.00660(14) 
+O1 O2- 4 e -0.1315(6) 0.5153(4) 0.3411(6) 1 0 0.0128(9) 
+O2 O2- 4 e 0.0029(6) 0.6423(4) 0.0866(6) 1 0 0.0174(10) 
+O3 O2- 4 e 0.2070(5) 0.4922(4) 0.2923(5) 1 0 0.0115(9) 
+O4 O2- 4 e 0.5391(5) 0.3837(4) 0.4184(5) 1 0 0.0095(8) 
+O5 O2- 4 e 0.3645(6) 0.2121(4) 0.2131(6) 1 0 0.0117(9) 
+O6 O2- 4 e 0.5493(6) 0.3848(4) 0.0646(6) 1 0 0.0132(9) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Hg1 Hg2+ 0.01077(17) 0.02176(16) 0.00858(14) -0.00277(9) 0.00076(10) 
+-0.00047(8)
+Cu1 Cu2+ 0.0081(4) 0.0133(3) 0.0067(4) 0.0030(3) 0.0034(3) 0.0028(3)
+Se1 Se4+ 0.0087(3) 0.0116(3) 0.0074(3) 0.0001(2) 0.0012(2) -0.0009(2)
+Se2 Se4+ 0.0071(3) 0.0072(3) 0.0057(3) 0.0010(2) 0.0015(2) -0.00059(19)
+O1 O2- 0.008(2) 0.017(2) 0.014(2) -0.0013(18) 0.0038(18) 0.0007(17)
+O2 O2- 0.019(2) 0.020(2) 0.013(2) -0.006(2) 0.0027(19) 0.0060(18)
+O3 O2- 0.008(2) 0.018(2) 0.008(2) 0.0087(18) 0.0022(17) -0.0016(16)
+O4 O2- 0.007(2) 0.014(2) 0.008(2) -0.0012(17) 0.0028(17) -0.0046(15)
+O5 O2- 0.006(2) 0.018(2) 0.012(2) -0.0045(17) 0.0041(17) -0.0051(16)
+O6 O2- 0.014(2) 0.017(2) 0.009(2) -0.0024(18) -0.0009(18) 0.0060(16)
+#End of data_429441-ICSD
+
+

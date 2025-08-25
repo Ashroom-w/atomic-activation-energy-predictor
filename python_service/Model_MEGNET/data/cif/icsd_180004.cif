@@ -1,0 +1,81 @@
+data_180004-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                180004
+_audit_creation_date               2011/08/01
+_chemical_name_systematic          'Tribarium Diindium Tetraphosphate'
+_chemical_formula_structural       'Ba3 In2 (P4 O16)'
+_chemical_formula_sum              'Ba3 In2 O16 P4'
+_publ_section_title
+;
+Two new barium indium phosphates with intersecting channel 
+structures: Ba In2 P4 O14 and Ba3 In2 P4 O16
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Research Bulletin' 2010 45 * 1796 1802 MRBUAC
+_publ_author_name
+;
+Zhang Weilong;Chai Guoliang;Zhang Hao;Lin Chensheng;He 
+Changzhen;Cheng Wendan
+;
+_cell_length_a                     8.961(8)
+_cell_length_b                     9.542(7)
+_cell_length_c                     9.064(8)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   114.098(10)
+_cell_angle_gamma                  90.
+_cell_volume                       707.48
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0531
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+In3+	3
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ba1 Ba2+ 2 a 0 0 0 1. 0 0.020(1) 
+Ba2 Ba2+ 4 e -0.2889(1) -0.3149(1) 0.0546(1) 1. 0 0.027(1) 
+In1 In3+ 4 e -0.2566(1) 0.1226(1) 0.2433(1) 1. 0 0.014(1) 
+P1 P5+ 4 e -0.0284(4) 0.3571(4) 0.1451(4) 1. 0 0.019(1) 
+P2 P5+ 4 e 0.4183(4) -0.0884(3) 0.1794(4) 1. 0 0.017(1) 
+O1 O2- 4 e -0.1725(13) 0.4109(10) -0.0015(12) 1. 0 0.027(2) 
+O2 O2- 4 e 0.0544(16) 0.4931(15) 0.2403(17) 1. 0 0.052(4) 
+O3 O2- 4 e 0.0916(12) 0.2696(13) 0.1095(12) 1. 0 0.034(2) 
+O4 O2- 4 e -0.0860(12) 0.2850(12) 0.2645(12) 1. 0 0.030(2) 
+O5 O2- 4 e 0.4260(14) -0.2187(12) 0.2830(15) 1. 0 0.043(3) 
+O6 O2- 4 e 0.5948(15) -0.0541(13) 0.2120(20) 1. 0 0.063(5) 
+O7 O2- 4 e 0.3270(30) -0.1220(20) 0.0346(4) 1. 0 0.012(2) 
+O8 O2- 4 e 0.3370(30) 0.0292(18) 0.2250(30) 1. 0 0.108(8) 
+
+#End of data_180004-ICSD
+
+

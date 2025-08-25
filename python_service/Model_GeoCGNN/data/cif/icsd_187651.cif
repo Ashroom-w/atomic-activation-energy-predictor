@@ -1,0 +1,85 @@
+data_187651-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                187651
+_audit_creation_date               2013/08/01
+_chemical_name_systematic
+;
+Bismuth Trimanganese Tetrakis(trioxomanganate)
+;
+_chemical_formula_structural       'Bi Mn3 (Mn O3)4'
+_chemical_formula_sum              'Bi1 Mn7 O12'
+_publ_section_title
+;
+Magnetoelectric coupling driven by inverse magnetostriction in 
+multiferroic Bi Mn3 Mn4 O12
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Applied Physics' 2013 113 4 043920-1 043920-8 JAPIAU
+_publ_author_name
+;
+Gauzzi, A.;Rousse, G.;Mezzadri, F.;Calestani, G.L.;Andre, G.;Bouree, 
+F.;Calicchio, M.;Gilioli, E.;Cabassi, R.;Bolzoni, F.;Prodi, 
+A.;Bordet, P.;Marezio, M.
+;
+_cell_length_a                     7.53328(14)
+_cell_length_b                     7.38152(12)
+_cell_length_c                     7.54164(14)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   91.2156(12)
+_cell_angle_gamma                  90.
+_cell_volume                       419.27
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'I 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.0288
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z'
+  2	'-x, -y, -z'
+  3	'-x, y, -z'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z+1/2'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Mn3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Bi1 Bi3+ 2 a 0 0 0 1. 0 0 
+Mn1 Mn3+ 2 c 0.5 0 0 1. 0 1.044(100) 
+Mn2 Mn3+ 2 d 0.5 0.5 0 1. 0 1.044(100) 
+Mn3 Mn3+ 2 b 0 0.5 0 1. 0 1.044(100) 
+Mn4 Mn3+ 4 e 0.750 0.250 0.750 1. 0 0.515(20) 
+Mn5 Mn3+ 4 f 0.250 0.250 0.750 1. 0 0.515(20) 
+O1 O2- 8 j 0.01272(50) 0.17777(65) 0.68446(60) 1. 0 0.906(34) 
+O2 O2- 4 i 0.69743(71) 0 0.83390(66) 1. 0 0.906(34) 
+O3 O2- 4 i 0.31704(80) 0 0.81813(84) 1. 0 0.906(34) 
+O4 O2- 8 j 0.17359(55) 0.68911(64) 0.01787(54) 1. 0 0.906(34) 
+
+#End of data_187651-ICSD
+
+

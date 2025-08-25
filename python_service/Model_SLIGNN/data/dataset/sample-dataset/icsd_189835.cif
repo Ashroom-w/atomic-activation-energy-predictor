@@ -1,0 +1,145 @@
+data_189835-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                189835
+_audit_creation_date               2014/02/01
+_chemical_name_systematic          'Diantimony Disulfide Oxide'
+_chemical_formula_structural       'Sb2 (S2 O)'
+_chemical_formula_sum              'O1 S2 Sb2'
+_chemical_name_mineral             Kermesite
+_publ_section_title
+;
+Kermesite, Sb2 S2 O: crystal structure revision and order-disorder 
+interpretation
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary
+;
+Acta Crystallographica, Section B: Structural Science, Crystal 
+Engineering and Materials
+;
+ 2013 69 6 570 583 ACSBDA
+_publ_author_name                  'Hybler, Jiri;Durovic, Slavomil'
+_cell_length_a                     21.646
+_cell_length_b                     8.142
+_cell_length_c                     20.382
+_cell_angle_alpha                  90.079
+_cell_angle_beta                   101.985
+_cell_angle_gamma                  89.948
+_cell_volume                       3513.85
+_cell_formula_units_Z              32
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+S2-	-2
+Sb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Sb1 Sb3+ 2 i 0.0989 0.750 0.1847 1 0 
+Sb2 Sb3+ 2 i 0.3489 0 0.1847 1 0 
+Sb3 Sb3+ 2 i 0.5989 0.250 0.1847 1 0 
+Sb4 Sb3+ 2 i 0.8489 0.5 0.1847 1 0 
+Sb5 Sb3+ 2 i 0.5989 0.750 0.6847 1 0 
+Sb6 Sb3+ 2 i 0.0989 0.250 0.6847 1 0 
+Sb7 Sb3+ 2 i 0.3489 0.5 0.6847 1 0 
+Sb8 Sb3+ 2 i 0.8489 0 0.6847 1 0 
+Sb9 Sb3+ 2 i 0.0989 0.250 0.1847 1 0 
+Sb10 Sb3+ 2 i 0.3489 0.5 0.1847 1 0 
+Sb11 Sb3+ 2 i 0.5989 0.750 0.1847 1 0 
+Sb12 Sb3+ 2 i 0.8489 0 0.1847 1 0 
+Sb13 Sb3+ 2 i 0.5989 0.250 0.6847 1 0 
+Sb14 Sb3+ 2 i 0.0989 0.750 0.6847 1 0 
+Sb15 Sb3+ 2 i 0.3489 0 0.6847 1 0 
+Sb16 Sb3+ 2 i 0.8489 0.5 0.6847 1 0 
+Sb17 Sb3+ 2 i 0.1945 0 0.0729 1 0 
+Sb18 Sb3+ 2 i 0.4445 0.250 0.0729 1 0 
+Sb19 Sb3+ 2 i 0.6945 0.5 0.0729 1 0 
+Sb20 Sb3+ 2 i 0.9445 0.750 0.0729 1 0 
+Sb21 Sb3+ 2 i 0.6945 0 0.5729 1 0 
+Sb22 Sb3+ 2 i 0.1945 0.5 0.5729 1 0 
+Sb23 Sb3+ 2 i 0.4445 0.750 0.5729 1 0 
+Sb24 Sb3+ 2 i 0.9445 0.250 0.5729 1 0 
+Sb25 Sb3+ 2 i 0.1911 0.5 0.0427 1 0 
+Sb26 Sb3+ 2 i 0.4411 0.750 0.0427 1 0 
+Sb27 Sb3+ 2 i 0.6911 0 0.0427 1 0 
+Sb28 Sb3+ 2 i 0.9411 0.250 0.0427 1 0 
+Sb29 Sb3+ 2 i 0.6911 0.5 0.5427 1 0 
+Sb30 Sb3+ 2 i 0.1911 0 0.5427 1 0 
+Sb31 Sb3+ 2 i 0.4411 0.250 0.5427 1 0 
+Sb32 Sb3+ 2 i 0.9411 0.750 0.5427 1 0 
+S1 S2- 2 i 0.2023 0.250 0.1513 1 0 
+S2 S2- 2 i 0.4523 0.5 0.1513 1 0 
+S3 S2- 2 i 0.7023 0.750 0.1513 1 0 
+S4 S2- 2 i 0.9523 0 0.1513 1 0 
+S5 S2- 2 i 0.7023 0.250 0.6513 1 0 
+S6 S2- 2 i 0.2023 0.750 0.6513 1 0 
+S7 S2- 2 i 0.4523 0 0.6513 1 0 
+S8 S2- 2 i 0.9523 0.5 0.6513 1 0 
+S9 S2- 2 i 0.2023 0.750 0.1513 1 0 
+S10 S2- 2 i 0.4523 0 0.1513 1 0 
+S11 S2- 2 i 0.7023 0.250 0.1513 1 0 
+S12 S2- 2 i 0.9523 0.5 0.1513 1 0 
+S13 S2- 2 i 0.7023 0.750 0.6513 1 0 
+S14 S2- 2 i 0.2023 0.250 0.6513 1 0 
+S15 S2- 2 i 0.4523 0.5 0.6513 1 0 
+S16 S2- 2 i 0.9523 0 0.6513 1 0 
+S17 S2- 2 i 0.0790 0 0.0450 1 0 
+S18 S2- 2 i 0.3290 0.250 0.045 1 0 
+S19 S2- 2 i 0.5790 0.5 0.045 1 0 
+S20 S2- 2 i 0.8290 0.750 0.045 1 0 
+S21 S2- 2 i 0.5790 0 0.545 1 0 
+S22 S2- 2 i 0.0790 0.5 0.545 1 0 
+S23 S2- 2 i 0.3290 0.750 0.545 1 0 
+S24 S2- 2 i 0.8290 0.250 0.545 1 0 
+S25 S2- 2 i 0.0790 0.5 0.045 1 0 
+S26 S2- 2 i 0.3290 0.750 0.045 1 0 
+S27 S2- 2 i 0.5790 0 0.045 1 0 
+S28 S2- 2 i 0.8290 0.250 0.045 1 0 
+S29 S2- 2 i 0.5790 0.5 0.545 1 0 
+S30 S2- 2 i 0.0790 0 0.545 1 0 
+S31 S2- 2 i 0.3290 0.250 0.545 1 0 
+S32 S2- 2 i 0.8290 0.750 0.545 1 0 
+O1 O2- 2 i 0.125 0 0.215 1 0 
+O2 O2- 2 i 0.375 0.250 0.215 1 0 
+O3 O2- 2 i 0.625 0.5 0.215 1 0 
+O4 O2- 2 i 0.875 0.750 0.215 1 0 
+O5 O2- 2 i 0.625 0 0.715 1 0 
+O6 O2- 2 i 0.125 0.5 0.715 1 0 
+O7 O2- 2 i 0.375 0.750 0.715 1 0 
+O8 O2- 2 i 0.875 0.250 0.715 1 0 
+O9 O2- 2 i 0.125 0.5 0.215 1 0 
+O10 O2- 2 i 0.375 0.750 0.215 1 0 
+O11 O2- 2 i 0.625 0 0.215 1 0 
+O12 O2- 2 i 0.875 0.250 0.215 1 0 
+O13 O2- 2 i 0.625 0.5 0.715 1 0 
+O14 O2- 2 i 0.125 0 0.715 1 0 
+O15 O2- 2 i 0.375 0.250 0.715 1 0 
+O16 O2- 2 i 0.875 0.750 0.715 1 0 
+
+#End of data_189835-ICSD
+
+

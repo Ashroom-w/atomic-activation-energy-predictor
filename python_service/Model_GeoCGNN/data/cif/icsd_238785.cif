@@ -1,0 +1,78 @@
+data_238785-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238785
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Lanthanum Manganese Rubidium Tungsten Oxide (2/2/2/2/12)
+;
+_chemical_formula_structural       'La2 Mn2 Rb2 W2 O12'
+_chemical_formula_sum              'La2 Mn2 O12 Rb2 W2'
+_publ_section_title
+;
+Tuning the ferroelectric polarization in A A'Mn W O6 double 
+perovskites through A cation substitution
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2015 44 23 10644 10653 DTARAF
+_publ_author_name
+;
+Young, Joshua;Stroppa, Alessandro;Picozzi, Silvia;Rondinelli, James 
+M.
+;
+_cell_length_a                     5.73755
+_cell_length_b                     5.75164
+_cell_length_c                     8.33748
+_cell_angle_alpha                  90.00000
+_cell_angle_beta                   90.54869
+_cell_angle_gamma                  90.00000
+_cell_volume                       275.12
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P 1 21 1'
+_symmetry_Int_Tables_number        4
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+La3+	3
+Mn2+	2
+O2-	-2
+Rb1+	1
+W6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Rb1 Rb1+ 2 a 0.75593 0.26203 -0.00050 1.00000 0 
+La1 La3+ 2 a 0.75397 0.30225 0.50058 1.00000 0 
+Mn1 Mn2+ 2 a 0.25530 0.27476 0.75095 1.00000 0 
+W1 W6+ 2 a 0.24183 0.26932 0.25341 1.00000 0 
+O1 O2- 2 a 0.46366 0.52031 0.30682 1.00000 0 
+O2 O2- 2 a 0.49612 0.55315 0.69244 1.00000 0 
+O3 O2- 2 a 0.01109 -0.01924 0.74498 1.00000 0 
+O4 O2- 2 a 0.04062 0.00283 0.25229 1.00000 0 
+O5 O2- 2 a 0.17952 0.24854 0.49631 1.00000 0 
+O6 O2- 2 a 0.28004 0.26944 0.03259 1.00000 0 
+
+#End of data_238785-ICSD
+
+

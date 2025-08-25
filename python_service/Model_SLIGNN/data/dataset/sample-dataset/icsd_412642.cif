@@ -1,0 +1,118 @@
+data_412642-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                412642
+_audit_creation_date               2003/04/01
+_chemical_name_systematic
+;
+Hexapotassium Hexacarbonatooxotetraberyllate
+;
+_chemical_formula_structural       'K6 (Be4 O (C O3)6)'
+_chemical_formula_sum              'C6 Be4 K6 O19'
+_publ_section_title
+;
+Darstellung und Kristallstrukturen der ersten Alkalimetall-
+hexacarbonato-oxotetraberyllate: K6 (Be4 O (C O3)6) * 7(H2 O) und K6 
+(Be4 O (C O3)6)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2002 628 * 1861 1867 ZAACAB
+_publ_author_name                  'Dahm, M.;Adam, A.'
+_cell_length_a                     14.1642(6)
+_cell_length_b                     14.1642(6)
+_cell_length_c                     17.0447(15)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       2961.45
+_cell_formula_units_Z              6
+_symmetry_space_group_name_H-M     'R -3 H'
+_symmetry_Int_Tables_number        148
+_refine_ls_R_factor_all            0.038
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x-y, x, -z'
+  2	'y, -x+y, -z'
+  3	'-x, -y, -z'
+  4	'-x+y, -x, z'
+  5	'-y, x-y, z'
+  6	'x, y, z'
+  7	'x-y+2/3, x+1/3, -z+1/3'
+  8	'x-y+1/3, x+2/3, -z+2/3'
+  9	'y+2/3, -x+y+1/3, -z+1/3'
+ 10	'y+1/3, -x+y+2/3, -z+2/3'
+ 11	'-x+2/3, -y+1/3, -z+1/3'
+ 12	'-x+1/3, -y+2/3, -z+2/3'
+ 13	'-x+y+2/3, -x+1/3, z+1/3'
+ 14	'-x+y+1/3, -x+2/3, z+2/3'
+ 15	'-y+2/3, x-y+1/3, z+1/3'
+ 16	'-y+1/3, x-y+2/3, z+2/3'
+ 17	'x+2/3, y+1/3, z+1/3'
+ 18	'x+1/3, y+2/3, z+2/3'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Be2+	2
+C4+	4
+K1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+K1 K1+ 18 f 0.53917(7) 0.57541(7) 0.10739(4) 1. 0 0.0245(2) 
+K2 K1+ 18 f 0.28353(7) 0.22041(7) 0.04143(5) 1. 0 0.0331(3) 
+O1 O2- 6 c 0.6667 0.3333 0.0827(2) 1. 0 0.0107(8) 
+O2 O2- 18 f 0.51400(18) 0.14182(18) 0.01275(13) 1. 0 0.0175(5) 
+O3 O2- 18 f 0.2624(2) 0.3906(2) 0.07296(15) 1. 0 0.0326(7) 
+O4 O2- 18 f 0.2141(2) 0.5005(2) 0.01856(15) 1. 0 0.0298(7) 
+O5 O2- 18 f 0.1219(2) 0.0436(2) 0.11859(13) 1. 0 0.0241(6) 
+O6 O2- 18 f 0.4965(2) 0.3639(2) 0.11870(14) 1. 0 0.0275(6) 
+O7 O2- 18 f 0.2736(2) 0.0362(2) 0.10936(16) 1. 0 0.0327(7) 
+C1 C4+ 18 f 0.2833(3) 0.4675(3) 0.02729(19) 1. 0 0.0172(7) 
+C2 C4+ 18 f 0.1895(3) 0.0163(3) 0.1465(2) 1. 0 0.0207(8) 
+Be1 Be2+ 18 f 0.5786(3) 0.3659(4) 0.0512(3) 1. 0 0.0163(9) 
+Be2 Be2+ 6 c 0 0 0.1524(5) 1. 0 0.0162(16) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+K1 K1+ 0.0320(5) 0.0265(5) 0.0207(4) 0.0187(4) -0.0010(4) -0.0006(3)
+K2 K1+ 0.0337(5) 0.0268(5) 0.0439(5) 0.0190(4) 0.0134(4) 0.0131(4)
+O1 O2- 0.0095(11) 0.0095(11) 0.0131(19) 0.0048(6) 0 0
+O2 O2- 0.0153(12) 0.0137(12) 0.0232(14) 0.0071(10) -0.0031(10) 0.000(1)
+O3 O2- 0.0462(18) 0.0348(16) 0.0281(14) 0.0287(14) 0.0139(13) 0.0185(12)
+O4 O2- 0.0239(14) 0.0352(16) 0.0396(16) 0.0217(13) 0.0173(12) 0.0233(13)
+O5 O2- 0.0201(13) 0.0310(15) 0.0218(13) 0.0133(12) 0.0058(10) 0.0102(11)
+O6 O2- 0.0287(15) 0.0354(16) 0.0283(15) 0.0235(13) 0.0129(11) 0.0161(12)
+O7 O2- 0.0301(15) 0.0377(17) 0.0373(16) 0.0221(14) 0.0187(13) 0.0138(13)
+C1 C4+ 0.0194(18) 0.0160(17) 0.0164(16) 0.0090(15) 0.0015(14) -0.0001(14)
+C2 C4+ 0.0217(19) 0.0125(17) 0.025(2) 0.0066(15) 0.0063(15) 0.0015(14)
+Be1 Be2+ 0.017(2) 0.015(2) 0.019(2) 0.0095(19) 0.0011(18) 0.0006(18)
+Be2 Be2+ 0.014(2) 0.014(2) 0.021(4) 0.0070(12) 0 0
+#End of data_412642-ICSD
+
+

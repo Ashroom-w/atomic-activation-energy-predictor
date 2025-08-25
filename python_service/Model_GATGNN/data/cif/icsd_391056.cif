@@ -1,0 +1,134 @@
+data_391056-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                391056
+_audit_creation_date               1997/11/10
+_chemical_name_systematic
+;
+Heptapotassium Sodium Hexatantalate(V) 14-hydrate
+;
+_chemical_formula_structural       'K7 Na (Ta6 O19) (H2 O)14'
+_chemical_formula_sum              'H28 K7 Na1 O33 Ta6'
+_publ_section_title
+;
+Die Kristallstrukturen von K8 Ta6 O19 . 16(H2 O) und K7 Na Ta6 O19 . 
+14(H2 O)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 1997 623 * 1311 1316 ZAACAB
+_publ_author_name                  'Hartl, H.;Pickhard, F.'
+_cell_length_a                     12.158(1)
+_cell_length_b                     10.700(2)
+_cell_length_c                     12.671(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   92.03(1)
+_cell_angle_gamma                  90.
+_cell_volume                       1647.34
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21 1'
+_symmetry_Int_Tables_number        4
+_refine_ls_R_factor_all            0.036
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+Na1+	1
+O2-	-2
+Ta5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ta1 Ta5+ 2 a 0.54165(5) 0.2498(8) 0.20639(5) 1. 0 0 
+Ta2 Ta5+ 2 a -.07891(5) 0.2488(8) -.70542(5) 1. 0 0 
+Ta3 Ta5+ 2 a 0.2390(2) -.0942(8) -.1219(2) 1. 0 0 
+Ta4 Ta5+ 2 a 0.7059(2) -.5947(8) 0.3791(2) 1. 0 0 
+Ta5 Ta5+ 2 a 0.2392(2) 0.5920(8) -.1222(2) 1. 0 0.009(1) 
+Ta6 Ta5+ 2 a 0.7066(2) 0.0925(8) 0.3792(2) 1. 0 0.008(1) 
+K1 K1+ 2 a 0.0298(4) 0.403(1) -.3054(4) 1. 0 0 
+K2 K1+ 2 a 0.5499(3) -.255(2) 0.4959(3) 1. 0 0 
+K3 K1+ 2 a 0.3207(3) 0.250(2) -.0542(4) 1. 0 0 
+K4 K1+ 2 a 0.290(1) 0.003(2) 0.182(1) 1. 0 0 
+K5 K1+ 2 a 0.0231(4) 0.086(1) -.4446(4) 1. 0 0 
+K6 K1+ 2 a 0.0127(3) 0.244(2) 0.0037(4) 1. 0 0 
+K7 K1+ 2 a 0.300(1) 0.488(2) 0.183(1) 1. 0 0.019(6) 
+Na1 Na1+ 2 a 0.4556(5) -.262(4) 0.2325(6) 1. 0 0 
+O1 O2- 2 a 0.3970(9) 0.258(3) 0.1713(9) 1. 0 0.015(4) 
+O2 O2- 2 a 0.069(1) 0.259(3) -.671(1) 1. 0 0.022(4) 
+O3 O2- 2 a 0.222(2) 0.018(2) -.018(2) 1. 0 0.018(7) 
+O4 O2- 2 a 0.691(2) -.482(2) 0.484(2) 1. 0 0.017(6) 
+O5 O2- 2 a 0.214(2) 0.466(3) -.030(2) 1. 0 0.022(8) 
+O6 O2- 2 a 0.677(2) -.030(2) 0.473(2) 1. 0 0.017(6) 
+O7 O2- 2 a 0.7343(9) 0.255(4) 0.249(1) 1. 0 0.014(3) 
+O8 O2- 2 a 0.604(2) 0.389(3) 0.110(2) 1. 0 0.025(7) 
+O9 O2- 2 a 0.441(2) -.115(3) 0.687(2) 1. 0 0.024(7) 
+O10 O2- 2 a -.092(3) 0.373(3) 0.184(3) 1. 0 0.04(1) 
+O11 O2- 2 a 0.138(2) -.111(2) -.384(2) 1. 0 0.018(6) 
+O12 O2- 2 a 0.596(2) 0.126(2) 0.110(2) 1. 0 0.007(5) 
+O13 O2- 2 a 0.449(1) -.371(2) 0.676(2) 1. 0 0.007(5) 
+O14 O2- 2 a 0.085(2) 0.619(2) -.177(2) 1. 0 0.001(5) 
+O15 O2- 2 a 0.129(2) 0.627(2) -.395(2) 1. 0 0.011(5) 
+O16 O2- 2 a -.2203(9) 0.247(5) 0.040(1) 1. 0 0.020(4) 
+O17 O2- 2 a 0.258(2) 0.004(3) -.254(2) 1. 0 0.015(7) 
+O18 O2- 2 a 0.271(2) 0.489(3) -.247(2) 1. 0 0.021(8) 
+O19 O2- 2 a 0.3099(9) -.251(6) 0.539(1) 1. 0 0.021(4) 
+O20 O2- 2 a 0.139(1) 0.303(2) -.466(2) 1. 0 0.032(5) 
+O21 O2- 2 a 0.272(1) -.250(6) 0.171(1) 1. 0 0.025(4) 
+O22 O2- 2 a 0.427(2) -.078(3) 0.350(2) 1. 0 0.015(7) 
+O23 O2- 2 a 0.514(2) 0.400(3) -.104(2) 1. 0 0.021(8) 
+O24 O2- 2 a 0.068(2) -.044(3) 0.116(3) 1. 0 0.023(8) 
+O25 O2- 2 a 0.434(2) -.414(3) 0.357(2) 1. 0 0.024(8) 
+O26 O2- 2 a 0.512(2) 0.105(3) -.094(3) 1. 0 0.020(8) 
+O27 O2- 2 a 0.058(2) 0.546(3) 0.109(2) 1. 0 0.017(7) 
+O28 O2- 2 a 0.642(1) -.244(4) 0.284(1) 1. 0 0.024(4) 
+O29 O2- 2 a 0.1816(9) 0.252(5) 0.146(1) 1. 0 0.023(4) 
+O30 O2- 2 a -.146(1) 0.245(5) -.358(1) 1. 0 0.024(4) 
+O31 O2- 2 a 0.170(2) 0.009(2) 0.344(2) 1. 0 0.028(6) 
+O32 O2- 2 a -.162(2) -.040(2) -.368(2) 1. 0 0.030(6) 
+O33 O2- 2 a 0.095(2) 0.18(2) -.230(2) 1. 0 0.036(5) 
+#Position of 56 Elements of H Are Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ta1 Ta5+ 0.0065(9) 0.010(1) 0.007(1) -.001(1) -.0009(2) 0.000(1)
+Ta2 Ta5+ 0.0065(9) 0.012(1) 0.007(1) -.003(1) -.0006(2) 0.003(1)
+Ta3 Ta5+ 0.013(1) 0.008(2) 0.007(2) 0.004(1) 0.0026(9) -.001(1)
+Ta4 Ta5+ 0.008(1) 0.008(2) 0.009(2) 0.000(1) 0.0023(9) 0.002(1)
+K1 K1+ 0.018(2) 0.009(3) 0.012(3) 0.001(2) 0.004(2) -.001(2)
+K2 K1+ 0.015(2) 0.014(3) 0.014(3) 0.012(6) 0.000(1) -.006(7)
+K3 K1+ 0.017(2) 0.016(3) 0.019(3) 0.001(7) 0.007(1) 0.012(8)
+K4 K1+ 0.015(4) 0.014(6) 0.028(7) 0.001(4) -.004(4) -.011(5)
+K5 K1+ 0.013(2) 0.017(3) 0.020(3) 0.002(2) -.002(2) 0.002(2)
+K6 K1+ 0.015(2) 0.014(3) 0.013(2) -.001(6) -.001(1) 0.004(7)
+Na1 Na1+ 0.027(5) 0.019(7) 0.028(6) 0.008(9) -.002(3) -.01(1)
+#End of data_391056-ICSD
+
+

@@ -1,0 +1,110 @@
+data_240618-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                240618
+_audit_creation_date               2007/08/01
+_chemical_name_systematic
+;
+Copper(II) Iron(III) Germanium Oxide (2/2/4/13)
+;
+_chemical_formula_structural       'Cu2 Fe2 Ge4 O13'
+_chemical_formula_sum              'Cu2 Fe2 Ge4 O13'
+_publ_section_title
+;
+Temperature-dependent crystal structure refinement and 57Fe 
+Moessbauer spectroscopy of Cu2 Fe2 Ge4 O13
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section B: Structural Science'
+ 2007 63 1 4 16 ASBSDK
+_publ_author_name
+;
+Redhammer, G.J.;Merz, M.;Tippelt, G.;Sparta, K.;Roth, G.;Treutmann, 
+W.;Lottermoser, W.;Amthauer, G.
+;
+_cell_length_a                     12.0943(8)
+_cell_length_b                     8.5142(7)
+_cell_length_c                     4.8763(5)
+_cell_angle_alpha                  90
+_cell_angle_beta                   96.21(2)
+_cell_angle_gamma                  90
+_cell_volume                       499.18
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Fe3+	3
+Ge4+	4
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ge1 Ge4+ 2 e 0.24005(5) 0.25 0.49269(16) 1 0 0.00776(18) 
+Ge2 Ge4+ 2 e 0.74729(5) 0.25 0.33662(16) 1 0 0.00788(18) 
+Ge3 Ge4+ 2 e -0.00512(5) 0.25 0.40452(16) 1 0 0.00941(18) 
+Ge4 Ge4+ 2 e 0.51243(5) 0.25 0.60659(15) 1 0 0.00709(17) 
+Fe1 Fe3+ 4 f 0.37578(5) 0.06149(8) 1.04840(15) 1 0 0.00783(17) 
+Cu1 Cu2+ 4 f 0.12545(4) -0.00338(8) 1.04345(15) 1 0 0.01485(18) 
+O1 O2- 2 e 0.3318(4) 0.25 0.7953(12) 1 0 0.0118(10) 
+O2 O2- 2 e 0.65277(19) 0.25 0.5682(7) 1 0 0.0185(12) 
+O3 O2- 2 e 0.1129(4) 0.25 0.6445(12) 1 0 0.0124(10) 
+O4 O2- 4 f 0.24817(19) 0.0842(4) 0.2837(6) 1 0 0.0118(7) 
+O5 O2- 2 e 0.8722(4) 0.25 0.5657(12) 1 0 0.0127(10) 
+O6 O2- 4 f 0.5038(2) 0.0753(3) 0.7916(7) 1 0 0.0112(7) 
+O7 O2- 4 f 0.7425(3) 0.0806(4) 0.1340(8) 1 0 0.0131(7) 
+O8 O2- 2 e 0.4360(3) 0.25 0.2822(6) 1 0 0.0102(10) 
+O9 O2- 4 f -0.00284(19) 0.0831(5) 0.2014(8) 1 0 0.0212(9) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ge1 Ge4+ 0.0044(3) 0.0072(3) 0.0114(5) 0 -0.0006(2) 0
+Ge2 Ge4+ 0.0044(3) 0.0057(3) 0.0135(4) 0 0.0007(2) 0
+Ge3 Ge4+ 0.0038(3) 0.0119(4) 0.0125(5) 0 0.0006(3) 0
+Ge4 Ge4+ 0.0058(3) 0.0055(3) 0.0097(4) 0 -0.0001(2) 0
+Fe1 Fe3+ 0.0051(3) 0.0057(3) 0.0126(4) 0.0002(2) 0.0009(2) 0.0000(3)
+Cu1 Cu2+ 0.0052(3) 0.0177(3) 0.0216(4) -0.0016(2) 0.00132(19) -0.0089(3)
+O1 O2- 0.0075(19) 0.008(2) 0.019(3) 0 -0.0012(17) 0
+O2 O2- 0.009(2) 0.031(3) 0.016(3) 0 0.0063(19) 0
+O3 O2- 0.0033(18) 0.018(2) 0.016(3) 0 0.0017(17) 0
+O4 O2- 0.0073(14) 0.0133(18) 0.015(2) -0.0027(12) 0.0023(12) -0.0036(14)
+O5 O2- 0.0032(18) 0.019(3) 0.016(3) 0 0.0018(17) 0
+O6 O2- 0.0068(13) 0.0083(16) 0.019(2) 0.0030(12) 0.0025(12) 0.0049(14)
+O7 O2- 0.0114(15) 0.0113(17) 0.016(2) -0.0030(12) -0.0002(12) -0.0052(14)
+O8 O2- 0.011(2) 0.009(2) 0.010(3) 0 -0.0014(17) 0
+O9 O2- 0.0074(15) 0.026(2) 0.031(3) 0.0011(14) 0.0015(14) -0.0165(19)
+#End of data_240618-ICSD
+
+

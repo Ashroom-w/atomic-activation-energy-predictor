@@ -1,0 +1,75 @@
+data_193183-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                193183
+_audit_creation_date               2015/02/01
+_chemical_name_systematic          'Lead Zirconate'
+_chemical_formula_structural       'Pb (Zr O3)'
+_chemical_formula_sum              'O3 Pb1 Zr1'
+_publ_section_title
+;
+Polarity of translation boundaries in antiferroelectric Pb Zr O3
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Research Bulletin' 2015 62 * 101 105 MRBUAC
+_publ_author_name
+;
+Wei, Xian-Kui;Jia, Chun-Lin;Roleder, Krystian;Setter, Nava
+;
+_cell_length_a                     5.884
+_cell_length_b                     11.778
+_cell_length_c                     8.226
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       570.08
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P b a m'
+_symmetry_Int_Tables_number        55
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z'
+  3	'x, y, -z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'x+1/2, -y+1/2, -z'
+  7	'-x, -y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Pb2+	2
+Zr4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Pb1 Pb2+ 4 g 0.70850 0.13000 0 1. 0 
+Pb2 Pb2+ 4 h 0.71170 0.12460 0.5 1. 0 
+Zr1 Zr4+ 8 i 0.23953 0.12307 0.25100 1. 0 
+O1 O2- 4 g 0.26700 0.10020 0 1. 0 
+O2 O2- 4 h 0.26000 0.15630 0.5 1. 0 
+O3 O2- 8 i 0.00710 0.25197 0.22070 1. 0 
+O4 O2- 4 f 0.5 0 0.30200 1. 0 
+O5 O2- 4 e 0 0 0.28200 1. 0 
+
+#End of data_193183-ICSD
+
+

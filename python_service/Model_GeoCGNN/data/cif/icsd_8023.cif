@@ -1,0 +1,79 @@
+data_8023-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                8023
+_audit_creation_date               1980/01/01
+_audit_update_record               1996/04/22
+_chemical_name_systematic
+;
+Cadmium Dipotassium Dichromate Dihydrate
+;
+_chemical_formula_structural       'Cd K2 (Cr2 O7)2 (H2 O)2'
+_chemical_formula_sum              'H4 Cd1 Cr4 K2 O16'
+_publ_section_title
+;
+Structure du dichromate de cadmium-potassium dihydrate. Cd K2 (Cr2 
+O7)2 (H2 O)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1979 35 * 1456 1457 ACBCAR
+_publ_author_name                  'Durif, A.;Averbuch-Pouchot, M.T.'
+_cell_length_a                     7.999(3)
+_cell_length_b                     7.956(3)
+_cell_length_c                     6.733(3)
+_cell_angle_alpha                  115.18(5)
+_cell_angle_beta                   80.55(5)
+_cell_angle_gamma                  96.11(5)
+_cell_volume                       382.19
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.038
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cd2+	2
+Cr6+	6
+H1+	1
+K1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Cd1 Cd2+ 1 h 0.5 0.5 0.5 1. 0 1.49(5) 
+Cr1 Cr6+ 2 i 0.33017(7) -.01029(7) 0.27615(9) 1. 0 1.72(5) 
+Cr2 Cr6+ 2 i 0.14480(7) 0.70709(8) 0.45096(9) 1. 0 1.66(5) 
+K1 K1+ 2 i 0.8186(1) 0.7740(1) 0.0606(1) 1. 0 2.58(5) 
+O1 O2- 2 i 0.2303(3) 0.9364(4) 0.5009(4) 1. 0 2.01(5) 
+O2 O2- 2 i 0.4059(6) 0.2001(5) 0.3743(6) 1. 0 4.25(5) 
+O3 O2- 2 i 0.4765(4) 0.8417(4) 0.1395(5) 1. 0 2.80(5) 
+O4 O2- 2 i 0.1904(5) 0.9598(6) 0.1164(6) 1. 0 3.36(5) 
+O5 O2- 2 i 0.2958(3) 0.5570(4) 0.3373(5) 1. 0 2.16(5) 
+O6 O2- 2 i 0.0082(4) 0.6524(5) 0.2815(7) 1. 0 3.47(5) 
+O7 O2- 2 i 0.9367(5) 0.2885(5) 0.3132(6) 1. 0 3.36(5) 
+O8 O2- 2 i 0.6787(4) 0.4605(5) 0.1843(5) 1. 2 2.50(5) 
+#Position of 4 Elements of H Are Undetermined.
+#End of data_8023-ICSD
+
+

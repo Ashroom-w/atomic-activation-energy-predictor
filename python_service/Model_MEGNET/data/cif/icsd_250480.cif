@@ -1,0 +1,114 @@
+data_250480-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                250480
+_audit_creation_date               2014/02/01
+_chemical_name_systematic
+;
+Diyttrium Molybdenum Triselenate(IV)
+;
+_chemical_formula_structural       'Y2 Mo Se3 O12'
+_chemical_formula_sum              'Mo1 O12 Se3 Y2'
+_publ_section_title
+;
+Y2 Mo Se3 O12 and Y2 Mo Te3 O12: Solid-state synthesis, structure 
+determination, and characterization of two new quaternary mixed metal 
+oxides containing asymmetric coordination environment
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2013 208 * 65 70 JSSCBI
+_publ_author_name
+;
+Bang, Seong-eun;Pan, Zhi;Kim, Yeong Hun;Lee, Dong Woo;Ok, Kang Min
+;
+_cell_length_a                     6.4887(3)
+_cell_length_b                     7.0621(3)
+_cell_length_c                     10.7576(4)
+_cell_angle_alpha                  84.831(3)
+_cell_angle_beta                   73.025(2)
+_cell_angle_gamma                  86.553(2)
+_cell_volume                       469.26
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0305
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Mo6+	6
+O2-	-2
+Se4+	4
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Mo1 Mo6+ 2 i 0.27878(8) 0.10853(7) 0.79373(5) 1 0 0.00776(13) 
+Y1 Y3+ 2 i 0.26765(9) 0.36160(8) 0.48962(6) 1 0 0.00807(14) 
+Y2 Y3+ 2 i -0.20187(9) 0.81671(8) 0.83141(6) 1 0 0.00813(15) 
+Se1 Se4+ 2 i -0.20266(9) 0.33872(8) 0.78383(6) 1 0 0.00767(14) 
+Se2 Se4+ 2 i -0.65892(9) 0.63700(8) 0.85853(6) 1 0 0.00882(15) 
+Se3 Se4+ 2 i 0.21362(9) 0.86028(8) 0.50678(6) 1 0 0.00764(14) 
+O1 O2- 2 i 0.3093(6) 0.3271(5) 0.7011(4) 1 0 0.0076(9) 
+O2 O2- 2 i 0.2814(6) 0.0394(5) 0.5832(4) 1 0 0.0103(9) 
+O3 O2- 2 i 0.5468(6) 0.0261(5) 0.7666(4) 1 0 0.0123(10) 
+O4 O2- 2 i 0.1763(6) -0.1729(5) 0.8219(4) 1 0 0.0100(9) 
+O5 O2- 2 i 0.2140(6) 0.1668(6) 0.9537(4) 1 0 0.0130(10) 
+O6 O2- 2 i -0.0602(6) 0.1278(5) 0.8038(4) 1 0 0.0110(9) 
+O7 O2- 2 i -0.0988(6) 0.4986(5) 0.8517(4) 1 0 0.0114(9) 
+O8 O2- 2 i -0.0825(6) 0.4000(5) 0.6185(4) 1 0 0.0087(9) 
+O9 O2- 2 i -0.5523(6) 0.7285(6) 0.9628(4) 1 0 0.0116(9) 
+O10 O2- 2 i -0.4273(6) 0.6550(6) 0.7302(4) 1 0 0.0099(9) 
+O11 O2- 2 i -0.0407(6) 0.8081(6) 0.6066(4) 1 0 0.0088(9) 
+O12 O2- 2 i 0.3590(6) 0.6632(5) 0.5404(4) 1 0 0.0096(9) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Mo1 Mo6+ 0.0067(3) 0.0087(3) 0.0087(3) -0.0001(2) -0.0034(2) -0.0008(2)
+Y1 Y3+ 0.0077(3) 0.0088(3) 0.0082(3) 0.0003(2) -0.0030(2) -0.0012(3)
+Y2 Y3+ 0.0078(3) 0.0087(3) 0.0082(3) 0.0001(2) -0.0029(2) -0.0011(3)
+Se1 Se4+ 0.0084(3) 0.0076(3) 0.0071(3) 0.0009(2) -0.0026(2) -0.0005(3)
+Se2 Se4+ 0.0075(3) 0.0086(3) 0.0101(4) 0.0002(2) -0.0024(3) -0.0001(3)
+Se3 Se4+ 0.0073(3) 0.0072(3) 0.0085(3) 0.0003(2) -0.0023(3) -0.0009(3)
+O1 O2- 0.012(2) 0.004(2) 0.007(2) 0.0015(17) -0.0037(18) 0.0030(17)
+O2 O2- 0.012(2) 0.008(2) 0.012(2) -0.0007(18) -0.0057(19) 0.0011(19)
+O3 O2- 0.007(2) 0.010(2) 0.020(3) 0.0027(17) -0.0043(19) -0.0002(19)
+O4 O2- 0.004(2) 0.012(2) 0.013(2) 0.0023(17) -0.0033(18) -0.0018(19)
+O5 O2- 0.015(2) 0.019(2) 0.006(2) -0.0048(19) -0.0046(19) 0.0007(19)
+O6 O2- 0.011(2) 0.008(2) 0.016(3) 0.0014(18) -0.0063(19) -0.0033(19)
+O7 O2- 0.012(2) 0.009(2) 0.014(2) -0.0027(18) -0.0056(19) -0.0008(19)
+O8 O2- 0.009(2) 0.011(2) 0.008(2) 0.0026(17) -0.0046(18) -0.0029(18)
+O9 O2- 0.010(2) 0.016(2) 0.010(2) -0.0011(18) -0.0044(18) -0.0034(19)
+O10 O2- 0.005(2) 0.015(2) 0.008(2) -0.0008(18) 0.0011(17) -0.0017(19)
+O11 O2- 0.006(2) 0.013(2) 0.006(2) -0.0029(17) 0.0013(17) -0.0005(18)
+O12 O2- 0.009(2) 0.008(2) 0.014(2) 0.0009(17) -0.0066(19) -0.0014(18)
+#End of data_250480-ICSD
+
+

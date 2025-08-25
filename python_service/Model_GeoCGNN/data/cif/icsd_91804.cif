@@ -1,0 +1,112 @@
+data_91804-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                91804
+_audit_creation_date               2002/10/01
+_chemical_name_systematic
+;
+Nonacopper Dioxide Tetrakis(selenate(IV)) Hexachloride
+;
+_chemical_formula_structural       'Cu9 O2 (Se O3)4 Cl6'
+_chemical_formula_sum              'Cl6 Cu9 O14 Se4'
+_publ_section_title
+;
+Synthesis of copper(II) and selenium(IV) oxochlorides by chemical 
+transport reaction: crystal structure of Cu9 O2 (Se O3)4 Cl6
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Materials Research Bulletin' 2000 35 * 847 855 MRBUAC
+_publ_author_name
+;
+Bastide, B.;Millet, P.;Johnsson, M.;Galy, J.
+;
+_cell_length_a                     12.922(3)
+_cell_length_b                     6.262(2)
+_cell_length_c                     14.042(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   112.88(2)
+_cell_angle_gamma                  90.
+_cell_volume                       1046.85
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.043
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Cu2+	2
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu2+ 2 c 0.5 0 0.5 1. 0 
+Cu2 Cu2+ 4 e 0.6677(1) -.0120(3) 0.3807(1) 1. 0 
+Cu3 Cu2+ 4 e 0.7495(2) 0.244(3) 0.2502(2) 1. 0 
+Cu4 Cu2+ 4 e 0.5263(1) -.0237(4) 0.1187(1) 1. 0 
+Cu5 Cu2+ 4 e 0.4463(1) 0.5167(3) 0.2168(1) 1. 0 
+Se1 Se4+ 4 e 0.76210(9) 0.4962(3) 0.46206(8) 1. 0 
+Se2 Se4+ 4 e 0.38839(9) 0.0174(3) 0.25267(9) 1. 0 
+O1 O2- 4 e 0.5014(7) 0.033(2) 0.3664(7) 1. 0 
+O2 O2- 4 e 0.6612(6) -.006(2) 0.2403(5) 1. 0 
+O3 O2- 4 e 0.721(1) 0.287(1) 0.3797(9) 1. 0 
+O4 O2- 4 e 0.709(1) 0.693(1) 0.371(1) 1. 0 
+O5 O2- 4 e 0.5994(6) 0.013(2) 0.0170(6) 1. 0 
+O6 O2- 4 e 0.434(1) 0.827(2) 0.191(1) 1. 0 
+O7 O2- 4 e 0.417(1) 0.216(2) 0.1865(9) 1. 0 
+Cl1 Cl1- 4 e 0.3063(3) 0.0269(6) 0.4482(2) 1. 0 
+Cl2 Cl1- 4 e 0.5637(3) 0.5039(7) 0.1311(2) 1. 0 
+Cl3 Cl1- 4 e 0.4028(4) 0.5357(7) 0.3546(3) 1. 0 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu2+ 0.0130(9) 0.024(1) 0.0104(8) 0.001(1) 0.0061(7) 0.000(1)
+Cu2 Cu2+ 0.0174(7) 0.0119(7) 0.0084(6) 0.0025(9) 0.0061(5) 0.0001(8)
+Cu3 Cu2+ 0.0165(6) 0.0102(7) 0.0104(6) -.0038(5) 0.0067(5) -.0020(5)
+Cu4 Cu2+ 0.0097(6) 0.032(1) 0.0068(6) -.0001(9) 0.0024(5) 0.0023(9)
+Cu5 Cu2+ 0.0213(8) 0.0106(7) 0.0160(7) 0.0000(8) 0.0088(6) 0.0007(8)
+Se1 Se4+ 0.0110(5) 0.0106(5) 0.0066(4) 0.0006(7) 0.0035(4) 0.0009(6)
+Se2 Se4+ 0.0099(5) 0.0147(6) 0.0100(5) 0.0004(6) 0.0038(4) 0.0003(7)
+O1 O2- 0.011(4) 0.027(6) 0.014(4) -.003(4) 0.006(3) 0.000(4)
+O2 O2- 0.010(3) 0.015(4) 0.008(3) 0.000(5) 0.002(3) 0.000(5)
+O3 O2- 0.032(7) 0.009(4) 0.008(5) 0.000(4) 0.013(5) 0.002(4)
+O4 O2- 0.025(7) 0.004(4) 0.019(7) 0.006(4) 0.006(6) 0.004(4)
+O5 O2- 0.006(3) 0.030(5) 0.008(3) 0.007(5) -.002(3) -.001(6)
+O6 O2- 0.015(5) 0.009(4) 0.024(7) -.002(4) 0.012(5) -.005(4)
+O7 O2- 0.044(9) 0.02(6) 0.009(6) 0.004(6) 0.011(6) 0.005(4)
+Cl1 Cl1- 0.016(1) 0.031(2) 0.009(1) 0.002(2) 0.006(1) 0.001(1)
+Cl2 Cl1- 0.017(1) 0.022(2) 0.019(1) -.001(2) 0.007(3) -.001(2)
+Cl3 Cl1- 0.045(2) 0.033(2) 0.032(2) 0.002(2) 0.027(2) 0.005(2)
+#End of data_91804-ICSD
+
+

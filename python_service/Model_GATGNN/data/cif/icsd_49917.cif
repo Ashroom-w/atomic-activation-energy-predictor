@@ -1,0 +1,77 @@
+data_49917-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                49917
+_audit_creation_date               1988/05/18
+_audit_update_record               2012/08/01
+_chemical_name_systematic          'Potassium Vanadate Hydrate'
+_chemical_formula_structural       'K3 V O4 (H2 O)'
+_chemical_formula_sum              'H2 K3 O5 V1'
+_publ_section_title
+;
+Die Struktur des Trikaliumvanadathydrats
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section C: Crystal Structure Communications'
+ 1987 43 * 2040 2042 ACSCEE
+_publ_author_name                  'Kato, K.;Takayama Muromachi, E.'
+_cell_length_a                     10.2136(8)
+_cell_length_b                     10.4447(8)
+_cell_length_c                     12.4878(6)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1332.17
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P b c a'
+_symmetry_Int_Tables_number        61
+_refine_ls_R_factor_all            0.05
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z+1/2'
+  3	'-x+1/2, y+1/2, z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'x+1/2, -y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+O2-	-2
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+K1 K1+ 8 c 0.73288(9) 0.29448(10) 0.11269(8) 1. 0 
+K2 K1+ 8 c 0.37856(9) 0.38488(9) 0.10161(7) 1. 0 
+K3 K1+ 8 c 0.03373(9) 0.54208(9) 0.14722(7) 1. 0 
+V1 V5+ 8 c 0.05893(6) 0.21432(6) 0.12285(5) 1. 0 
+O1 O2- 8 c 0.0373(3) 0.3173(3) 0.0200(2) 1. 0 
+O2 O2- 8 c 0.0330(3) 0.2906(3) 0.2402(2) 1. 0 
+O3 O2- 8 c 0.2165(3) 0.1526(3) 0.1167(7) 1. 0 
+O4 O2- 8 c -.0511(3) 0.0890(3) 0.1117(2) 1. 0 
+O5 O2- 8 c 0.7698(3) 0.5280(3) 0.1997(2) 1. 2 
+#Position of 16 Elements of H Are Undetermined.
+#End of data_49917-ICSD
+
+

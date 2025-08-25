@@ -1,0 +1,81 @@
+data_237800-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                237800
+_audit_creation_date               2015/08/01
+_chemical_name_systematic
+;
+Trisodium Magnesium(II) Carbonophosphate
+;
+_chemical_formula_structural       'Na3 Mg (P O4) (C O3)'
+_chemical_formula_sum              'C1 Mg1 Na3 O7 P1'
+_publ_section_title
+;
+Synthesis, computed stability, and crystal structure of a new family 
+of inorganic compounds: Carbonophosphates
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of the American Chemical Society' 2012 134 48 19619 19627 JACSAT
+_publ_author_name
+;
+Chen, Hailong;Hautier, Geoffroy;Ceder, Gerbrand
+;
+_cell_length_a                     8.82663(29)
+_cell_length_b                     6.61646(9)
+_cell_length_c                     5.15605(10)
+_cell_angle_alpha                  90.0
+_cell_angle_beta                   89.6919(25)
+_cell_angle_gamma                  90.0
+_cell_volume                       301.11
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C4+	4
+Mg2+	2
+Na1+	1
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Mg1 Mg2+ 2 e 0.3531(6) 0.75 0.7824(10) 1.0 0 0.0342(18) 
+P1 P5+ 2 e 0.4081(5) 0.25 0.7105(10) 1.0 0 0.0247(17) 
+Na1 Na1+ 4 f 0.74453(31) 0.9933(6) 0.7404(7) 1.0 0 0.0236(12) 
+Na2 Na1+ 2 e 0.0785(6) 0.25 0.7644(10) 1.0 0 0.0106(21) 
+C1 C4+ 2 e 0.0597(14) 0.75 0.7335(32) 1.0 0 0.0076 
+O1 O2- 2 e 0.1255(9) 0.75 0.9457(17) 1.0 0 0.013(4) 
+O2 O2- 2 e 0.1466(10) 0.75 0.5404(15) 1.0 0 0.0225(32) 
+O3 O2- 2 e 0.9236(9) 0.75 0.7140(15) 1.0 0 0.00419 
+O4 O2- 4 f 0.3296(6) 0.4247(10) 0.7960(13) 1.0 0 0.0785(28) 
+O5 O2- 2 e 0.5736(12) 0.25 0.8401(17) 1.0 0 0.072(4) 
+O6 O2- 2 e 0.5551(8) 0.75 0.5699(14) 1.0 0 0.025 
+
+#End of data_237800-ICSD
+
+

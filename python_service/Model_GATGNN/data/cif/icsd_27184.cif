@@ -1,0 +1,69 @@
+data_27184-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                27184
+_audit_creation_date               1982/12/31
+_audit_update_record               1998/06/26
+_chemical_name_systematic          'Tricopper Bis(vanadate(V))'
+_chemical_formula_structural       'Cu3 (V O4)2'
+_chemical_formula_sum              'Cu3 O8 V2'
+_chemical_name_mineral             Mcbirneyite
+_publ_section_title
+;
+Structure de la Variete Ordinaire, Triclinique, de l'orthovanadate de 
+Cuivre(II), Cu3 (V O4)2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1982 38 * 1546 1548 ACBCAR
+_publ_author_name                  'Coing-Boyat, J.'
+_cell_length_a                     5.196(4)
+_cell_length_b                     5.355(1)
+_cell_length_c                     6.505(4)
+_cell_angle_alpha                  69.22(3)
+_cell_angle_beta                   88.69(4)
+_cell_angle_gamma                  68.08(3)
+_cell_volume                       155.73
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.033
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu2+ 1 a 0 0 0 1. 0 
+Cu2 Cu2+ 2 i 0.2859(1) 0.21618(9) 0.31047(7) 1. 0 
+V1 V5+ 2 i 0.3712(1) 0.3538(1) 0.78267(8) 1. 0 
+O1 O2- 2 i 0.8601(5) 0.3130(5) 0.3408(4) 1. 0 
+O2 O2- 2 i 0.3100(5) 0.6289(5) 0.1652(4) 1. 0 
+O3 O2- 2 i 0.2365(5) 0.1929(5) 0.0267(4) 1. 0 
+O4 O2- 2 i 0.3860(6) 0.1686(5) 0.6070(4) 1. 0 
+
+#End of data_27184-ICSD
+
+

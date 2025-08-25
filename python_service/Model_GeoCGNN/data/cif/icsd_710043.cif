@@ -1,0 +1,91 @@
+data_710043-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                710043
+_audit_creation_date               2011/02/01
+_chemical_name_systematic          'Dilead(II) Oxide Chromate(VI)'
+_chemical_formula_structural       'Pb2 O (Cr O4)'
+_chemical_formula_sum              'Cr1 O5 Pb2'
+_publ_section_title
+;
+Refinement of the crystal structure of dilead(II) oxide chromate(VI), 
+Pb2 O (Cr O4)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Kristallographie - New Crystal Structures'
+ 2010 225 2 219 220 ZKNSFT
+_publ_author_name                  'Klein, W.;Jansen, M.'
+_cell_length_a                     14.063(3)
+_cell_length_b                     5.7035(9)
+_cell_length_c                     7.1719(17)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   115.189(17)
+_cell_angle_gamma                  90.00
+_cell_volume                       520.55
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.0301
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cr6+	6
+O2-	-2
+Pb2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 4 i 0.02039(3) 0.0000 0.26693(5) 1 0 0.01297(18) 
+Pb2 Pb2+ 4 i 0.35691(3) 0.0000 0.88721(5) 1 0 0.01470(18) 
+Cr1 Cr6+ 4 i 0.32999(12) 0.0000 0.3405(2) 1 0 0.0109(3) 
+O1 O2- 4 i 0.4074(7) 0.0000 0.5928(13) 1 0 0.0271(19) 
+O2 O2- 4 i 0.2043(8) 0.0000 0.2958(15) 1 0 0.033(2) 
+O3 O2- 8 j 0.3517(5) 0.2325(12) 0.2272(9) 1 0 0.0231(12) 
+O4 O2- 4 g 0.0000 0.2474(14) 0.0000 1 0 0.0134(13) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Pb1 Pb2+ 0.0126(2) 0.0178(3) 0.0096(2) 0.000 0.00575(16) 0.000
+Pb2 Pb2+ 0.0098(2) 0.0173(3) 0.0166(2) 0.000 0.00518(16) 0.000
+Cr1 Cr6+ 0.0071(6) 0.0140(8) 0.0114(6) 0.000 0.0039(6) 0.000
+O1 O2- 0.024(4) 0.035(5) 0.018(3) 0.000 0.005(3) 0.000
+O2 O2- 0.024(4) 0.043(6) 0.036(5) 0.000 0.016(4) 0.000
+O3 O2- 0.020(2) 0.021(3) 0.029(3) -0.002(2) 0.011(2) 0.007(3)
+O4 O2- 0.011(3) 0.015(4) 0.014(3) 0.000 0.005(2) 0.000
+#End of data_710043-ICSD
+
+

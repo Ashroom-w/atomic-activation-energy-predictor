@@ -1,0 +1,103 @@
+data_247658-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                247658
+_audit_creation_date               2013/08/01
+_audit_update_record               2016/02/01
+_chemical_name_systematic
+;
+Yttrium Barium Copper Oxide (3/5/8/18)
+;
+_chemical_formula_structural       'Y3 Ba5 Cu8 O18'
+_chemical_formula_sum              'Ba5 Cu8 O18 Y3'
+_publ_section_title
+;
+Structure and conductivity fluctuations of the Y3 Ba5 Cu8 O18 
+superconductor
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Modern Physics Letters B' 2012 26 11 1250067-1 1250067-11 MPLBET
+_publ_author_name
+;
+Landinez Tellez, D.A.;Cabrera Baez, M.;Roa-Rojas, J.
+;
+_cell_length_a                     3.9211(3)
+_cell_length_b                     3.8514(1)
+_cell_length_c                     31.0170(0)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       468.41
+_cell_formula_units_Z              1
+_symmetry_space_group_name_H-M     'P m m 2'
+_symmetry_Int_Tables_number        25
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, z'
+  2	'x, -y, z'
+  3	'-x, -y, z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ba2+	2
+Cu2+	2
+O2-	-2
+Y3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Y1 Y3+ 1 d 0.5 0.5 1.004335 1. 0 
+Y2 Y3+ 1 d 0.5 0.5 0.376446 1. 0 
+Cu1 Cu2+ 1 a 0 0 0.059885 1. 0 
+O1 O2- 1 b 0 0.5 0.089366 1. 0 
+O2 O2- 1 c 0.5 0 0.077039 1. 0 
+Ba1 Ba2+ 1 d 0.5 0.5 0.137449 1. 0 
+O3 O2- 1 a 0 0 0.279130 1. 0 
+Cu2 Cu2+ 1 a 0 0 0.187297 1. 0 
+O4 O2- 1 b 0 0.5 0.235814 1. 0 
+Ba2 Ba2+ 1 d 0.5 0.5 0.250728 1. 0 
+O5 O2- 1 a 0 0 0.144361 1. 0 
+Cu3 Cu2+ 1 a 0 0 0.314223 1. 0 
+O6 O2- 1 c 0.5 0 0.220497 1. 0 
+O7 O2- 1 c 0.5 0 0.329689 1. 0 
+Cu4 Cu2+ 1 a 0 0 0.438172 1. 0 
+O8 O2- 1 c 0.5 0 0.432669 1. 0 
+O9 O2- 1 b 0 0.5 0.381741 1. 0 
+Y3 Y3+ 1 d 0.5 0.5 0.502032 1. 0 
+Cu5 Cu2+ 1 a 0 0 0.565873 1. 0 
+O10 O2- 1 c 0.5 0 0.510164 1. 0 
+O11 O2- 1 b 0 0.5 0.536996 1. 0 
+Ba3 Ba2+ 1 d 0.5 0.5 0.625571 1. 0 
+O12 O2- 1 a 0 0 0.611108 1. 0 
+Cu6 Cu2+ 1 a 0 0 0.692545 1. 0 
+O13 O2- 1 b 0 0.5 0.691384 1. 0 
+Ba4 Ba2+ 1 d 0.5 0.5 0.749344 1. 0 
+O14 O2- 1 a 0 0 0.749344 1. 0 
+Cu7 Cu2+ 1 a 0 0 0.816040 1. 0 
+O15 O2- 1 b 0 0.5 0.819020 1. 0 
+Ba5 Ba2+ 1 d 0.5 0.5 0.879167 1. 0 
+O16 O2- 1 a 0 0 0.881701 1. 0 
+Cu17 Cu2+ 1 a 0 0 0.946693 1. 0 
+O18 O2- 1 c 0.5 0 0.941344 1. 0 
+O19 O2- 1 b 0 0.5 0.954727 1. 0 
+
+#End of data_247658-ICSD
+
+

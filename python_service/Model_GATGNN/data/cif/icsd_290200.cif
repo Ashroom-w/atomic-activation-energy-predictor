@@ -1,0 +1,86 @@
+data_290200-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                290200
+_audit_creation_date               2013/08/01
+_chemical_name_systematic          'Tetrastrontium Hexairon Oxide'
+_chemical_formula_structural       'Sr4 Fe6 O12'
+_chemical_formula_sum              'Fe6 O12 Sr4'
+_publ_section_title
+;
+Sr4 Fe6 O12: Low-Temperature Fe(2+)-Fe(3+) charge order within pairs 
+of Edge-Linked tetrahedra
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Angewandte Chemie. International Edition' 2013 52 18 4833 4836 ACIEF5
+_publ_author_name
+;
+Lue, Min Feng;Waerenborgh, Joao C.;Greaves, Colin
+;
+_cell_length_a                     5.5425(3)
+_cell_length_b                     5.5425(3)
+_cell_length_c                     19.383(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       595.43
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 42/m n m'
+_symmetry_Int_Tables_number        136
+_refine_ls_R_factor_all            0.042
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-y+1/2, x+1/2, -z+1/2'
+  2	'y+1/2, -x+1/2, -z+1/2'
+  3	'y, x, -z'
+  4	'-y, -x, -z'
+  5	'y+1/2, -x+1/2, z+1/2'
+  6	'-y+1/2, x+1/2, z+1/2'
+  7	'-y, -x, z'
+  8	'y, x, z'
+  9	'x+1/2, -y+1/2, -z+1/2'
+ 10	'-x+1/2, y+1/2, -z+1/2'
+ 11	'x, y, -z'
+ 12	'-x, -y, -z'
+ 13	'-x+1/2, y+1/2, z+1/2'
+ 14	'x+1/2, -y+1/2, z+1/2'
+ 15	'-x, -y, z'
+ 16	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Fe2.667+	2.667
+O2-	-2
+Sr2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Sr1 Sr2+ 8 j 0.2435(6) 0.7565(6) 0.0898(1) 1. 0 0.0044(7) 
+Fe1 Fe2.667+ 4 f 0.2538(6) 0.2538(6) 0 1. 0 0.0062(8) 
+Fe2 Fe2.667+ 8 j 0.3137(3) 0.3137(3) 0.2034(2) 1. 0 0.0144(6) 
+O1 O2- 2 b 0.5 0.5 0 1. 0 0.013(2) 
+O2 O2- 4 c 0 0.5 0 1. 0 0.006(2) 
+O3 O2- 2 a 0 0 0 1. 0 0.000(2) 
+O4 O2- 8 j 0.2468(7) 0.2468(7) 0.1134(2) 1. 0 0.011(1) 
+O5 O2- 8 j 0.3233(6) 0.6767(6) 0.2167(3) 1. 0 0.039(2) 
+
+#End of data_290200-ICSD
+
+

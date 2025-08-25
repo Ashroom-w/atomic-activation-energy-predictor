@@ -1,0 +1,112 @@
+data_421941-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                421941
+_audit_creation_date               2011/08/01
+_audit_update_record               2013/08/01
+_chemical_name_systematic          'Europium Vanadodiselenate(IV)'
+_chemical_formula_structural       'Eu (V Se2 O8)'
+_chemical_formula_sum              'Eu1 O8 Se2 V1'
+_publ_section_title
+;
+Explorations of new quaternary phases in the Ln(III)-V(V)(d(o))-
+Se(IV)-O  (Ln= Nd, Eu, Gd, Tb) systems
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2010 39 * 11560 11567 DTARAF
+_publ_author_name
+;
+Li, Pei Xin;Zhang, Su Yun;Mao, Jiang Gao
+;
+_cell_length_a                     6.738(6)
+_cell_length_b                     7.138(6)
+_cell_length_c                     13.413(11)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   91.064(14)
+_cell_angle_gamma                  90.00
+_cell_volume                       645
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+_refine_ls_R_factor_all            0.0461
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Eu3+	3
+O2-	-2
+Se4+	4
+V5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Eu1 Eu3+ 2 e 0.62454(10) 0.2500 -0.13599(5) 1 0 0.0127(2) 
+Eu2 Eu3+ 2 e 0.07663(10) 0.2500 0.06957(6) 1 0 0.0128(2) 
+V1 V5+ 4 f -0.3718(3) -0.0088(4) 0.38851(15) 1 0 0.0333(7) 
+Se1 Se4+ 2 e 0.0368(2) 0.2500 0.35213(11) 1 0 0.0095(3) 
+Se2 Se4+ 2 e 0.5485(2) 0.2500 0.13937(11) 1 0 0.0111(3) 
+Se3 Se4+ 2 e 0.7932(2) 0.2500 -0.40978(11) 1 0 0.0087(3) 
+Se4 Se4+ 2 e 0.1057(2) 0.2500 -0.16157(11) 1 0 0.0134(3) 
+O1 O2- 4 f -0.0956(11) 0.0633(11) 0.3944(6) 1 0 0.0157(16) 
+O2 O2- 2 e -0.0189(18) 0.2500 0.2307(8) 1 0 0.025(3) 
+O3 O2- 4 f 0.3836(11) 0.4242(11) 0.1081(6) 1 0 0.0148(16) 
+O4 O2- 2 e -0.2893(15) 0.2500 0.0435(8) 1 0 0.016(2) 
+O5 O2- 4 f 0.6382(10) 0.4377(10) -0.4403(5) 1 0 0.0089(14) 
+O6 O2- 2 e 0.7869(15) 0.2500 -0.2856(8) 1 0 0.014(2) 
+O7 O2- 4 f 0.0291(11) -0.0777(13) 0.1010(6) 1 0 0.0195(18) 
+O8 O2- 2 e 0.3001(15) 0.2500 -0.0814(8) 1 0 0.021(3) 
+O9 O2- 4 f 0.4113(11) 0.0633(12) -0.2707(6) 1 0 0.0188(18) 
+O10 O2- 2 e -0.2932(15) -0.2500 0.4341(8) 1 0 0.014(2) 
+O11 O2- 2 e -0.4394(15) 0.2500 0.3796(7) 1 0 0.011(2) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Eu1 Eu3+ 0.0085(4) 0.0242(5) 0.0055(4) 0.000 -0.0011(3) 0.000
+Eu2 Eu3+ 0.0091(4) 0.0245(4) 0.0048(4) 0.000 -0.0011(3) 0.000
+V1 V5+ 0.0197(11) 0.0750(19) 0.0056(10) -0.0267(12) 0.0052(7) -0.0138(11)
+Se1 Se4+ 0.0096(7) 0.0128(7) 0.0061(7) 0.000 0.0003(5) 0.000
+Se2 Se4+ 0.0083(7) 0.0213(8) 0.0037(7) 0.000 -0.0020(5) 0.000
+Se3 Se4+ 0.0097(7) 0.0125(7) 0.0039(7) 0.000 -0.0011(5) 0.000
+Se4 Se4+ 0.0069(7) 0.0290(9) 0.0041(7) 0.000 -0.0012(5) 0.000
+O1 O2- 0.014(4) 0.019(4) 0.014(4) 0.002(3) 0.000(3) 0.003(3)
+O2 O2- 0.034(7) 0.039(8) 0.002(6) 0.000 -0.003(5) 0.000
+O3 O2- 0.015(4) 0.019(4) 0.011(4) 0.004(3) 0.000(3) 0.005(3)
+O4 O2- 0.018(5) 0.024(6) 0.004(5) 0.000 0.001(4) 0.000
+O5 O2- 0.009(3) 0.014(4) 0.004(3) -0.002(3) 0.000(2) 0.003(3)
+O7 O2- 0.018(4) 0.030(5) 0.011(4) -0.002(3) 0.005(3) 0.002(4)
+O8 O2- 0.011(5) 0.042(8) 0.008(6) 0.000 -0.004(4) 0.000
+O9 O2- 0.019(4) 0.027(5) 0.010(4) -0.008(3) 0.002(3) 0.001(4)
+O10 O2- 0.014(5) 0.020(6) 0.007(5) 0.000 -0.001(4) 0.000
+O11 O2- 0.011(5) 0.015(5) 0.007(5) 0.000 0.000(4) 0.000
+#End of data_421941-ICSD
+
+

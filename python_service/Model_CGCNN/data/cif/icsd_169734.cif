@@ -1,0 +1,80 @@
+data_169734-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                169734
+_audit_creation_date               2011/08/01
+_chemical_name_systematic
+;
+Bismuth Manganese(III) Manganese(IV) Pentaoxide
+;
+_chemical_formula_structural       'Bi (Mn2 O5)'
+_chemical_formula_sum              'Bi1 Mn2 O5'
+_publ_section_title
+;
+High-pressure behaviours of Ho Mn2 O5 and Bi Mn2 O5
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Physics: Condensed Matter' 2010 22 * 275401-1 275401-8 JCOMEL
+_publ_author_name
+;
+Grzechnik, A.;Tolkiehn, M.;Morgenroth, W.;Friese, K.
+;
+_cell_length_a                     7.546(2)
+_cell_length_b                     8.526(2)
+_cell_length_c                     5.762(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       370.71
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b a m'
+_symmetry_Int_Tables_number        55
+_refine_ls_R_factor_all            0.0268
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z'
+  3	'x, y, -z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'x+1/2, -y+1/2, -z'
+  7	'-x, -y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+Mn3+	3
+Mn4+	4
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 4 g 0.34105(2) 0.33449(2) 0 1. 0 0.00999(5) 
+Mn1 Mn4+ 4 f 0.5 0 0.2595(1) 1. 0 0.0058(1) 
+Mn2 Mn3+ 4 h 0.5932(1) 0.35057(8) 0.5 1. 0 0.0087(1) 
+O1 O2- 4 e 0.5 0.5 0.7144(6) 1. 0 0.0116(7) 
+O2 O2- 8 i 0.6140(3) 0.1998(3) 0.2527(4) 1. 0 0.0109(5) 
+O3 O2- 4 g 0.3459(4) 0.0552(4) 0 1. 0 0.0097(7) 
+O4 O2- 4 h 0.3559(4) 0.0755(4) 0.5 1. 0 0.0109(7) 
+
+#End of data_169734-ICSD
+
+

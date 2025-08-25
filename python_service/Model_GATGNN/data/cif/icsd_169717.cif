@@ -1,0 +1,81 @@
+data_169717-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                169717
+_audit_creation_date               2011/08/01
+_audit_update_record               2014/02/01
+_chemical_name_systematic
+;
+Copper Lanthanum Chloride Diniobate
+;
+_chemical_formula_structural       'Cu Cl La Nb2 O7'
+_chemical_formula_sum              'Cl1 Cu1 La1 Nb2 O7'
+_publ_section_title
+;
+Atomic and magnetic structure of (Cu Cl) La Nb2 O7 and (Cu Br) La Nb2 
+O7 : Density functional calculations
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physical Review, Serie 3. B - Condensed Matter (18,1978-)'
+ 2010 82 * 024404-1 024404-9 PRBMDO
+_publ_author_name                  'Ren, Chung Yuan;Cheng, Ching'
+_cell_length_a                     7.868
+_cell_length_b                     7.883
+_cell_length_c                     11.878
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       736.71
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P b a m'
+_symmetry_Int_Tables_number        55
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x+1/2, y+1/2, z'
+  3	'x, y, -z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'x+1/2, -y+1/2, -z'
+  7	'-x, -y, z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+Cu2+	2
+La3+	3
+Nb5+	5
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu2+ 4 h 0.2706 0.0077 0.5 1. 0 
+Cl1 Cl1- 4 h 0.4185 0.2711 0.5 1. 0 
+La1 La3+ 4 g 0.5 0.2622 0 1. 0 
+Nb1 Nb5+ 8 i 0.2522 0 0.1911 1. 0 
+O1 O2- 4 f 0.5 0 0.1336 1. 0 
+O2 O2- 4 e 0 0 0.1841 1. 0 
+O3 O2- 8 i 0.2498 0.2501 0.1522 1. 0 
+O4 O2- 4 g 0.2004 0.0001 0 1. 0 
+O5 O2- 8 i 0.2830 0.0008 0.3417 1. 0 
+
+#End of data_169717-ICSD
+
+

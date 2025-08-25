@@ -1,0 +1,108 @@
+data_422386-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                422386
+_audit_creation_date               2011/08/01
+_chemical_name_systematic          'Bismuth Silicon Oxide (12/1/20)'
+_chemical_formula_structural       'Bi12 Si O20'
+_chemical_formula_sum              'Bi12 O20 Si1'
+_chemical_name_mineral             Sillenite
+_publ_section_title
+;
+Structural compression and vibrational properties of Bi12 Si O20 
+sillenite from experiment and theory
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Physics: Condensed Matter' 2010 22 * 505401-1 505401-16 JCOMEL
+_publ_author_name
+;
+Wiehl, L.;Friedrich, A.;Haussuehl, E.;Morgenroth, W.;Grzechnik, 
+A.;Friese, K.;Winkler, B.;Refson, K.;Milman, V.
+;
+_cell_length_a                     9.839(4)
+_cell_length_b                     9.839(4)
+_cell_length_c                     9.839(4)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       952.47
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'I 2 3'
+_symmetry_Int_Tables_number        197
+_refine_ls_R_factor_all            0.036
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-z, -x, y'
+  2	'-y, -z, x'
+  3	'-x, -y, z'
+  4	'-z, x, -y'
+  5	'-y, z, -x'
+  6	'-x, y, -z'
+  7	'z, -x, -y'
+  8	'y, -z, -x'
+  9	'x, -y, -z'
+ 10	'z, x, y'
+ 11	'y, z, x'
+ 12	'x, y, z'
+ 13	'-z+1/2, -x+1/2, y+1/2'
+ 14	'-y+1/2, -z+1/2, x+1/2'
+ 15	'-x+1/2, -y+1/2, z+1/2'
+ 16	'-z+1/2, x+1/2, -y+1/2'
+ 17	'-y+1/2, z+1/2, -x+1/2'
+ 18	'-x+1/2, y+1/2, -z+1/2'
+ 19	'z+1/2, -x+1/2, -y+1/2'
+ 20	'y+1/2, -z+1/2, -x+1/2'
+ 21	'x+1/2, -y+1/2, -z+1/2'
+ 22	'z+1/2, x+1/2, y+1/2'
+ 23	'y+1/2, z+1/2, x+1/2'
+ 24	'x+1/2, y+1/2, z+1/2'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Bi1 Bi3+ 24 f 0.82718(2) 0.68045(2) 0.98660(3) 1 0 0.00683(10) 
+Si1 Si4+ 2 a 1.0000 1.0000 1.0000 1 0 0.0055(9) 
+O1 O2- 24 f 0.8659(5) 0.7408(6) 0.5133(5) 1 0 0.0088(7) 
+O2 O2- 8 c 0.8030(6) 0.8030(6) 0.8030(6) 1 0 0.0094(13) 
+O3 O2- 8 c 0.0959(6) 0.0959(6) 0.0959(6) 1 0 0.0111(15) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Bi1 Bi3+ 0.00564(11) 0.00717(11) 0.00767(13) 0.00043(7) -0.00084(6) 
+0.00016(6)
+Si1 Si4+ 0.0055(9) 0.0055(9) 0.0055(9) 0.000 0.000 0.000
+O1 O2- 0.0086(16) 0.0113(17) 0.0066(17) -0.0017(14) 0.0003(14) 0.0014(15)
+O2 O2- 0.0094(13) 0.0094(13) 0.0094(13) 0.0022(15) 0.0022(15) 0.0022(15)
+O3 O2- 0.0111(15) 0.0111(15) 0.0111(15) -0.0034(16) -0.0034(16) -0.0034(16)
+#End of data_422386-ICSD
+
+

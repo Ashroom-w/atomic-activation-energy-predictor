@@ -1,0 +1,72 @@
+data_183102-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                183102
+_audit_creation_date               2012/08/01
+_chemical_name_systematic
+;
+Diantimony Trioxide - Claudetite-type, Hypothetical
+;
+_chemical_formula_structural       'Sb2 O3'
+_chemical_formula_sum              'O3 Sb2'
+_publ_section_title
+;
+Electronic structures of dynamically stable As2 O3, Sb2 O3 and Bi2 O3 
+crystal polymorphs
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Physical Review, Serie 3. B - Condensed Matter (18,1978-)'
+ 2011 83 * 214110-1 214110-10 PRBMDO
+_publ_author_name
+;
+Matsumoto, A.;Koyama, Y.;Togo, A.;Choi, Min Seok;Tanaka, I.
+;
+_cell_length_a                     9.73
+_cell_length_b                     4.87
+_cell_length_c                     14.51
+_cell_angle_alpha                  90.
+_cell_angle_beta                   146.56
+_cell_angle_gamma                  90.
+_cell_volume                       378.89
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Sb3+	3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Sb1 Sb3+ 4 e 0.710 0.855 0.408 1. 0 
+Sb2 Sb3+ 4 e 0.207 0.330 0.809 1. 0 
+O1 O2- 4 e 0.621 0.462 0.336 1. 0 
+O2 O2- 4 e 0.988 0.176 0.795 1. 0 
+O3 O2- 4 e 0.443 0.400 0.049 1. 0 
+
+#End of data_183102-ICSD
+
+

@@ -1,0 +1,76 @@
+data_154092-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                154092
+_audit_creation_date               2007/04/01
+_audit_update_record               2012/02/01
+_chemical_name_systematic          'Trisodium Hexachloroindate'
+_chemical_formula_structural       'Na3 (In Cl6)'
+_chemical_formula_sum              'Cl6 In1 Na3'
+_publ_section_title
+;
+Conduction path of the sodium ion in Na3 In Cl6 studied by X-ray 
+diffraction and (23)Na and (115)In NMR
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Solid State Ionics' 2005 176 * 823 829 SSIOD3
+_publ_author_name                  'Yamada, K.;Kumano, K.;Okuda, T.'
+_cell_length_a                     6.8915(1)
+_cell_length_b                     6.8915(1)
+_cell_length_c                     12.3820(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       509.27
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -3 1 c'
+_symmetry_Int_Tables_number        163
+_refine_ls_R_factor_all            0.024
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+y, y, -z+1/2'
+  2	'x, x-y, -z+1/2'
+  3	'-y, -x, -z+1/2'
+  4	'x-y, x, -z'
+  5	'y, -x+y, -z'
+  6	'-x, -y, -z'
+  7	'x-y, -y, z+1/2'
+  8	'-x, -x+y, z+1/2'
+  9	'y, x, z+1/2'
+ 10	'-x+y, -x, z'
+ 11	'-y, x-y, z'
+ 12	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+In3+	3
+Na1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+In1 In3+ 2 d 0.6667 0.3333 0.250 1. 0 0.66(1) 
+Cl1 Cl1- 12 i 0.9520(2) 0.6345(2) 0.37025(8) 1. 0 1.25(2) 
+Na1 Na1+ 2 a 0 0 0.250 1. 0 1.27(7) 
+Na2 Na1+ 4 f 0.6667 0.3333 0.5418(3) 1. 0 1.47(5) 
+
+#End of data_154092-ICSD
+
+

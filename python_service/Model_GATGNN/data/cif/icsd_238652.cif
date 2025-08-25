@@ -1,0 +1,124 @@
+data_238652-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                238652
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Arsenic(III) Oxide - Alpha''
+;
+_chemical_formula_structural       'As12 O18'
+_chemical_formula_sum              'As12 O18'
+_chemical_name_mineral
+;
+Claudetite II - alpha''
+;
+_publ_section_title
+;
+Cascade of high-pressure transitions of claudetite II and the first 
+polar phase of arsenic(III) oxide
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Crystal Growth and Design' 2015 15 8 3950 3954 CGDEFU
+_publ_author_name
+;
+Gunka, Piotr A.;Dranka, Maciej;Hanfland, Michael;Dziubek, Kamil 
+F.;Katrusiak, Andrzej;Zachara, Janusz
+;
+_cell_length_a                     12.655(10)
+_cell_length_b                     12.9892(7)
+_cell_length_c                     16.282(18)
+_cell_angle_alpha                  90
+_cell_angle_beta                   143.9(2)
+_cell_angle_gamma                  90
+_cell_volume                       1576.92
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/a 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.1308
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'-x, -y, -z'
+  3	'-x+1/2, y+1/2, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+As3+	3
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+As1 As3+ 4 e 0.6878(4) 0.25088(15) 0.6448(5) 1 0 0.024(2) 
+As2 As3+ 4 e 0.4081(4) 0.26937(15) 0.6073(5) 1 0 0.025(2) 
+As3 As3+ 4 e 0.1236(4) 0.10491(16) 0.4012(5) 1 0 0.027(2) 
+As4 As3+ 4 e -0.1553(4) 0.08010(15) 0.3659(5) 1 0 0.028(2) 
+As5 As3+ 4 e 0.8255(4) 0.41777(15) 0.8590(5) 1 0 0.032(2) 
+As6 As3+ 4 e 1.1058(4) 0.43890(15) 0.8960(5) 1 0 0.030(2) 
+As7 As3+ 4 e 1.3758(4) 0.26838(15) 1.1027(5) 1 0 0.025(2) 
+As8 As3+ 4 e 1.4064(4) 0.59899(14) 1.1073(5) 1 0 0.023(2) 
+As9 As3+ 4 e 0.8176(4) 0.08040(14) 0.8569(5) 1 0 0.027(2) 
+As10 As3+ 4 e 0.6640(4) -0.09017(15) 0.6383(5) 1 0 0.035(2) 
+As11 As3+ 4 e -0.3501(4) 0.24262(17) 0.1340(5) 1 0 0.024(2) 
+As12 As3+ 4 e 0.1088(4) 0.43165(16) 0.3930(5) 1 0 0.032(2) 
+O1 O2- 4 e 0.789(2) 0.3695(9) 0.7359(16) 1 0 0.048(6) 
+O2 O2- 4 e 0.4700(15) 0.2830(13) 0.5420(15) 1 0 0.043(5) 
+O3 O2- 4 e 0.725(2) 0.1995(10) 0.7673(17) 1 0 0.052(6) 
+O4 O2- 4 e 0.3491(12) 0.1376(6) 0.5661(16) 1 0 0.026(3) 
+O5 O2- 4 e 0.1847(12) 0.3029(7) 0.4427(16) 1 0 0.026(3) 
+O6 O2- 4 e 0.0358(17) 0.1398(10) 0.4427(18) 1 0 0.029(4) 
+O7 O2- 4 e 0.692(2) 0.5275(11) 0.7560(16) 1 0 0.051(6) 
+O8 O2- 4 e -0.309(2) 0.1816(11) 0.2549(16) 1 0 0.047(5) 
+O9 O2- 4 e 1.0348(16) 0.4615(12) 0.9533(16) 1 0 0.038(5) 
+O10 O2- 4 e 1.334(2) 0.4696(7) 1.067(3) 1 0 0.034(4) 
+O11 O2- 4 e 1.1463(19) 0.3057(6) 0.930(3) 1 0 0.024(3) 
+O12 O2- 4 e 1.1841(13) 0.6381(7) 0.9473(18) 1 0 0.033(4) 
+O13 O2- 4 e -0.5450(18) 0.2994(12) 0.0531(18) 1 0 0.040(5) 
+O14 O2- 4 e 1.0415(14) 0.1037(13) 0.9660(14) 1 0 0.041(5) 
+O15 O2- 4 e 0.794(2) 0.0187(11) 0.7459(17) 1 0 0.049(5) 
+O16 O2- 4 e -0.1954(18) 0.3430(10) 0.2486(15) 1 0 0.034(4) 
+O17 O2- 4 e 0.0476(15) 0.4513(11) 0.4582(15) 1 0 0.039(5) 
+O18 O2- 4 e 0.1700(13) -0.0267(8) 0.4474(19) 1 0 0.039(4) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+As1 As3+ 0.0341(13) 0.0116(9) 0.027(4) 0.0039(8) 0.0244(18) 0.0036(10)
+As2 As3+ 0.0363(14) 0.0134(9) 0.022(4) -0.0041(8) 0.023(2) -0.0026(11)
+As3 As3+ 0.0389(14) 0.0154(9) 0.017(4) -0.0009(8) 0.020(2) 0.0023(11)
+As4 As3+ 0.0413(15) 0.0171(10) 0.018(4) -0.0095(9) 0.023(2) -0.0005(12)
+As5 As3+ 0.0483(16) 0.0137(10) 0.027(4) -0.0110(9) 0.028(2) -0.0023(11)
+As6 As3+ 0.0473(15) 0.0095(9) 0.018(4) -0.0022(9) 0.024(2) -0.0039(11)
+As7 As3+ 0.0348(13) 0.0164(9) 0.014(4) -0.0078(8) 0.0176(19) -0.0043(11)
+As8 As3+ 0.0331(14) 0.0105(9) 0.014(4) 0.0016(8) 0.0165(18) 0.0001(10)
+As9 As3+ 0.0367(14) 0.0122(9) 0.020(4) -0.0067(8) 0.0207(19) -0.0008(10)
+As10 As3+ 0.0449(16) 0.0135(9) 0.029(4) 0.0052(9) 0.027(2) -0.0033(11)
+As11 As3+ 0.0320(13) 0.0197(10) 0.015(4) 0.0021(9) 0.0181(19) -0.0017(12)
+As12 As3+ 0.0431(14) 0.0151(9) 0.021(4) 0.0072(9) 0.022(2) 0.0018(12)
+#End of data_238652-ICSD
+
+

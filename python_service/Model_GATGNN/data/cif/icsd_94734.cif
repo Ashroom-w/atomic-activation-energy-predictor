@@ -1,0 +1,113 @@
+data_94734-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                94734
+_audit_creation_date               2003/10/01
+_audit_update_record               2012/02/01
+_chemical_name_systematic
+;
+Dipotassium Phyllo-bis(molybdato)dioxouranate Hydrate
+;
+_chemical_formula_structural       'K2 ((U O2) (Mo O4)2) (H2 O)'
+_chemical_formula_sum              'H2 K2 Mo2 O11 U1'
+_publ_section_title
+;
+Crystal chemistry of uranyl molybdates. V. Topologically distinct 
+uranyl dimolybdate sheets in the structures of Na2 ((U O2) (Mo O4)2) 
+and K2 ((U O2) (Mo O4)2) * (H2 O)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Canadian Mineralogist' 2002 40 * 193 200 CAMIA6
+_publ_author_name
+;
+Krivovichev, S.V.;Finch, R.J.;Burns, P.C.
+;
+_cell_length_a                     7.893(2)
+_cell_length_b                     10.907(2)
+_cell_length_c                     13.558(3)
+_cell_angle_alpha                  90
+_cell_angle_beta                   98.70(3)
+_cell_angle_gamma                  90
+_cell_volume                       1153.76
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.037
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+Mo6+	6
+O2-	-2
+U6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+U1 U6+ 4 e 0.47673(5) 0.74106(3) 0.14526(2) 1. 0 0.0198(1) 
+Mo1 Mo6+ 4 e 0.5111(1) 0.60157(7) -.09570(6) 1. 0 0.0221(2) 
+Mo2 Mo6+ 4 e 0.7606(1) 0.95588(7) 0.85932(6) 1. 0 0.0217(2) 
+K1 K1+ 4 e 0.2420(7) 0.9161(4) 0.8724(3) 1. 0 0.091(1) 
+K2 K1+ 4 e 0.9363(6) 0.6679(5) 0.0946(4) 1. 0 0.100(1) 
+O1 O2- 4 e 0.4234(9) 0.4488(5) -0.0834(4) 1. 0 0.022(1) 
+O2 O2- 4 e 0.429(1) 0.7235(6) -0.0303(5) 1. 0 0.035(2) 
+O3 O2- 4 e 0.280(1) 0.6679(7) 0.1561(6) 1. 0 0.036(2) 
+O4 O2- 4 e 0.671(1) 0.0829(6) -0.0827(5) 1. 0 0.033(2) 
+O5 O2- 4 e 0.675(1) 0.8148(7) 0.1392(6) 1. 0 0.035(2) 
+O6 O2- 4 e 0.432(1) 0.6336(6) 0.7786(5) 1. 0 0.034(2) 
+O7 O2- 4 e 0.868(1) 0.8709(7) -0.0442(5) 1. 0 0.037(2) 
+O8 O2- 4 e 0.598(1) 0.8628(6) 0.7882(5) 1. 0 0.035(2) 
+O9 O2- 4 e 0.731(1) 0.6029(7) -0.0853(5) 1. 0 0.033(2) 
+O10 O2- 4 e 0.910(1) 0.9994(8) 0.7850(6) 1. 0 0.047(2) 
+O11 O2- 4 e 0.979(2) 0.209(1) 0.689(1) 1. 2 0.084(4) 
+#Position of 8 Elements of H Are Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+U1 U6+ 0.0258(2) 0.0194(2) 0.0146(2) 0.00(1) 0.00(1) -0.00(1)
+Mo1 Mo6+ 0.0356(5) 0.0174(4) 0.0143(4) -0.0022(3) 0.0075(3) -0.0001(3)
+Mo2 Mo6+ 0.0260(4) 0.0202(4) 0.0194(4) 0.0010(3) 0.0055(3) -0.0008(3)
+K1 K1+ 0.098(3) 0.098(3) 0.076(3) 0.014(3) 0.009(2) 0.002(2)
+K2 K1+ 0.062(3) 0.147(4) 0.089(3) 0.011(3) 0.007(2) 0.000(3)
+O1 O2- 0.031(4) 0.019(3) 0.016(3) 0.004(3) 0.005(3) 0.003(2)
+O2 O2- 0.062(6) 0.026(3) 0.015(3) 0.016(3) 0.002(3) 0.001(3)
+O3 O2- 0.027(4) 0.042(4) 0.041(4) -0.005(3) 0.014(4) -0.006(4)
+O4 O2- 0.051(5) 0.028(4) 0.016(3) 0.013(3) -0.001(3) -0.000(3)
+O5 O2- 0.038(5) 0.033(4) 0.036(4) -0.005(3) 0.012(4) -0.001(3)
+O6 O2- 0.059(5) 0.028(4) 0.015(3) -0.013(4) 0.008(3) -0.004(3)
+O7 O2- 0.039(5) 0.038(4) 0.034(4) 0.005(4) 0.004(4) -0.002(3)
+O8 O2- 0.050(5) 0.029(4) 0.026(4) -0.007(3) -0.001(3) 0.001(3)
+O9 O2- 0.034(4) 0.034(4) 0.033(4) -0.004(3) 0.010(3) 0.000(3)
+O10 O2- 0.043(5) 0.060(5) 0.042(5) 0.005(4) 0.020(4) 0.019(4)
+#End of data_94734-ICSD
+
+

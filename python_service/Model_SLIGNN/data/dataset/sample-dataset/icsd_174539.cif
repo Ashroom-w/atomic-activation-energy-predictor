@@ -1,0 +1,74 @@
+data_174539-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                174539
+_audit_creation_date               2011/02/01
+_chemical_name_systematic          'Indium Selenate(IV) Chloride'
+_chemical_formula_structural       'In Se O3 Cl'
+_chemical_formula_sum              'Cl1 In1 O3 Se1'
+_publ_section_title
+;
+A new layered indium selenium oxychloride material: Synthesis, 
+structure, and characterization of In Se O3 Cl
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Solid State Sciences' 2010 12 12 2036 2041 SSSCFJ
+_publ_author_name                  'Lee Dong Woo;Ok Kang Min'
+_cell_length_a                     7.0580(14)
+_cell_length_b                     7.0390(14)
+_cell_length_c                     16.206(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       805.13
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P b c a'
+_symmetry_Int_Tables_number        61
+_refine_ls_R_factor_all            0.0493
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z+1/2'
+  3	'-x+1/2, y+1/2, z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'x+1/2, -y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cl1-	-1
+In3+	3
+O2-	-2
+Se4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+In1 In3+ 8 c -0.25051(12) 0.46259(13) 0.34578(5) 1. 0 0.0112(3) 
+Se1 Se4+ 8 c 0.18351(16) 0.21378(18) 0.34002(7) 1. 0 0.0103(4) 
+Cl1 Cl1- 8 c -0.3100(4) 0.2125(5) 0.45496(19) 1. 0 0.0172(7) 
+O1 O2- 8 c 0.0436(11) 0.0210(13) 0.3468(6) 1. 0 .016(2) 
+O2 O2- 8 c 0.0437(11) 0.4062(11) 0.3449(6) 1. 0 0.0127(19) 
+O3 O2- 8 c 0.2151(11) 0.2124(12) 0.2319(5) 1. 0 0.0106(17) 
+
+#End of data_174539-ICSD
+
+

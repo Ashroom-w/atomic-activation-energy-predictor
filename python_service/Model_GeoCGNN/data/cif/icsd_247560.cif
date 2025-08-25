@@ -1,0 +1,80 @@
+data_247560-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                247560
+_audit_creation_date               2011/02/01
+_chemical_name_systematic
+;
+Dineodymium(III) Titanium(IV) Oxide
+;
+_chemical_formula_structural       'Nd2 Ti O5'
+_chemical_formula_sum              'Nd2 O5 Ti1'
+_publ_section_title
+;
+Pressure-induced structural transformations in lanthanide titanates: 
+La2 Ti O5 and Nd2 Ti O5
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Solid State Chemistry' 2010 183 11 2636 2643 JSSCBI
+_publ_author_name
+;
+Zhang, F.X.;Wang, J.W.;Zhang, J.M.;Ewing, R.C.
+;
+_cell_length_a                     10.6382(11)
+_cell_length_b                     11.3705(11)
+_cell_length_c                     3.8341(4)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       463.78
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P n a m'
+_symmetry_Int_Tables_number        62
+_refine_ls_R_factor_all            0.091
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, -y+1/2, z'
+  2	'x, y, -z+1/2'
+  3	'-x+1/2, y+1/2, z+1/2'
+  4	'-x, -y, -z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x, -y, z+1/2'
+  7	'x+1/2, -y+1/2, -z+1/2'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Nd3+	3
+O2-	-2
+Ti4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Nd1 Nd3+ 4 c 0.1369(4) 0.0579(3) 0.25 1. 0 
+Nd2 Nd3+ 4 c 0.3934(3) 0.2188(3) 0.75 1. 0 
+Ti1 Ti4+ 4 c 0.1813(9) 0.3764(12) 0.25 1. 0 
+O1 O2- 4 c 0.022(3) 0.109(4) 0.75 1. 0 
+O2 O2- 4 c 0.268(4) 0.027(3) 0.75 1. 0 
+O3 O2- 4 c 0.232(3) 0.364(4) 0.75 1. 0 
+O4 O2- 4 c 0.274(4) 0.203(4) 0.25 1. 0 
+O5 O2- 4 c 0.003(4) 0.335(3) 0.25 1. 0 
+
+#End of data_247560-ICSD
+
+

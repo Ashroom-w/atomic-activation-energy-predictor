@@ -1,0 +1,117 @@
+data_170221-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                170221
+_audit_creation_date               2006/04/01
+_chemical_name_systematic
+;
+Dipotassium Borogermanate Dihydrate
+;
+_chemical_formula_structural       'K2 (Ge (B4 O9)) (H2 O)2'
+_chemical_formula_sum              'H4 B4 Ge1 K2 O11'
+_publ_section_title
+;
+K2 [Ge (B4 O9)] . 2H2 O: a unique 3d alternating linkage mode of a B4 
+O9 cluster and Ge O4 unit in borogermanate with two pairs of 
+interweaving double helical channels
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2004 43 20 6148 6150 INOCAJ
+_publ_author_name
+;
+Zhang, H.-X.;Zhang, J.;Zheng, S.-T.;Wang, G.-M.;Yang, G.-Y.
+;
+_cell_length_a                     6.7934(15)
+_cell_length_b                     12.069(3)
+_cell_length_c                     11.895(3)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   91.156(4)
+_cell_angle_gamma                  90.00
+_cell_volume                       975.07
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 c 1'
+_symmetry_Int_Tables_number        9
+_refine_ls_R_factor_all            0.0527
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'x, y, z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Ge4+	4
+H1+	1
+K1+	1
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ge1 Ge4+ 4 a 0.02954(10) 0.79551(8) 0.70445(9) 1 0 0.0105(3) 
+K1 K1+ 4 a 0.4894(4) 0.9565(2) 0.5887(3) 1 0 0.0245(7) 
+K2 K1+ 4 a -0.4419(4) 0.7458(4) 0.8830(3) 1 0 0.0464(10) 
+O1 O2- 4 a -0.3015(10) 0.7159(6) 1.0976(7) 1 0 0.0139(17) 
+O2 O2- 4 a 0.2585(11) 0.8278(7) 1.0198(7) 1 0 0.0164(18) 
+O3 O2- 4 a 0.1663(12) 0.8091(7) 0.8320(7) 1 0 0.0176(18) 
+O4 O2- 4 a 0.3672(10) 0.8143(6) 1.2161(6) 1 0 0.0112(16) 
+O5 O2- 4 a 0.1357(11) 0.9524(6) 1.1635(7) 1 0 0.0153(17) 
+O6 O2- 4 a -0.1158(11) 1.0866(6) 1.1812(7) 1 0 0.0173(18) 
+O7 O2- 4 a -0.2005(11) 0.9072(6) 1.1266(8) 1 0 0.0179(18) 
+O8 O2- 4 a -0.0837(12) 0.7998(8) 0.9692(7) 1 0 0.0213(19) 
+O9 O2- 4 a 0.0332(11) 0.7608(6) 1.1590(7) 1 0 0.0114(16) 
+O10 O2- 4 a 0.4329(17) 0.9918(10) 0.3530(11) 1 0 0.054(3) 
+O11 O2- 4 a -0.663(2) 0.5491(11) 0.9074(11) 1 0 0.063(4) 
+B1 B3+ 4 a 0.109(2) 0.8108(11) 0.9410(12) 1 0 0.015(3) 
+B2 B3+ 4 a 0.1956(18) 0.8347(10) 1.1393(11) 1 0 0.008(2) 
+B3 B3+ 4 a -0.0573(19) 0.9781(10) 1.1590(12) 1 0 0.013(3) 
+B4 B3+ 4 a -0.1367(17) 0.7953(10) 1.0932(11) 1 0 0.010(3) 
+#Position of 16 Elements of H Are Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ge1 Ge4+ 0.0075(5) 0.0131(5) 0.0109(5) -0.0011(6) 0.0005(4) 0.0009(6)
+K1 K1+ 0.0162(14) 0.0218(13) 0.0355(17) -0.0024(11) -0.0003(12) 0.0003(13)
+K2 K1+ 0.0153(17) 0.105(3) 0.0188(16) 0.0039(17) 0.0021(13) -0.0088(19)
+O1 O2- 0.004(4) 0.021(4) 0.017(4) 0.003(3) 0.001(3) -0.006(4)
+O2 O2- 0.007(4) 0.028(4) 0.014(4) -0.001(3) -0.003(3) -0.001(4)
+O3 O2- 0.012(4) 0.029(5) 0.012(4) -0.001(3) 0.001(3) -0.004(4)
+O4 O2- 0.011(4) 0.011(4) 0.011(4) 0.006(3) 0.000(3) -0.007(3)
+O5 O2- 0.010(4) 0.011(4) 0.025(5) -0.002(3) -0.006(3) 0.003(4)
+O6 O2- 0.008(4) 0.015(4) 0.029(5) -0.004(3) 0.003(4) 0.002(4)
+O7 O2- 0.006(4) 0.015(4) 0.033(5) -0.002(3) -0.002(4) -0.005(4)
+O8 O2- 0.006(4) 0.040(5) 0.018(5) -0.007(3) -0.006(4) 0.010(4)
+O9 O2- 0.012(4) 0.009(3) 0.013(4) 0.004(3) 0.004(3) -0.001(3)
+O10 O2- 0.042(7) 0.060(7) 0.058(8) 0.000(6) -0.010(6) -0.025(7)
+O11 O2- 0.070(9) 0.074(9) 0.046(8) 0.002(7) 0.002(7) 0.004(7)
+B1 B3+ 0.017(7) 0.013(6) 0.015(7) -0.007(5) 0.000(6) -0.005(6)
+B2 B3+ 0.007(6) 0.007(5) 0.011(6) -0.004(4) 0.002(5) 0.002(5)
+B3 B3+ 0.013(7) 0.010(6) 0.017(7) 0.001(5) -0.004(6) -0.002(6)
+B4 B3+ 0.006(6) 0.006(5) 0.019(7) -0.002(5) 0.001(5) 0.006(6)
+#End of data_170221-ICSD
+
+

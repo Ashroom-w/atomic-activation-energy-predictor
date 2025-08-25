@@ -1,0 +1,78 @@
+data_79996-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                79996
+_audit_creation_date               1996/10/14
+_chemical_name_systematic          'Lead Copper Diphosphate'
+_chemical_formula_structural       'Pb Cu (P2 O7)'
+_chemical_formula_sum              'Cu1 O7 P2 Pb1'
+_publ_section_title
+;
+Structural order in complexes of the A(II) B(II) P2 O7 series: Ba Pb 
+P2 O7, Pb Co P2 O7, Pb Mn P2 O7 and Pb Cu P2 O7
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Alloys and Compounds' 1995 227 * 125 130 JALCEU
+_publ_author_name
+;
+Elmarzouki, A.;Boukhari, A.;Holt, E.M.;Berrada, A.
+;
+_cell_length_a                     5.381(1)
+_cell_length_b                     8.194(2)
+_cell_length_c                     12.569(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.39(1)
+_cell_angle_gamma                  90.
+_cell_volume                       554.18
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.044
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+O2-	-2
+P5+	5
+Pb2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Pb1 Pb2+ 4 e 0.2126(1) 0.6667(1) 0.2206(1) 1. 0 0.025(1) 
+Cu1 Cu2+ 4 e 0.7052(3) 0.8564(2) 0.3875(2) 1. 0 0.021(1) 
+P1 P5+ 4 e 0.1798(7) 0.8043(5) 0.5130(3) 1. 0 0.020(1) 
+P2 P5+ 4 e 0.2569(7) 0.5365(5) 0.6605(3) 1. 0 0.020(1) 
+O1 O2- 4 e 0.8994(20) 0.8364(13) 0.5185(9) 1. 0 0.022(3) 
+O2 O2- 4 e 0.2881(21) 0.8210(14) 0.4048(9) 1. 0 0.026(3) 
+O3 O2- 4 e 0.3208(20) 0.9041(14) 0.5986(8) 1. 0 0.023(3) 
+O4 O2- 4 e 0.2205(22) 0.6181(14) 0.5456(9) 1. 0 0.025(3) 
+O5 O2- 4 e 0.1829(19) 0.3692(13) 0.6511(9) 1. 0 0.021(3) 
+O6 O2- 4 e 0.0732(19) 0.6211(13) 0.7355(9) 1. 0 0.022(3) 
+O7 O2- 4 e 0.5188(22) 0.5612(15) 0.6949(9) 1. 0 0.029(4) 
+
+#End of data_79996-ICSD
+
+

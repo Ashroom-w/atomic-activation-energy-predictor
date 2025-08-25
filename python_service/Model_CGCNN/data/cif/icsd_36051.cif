@@ -1,0 +1,88 @@
+data_36051-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                36051
+_audit_creation_date               1983/12/31
+_audit_update_record               2012/08/01
+_chemical_name_systematic
+;
+Potassium Hydrogendiphosphate (telluric Acid) Hydrate
+;
+_chemical_formula_structural       '(K3 H P2 O7) (Te (O H)6) (H2 O)'
+_chemical_formula_sum              'H9 K3 O14 P2 Te1'
+_publ_section_title
+;
+Structure of a potassium diphosphate tellurate hydrate (K3 H P2 O7) 
+(Te (O H)6) (H2 O)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica, Section C: Crystal Structure Communications'
+ 1983 39 * 27 28 ACSCEE
+_publ_author_name                  'Averbuch-Pouchot, M.T.;Durif, A.'
+_cell_length_a                     15.98(8)
+_cell_length_b                     7.226(5)
+_cell_length_c                     6.253(5)
+_cell_angle_alpha                  109.49(6)
+_cell_angle_beta                   84.34(7)
+_cell_angle_gamma                  101.83(7)
+_cell_volume                       665.86
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.036
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+H1+	1
+K1+	1
+O2-	-2
+P5+	5
+Te6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Te1 Te6+ 1 g 0 0.5 0.5 1. 0 
+Te2 Te6+ 1 h 0.5 0.5 0.5 1. 0 
+K1 K1+ 2 i 0.58827(10) 0.1845(2) 0.8186(2) 1. 0 
+K2 K1+ 2 i 0.93837(9) 0.8386(2) 0.1833(3) 1. 0 
+K3 K1+ 2 i 0.26224(7) 0.4958(2) 0.6347(2) 1. 0 
+P1 P5+ 2 i 0.18418(8) 1.0001(2) 0.1536(2) 1. 0 
+P2 P5+ 2 i 0.32059(8) 0.0334(2) 0.8024(2) 1. 0 
+O1 O2- 2 i 0.3995(2) 0.4566(6) 0.3362(7) 1. 1 
+O2 O2- 2 i 0.5047(3) 0.7826(5) 0.5800(7) 1. 1 
+O3 O2- 2 i 0.4285(2) 0.5096(6) 0.7667(7) 1. 1 
+O4 O2- 2 i 0.0922(3) 0.5450(7) 0.6940(8) 1. 1 
+O5 O2- 2 i 0.0736(3) 0.4028(7) 0.2440(8) 1. 1 
+O6 O2- 2 i 0.0321(3) 0.7681(7) 0.4904(8) 1. 1 
+O7 O2- 2 i 0.1885(3) 0.9039(6) 0.3359(7) 1. 0 
+O8 O2- 2 i 0.1078(3) 0.9016(6) 0.0094(7) 1. 0 
+O9 O2- 2 i 0.1943(3) 0.2231(5) 0.2510(7) 1. 0 
+O10 O2- 2 i 0.2692(2) 0.9478(6) -.0057(7) 1. 1 
+O11 O2- 2 i 0.3489(2) 0.8571(6) 0.6278(7) 1. 0 
+O12 O2- 2 i 0.2552(3) 0.1150(6) 0.7055(7) 1. 0 
+O13 O2- 2 i 0.3914(3) 0.1988(6) -.0827(7) 1. 0 
+O14 O2- 2 i 0.2568(3) 0.5499(6) 0.0872(8) 1. 2 
+#Position of 18 Elements of H Are Undetermined.
+#End of data_36051-ICSD
+
+

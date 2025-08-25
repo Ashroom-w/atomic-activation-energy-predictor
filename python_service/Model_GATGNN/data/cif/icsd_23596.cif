@@ -1,0 +1,99 @@
+data_23596-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                23596
+_audit_creation_date               1980/01/01
+_audit_update_record               2012/02/01
+_chemical_name_systematic          'Copper(I) Sulfide'
+_chemical_formula_structural       'Cu2 S'
+_chemical_formula_sum              'Cu2 S1'
+_chemical_name_mineral             Chalcosite
+_publ_section_title
+;
+Crystal structure of low chalcocite
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Nature (London), Physical Science' 1971 232 * 69 70 NPSCA6
+2 'Golden Book of Phase Transitions, Wroclaw' 2002 1 * 1 123 GBOPT5
+_publ_author_name                  'Evans, H.T.jr.'
+_cell_length_a                     15.246(4)
+_cell_length_b                     11.884(2)
+_cell_length_c                     13.494(3)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   116.35(1)
+_cell_angle_gamma                  90.
+_cell_volume                       2190.86
+_cell_formula_units_Z              48
+_symmetry_space_group_name_H-M     'P 1 21/c 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.109
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+1/2, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y+1/2, -z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu1+	1
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Cu1 Cu1+ 4 e 0.8647(6) 0.2496(6) 0.2923(6) 1. 0 
+Cu2 Cu1+ 4 e 0.6171(6) 0.0733(6) 0.6766(6) 1. 0 
+Cu3 Cu1+ 4 e 0.6100(6) 0.0906(6) 0.1673(6) 1. 0 
+Cu4 Cu1+ 4 e 0.3627(6) 0.2392(6) 0.0743(6) 1. 0 
+Cu5 Cu1+ 4 e 0.1283(6) 0.0858(6) 0.9452(6) 1. 0 
+Cu6 Cu1+ 4 e 0.1060(6) 0.0789(6) 0.4422(6) 1. 0 
+Cu7 Cu1+ 4 e 0.9340(6) 0.1228(6) 0.9916(6) 1. 0 
+Cu8 Cu1+ 4 e 0.9413(6) 0.1413(6) 0.5094(6) 1. 0 
+Cu9 Cu1+ 4 e 0.7617(6) 0.2505(6) 0.4112(6) 1. 0 
+Cu10 Cu1+ 4 e 0.4431(6) 0.1488(6) 0.9352(6) 1. 0 
+Cu11 Cu1+ 4 e 0.4259(6) 0.1235(6) 0.4390(6) 1. 0 
+Cu12 Cu1+ 4 e 0.2581(6) 0.2355(6) 0.8512(6) 1. 0 
+Cu13 Cu1+ 4 e 0.8212(6) 0.0360(6) 0.6834(6) 1. 0 
+Cu14 Cu1+ 4 e 0.7832(6) 0.0623(6) 0.1673(6) 1. 0 
+Cu15 Cu1+ 4 e 0.0264(6) 0.2044(6) 0.7726(6) 1. 0 
+Cu16 Cu1+ 4 e 0.5020(6) 0.0800(6) 0.2837(6) 1. 0 
+Cu17 Cu1+ 4 e 0.3030(6) 0.0434(6) 0.6232(6) 1. 0 
+Cu18 Cu1+ 4 e 0.3050(6) 0.0431(6) 0.1343(6) 1. 0 
+Cu19 Cu1+ 4 e 0.5251(6) 0.2085(6) 0.7543(6) 1. 0 
+Cu20 Cu1+ 4 e 0.9994(6) 0.0854(6) 0.2174(6) 1. 0 
+Cu21 Cu1+ 4 e 0.6229(6) 0.1043(6) 0.9537(6) 1. 0 
+Cu22 Cu1+ 4 e 0.7034(6) 0.1939(6) 0.5653(6) 1. 0 
+Cu23 Cu1+ 4 e 0.2028(6) 0.2082(6) 0.1405(6) 1. 0 
+Cu24 Cu1+ 4 e 0.1307(6) 0.0963(6) 0.6792(6) 1. 0 
+S1 S2- 4 e 0.9570(8) 0.0847(8) 0.8420(8) 1. 0 
+S2 S2- 4 e 0.9399(8) 0.0774(8) 0.3457(8) 1. 0 
+S3 S2- 4 e 0.7924(8) 0.0827(8) 0.5068(8) 1. 0 
+S4 S2- 4 e 0.7918(8) 0.0830(8) 0.0054(8) 1. 0 
+S5 S2- 4 e 0.4495(8) 0.0873(8) 0.6140(8) 1. 0 
+S6 S2- 4 e 0.4444(8) 0.0721(8) 0.0948(8) 1. 0 
+S7 S2- 4 e 0.3020(8) 0.0776(8) 0.7881(8) 1. 0 
+S8 S2- 4 e 0.2834(8) 0.0817(8) 0.2865(8) 1. 0 
+S9 S2- 4 e 0.6972(8) 0.2482(8) 0.7223(8) 1. 0 
+S10 S2- 4 e 0.5479(8) 0.2244(8) 0.4168(8) 1. 0 
+S11 S2- 4 e 0.1960(8) 0.2384(8) 0.4752(8) 1. 0 
+S12 S2- 4 e 0.0475(8) 0.2323(8) 0.1338(8) 1. 0 
+
+#End of data_23596-ICSD
+
+

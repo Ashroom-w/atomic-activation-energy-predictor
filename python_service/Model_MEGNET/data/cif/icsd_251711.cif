@@ -1,0 +1,111 @@
+data_251711-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                251711
+_audit_creation_date               2016/02/01
+_chemical_name_systematic          'Thorium Bis(diselenate(IV))'
+_chemical_formula_structural       'Th (Se2 O5)2'
+_chemical_formula_sum              'O10 Se4 Th1'
+_publ_section_title
+;
+Chemical and structural evolution in the Th-SeO32-/SeO42- system: 
+from simple selenites to cluster-based selenate compounds
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Inorganic Chemistry' 2015 54 6 3022 3030 INOCAJ
+_publ_author_name
+;
+Xiao, Bin;Langer, Eike;Dellen, Jakob;Schlenz, Hartmut;Bosbach, 
+Dirk;Suleimanov, Evgeny V.;Alekseev, Evgeny V.
+;
+_cell_length_a                     12.4048(7)
+_cell_length_b                     11.8424(6)
+_cell_length_c                     12.9828(11)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   90.00
+_cell_angle_gamma                  90.00
+_cell_volume                       1907.2
+_cell_formula_units_Z              8
+_symmetry_space_group_name_H-M     'P b c a'
+_symmetry_Int_Tables_number        61
+_refine_ls_R_factor_all            0.0204
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x+1/2, y, -z+1/2'
+  2	'x, -y+1/2, z+1/2'
+  3	'-x+1/2, y+1/2, z'
+  4	'-x, -y, -z'
+  5	'-x+1/2, -y, z+1/2'
+  6	'-x, y+1/2, -z+1/2'
+  7	'x+1/2, -y+1/2, -z'
+  8	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+O2-	-2
+Se4+	4
+Th4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Th1 Th4+ 8 c -0.290820(17 0.255719(14) -0.267418(15 1 0 0.00920(8) 
+Se1 Se4+ 8 c -0.51343(5) 0.23540(4) -0.07937(4) 1 0 0.01410(13) 
+Se2 Se4+ 8 c -0.26454(5) 0.48851(4) 0.03889(4) 1 0 0.01334(13) 
+Se3 Se4+ 8 c -0.54581(4) 0.11210(4) 0.13118(4) 1 0 0.01205(13) 
+Se4 Se4+ 8 c -0.40447(5) 0.54566(4) -0.15192(4) 1 0 0.01170(13) 
+O1 O2- 8 c -0.4658(3) 0.2222(3) 0.1476(3) 1 0 0.0172(9) 
+O2 O2- 8 c -0.4130(3) 0.1772(3) -0.1448(3) 1 0 0.0183(9) 
+O3 O2- 8 c -0.3960(3) 0.4082(3) -0.1777(3) 1 0 0.0155(8) 
+O4 O2- 8 c -0.3882(3) 0.5463(3) -0.0132(3) 1 0 0.0186(9) 
+O5 O2- 8 c -0.5454(4) 0.1080(3) -0.0062(3) 1 0 0.0213(10) 
+O6 O2- 8 c -0.2164(3) 0.0923(3) -0.1842(3) 1 0 0.0266(10) 
+O7 O2- 8 c -0.6693(3) 0.1643(3) 0.1483(3) 1 0 0.0246(9) 
+O8 O2- 8 c -0.3221(4) 0.1104(3) -0.3899(3) 1 0 0.0289(11) 
+O9 O2- 8 c -0.2647(4) 0.4100(3) -0.3793(3) 1 0 0.0313(11) 
+O10 O2- 8 c -0.6165(4) 0.2258(4) -0.1590(4) 1 0 0.0421(13) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Th1 Th4+ 0.00876(13) 0.01076(12) 0.00808(12) 0.00118(8) -0.00029(8) 
+-0.00042(6)
+Se1 Se4+ 0.0136(3) 0.0196(3) 0.0092(3) 0.0055(2) 0.0005(2) 0.00124(19)
+Se2 Se4+ 0.0140(3) 0.0140(3) 0.0120(3) -0.0001(2) -0.0029(2) -0.00173(19)
+Se3 Se4+ 0.0137(3) 0.0136(3) 0.0089(2) -0.0010(2) 0.0006(2) 0.00048(18)
+Se4 Se4+ 0.0143(3) 0.0106(2) 0.0102(2) 0.0010(2) -0.0025(2) 0.00046(18)
+O1 O2- 0.016(2) 0.0186(18) 0.017(2) -0.0057(17) -0.0053(18) 0.0043(16)
+O2 O2- 0.017(2) 0.0199(19) 0.0178(19) 0.0037(18) 0.0113(18) 0.0043(15)
+O3 O2- 0.016(2) 0.0125(17) 0.0181(19) -0.0021(16) 0.0050(18) -0.0028(14)
+O4 O2- 0.022(2) 0.024(2) 0.0103(18) 0.0079(19) 0.0000(18) -0.0021(14)
+O5 O2- 0.028(3) 0.025(2) 0.0102(18) -0.0088(19) 0.0078(19) -0.0019(15)
+O6 O2- 0.024(3) 0.026(2) 0.030(2) 0.012(2) 0.000(2) 0.0085(18)
+O7 O2- 0.014(2) 0.040(2) 0.019(2) -0.003(2) 0.0043(19) -0.0137(18)
+O8 O2- 0.035(3) 0.022(2) 0.030(3) 0.012(2) -0.018(2) -0.0197(18)
+O9 O2- 0.049(3) 0.0210(19) 0.024(2) -0.011(2) 0.012(2) 0.0078(17)
+O10 O2- 0.022(3) 0.086(4) 0.018(2) 0.013(3) -0.010(2) 0.002(2)
+#End of data_251711-ICSD
+
+

@@ -1,0 +1,152 @@
+data_1817-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                1817
+_audit_creation_date               1980/01/01
+_audit_update_record               2012/08/01
+_chemical_name_systematic
+;
+Calcium Potassium Tris(dithiooxalato)cobaltate(III) Tetrahydrate
+;
+_chemical_formula_structural       'Ca K (Co (S2 C2 O2)3) (H2 O)4'
+_chemical_formula_sum              'C6 H8 Ca1 Co1 K1 O10 S6'
+_publ_section_title
+;
+The crystal structure of calcium potassium(+)589-
+tris(dithiooxalato)cobaltate(III) tetrahydrate: an application of 
+anomalous dispersion patterson methods
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Acta Crystallographica B (24,1968-38,1982)' 1975 31 * 354 358 ACBCAR
+_publ_author_name                  'Butler, K.R.;Snow, M.R.'
+_cell_length_a                     12.381(5)
+_cell_length_b                     12.791(5)
+_cell_length_c                     11.801(5)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  90.
+_cell_volume                       1868.87
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 21 21 21'
+_symmetry_Int_Tables_number        19
+_refine_ls_R_factor_all            0.062
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y+1/2, -z+1/2'
+  2	'x+1/2, -y+1/2, -z'
+  3	'-x+1/2, -y, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+C3+	3
+Ca2+	2
+Co3+	3
+H1+	1
+K1+	1
+O2-	-2
+S2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ca1 Ca2+ 4 a 0.0780(2) 0.4397(2) -.2121(2) 1. 0 
+K1 K1+ 4 a 0.0778(6) -.2806(3) -.0733(4) 1. 0 
+Co1 Co3+ 4 a 0.0774(2) -.0138(2) 0.2130(2) 1. 0 
+S1 S2- 4 a -.0371(3) -.1191(3) 0.1187(3) 1. 0 
+S2 S2- 4 a -.0529(3) 0.0587(3) 0.3171(3) 1. 0 
+S3 S2- 4 a 0.0558(3) 0.1085(3) 0.0767(3) 1. 0 
+S4 S2- 4 a 0.0976(3) -.1384(3) 0.3434(3) 1. 0 
+S5 S2- 4 a 0.2178(3) -.0869(3) 0.1204(3) 1. 0 
+S6 S2- 4 a 0.1910(3) 0.0961(3) 0.2997(3) 1. 0 
+O1 O2- 4 a -.1142(8) -.0996(8) -.0860(7) 1. 0 
+O2 O2- 4 a -.1154(8) 0.0100(8) 0.5197(7) 1. 0 
+O3 O2- 4 a -.0146(8) 0.0815(7) -.1279(8) 1. 0 
+O4 O2- 4 a 0.0160(9) -.1526(7) 0.5454(8) 1. 0 
+O5 O2- 4 a 0.4217(7) -.0498(7) 0.1423(7) 1. 0 
+O6 O2- 4 a 0.4004(8) 0.1063(7) 0.2872(8) 1. 0 
+C1 C3+ 4 a -.0603(11) -.0620(11) -.0111(12) 1. 0 
+C2 C3+ 4 a -.0553(10) -.0124(10) 0.4411(11) 1. 0 
+C3 C3+ 4 a -.0070(11) 0.0452(11) -.0303(12) 1. 0 
+C4 C3+ 4 a 0.0169(11) -.1051(10) 0.4550(12) 1. 0 
+C5 C3+ 4 a 0.3288(10) -.0294(9) 0.1683(10) 1. 0 
+C6 C3+ 4 a 0.3154(11) 0.0658(10) 0.2556(10) 1. 0 
+O7 O2- 4 a 0.2845(8) 0.2792(7) 0.0721(8) 1. 2 
+O8 O2- 4 a 0.2553(8) 0.3771(8) -.1470(8) 1. 2 
+O9 O2- 4 a 0.2995(8) 0.4051(7) 0.2690(8) 1. 2 
+O10 O2- 4 a 0.0773(10) 0.2505(7) -.2429(8) 1. 2 
+#Position of 32 Elements of H Are Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ca1 Ca2+ 0.00413(21) 0.00302(17) 0.00214(22) 0.00025(18) 0.00054(21) 
+-.00007(19)
+K1 K1+ 0.0409(12) 0.00507(34) 0.00704(46) 0.00274(58) 0.00538(74) 
+0.00080(33)
+Co1 Co3+ 0.00413(17) 0.00337(15) 0.00165(17) 0.00021(13) 0.00001(17) 
+0.00034(14)
+S1 S2- 0.00419(29) 0.00393(24) 0.00204(30) -.00036(21) 0.00015(25) 
+0.00058(24)
+S2 S2- 0.00528(32) 0.00451(25) 0.00166(30) 0.00191(24) 0.00029(25) 
+0.00073(23)
+S3 S2- 0.00587(36) 0.00359(26) 0.00234(30) -.00084(24) -.00082(28) 
+0.00075(22)
+S4 S2- 0.00722(38) 0.00406(28) 0.00258(32) 0.00221(25) 0.00125(30) 
+0.00101(24)
+S5 S2- 0.00360(27) 0.00396(26) 0.00270(32) -.00016(21) 0.00053(26) 
+-.00141(24)
+S6 S2- 0.0045(3) 0.00463(26) 0.00334(36) 0.00062(22) -.00021(28) 
+-.00195(27)
+O1 O2- 0.0080(10) 0.00578(79) 0.00055(78) -.00113(72) 0.00101(72) 
+-.00128(67)
+O2 O2- 0.00505(85) 0.00611(84) 0.00103(81) 0.00003(68) -.00012(68) 
+-.00038(67)
+O3 O2- 0.00794(95) 0.00518(78) 0.00090(76) 0.00077(67) -.00123(73) 
+0.00093(68)
+O4 O2- 0.0119(12) 0.00350(68) 0.00144(80) 0.00031(75) 0.00118(80) 
+0.00079(67)
+O5 O2- 0.00452(76) 0.00453(67) 0.00252(75) 0.00024(65) 0.00148(72) 
+-.00018(61)
+O6 O2- 0.00562(86) 0.00449(69) 0.00514(93) -.00034(63) -.00156(83) 
+-.00243(75)
+C1 C3+ 0.0030(12) 0.0046(11) 0.0047(13) -.00131(98) -0.0005(11) 0.0000(10)
+C2 C3+ 0.0021(11) 0.0050(11) 0.0017(11) 0.00021(89) -.00015(92) 0.00019(92)
+C3 C3+ 0.0043(12) 0.0045(11) 0.0045(15) -.00004(92) 0.0024(11) 0.0003(11)
+C4 C3+ 0.0049(12) 0.00207(88) 0.0043(14) 0.00028(88) -0.0000(11) 
+-.00054(99)
+C5 C3+ 0.0045(11) 0.00325(94) 0.0021(11) 0.00120(78) 0.00248(97) 
+0.00211(88)
+C6 C3+ 0.0050(11) 0.00164(83) 0.0016(12) -.00008(86) -.00135(96) 
+0.00137(89)
+O7 O2- 0.00691(96) 0.00470(77) 0.00374(93) -.00022(72) -.00001(84) 
+-.00041(70)
+O8 O2- 0.00701(95) 0.00693(89) 0.00416(98) 0.00175(73) 0.00148(78) 
+0.00291(81)
+O9 O2- 0.00793(92) 0.00443(70) 0.00320(88) 0.00017(70) 0.00131(79) 
+-.00024(70)
+O10 O2- 0.0134(13) 0.00271(64) 0.0069(11) -.00009(83) 0.0029(11) 
+0.00051(71)
+#End of data_1817-ICSD
+
+

@@ -1,0 +1,72 @@
+data_426245-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                426245
+_audit_creation_date               2014/02/01
+_chemical_name_systematic          'Bismuth Phosphate'
+_chemical_formula_structural       'Bi (P O4)'
+_chemical_formula_sum              'Bi1 O4 P1'
+_publ_section_title
+;
+Experimental and theoretical investigations on the polymorphism and 
+metastability of Bi P O4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2013 42 42 14999 15015 DTARAF
+_publ_author_name
+;
+S. N. Achary;D. Errandonea;A. Munoz;P. Rodriguez-Hernandez;F.J. 
+Manjon;P.S.R. Krishna;S.J. Patwe;V. Grover;A.K. Tyagi
+;
+_cell_length_a                     6.84959
+_cell_length_b                     7.02510
+_cell_length_c                     6.53682
+_cell_angle_alpha                  90.00000
+_cell_angle_beta                   103.62334
+_cell_angle_gamma                  90.00000
+_cell_volume                       305.69
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.154
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Bi3+	3
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Bi1 Bi3+ 4 e 0.28837 0.14961 0.08882 1.00000 0 
+P1 P5+ 4 e 0.29969 0.15330 0.60948 1.00000 0 
+O1 O2- 4 e 0.25531 -0.00652 0.44282 1.00000 0 
+O2 O2- 4 e 0.38073 0.33880 0.52733 1.00000 0 
+O3 O2- 4 e 0.45426 0.12261 0.81767 1.00000 0 
+O4 O2- 4 e 0.11005 0.19694 0.67755 1.00000 0 
+
+#End of data_426245-ICSD
+
+

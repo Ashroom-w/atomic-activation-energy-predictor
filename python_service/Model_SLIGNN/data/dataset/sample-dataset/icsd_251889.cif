@@ -1,0 +1,123 @@
+data_251889-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                251889
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Potassium Sodium Calcium Aqua Decaoxo-tetrasilicate
+;
+_chemical_formula_structural       'K Na (Ca (H2 O)) (Si4 O10)'
+_chemical_formula_sum              'H2 Ca1 K1 Na1 O11 Si4'
+_chemical_name_mineral             Calcinaksite
+_publ_section_title
+;
+Structure of calcinaksite K Na [Ca (H2O)] [Si4 O10], the first 
+hydrous member of the litidionite group of silicates with [Si8 O20]8- 
+tubes
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary
+;
+Acta Crystallographica, Section B: Structural Science, Crystal 
+Engineering and Materials
+;
+ 2014 70 4 768 775 ACSBDA
+_publ_author_name
+;
+Aksenov, Sergey M.;Rastsvetaeva, Ramiza K.;Chukanov, Nikita 
+V.;Kolitsch, Uwe
+;
+_cell_length_a                     7.021(2)
+_cell_length_b                     8.250(3)
+_cell_length_c                     10.145(2)
+_cell_angle_alpha                  102.23(2)
+_cell_angle_beta                   100.34(2)
+_cell_angle_gamma                  115.09(3)
+_cell_volume                       495.44
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P -1'
+_symmetry_Int_Tables_number        2
+_refine_ls_R_factor_all            0.0527
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, -y, -z'
+  2	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ca2+	2
+H1+	1
+K1+	1
+Na1+	1
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Ca1 Ca2+ 2 i 0.25729(13) 0.73567(11) 0.08326(7) 1 0 0.0171(3) 
+K1 K1+ 2 i -0.14714(16) 0.20147(13) 0.49142(10) 1 0 0.0263(3) 
+Si1 Si4+ 2 i 0.11132(17) 0.39963(13) 0.24679(10) 1 0 0.0138(3) 
+Na1 Na1+ 2 i 0.7505(3) 0.6953(3) 0.08325(18) 1 0 0.0255(7) 
+Si2 Si4+ 2 i 0.57768(17) 0.71073(13) 0.36451(10) 1 0 0.0144(3) 
+Si3 Si4+ 2 i 0.25070(17) 1.10137(13) 0.30732(10) 1 0 0.0141(3) 
+Si4 Si4+ 2 i 0.33754(17) 0.61793(14) -0.24708(10) 1 0 0.0150(3) 
+O1 O2- 2 i -0.0968(4) 0.3939(4) 0.3013(3) 1 0 0.0183(10) 
+O2 O2- 2 i 0.1242(5) 0.8828(4) 0.2283(3) 1 0 0.0205(10) 
+O3 O2- 2 i 0.3028(5) 0.4210(4) -0.3485(3) 1 0 0.0224(11) 
+O4 O2- 2 i 0.1143(5) 1.2081(4) 0.2586(3) 1 0 0.0239(11) 
+O5 O2- 2 i 0.2893(5) 1.1384(4) 0.4772(3) 1 0 0.0215(10) 
+O6 O2- 2 i 0.5844(5) 0.8104(4) 0.2484(3) 1 0 0.0224(11) 
+O7 O2- 2 i 0.3270(5) 0.5800(4) 0.3673(3) 1 0 0.0217(10) 
+O8 O2- 2 i 0.4969(5) 1.2081(4) 0.2892(3) 1 0 0.0207(10) 
+O9 O2- 2 i 0.4137(5) 0.6427(4) -0.0846(3) 1 0 0.0207(11) 
+O10 O2- 2 i 0.0952(5) 0.4206(4) 0.0948(3) 1 0 0.0192(10) 
+O11 O2- 2 i 0.2839(8) 0.9805(5) -0.0292(4) 1 0 0.0529(19) 
+#Position of  Element of H Is Undetermined.
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ca1 Ca2+ 0.0181(3) 0.0208(3) 0.0150(3) 0.0113(3) 0.0056(2) 0.0058(2)
+K1 K1+ 0.0280(5) 0.0229(4) 0.0297(4) 0.0111(3) 0.0089(4) 0.0145(3)
+Si1 Si4+ 0.0139(4) 0.0146(4) 0.0164(4) 0.0075(3) 0.0066(3) 0.0081(3)
+Na1 Na1+ 0.0205(8) 0.0322(9) 0.0243(8) 0.0133(7) 0.0074(7) 0.0080(7)
+Si2 Si4+ 0.0148(4) 0.0142(4) 0.0143(4) 0.0066(3) 0.0049(3) 0.0054(3)
+Si3 Si4+ 0.0149(4) 0.0133(4) 0.0150(4) 0.0065(3) 0.0055(3) 0.0061(3)
+Si4 Si4+ 0.0140(4) 0.0163(4) 0.0167(4) 0.0073(3) 0.0063(3) 0.0075(3)
+O1 O2- 0.0135(11) 0.0249(12) 0.0204(11) 0.0100(10) 0.0072(9) 0.0115(10)
+O2 O2- 0.0221(13) 0.0148(10) 0.0228(12) 0.0072(10) 0.0090(10) 0.0047(9)
+O3 O2- 0.0207(14) 0.0201(12) 0.0267(13) 0.0119(11) 0.0059(11) 0.0045(10)
+O4 O2- 0.0227(14) 0.0213(12) 0.0318(15) 0.0128(11) 0.0077(12) 0.0124(11)
+O5 O2- 0.0269(14) 0.0191(11) 0.0148(11) 0.0072(11) 0.0068(10) 0.0064(9)
+O6 O2- 0.0227(13) 0.0266(13) 0.0202(12) 0.0109(11) 0.0085(10) 0.0123(10)
+O7 O2- 0.0161(12) 0.0247(12) 0.0210(12) 0.0071(10) 0.0062(10) 0.0066(10)
+O8 O2- 0.0169(12) 0.0193(11) 0.0265(13) 0.0064(10) 0.0097(10) 0.0113(10)
+O9 O2- 0.0217(13) 0.0253(13) 0.0195(12) 0.0125(11) 0.0079(10) 0.0116(10)
+O10 O2- 0.0214(13) 0.0199(11) 0.0185(11) 0.0089(10) 0.0082(10) 0.0106(9)
+O11 O2- 0.068(3) 0.0262(17) 0.0371(19) 0.0049(18) -0.0008(19) 0.0117(15)
+#End of data_251889-ICSD
+
+

@@ -1,0 +1,78 @@
+data_195650-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                195650
+_audit_creation_date               2016/02/01
+_chemical_name_systematic
+;
+Distrontium Cobalt Tellurium Hexaoxide
+;
+_chemical_formula_structural       'Sr2 Co Te O6'
+_chemical_formula_sum              'Co1 O6 Sr2 Te1'
+_publ_section_title
+;
+Structural phase transitions and magnetic and spectroscopic 
+properties of the double perovskites Sr2 Co1-x Mgx Te O6 (x = 0.1, 
+0.2 and 0.5)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2015 44 30 13716 13734 DTARAF
+_publ_author_name
+;
+Orayech, B.;Ortega-San-Martin, L.;Urcelay-Olabarria, I.;Lezama, 
+L.;Rojo, T.;Arriortua, Maria I.;Igartua, J.M.
+;
+_cell_length_a                     5.6434(1)
+_cell_length_b                     5.6091(1)
+_cell_length_c                     7.9271(2)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   89.950(4)
+_cell_angle_gamma                  90.
+_cell_volume                       250.93
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/n 1'
+_symmetry_Int_Tables_number        14
+_refine_ls_R_factor_all            0.0172
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, -z+1/2'
+  2	'-x, -y, -z'
+  3	'x+1/2, -y+1/2, z+1/2'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Co2+	2
+O2-	-2
+Sr2+	2
+Te6+	6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Sr1 Sr2+ 4 e -0.0003(4) 0.5003(1) 0.2492(7) 1. 0 1.02(3) 
+Co1 Co2+ 2 b 0 0 0.5 1. 0 0.76(2) 
+Te1 Te6+ 2 a 0 0 0 1. 0 0.76(2) 
+O1 O2- 4 e -0.7460(7) 0.2285(7) -0.0238(1) 1. 0 1.06(1) 
+O2 O2- 4 e -0.4503(3) 0.5008(1) -0.2604(5) 1. 0 1.06(1) 
+O3 O2- 4 e -0.2294(7) 0.2518(7) 0.0267(1) 1. 0 1.06(1) 
+
+#End of data_195650-ICSD
+
+

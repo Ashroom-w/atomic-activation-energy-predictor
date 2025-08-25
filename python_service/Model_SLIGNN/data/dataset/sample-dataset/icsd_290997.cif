@@ -1,0 +1,82 @@
+data_290997-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                290997
+_audit_creation_date               2014/08/01
+_audit_update_record               2015/02/01
+_chemical_name_systematic          'Iron Disilicate (3.5/1)'
+_chemical_formula_structural       'Fe3.5 Si2 O8'
+_chemical_formula_sum              'Fe3.5 O8 Si2'
+_chemical_name_mineral             'Laihunite 2M'
+_publ_section_title
+;
+Crystal structures of laihunite and intermediate phases between 
+laihunite-1M and fayalite: Z-contrast imaging and ab initio study
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'American Mineralogist' 2014 99 5-6 881 889 AMMIAY
+_publ_author_name
+;
+Xu, Huifang;Shen, Zhizhang;Konishi, Hiromi;Fu, Pingqiu;Szlufarska, 
+Izabela
+;
+_cell_length_a                     4.82600
+_cell_length_b                     10.31900
+_cell_length_c                     11.86200
+_cell_angle_alpha                  90.79
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       590.66
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'P 21/b 1 1'
+_symmetry_Int_Tables_number        14
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x+1/2, y+1/2, z'
+  2	'x+1/2, -y+1/2, -z'
+  3	'-x, -y, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Fe2.2857+	2.2857
+O2-	-2
+Si4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Fe1 Fe2.2857+ 2 b 0.000000 0.000000 0.500000 1.0 0 1.000000 
+Fe2 Fe2.2857+ 4 e 0.503310 0.493300 0.234090 1.0 0 1.000000 
+Fe3 Fe2.2857+ 4 e 0.016570 0.720360 0.372750 1.0 0 1.000000 
+Fe4 Fe2.2857+ 4 e 0.504650 0.770650 0.118640 1.0 0 1.000000 
+Si1 Si4+ 4 e 0.570230 0.902460 0.370070 1.0 0 1.000000 
+Si2 Si4+ 4 e 0.064340 0.595080 0.118920 1.0 0 1.000000 
+O1 O2- 4 e 0.232100 0.907690 0.370490 1.0 0 1.000000 
+O2 O2- 4 e 0.769820 0.105990 0.127150 1.0 0 1.000000 
+O3 O2- 4 e 0.174070 0.444760 0.124870 1.0 0 1.000000 
+O4 O2- 4 e 0.787000 0.548310 0.370520 1.0 0 1.000000 
+O5 O2- 4 e 0.292570 0.178610 0.016470 1.0 0 1.000000 
+O6 O2- 4 e 0.712210 0.831760 0.479710 1.0 0 1.000000 
+O7 O2- 4 e 0.230200 0.668830 0.226190 1.0 0 1.000000 
+O8 O2- 4 e 0.786050 0.329140 0.259170 1.0 0 1.000000 
+
+#End of data_290997-ICSD
+
+

@@ -1,0 +1,99 @@
+data_247983-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                247983
+_audit_creation_date               2014/08/01
+_chemical_name_systematic
+;
+Indium Gallium Tetrazinc Heptaoxide
+;
+_chemical_formula_structural       'In Ga Zn4 O7'
+_chemical_formula_sum              'Ga1 In1 O7 Zn4'
+_publ_section_title
+;
+Investigations into variations in local cationic environment in 
+layered oxide series InGaO3(ZnO)m (m = 1-4)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Dalton Transactions' 2014 43 5 2120 2126 DTARAF
+_publ_author_name
+;
+Narendranath, Soumya B.;Yadav, Ashok Kumar;Ajithkumar, 
+T.G.;Bhattacharyya, Dibyendu;Jha, Shambhu Nath;Dey, Krishna K.;Raja, 
+Thirumalaiswamy;Devi, R. Nandini
+;
+_cell_length_a                     3.2868(0)
+_cell_length_b                     3.2868(0)
+_cell_length_c                     32.9593(8)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   90.
+_cell_angle_gamma                  120.
+_cell_volume                       308.36
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 63/m m c'
+_symmetry_Int_Tables_number        194
+_refine_ls_R_factor_all            0.1323
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, x-y, -z+1/2'
+  2	'-x+y, y, -z+1/2'
+  3	'-y, -x, -z+1/2'
+  4	'-x+y, -x, -z+1/2'
+  5	'-y, x-y, -z+1/2'
+  6	'x, y, -z+1/2'
+  7	'-x, -x+y, z+1/2'
+  8	'x-y, -y, z+1/2'
+  9	'y, x, z+1/2'
+ 10	'x-y, x, z+1/2'
+ 11	'y, -x+y, z+1/2'
+ 12	'-x, -y, z+1/2'
+ 13	'-x, -x+y, -z'
+ 14	'x-y, -y, -z'
+ 15	'y, x, -z'
+ 16	'x-y, x, -z'
+ 17	'y, -x+y, -z'
+ 18	'-x, -y, -z'
+ 19	'x, x-y, z'
+ 20	'-x+y, y, z'
+ 21	'-y, -x, z'
+ 22	'-x+y, -x, z'
+ 23	'-y, x-y, z'
+ 24	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ga3+	3
+In3+	3
+O2-	-2
+Zn2+	2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+In1 In3+ 2 a 0 0 0 1. 0 
+Ga1 Ga3+ 2 d 0.66670 0.33330 0.25000 1. 0 
+Zn1 Zn2+ 4 f 0.66670 0.33330 0.09137 1. 0 
+Zn2 Zn2+ 4 e 0 0 0.17023 1. 0 
+O1 O2- 4 f 0.66670 0.33330 0.03808 1. 0 
+O2 O2- 4 e 0 0 0.11065 1. 0 
+O3 O2- 4 f 0.66670 0.33330 0.17867 1. 0 
+O4 O2- 2 b 0 0 0.25 1. 0 
+
+#End of data_247983-ICSD
+
+

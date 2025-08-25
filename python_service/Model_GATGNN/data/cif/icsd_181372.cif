@@ -1,0 +1,78 @@
+data_181372-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                181372
+_audit_creation_date               2012/02/01
+_audit_update_record               2016/02/01
+_chemical_name_systematic
+;
+(dicalcium Cobalt Trioxide) (cobalt Dioxide) (1/1.61) - (ca2 Co O3) - 
+Part
+;
+_chemical_formula_structural       'Ca2 Co O3'
+_chemical_formula_sum              'Ca2 Co1 O3'
+_publ_section_title
+;
+Discommensuration of doped (Ca2 Co O3)p Co O2
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Electronic Materials' 2009 38 7 1462 1467 JECMA5
+_publ_author_name
+;
+Kajitani, T.;Yubuta, K.;Huang Xiang Yang;Miyazaki, Y.
+;
+_cell_length_a                     4.8339(3)
+_cell_length_b                     4.4482(2)
+_cell_length_c                     10.8436(7)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   98.14(1)
+_cell_angle_gamma                  90.
+_cell_volume                       230.81
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.052
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ca2+	2
+Co2+	2
+O2-	-2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Ca1 Ca2+ 4 i 0.149(35) 0 0.720(8) 1. 0 2.4(24) 
+Co1 Co2+ 2 d 0 0.5 0.5 1. 0 3.0(11) 
+O1 O2- 2 c 0 0 0.5 1. 0 0.90(22) 
+O2 O2- 4 i -.521(58) 0 0.271(25) 1. 0 0.38(107) 
+
+#End of data_181372-ICSD
+
+

@@ -1,0 +1,114 @@
+data_425001-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                425001
+_audit_creation_date               2014/02/01
+_chemical_name_systematic
+;
+Octacopper Diiron Pentaoxide Tetrakis(orthophosphate)
+;
+_chemical_formula_structural       'Cu8 Fe2 O5 (P O4)4'
+_chemical_formula_sum              'Cu8 Fe2 O21 P4'
+_publ_section_title
+;
+Synthesis, Crystal Structure and Characterization of the Copper Iron 
+Phosphate Cu8 Fe2 O5 (P O4)4
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Zeitschrift fuer Anorganische und Allgemeine Chemie (1950) (DE)'
+ 2014 640 1 219 223 ZAACAB
+_publ_author_name
+;
+Weimann, Iren;Jahn, Thorsten;Feller, Joerg;Zak, Zdirad
+;
+_cell_length_a                     15.9733(8)
+_cell_length_b                     5.9438(3)
+_cell_length_c                     9.5530(5)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   113.761(6)
+_cell_angle_gamma                  90.00
+_cell_volume                       830.1
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'C 1 2/m 1'
+_symmetry_Int_Tables_number        12
+_refine_ls_R_factor_all            0.0342
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'-x, y, -z'
+  2	'-x, -y, -z'
+  3	'x, -y, z'
+  4	'x, y, z'
+  5	'-x+1/2, y+1/2, -z'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'x+1/2, -y+1/2, z'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Cu2+	2
+Fe3+	3
+O2-	-2
+P5+	5
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Cu1 Cu2+ 4 i 0.36767(5) 0.0000 0.36413(8) 1 0 0.00893(19) 
+Cu2 Cu2+ 4 i 0.46699(5) 0.0000 0.68571(8) 1 0 0.01025(19) 
+Cu3 Cu2+ 8 j 0.38340(4) 0.24412(8) 0.04907(5) 1 0 0.00928(17) 
+Fe1 Fe3+ 4 f 0.2500 0.2500 0.5000 1 0 0.00130(18) 
+P1 P5+ 4 i 0.41771(9) 0.5000 -0.21242(15) 1 0 0.0054(3) 
+O1 O2- 4 i 0.3789(3) 0.5000 -0.0876(4) 1 0 0.0079(8) 
+O2 O2- 4 i 0.3416(3) 0.5000 -0.3736(4) 1 0 0.0104(8) 
+O3 O2- 8 j 0.4753(2) 0.2872(6) -0.1907(4) 1 0 0.0123(6) 
+P2 P5+ 4 i 0.27037(9) 0.5000 0.22147(15) 1 0 0.0049(3) 
+O4 O2- 4 i 0.3349(3) 0.5000 0.1396(5) 1 0 0.0136(9) 
+O5 O2- 4 i 0.1693(3) 0.5000 0.1052(5) 1 0 0.0102(8) 
+O6 O2- 8 j 0.2865(2) 0.2883(5) 0.3202(3) 1 0 0.0095(6) 
+O7 O2- 4 i 0.3397(3) 0.0000 0.5499(4) 1 0 0.0051(7) 
+O8 O2- 4 i 0.3988(3) 0.0000 0.1910(5) 1 0 0.0081(8) 
+O9 O2- 2 d 0.5000 0.0000 0.5000 1 0 0.0174(14) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Cu1 Cu2+ 0.0097(3) 0.0136(4) 0.0047(3) 0.000 0.0040(3) 0.000
+Cu2 Cu2+ 0.0076(3) 0.0119(4) 0.0087(3) 0.000 0.0006(3) 0.000
+Cu3 Cu2+ 0.0189(3) 0.0037(3) 0.0055(3) -0.00179(18) 0.0052(2) -0.00011(17)
+Fe1 Fe3+ 0.0029(3) 0.0003(4) 0.0010(3) 0.0007(2) 0.0011(3) 0.0004(2)
+P1 P5+ 0.0045(6) 0.0067(6) 0.0038(6) 0.000 0.0007(5) 0.000
+O1 O2- 0.0145(19) 0.0039(18) 0.0057(17) 0.000 0.0044(15) 0.000
+O2 O2- 0.0082(18) 0.018(2) 0.0034(17) 0.000 0.0004(14) 0.000
+O3 O2- 0.0075(13) 0.0121(14) 0.0131(14) 0.0029(11) -0.0003(11) -0.0031(12)
+P2 P5+ 0.0086(6) 0.0027(6) 0.0030(6) 0.000 0.0020(5) 0.000
+O4 O2- 0.029(2) 0.0019(18) 0.021(2) 0.000 0.021(2) 0.000
+O5 O2- 0.0127(19) 0.0039(18) 0.0067(18) 0.000 -0.0039(15) 0.000
+O6 O2- 0.0155(14) 0.0071(13) 0.0071(13) 0.0025(11) 0.0060(11) 0.0049(11)
+O7 O2- 0.0053(16) 0.0038(18) 0.0050(16) 0.000 0.0010(13) 0.000
+O8 O2- 0.0116(19) 0.0067(19) 0.0076(17) 0.000 0.0056(15) 0.000
+O9 O2- 0.011(3) 0.022(4) 0.016(3) 0.000 0.002(2) 0.000
+#End of data_425001-ICSD
+
+

@@ -1,0 +1,133 @@
+data_425279-ICSD
+#?2017 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                425279
+_audit_creation_date               2013/08/01
+_chemical_name_systematic          'Cadmium Rubidium Borate (3/2/16)'
+_chemical_formula_structural       'Cd3 Rb2 B16 O28'
+_chemical_formula_sum              'B16 Cd3 O28 Rb2'
+_publ_section_title
+;
+M2 Cd3 B16 O28 (M = Rb, Cs): Two isostructural alkali cadmium borates 
+with a new type of borate layer
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'European Journal of Inorganic Chemistry  (online)'
+ 2013 2013 2 203 207 EJICFO
+_publ_author_name
+;
+Dong, Xiaoyu;Shi, Yunjing;Zhou, Zhongxiang;Pan, Shilie;Yang, 
+Zhihua;Zhang, Bingbing;Yang, Yun;Chen, Zhaohui;Huang, Zhenjun
+;
+_cell_length_a                     21.4856(10)
+_cell_length_b                     7.6852(4)
+_cell_length_c                     13.3694(8)
+_cell_angle_alpha                  90.00
+_cell_angle_beta                   91.705(3)
+_cell_angle_gamma                  90.00
+_cell_volume                       2206.59
+_cell_formula_units_Z              4
+_symmetry_space_group_name_H-M     'C 1 2/c 1'
+_symmetry_Int_Tables_number        15
+_refine_ls_R_factor_all            0.0376
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y, z+1/2'
+  2	'-x, -y, -z'
+  3	'-x, y, -z+1/2'
+  4	'x, y, z'
+  5	'x+1/2, -y+1/2, z+1/2'
+  6	'-x+1/2, -y+1/2, -z'
+  7	'-x+1/2, y+1/2, -z+1/2'
+  8	'x+1/2, y+1/2, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+B3+	3
+Cd2+	2
+O2-	-2
+Rb1+	1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_U_iso_or_equiv
+Rb1 Rb1+ 8 f 0.75041(4) 0.97241(10) -0.09309(5) 1 0 0.0386(2) 
+Cd1 Cd2+ 4 e 0.5000 1.24184(8) 0.2500 1 0 0.01004(16) 
+Cd2 Cd2+ 8 f 0.499060(18) 0.74229(6) 0.10188(3) 1 0 0.00946(13) 
+B1 B3+ 8 f 0.4231(3) 1.4158(8) 0.4124(4) 1 0 0.0060(13) 
+B2 B3+ 8 f 0.4043(3) 0.5750(9) 0.2410(5) 1 0 0.0094(14) 
+B3 B3+ 8 f 0.5922(3) 1.0783(9) 0.0874(5) 1 0 0.0088(14) 
+B4 B3+ 8 f 0.4047(3) 0.9191(9) 0.2475(4) 1 0 0.0106(15) 
+B5 B3+ 8 f 0.4132(3) 1.4093(8) 0.0801(5) 1 0 0.0088(14) 
+B6 B3+ 8 f 0.4304(3) 1.0820(9) 0.0770(5) 1 0 0.0082(14) 
+B7 B3+ 8 f 0.6892(3) 0.9730(9) 0.1602(5) 1 0 0.0141(16) 
+B8 B3+ 8 f 0.8121(3) 1.0442(9) -0.3475(5) 1 0 0.0139(16) 
+O1 O2- 8 f 0.43132(17) 0.5553(5) 0.0131(3) 1 0 0.0111(9) 
+O2 O2- 8 f 0.42338(18) 1.2547(5) 0.3729(3) 1 0 0.0121(9) 
+O3 O2- 8 f 0.43852(17) 1.4505(5) 0.1786(3) 1 0 0.0082(8) 
+O4 O2- 8 f 0.55927(17) 0.7538(5) -0.0398(3) 1 0 0.0097(8) 
+O5 O2- 8 f 0.42662(17) 1.0613(5) 0.1771(3) 1 0 0.0103(9) 
+O6 O2- 8 f 0.42359(17) 0.7501(5) 0.2107(3) 1 0 0.0087(8) 
+O7 O2- 8 f 0.56477(16) 0.9550(5) 0.1554(3) 1 0 0.0090(9) 
+O8 O2- 8 f 0.66019(17) 1.0584(5) 0.0835(3) 1 0 0.0137(9) 
+O9 O2- 8 f 0.57823(17) 0.5584(5) 0.1505(3) 1 0 0.0094(9) 
+O10 O2- 8 f 0.83637(18) 0.9562(5) -0.2692(3) 1 0 0.0132(9) 
+O11 O2- 8 f 0.66311(17) 1.0664(5) -0.2527(3) 1 0 0.0113(9) 
+O12 O2- 8 f 0.84597(17) 0.8897(5) 0.0762(3) 1 0 0.0140(9) 
+O13 O2- 8 f 0.43347(17) 0.9395(5) 0.0157(3) 1 0 0.0103(9) 
+O14 O2- 8 f 0.74942(18) 0.9209(6) 0.1436(3) 1 0 0.0213(11) 
+
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Rb1 Rb1+ 0.0405(5) 0.0545(6) 0.0204(4) 0.0071(4) -0.0051(3) 0.0003(4)
+Cd1 Cd2+ 0.0105(3) 0.0106(3) 0.0090(3) 0.000 -0.0008(2) 0.000
+Cd2 Cd2+ 0.0103(2) 0.0102(2) 0.0080(2) -0.00036(19) 0.00140(16) 
+-0.00025(19)
+B1 B3+ 0.0058(16) 0.0066(16) 0.0056(15) 0.0005(10) 0.0009(10) -0.0001(10)
+B2 B3+ 0.010(4) 0.011(4) 0.007(3) -0.002(3) 0.000(3) 0.006(3)
+B3 B3+ 0.015(4) 0.006(4) 0.005(3) 0.003(3) -0.006(3) 0.001(3)
+B4 B3+ 0.014(4) 0.017(4) 0.001(3) 0.001(3) 0.000(3) 0.001(3)
+B5 B3+ 0.013(4) 0.004(4) 0.009(3) -0.003(3) -0.003(3) 0.001(3)
+B6 B3+ 0.0075(16) 0.0089(16) 0.0082(16) -0.0004(10) -0.0001(10) 0.0007(10)
+B7 B3+ 0.013(4) 0.018(4) 0.011(4) -0.003(3) -0.001(3) -0.012(3)
+B8 B3+ 0.013(4) 0.017(4) 0.013(4) -0.006(3) 0.007(3) -0.003(3)
+O1 O2- 0.021(2) 0.006(2) 0.007(2) 0.0013(18) 0.0005(17) -0.0001(16)
+O2 O2- 0.024(2) 0.009(2) 0.0038(18) 0.0032(19) 0.0010(16) -0.0017(17)
+O3 O2- 0.009(2) 0.011(2) 0.0045(19) 0.0006(17) 0.0004(15) -0.0021(16)
+O4 O2- 0.014(2) 0.010(2) 0.0054(19) -0.0007(19) 0.0038(15) 0.0014(17)
+O5 O2- 0.019(2) 0.005(2) 0.006(2) -0.0018(18) 0.0017(16) -0.0015(16)
+O6 O2- 0.014(2) 0.008(2) 0.0040(18) -0.0014(19) 0.0025(15) 0.0003(17)
+O7 O2- 0.006(2) 0.012(2) 0.009(2) -0.0006(17) 0.0018(16) 0.0041(16)
+O8 O2- 0.009(2) 0.023(3) 0.009(2) -0.0022(19) 0.0037(16) 0.0048(18)
+O9 O2- 0.017(2) 0.005(2) 0.006(2) -0.0003(17) 0.0012(16) 0.0008(16)
+O10 O2- 0.011(2) 0.016(2) 0.012(2) 0.0025(19) 0.0010(17) 0.0020(18)
+O11 O2- 0.013(2) 0.014(2) 0.007(2) 0.0024(18) 0.0003(16) -0.0019(17)
+O12 O2- 0.008(2) 0.022(3) 0.011(2) -0.0012(19) 0.0001(16) -0.0044(18)
+O13 O2- 0.015(2) 0.008(2) 0.008(2) 0.0003(18) 0.0003(16) 0.0007(16)
+O14 O2- 0.006(2) 0.032(3) 0.026(3) 0.001(2) 0.0017(18) -0.007(2)
+#End of data_425279-ICSD
+
+

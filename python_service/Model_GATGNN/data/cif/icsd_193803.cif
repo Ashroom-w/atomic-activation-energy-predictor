@@ -1,0 +1,78 @@
+data_193803-ICSD
+#?2016 by Fachinformationszentrum Karlsruhe, and the U.S. Secretary of 
+#Commerce on behalf of the United States.  All rights reserved.
+_database_code_ICSD                193803
+_audit_creation_date               2015/08/01
+_chemical_name_systematic          'Dilithium Trititanate'
+_chemical_formula_structural       'Li2 (Ti3 O7)'
+_chemical_formula_sum              'Li2 O7 Ti3'
+_publ_section_title
+;
+Rationalization of intercalation potential and redox mechanism for A2 
+Ti3 O7 (A = Li, Na)
+;
+loop_
+_citation_id
+_citation_journal_abbrev
+_citation_year
+_citation_journal_volume
+_citation_journal_issue
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Chemistry of Materials' 2013 25 24 4946 4956 CMATEX
+_publ_author_name
+;
+Rousse, Gwenaelle;Arroyo-de Dompablo, M. Elena;Senguttuvan, 
+Premkumar;Ponrouch, Alexandre;Tarascon, Jean-Marie;Palacin, M. Rosa
+;
+_cell_length_a                     7.5442(7)
+_cell_length_b                     3.7520(9)
+_cell_length_c                     9.315(1)
+_cell_angle_alpha                  90.
+_cell_angle_beta                   97.6138(2)
+_cell_angle_gamma                  90.
+_cell_volume                       261.34
+_cell_formula_units_Z              2
+_symmetry_space_group_name_H-M     'P 1 21/m 1'
+_symmetry_Int_Tables_number        11
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+  1	'x, -y+.5, z'
+  2	'-x, -y, -z'
+  3	'-x, y+.5, -z'
+  4	'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Li1+	1
+O2-	-2
+Ti4+	4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_B_iso_or_equiv
+Ti1 Ti4+ 2 e 0.163(7) 0.250 0.968(2) 1. 0 0.2(8) 
+Ti2 Ti4+ 2 e 0.266(3) 0.250 0.659(3) 1. 0 0.4(5) 
+Ti3 Ti4+ 2 e 0.048(4) 0.250 0.279(9) 1. 0 0.3(6) 
+O1 O2- 2 e 0.255(7) 0.250 0.165(4) 1. 0 0.05(2) 
+O2 O2- 2 e 0.180(8) 0.250 0.449(9) 1. 0 0.05(2) 
+O3 O2- 2 e 0.493(4) 0.250 0.628(1) 1. 0 0.05(2) 
+O4 O2- 2 e 0.355(0) 0.250 0.875(6) 1. 0 0.05(2) 
+O5 O2- 2 e 0.010(2) 0.250 0.756(1) 1. 0 0.05(2) 
+O6 O2- 2 e 0.799(3) 0.250 0.333(2) 1. 0 0.05(2) 
+O7 O2- 2 e 0.905(9) 0.250 0.048(1) 1. 0 0.05(2) 
+Li1 Li1+ 2 e 0.600(5) 0.250 0.829(5) 1. 0 1.8(2) 
+Li2 Li1+ 2 e 0.416(8) 0.250 0.392(2) 1. 0 1.6(2) 
+
+#End of data_193803-ICSD
+
+
